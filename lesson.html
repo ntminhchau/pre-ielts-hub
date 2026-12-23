@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="vocab">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pre-IELTS Corner — Lesson</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/engine.css" />
+</head>
+<body>
+
+<header class="top-bar">
+  <div class="tb-brand">
+    <span id="topBrandTitle">Pre-IELTS Corner</span>
+  </div>
+  <div class="tb-right">
+    <button class="tb-btn present-cta" type="button" id="topPresentBtn" onclick="openPresenter(0)" style="display:none;">🖥️ Trình chiếu</button>
+    <button class="tb-btn listen-cta" type="button" id="topListenBtn" onclick="jumpToListeningLab()" style="display:none;">🎧 Listening Lab</button>
+    <button class="tb-btn quiz-cta" type="button" id="topQuizBtn" onclick="openVocabQuiz()" style="display:none;">🧠 Quiz Từ Vựng</button>
+    <span class="stu-pill" id="topStuBadge">Chưa đăng nhập Gmail</span>
+    <span class="stu-pill" id="saveStateBadge">Tự động lưu</span>
+    <button class="tb-btn" type="button" id="topAssignBtn" onclick="openTeacherModal('assign')">Assign / Lớp</button>
+    <button class="tb-btn" type="button" id="topTrackerBtn" onclick="openTeacherModal('tracker')">DS bài làm</button>
+  </div>
+</header>
+
+<main class="page-wrap" id="pageMainWrap">
+  <div id="bootErrorHost"></div>
+
+  <!-- 1. COLLAPSIBLE PART A LESSON REVIEW -->
+  <section class="lesson-accordion" id="lessonAccordion" style="display:none;">
+    <div class="lesson-acc-head" onclick="toggleLessonAccordion()">
+      <div class="acc-title-wrap">
+        <span style="font-size:20px;">📖</span>
+        <div><span id="partAHeadTitle">Part A — Xem lại bài giảng trên lớp</span></div>
+      </div>
+      <div class="acc-actions" onclick="event.stopPropagation()">
+        <button class="acc-present-btn" type="button" onclick="openPresenter(0)">🖥️ Trình chiếu Slide</button>
+        <button class="acc-toggle-pill" type="button" id="accToggleBtn" onclick="toggleLessonAccordion()">Bung ra xem ▾</button>
+      </div>
+    </div>
+    <div class="lesson-acc-body" id="lessonAccBody">
+      <div id="lessonAccSlidesWrap"></div>
+      <div class="slide-vocab-footer hw-ex-vocab" id="partAVocabFooter"></div>
+    </div>
+  </section>
+
+  <!-- 2. COLLAPSIBLE VOCAB LIST -->
+  <section class="vocab-list-accordion" id="vocabListAccordion" style="display:none;">
+    <div class="vl-acc-head" onclick="toggleVocabListAccordion()">
+      <div class="vl-title-wrap">
+        <span style="font-size:20px;">📚</span>
+        <div><span id="vlHeadTitle">Vocab List — Tổng hợp từ vựng</span></div>
+      </div>
+      <div class="acc-actions" onclick="event.stopPropagation()">
+        <button class="acc-present-btn" style="background:#00897b;" type="button" id="vlQuizBtn" onclick="openVocabQuiz()" style="display:none;">🧠 Làm Quiz</button>
+        <button class="reveal-btn-sm" type="button" onclick="exportVocabTablePDF('list')">📄 PDF</button>
+        <button class="reveal-btn-sm" style="background:#e6f4ea; color:#137333; border-color:#81c784;" type="button" onclick="exportVocabTableExcel('list')">📊 Excel</button>
+        <button class="acc-toggle-pill" style="color:#00695c; border-color:#80cbc4;" type="button" id="vlToggleBtn" onclick="toggleVocabListAccordion()">Bung ra xem ▾</button>
+      </div>
+    </div>
+    <div class="vl-acc-body" id="vocabListAccBody">
+      <div class="vl-search-bar">
+        <input class="vl-search-inp" id="vlFilterInp" type="text" placeholder="🔍 Lọc nhanh từ vựng (tiếng Anh hoặc nghĩa tiếng Việt)..." oninput="renderVocabListBody()" spellcheck="false" />
+        <button class="reveal-btn-sm" type="button" onclick="document.getElementById('vlFilterInp').value=''; renderVocabListBody();">Xóa lọc</button>
+      </div>
+      <div id="vocabListContent"></div>
+    </div>
+  </section>
+
+  <!-- 3. COLLAPSIBLE LISTENING LAB (AUDIO + CLICK-SENTENCE TRANSCRIPT) -->
+  <section class="listening-accordion" id="listeningLabAccordion" style="display:none;">
+    <div class="ll-acc-head" onclick="toggleListeningLabAccordion()">
+      <div class="ll-title-wrap">
+        <span style="font-size:20px;">🎧</span>
+        <div>
+          <span id="llHeadTitle">Listening Lab — Audio &amp; Transcript</span>
+          <span class="acc-sub" id="llHeadSub">Bấm từng câu tiếng Anh để xem nghĩa tiếng Việt &amp; cụm từ hay.</span>
+        </div>
+      </div>
+      <div class="acc-actions" onclick="event.stopPropagation()">
+        <button class="acc-toggle-pill" style="color:#6a1b9a; border-color:#ce93d8;" type="button" id="llToggleBtn" onclick="toggleListeningLabAccordion()">Bung ra xem ▾</button>
+      </div>
+    </div>
+    <div class="ll-acc-body" id="listeningLabAccBody">
+      <div class="ll-tabs" id="llTabBar"></div>
+      <div id="llTrackBody"></div>
+    </div>
+  </section>
+
+  <!-- 4. HOMEWORK SECTION (AUTO-HIDDEN IF hasHomework === false) -->
+  <div id="hwModuleRoot">
+    <section class="auth-card" id="authCard">
+      <div class="auth-title">
+        <span>Đăng nhập bằng Gmail đã đăng ký Google Classroom (mở phần Homework)</span>
+        <span id="authStateTag" style="font-size:12.5px; font-weight:700;">Chưa liên kết</span>
+      </div>
+      <div class="auth-grid">
+        <input class="auth-inp" id="stuEmailInp" type="email" placeholder="Nhập Gmail đã đăng ký Google Classroom (tên sẽ tự lấy từ lớp)" spellcheck="false" onkeydown="if(event.key==='Enter') connectStudentAccount()" />
+        <input id="stuNameInp" type="hidden" value="" />
+        <button class="gsi-btn" type="button" onclick="connectStudentAccount()">G &nbsp;Đăng nhập Gmail</button>
+      </div>
+      <div id="stuAutoNameBar" style="display:none; margin-top:6px; font-size:13.5px; font-weight:700; color:var(--green);"></div>
+      <div class="auth-status-line" id="authStatusLine" style="color:var(--muted);">Nhập Gmail rồi bấm Đăng nhập để tự lưu tiến độ và đồng bộ điểm Classroom.</div>
+    </section>
+
+    <nav class="sec-nav" id="hwSecNav"></nav>
+
+    <div class="lock-notice" id="lockNotice">
+      <div>🔒 Phần Homework đang khóa. Vui lòng nhập đúng Gmail đã tham gia lớp Google Classroom và bấm <b>Đăng nhập Gmail</b> để mở bài.</div>
+      <div style="margin-top:10px; display:inline-flex; gap:8px; align-items:center; flex-wrap:wrap; justify-content:center;">
+        <input id="quickReviewEmailInp" type="email" placeholder="GV xem lại bài: nhập Gmail HS..." style="padding:6px 10px; border:1.5px solid #d97706; border-radius:8px; font-family:inherit; font-size:13px; background:#fff;" />
+        <button type="button" onclick="openQuickStudentReview()" style="background:#374151; color:#fff; border:none; border-radius:8px; padding:6px 12px; font-family:inherit; font-size:13px; font-weight:700; cursor:pointer;">👁️ GV xem bài HS</button>
+        <button type="button" onclick="requestTeacherHomeworkPreview()" style="background:var(--primary); color:#fff; border:none; border-radius:8px; padding:6px 12px; font-family:inherit; font-size:13px; font-weight:700; cursor:pointer;">🔍 GV xem trước đề HW</button>
+        <span id="quickReviewMsg" style="font-size:12.5px; color:var(--red);"></span>
+      </div>
+    </div>
+
+    <div class="preview-banner" id="teacherPreviewBanner">
+      <div><b>🔍 Chế độ GV xem trước đề Homework</b> — thao tác thử ở đây <u>không</u> gửi lên Google Sheets hay Classroom (transcript HW trong Listening Lab cũng được tạm mở).</div>
+      <div style="display:flex; gap:6px; flex-wrap:wrap;">
+        <button class="reveal-btn-sm" type="button" onclick="togglePreviewAnswerKeys(true)">👁️ Hiện đáp án kiểm tra</button>
+        <button class="reveal-btn-sm amber" type="button" onclick="togglePreviewAnswerKeys(false)">🙈 Ẩn đáp án (Xem như HS)</button>
+        <button class="reveal-btn-sm" style="background:#fff; border-color:#cbd5e1; color:#334155;" type="button" onclick="exitTeacherHomeworkPreview()">🔒 Khóa lại</button>
+      </div>
+    </div>
+
+    <div id="homeworkContentLock" class="locked-zone">
+      <div class="hw-hl-bar" id="hwHlBar">
+        <div class="hw-hl-group">
+          <span class="hw-hl-lbl">🖍️ Highlight:</span>
+          <button class="hw-hl-swatch active" type="button" data-hcolor="#ffeb3b" style="background:#ffeb3b;" onclick="setHwHlColor('#ffeb3b')" title="Vàng"></button>
+          <button class="hw-hl-swatch" type="button" data-hcolor="#80e27e" style="background:#80e27e;" onclick="setHwHlColor('#80e27e')" title="Xanh lá"></button>
+          <button class="hw-hl-swatch" type="button" data-hcolor="#ff99bb" style="background:#ff99bb;" onclick="setHwHlColor('#ff99bb')" title="Hồng"></button>
+          <button class="hw-hl-swatch" type="button" data-hcolor="#81d4fa" style="background:#81d4fa;" onclick="setHwHlColor('#81d4fa')" title="Xanh dương"></button>
+        </div>
+        <div class="hw-hl-group">
+          <button class="hw-hl-btn" id="hwHlQuickBtn" type="button" onclick="toggleHwHlQuickMode()">✨ Bôi đen tô ngay</button>
+          <button class="hw-hl-btn" id="hwHlEraseBtn" type="button" onclick="toggleHwHlEraseMode()">🧹 Bấm xóa</button>
+          <button class="hw-hl-btn" type="button" onclick="undoHwHighlight()">↩ Hoàn tác</button>
+          <button class="hw-hl-btn danger" id="hwHlClearBtn" type="button" onclick="clearAllHwHighlights(this)">Xóa hết HL</button>
+        </div>
+      </div>
+
+      <div id="hwCardsContainer"></div>
+
+      <section class="submit-card" id="submitCard">
+        <div class="submit-row">
+          <div>
+            <div style="font-weight:800; font-size:16px; color:var(--primary-dark);">Nộp bài</div>
+            <div style="font-size:13.2px; color:var(--muted);">Sau khi nộp sẽ hiện đáp án, giải thích và tự mở khóa Transcript bài nghe trong <b>Listening Lab</b>.</div>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+            <button class="btn-save" type="button" onclick="saveProgressNow(true)">💾 Lưu làm tiếp</button>
+            <button class="btn-reset" type="button" id="btnResetHw" onclick="resetHomework()">↺ Làm lại</button>
+            <button class="btn-submit" type="button" id="btnSubmitHw" onclick="submitHomework()">📤 Nộp bài</button>
+            <button class="btn-pdf" type="button" onclick="exportSubmittedPDF()">📄 Xuất PDF</button>
+            <span id="saveToastMsg" style="font-size:13px; font-weight:700; color:var(--primary-dark);"></span>
+          </div>
+        </div>
+        <div class="score-summary" id="scoreSummary"></div>
+      </section>
+    </div>
+  </div>
+
+  <!-- 5. SỔ TỪ VỰNG (OUTSIDE LOCK) -->
+  <section class="hw-vocab-card" id="hwVocabCard">
+    <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+      <h3 style="margin:0; font-size:15.5px; color:var(--amber);">📖 Sổ từ vựng đã lưu (<span id="hwVocabCount">0</span> từ)</h3>
+      <div style="display:flex; gap:6px; flex-wrap:wrap;">
+        <button class="reveal-btn-sm" style="background:#fff; border-color:#f59e0b; color:#92400e;" type="button" onclick="toggleVocabDrawer(true, true)">🔍 Tra từ bất kỳ</button>
+        <button class="reveal-btn-sm" type="button" onclick="exportVocabTablePDF('hw')">📄 Xuất bảng PDF</button>
+        <button class="reveal-btn-sm" style="background:#e6f4ea; color:#137333; border-color:#81c784;" type="button" onclick="exportVocabTableExcel('hw')">📊 Xuất Excel (.xlsx)</button>
+        <button class="reveal-btn-sm amber" id="hwVocabClearBtn" type="button" onclick="clearHwVocab(this)">Xóa hết</button>
+      </div>
+    </div>
+    <div class="svf-list" id="hwVocabList"></div>
+  </section>
+</main>
+
+<!-- PRESENTER OVERLAY -->
+<div class="presenter-overlay" id="presenterOverlay">
+  <div class="pres-topbar">
+    <div class="pres-nav">
+      <button class="pres-btn" type="button" id="presPrevBtn" onclick="stepSlide(-1)">◀</button>
+      <select class="pres-select" id="presSlideSel" onchange="goToSlide(Number(this.value))"></select>
+      <button class="pres-btn" type="button" id="presNextBtn" onclick="stepSlide(1)">▶</button>
+    </div>
+    <div class="pres-nav">
+      <button class="pres-btn" type="button" id="annotToggleBtn" onclick="toggleAnnotBar()">✏️ Chú thích</button>
+      <button class="pres-btn" type="button" onclick="exportLessonNotesPDF()">📄 Xuất PDF</button>
+      <div class="timer-cluster">
+        <span class="timer-display" id="timerDisplay">00:30</span>
+        <button class="t-mini" type="button" onclick="setTimerSec(30)">30s</button>
+        <button class="t-mini" type="button" onclick="setTimerSec(40)">40s</button>
+        <button class="t-mini" type="button" onclick="setTimerSec(120)">2p</button>
+        <button class="t-mini" type="button" onclick="setTimerSec(360)">6p</button>
+        <button class="t-mini" type="button" id="timerToggleBtn" onclick="toggleTimer()">▶</button>
+        <button class="t-mini" type="button" onclick="resetTimer()">↺</button>
+      </div>
+      <button class="pres-btn" type="button" onclick="adjustZoom(-0.07)">A−</button>
+      <button class="pres-btn" type="button" onclick="adjustZoom(0.07)">A+</button>
+      <button class="pres-btn exit-btn" type="button" onclick="closePresenter()">✕ Thoát</button>
+    </div>
+  </div>
+  <div class="annot-toolbar" id="annotToolbar">
+    <div class="annot-group">
+      <button class="at-btn active" type="button" data-tool="cursor" onclick="setAnnotTool('cursor')">🖱️ Con trỏ (V)</button>
+      <button class="at-btn" type="button" data-tool="pen" onclick="setAnnotTool('pen')">🖊️ Bút (P)</button>
+      <button class="at-btn" type="button" data-tool="highlighter" onclick="setAnnotTool('highlighter')">🖍️ Highlight (H)</button>
+      <button class="at-btn" type="button" data-tool="line" onclick="setAnnotTool('line')">📏 Thước (L)</button>
+      <button class="at-btn" type="button" data-tool="text" onclick="setAnnotTool('text')">🔤 Chữ (T)</button>
+      <button class="at-btn" type="button" data-tool="vocab" onclick="setAnnotTool('vocab')">📖 Từ (D)</button>
+      <button class="at-btn" type="button" data-tool="eraser" onclick="setAnnotTool('eraser')">🧹 Tẩy (E)</button>
+    </div>
+    <div class="annot-group">
+      <button class="at-swatch active" type="button" style="background:#d32f2f;" data-color="#d32f2f" onclick="setAnnotColor('#d32f2f')"></button>
+      <button class="at-swatch" type="button" style="background:#1565c0;" data-color="#1565c0" onclick="setAnnotColor('#1565c0')"></button>
+      <button class="at-swatch" type="button" style="background:#1b7a3d;" data-color="#1b7a3d" onclick="setAnnotColor('#1b7a3d')"></button>
+      <button class="at-swatch" type="button" style="background:#fbc02d;" data-color="#fbc02d" onclick="setAnnotColor('#fbc02d')"></button>
+      <button class="at-swatch" type="button" style="background:#ef6c00;" data-color="#ef6c00" onclick="setAnnotColor('#ef6c00')"></button>
+      <button class="at-swatch" type="button" style="background:#202124;" data-color="#202124" onclick="setAnnotColor('#202124')"></button>
+    </div>
+    <div class="annot-group">
+      <button class="at-size" type="button" data-sz="1" onclick="setAnnotSize(1)">Nhỏ</button>
+      <button class="at-size active" type="button" data-sz="2" onclick="setAnnotSize(2)">Vừa</button>
+      <button class="at-size" type="button" data-sz="3" onclick="setAnnotSize(3)">To</button>
+    </div>
+    <div class="annot-group">
+      <button class="at-btn" type="button" onclick="undoAnnot()">↩ Hoàn tác</button>
+      <button class="at-btn danger" type="button" id="annotClearBtn" onclick="clearSlideAnnot()">🗑️ Xóa slide</button>
+    </div>
+  </div>
+  <div class="pres-stage" id="presStage">
+    <div class="pres-slide-card" id="presSlideCard">
+      <div id="presSlideContent"></div>
+      <div class="slide-vocab-footer" id="slideVocabFooter"></div>
+      <canvas id="annotCanvas"></canvas>
+      <div id="annotNotesLayer"></div>
+    </div>
+  </div>
+  <div class="pres-footer">
+    <span>Phím tắt: ← / → chuyển slide • Esc thoát • V Con trỏ • P Bút • H Highlight • L Thước • T Chữ • D Tra từ • E Tẩy • Z Hoàn tác</span>
+    <div class="prog-track"><div class="prog-fill" id="presProgFill" style="width:8%;"></div></div>
+    <span id="presCounter" style="font-weight:800; color:var(--primary-dark);">1 / 1</span>
+  </div>
+</div>
+
+<!-- TEACHER MODAL -->
+<div class="modal-bg" id="teacherModal">
+  <div class="modal-panel">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+      <h3 style="margin:0;" id="teacherModalTitle">Chế độ giáo viên</h3>
+      <button class="btn-reset" style="padding:4px 10px;" type="button" onclick="closeTeacherModal()">Đóng</button>
+    </div>
+    <div id="teacherPinGate">
+      <div class="m-field">
+        <label>Nhập mã PIN giáo viên</label>
+        <input class="m-inp" id="teacherPinInp" type="password" placeholder="Mã PIN" onkeydown="if(event.key==='Enter') unlockTeacher()" />
+      </div>
+      <div id="teacherPinMsg" style="font-size:13px; color:var(--red); margin-bottom:8px;"></div>
+      <button class="btn-submit" type="button" id="unlockTeacherBtn" onclick="unlockTeacher()">Mở khóa</button>
+    </div>
+    <div id="teacherUnlockedBody" style="display:none;">
+      <div style="display:flex; gap:7px; flex-wrap:wrap; margin-bottom:12px;">
+        <button class="sec-pill" type="button" onclick="switchTeacherModalTab('assign')">Assign qua Classroom</button>
+        <button class="sec-pill opt-p" type="button" onclick="switchTeacherModalTab('tracker')">Bài dang dở &amp; Đã nộp</button>
+        <button class="sec-pill" type="button" onclick="switchTeacherModalTab('grade')">Chấm &amp; Feedback</button>
+        <button class="sec-pill" style="background:#e6f4ea; color:#137333; border-color:#81c784;" type="button" onclick="activateTeacherHomeworkPreview()">👁️ Xem trước đề HW</button>
+      </div>
+      <div id="tmPane-assign">
+        <div class="m-field">
+          <label>Tiêu đề bài tập trên Google Classroom</label>
+          <input class="m-inp" id="cwTitleInp" type="text" value="" />
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr 1fr; gap:10px;">
+          <div class="m-field"><label>Điểm tối đa</label><input class="m-inp" id="cwPointsInp" type="number" value="10" min="1" max="100" /></div>
+          <div class="m-field"><label>Ngày hạn nộp</label><input class="m-inp" id="cwDueInp" type="date" /></div>
+          <div class="m-field"><label>Giờ hạn nộp</label><input class="m-inp" id="cwTimeInp" type="time" value="18:00" /></div>
+        </div>
+        <div class="m-field">
+          <label>Hướng dẫn cho học sinh</label>
+          <textarea class="m-ta" id="cwDescInp" rows="3"></textarea>
+        </div>
+        <div class="m-field">
+          <label>Link phụ đính kèm (tùy chọn)</label>
+          <div id="extraLinksList"></div>
+          <button class="btn-reset" style="padding:5px 11px; font-size:13px;" type="button" onclick="addExtraLinkRow()">+ Thêm link phụ</button>
+        </div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-top:12px;">
+          <button class="btn-save" type="button" onclick="assignToClassroom('DRAFT')">💾 Save Draft (Lưu nháp)</button>
+          <button class="btn-submit" type="button" onclick="assignToClassroom('PUBLISHED')">🚀 Assign trực tiếp (Giao ngay)</button>
+        </div>
+        <div id="assignResultBox" style="margin-top:10px; font-size:13.5px;"></div>
+      </div>
+      <div id="tmPane-tracker" style="display:none;">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span style="font-size:13.5px; color:var(--muted);">Lọc riêng bài <code id="trackerKeyCode"></code></span>
+          <div style="display:flex; gap:6px; align-items:center;">
+            <select class="m-inp" style="width:auto; padding:5px 8px;" id="trackerLessonFilter" onchange="renderTeacherTrackerTable()">
+              <option value="THIS">Chỉ bài này</option>
+              <option value="ALL">Tất cả bài</option>
+            </select>
+            <button class="btn-save" style="padding:5px 11px; font-size:13px;" type="button" onclick="loadTeacherTracker()">↻ Tải lại</button>
+          </div>
+        </div>
+        <div id="trackerTableWrap"></div>
+      </div>
+      <div id="tmPane-grade" style="display:none;">
+        <div class="m-field">
+          <label>Chọn học sinh để xem bài &amp; gửi feedback</label>
+          <select class="m-inp" id="gradeStudentSel" onchange="onSelectStudentForGrading()"></select>
+        </div>
+        <div id="studentAnswersPreview" style="background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:10px 12px; margin-bottom:10px; font-size:13.5px;"></div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+          <div class="m-field"><label>Cộng/điều chỉnh điểm Tự chọn</label><input class="m-inp" id="optBonusScoreInp" type="number" step="0.1" min="0" max="10" value="0" /></div>
+          <div class="m-field"><label>Điểm cuối cùng (thang 10)</label><input class="m-inp" id="finalScore10Inp" type="number" step="0.1" min="0" max="10" value="10" /></div>
+        </div>
+        <div class="m-field">
+          <label>Lời nhận xét / Feedback (gửi qua Gmail &amp; lưu Sheet)</label>
+          <textarea class="m-ta" id="teacherFeedbackTa" rows="3" placeholder="Nhận xét chi tiết bài làm của học sinh..."></textarea>
+        </div>
+        <button class="btn-submit" type="button" onclick="saveGradeAndSendFeedback()">✉️ Lưu điểm &amp; Gửi Feedback qua Email</button>
+        <div id="gradeFeedbackStatus" style="margin-top:8px; font-size:13.5px;"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FLOATING DICTIONARY -->
+<div class="sel-action-pill" id="dictFabBtn" onmousedown="event.preventDefault()">
+  <button class="sap-dict-btn" type="button" onclick="openDictPopover()">📖 Tra từ</button>
+  <span class="sap-sep" id="sapHlSep"></span>
+  <span class="sap-hl-wrap" id="sapHlWrap" title="Highlight đoạn chữ đang chọn">
+    <button class="sap-hl-dot" type="button" style="background:#ffeb3b;" onclick="applyHwHighlightFromFab('#ffeb3b')"></button>
+    <button class="sap-hl-dot" type="button" style="background:#80e27e;" onclick="applyHwHighlightFromFab('#80e27e')"></button>
+    <button class="sap-hl-dot" type="button" style="background:#ff99bb;" onclick="applyHwHighlightFromFab('#ff99bb')"></button>
+    <button class="sap-hl-dot" type="button" style="background:#81d4fa;" onclick="applyHwHighlightFromFab('#81d4fa')"></button>
+  </span>
+</div>
+<div class="dict-pop" id="dictPopover">
+  <div class="dict-pop-head">
+    <input class="dict-word-inp" id="dictPopWordInp" type="text" spellcheck="false" onkeydown="if(event.key==='Enter') relookupDictInput()" />
+    <button class="dict-audio-btn" id="dictAudioBtn" type="button" onclick="playDictAudio()">🔊</button>
+    <button class="dict-audio-btn" type="button" onclick="relookupDictInput()">Tìm</button>
+    <button class="dict-close" type="button" onclick="closeDictPopover()">×</button>
+  </div>
+  <div class="dict-meta-row">
+    <span class="dict-pos-tag" id="dictPopPos" style="display:none; margin-left:0;"></span>
+    <span class="dict-src" id="dictPopSrc"></span>
+  </div>
+  <div class="dict-mean-lbl">Nghĩa tiếng Việt (có thể sửa trước khi ghim):</div>
+  <input class="dict-vi-inp" id="dictPopViInp" type="text" spellcheck="false" placeholder="Nhập hoặc sửa nghĩa..." onkeydown="if(event.key==='Enter') confirmDictEnter()" />
+  <div class="dict-en" id="dictPopEn" style="display:none;"></div>
+  <div class="dict-actions" id="dictPopActions"></div>
+</div>
+
+<!-- FLOATING VOCAB NOTEBOOK -->
+<div class="vn-mini-toast" id="vnMiniToast"></div>
+<button class="vn-fab" id="vocabNotebookFab" type="button" onclick="toggleVocabDrawer()">
+  <span>📖 Sổ từ vựng</span>
+  <span class="vn-fab-cnt" id="vnFabCount">0</span>
+</button>
+<div class="vn-drawer" id="vocabNotebookDrawer">
+  <div class="vnd-head">
+    <h4>📖 Sổ từ vựng (<span id="vndHeadCount">0</span> từ)</h4>
+    <button class="dict-close" type="button" onclick="toggleVocabDrawer(false)">×</button>
+  </div>
+  <div class="vnd-lookup">
+    <div class="vnd-search-row">
+      <input class="vnd-search-inp" id="vndSearchInp" type="text" placeholder="Gõ từ / cụm từ cần tra nghĩa..." spellcheck="false" onkeydown="if(event.key==='Enter') runDrawerDictLookup()" />
+      <button class="reveal-btn-sm" style="background:var(--primary); color:#fff; border-color:var(--primary-dark);" type="button" onclick="runDrawerDictLookup()">Tra</button>
+    </div>
+    <div class="vnd-result" id="vndResultBox">
+      <div class="vnd-res-top">
+        <span class="vnd-res-word" id="vndResWord"></span>
+        <span class="dict-pos-tag" id="vndResPos" style="display:none; margin-left:0;"></span>
+        <button class="dict-audio-btn" type="button" onclick="speakDrawerWord()">🔊</button>
+        <span class="vnd-res-src" id="vndResSrc"></span>
+      </div>
+      <input class="vnd-vi-inp" id="vndViInp" type="text" placeholder="Nghĩa tiếng Việt..." spellcheck="false" onkeydown="if(event.key==='Enter') saveDrawerWordToNotebook()" />
+      <div class="vnd-en-def" id="vndEnDef" style="display:none;"></div>
+      <button class="dict-act-btn primary" style="width:100%;" type="button" onclick="saveDrawerWordToNotebook()">📌 Lưu vào Sổ từ vựng</button>
+    </div>
+  </div>
+  <div class="vnd-list-wrap" id="vndSavedList"></div>
+  <div class="vnd-foot">
+    <button class="reveal-btn-sm" type="button" onclick="exportVocabTablePDF('hw')">📄 PDF</button>
+    <button class="reveal-btn-sm" style="background:#e6f4ea; color:#137333; border-color:#81c784;" type="button" onclick="exportVocabTableExcel('hw')">📊 Excel</button>
+    <button class="reveal-btn-sm amber" type="button" onclick="clearHwVocab(this)">Xóa hết</button>
+  </div>
+</div>
+
+<!-- FULL-SCREEN VOCAB QUIZ OVERLAY -->
+<div class="quiz-overlay" id="vocabQuizOverlay" role="dialog" aria-modal="true">
+  <div class="quiz-shell" id="quizShellApp"></div>
+</div>
+
+<script src="assets/engine.js"></script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+{
+  "lessonKey": "03-house-home-demo",
+  "title": "03 — House & Home + Numbers (Shared Engine Demo)",
+  "brandTitle": "🏠 Lesson 03 — House & Home + Numbers",
+  "theme": "vocab",
+  "hasHomework": true,
+  "classroomTitle": "Homework 03 — House & Home + Numbers",
+  "classroomDesc": "Đăng nhập bằng Gmail lớp để làm HW. Tab Listening Lab bài trên lớp mở tự do; tab bài nghe về nhà tự mở khóa sau khi nộp bài.",
+  "partATitle": "Part A — Xem lại bài giảng trên lớp",
+  "vocabListTitle": "Vocab List — Tổng hợp từ vựng Lesson 03",
+  "slides": [
+    {
+      "title": "Warm-up — Numbers: -teen vs -ty",
+      "html": "<p>Phân biệt nhanh trọng âm khi nghe số đếm:</p><div class='two-col-ref'><div class='ref-card'><div class='ref-card-h'>Đuôi -teen (nhấn âm 2)</div><div class='ref-card-b'><div class='ref-row'><b>thirTEEN</b> (13) • <b>fourTEEN</b> (14) • <b>fifTEEN</b> (15)</div></div></div><div class='ref-card'><div class='ref-card-h'>Đuôi -ty (nhấn âm 1)</div><div class='ref-card-b'><div class='ref-row'><b>THIRty</b> (30) • <b>FORty</b> (40) • <b>FIFty</b> (50)</div></div></div></div>"
+    }
+  ],
+  "vocabGroups": [
+    {
+      "band": "active",
+      "title": "1. Parts of the House",
+      "items": [
+        {
+          "en": "basement",
+          "pos": "n",
+          "vi": "tầng hầm",
+          "note": "↔ loft / attic"
+        },
+        {
+          "en": "loft / attic",
+          "pos": "n",
+          "vi": "gác mái, tầng áp mái",
+          "note": "↔ basement"
+        },
+        {
+          "en": "utility room",
+          "pos": "n",
+          "vi": "phòng giặt ủi / để đồ gia dụng",
+          "note": ""
+        },
+        {
+          "en": "ground floor",
+          "pos": "n",
+          "vi": "tầng trệt (UK)",
+          "note": "= first floor (US)"
+        }
+      ]
+    },
+    {
+      "band": "passive",
+      "title": "2. Living Costs & Listening Keywords",
+      "items": [
+        {
+          "en": "fare",
+          "pos": "n",
+          "vi": "tiền vé (xe buýt, tàu, taxi)",
+          "note": "bus / underground fare"
+        },
+        {
+          "en": "economical",
+          "pos": "adj",
+          "vi": "tiết kiệm chi phí",
+          "note": "= cost-effective"
+        }
+      ]
+    }
+  ],
+  "listeningLab": {
+    "title": "Listening Lab — Audio & Transcript",
+    "subtitle": "Bài trên lớp mở tự do • Bài về nhà tự mở khóa sau khi nộp HW",
+    "unlockAllTranscripts": false,
+    "tracks": [
+      {
+        "id": "ex5",
+        "title": "Ex 5: Cardinals",
+        "scope": "class",
+        "audio": "https://ntminhchau.github.io/preielts-lessons/lesson3/Exercise%205.mp3",
+        "isNumbered": true,
+        "sentences": [
+          {
+            "en": "1. The sweater costs 46 pounds.",
+            "vi": "Chiếc áo len này có giá 46 bảng Anh.",
+            "vocab": [
+              "cost (v): có giá bao nhiêu"
+            ]
+          },
+          {
+            "en": "2. Tom bought 13 books yesterday.",
+            "vi": "Hôm qua Tom đã mua 13 quyển sách.",
+            "vocab": [
+              "thirteen (13): nhấn âm 2 (-teen)"
+            ]
+          },
+          {
+            "en": "3. Mary is 26 years old.",
+            "vi": "Mary 26 tuổi.",
+            "vocab": [
+              "be [number] years old: bao nhiêu tuổi"
+            ]
+          },
+          {
+            "en": "4. Janet was 40 minutes late.",
+            "vi": "Janet đã đến trễ 40 phút.",
+            "vocab": [
+              "forty (40): nhấn âm 1 (-ty), viết không có chữ 'u'"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ex7",
+        "title": "Ex 7: London Airports",
+        "scope": "hw",
+        "audio": "https://ntminhchau.github.io/preielts-lessons/lesson3/Exercise%207.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "There are two main airports in the London area. One is Heathrow Airport, the other is Gatwick.",
+            "vi": "Có hai sân bay chính ở khu vực London. Một là sân bay Heathrow, sân bay còn lại là Gatwick.",
+            "vocab": [
+              "One is..., the other is...: Một cái là..., cái còn lại là..."
+            ]
+          },
+          {
+            "en": "Heathrow is the world's busiest airport for international traffic.",
+            "vi": "Heathrow là sân bay nhộn nhịp nhất thế giới về lưu lượng hàng không quốc tế.",
+            "vocab": [
+              "international traffic: lưu lượng bay quốc tế"
+            ]
+          },
+          {
+            "en": "It is about 20 miles outside of London. It's located about 33 km west of central London.",
+            "vi": "Nó nằm cách ngoại ô London khoảng 20 dặm. Sân bay tọa lạc cách trung tâm London khoảng 33 km về phía tây.",
+            "vocab": [
+              "be located: tọa lạc ở..."
+            ]
+          },
+          {
+            "en": "It has around 28 million passengers per year.",
+            "vi": "Sân bay này đón khoảng 28 triệu lượt hành khách mỗi năm.",
+            "vocab": [
+              "passenger: hành khách",
+              "per year: mỗi năm"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "hw1",
+      "shortLabel": "HW 1",
+      "title": "Homework 1 — Prepositions of Place",
+      "type": "select",
+      "optional": false,
+      "direction": "Chọn giới từ chỉ vị trí phù hợp.",
+      "words": [
+        "at",
+        "on",
+        "in",
+        "behind"
+      ],
+      "items": [
+        {
+          "pre": "I live",
+          "post": "number 9 Castle Street.",
+          "ans": [
+            "at"
+          ],
+          "exp": "Dùng 'at' trước địa chỉ có số nhà cụ thể."
+        },
+        {
+          "pre": "My bedroom is",
+          "post": "the ground floor.",
+          "ans": [
+            "on"
+          ],
+          "exp": "Dùng 'on' với các tầng lầu (on the ground floor)."
+        },
+        {
+          "pre": "There is a small garden",
+          "post": "the house.",
+          "ans": [
+            "behind"
+          ],
+          "exp": "Khu vườn ở phía sau ngôi nhà."
+        }
+      ]
+    },
+    {
+      "id": "hw2",
+      "shortLabel": "HW 2",
+      "title": "Homework 2 — Listening: London Airports (Ex 7)",
+      "type": "listening_gap",
+      "optional": false,
+      "direction": "Nghe audio và điền số thích hợp. Nộp bài xong sẽ mở khóa tab <b>Ex 7: London Airports</b> trong Listening Lab!",
+      "audio": "https://ntminhchau.github.io/preielts-lessons/lesson3/Exercise%207.mp3",
+      "linkedTrackId": "ex7",
+      "compactInput": true,
+      "items": [
+        {
+          "pre": "Heathrow is about",
+          "post": "km west of central London.",
+          "ans": [
+            "33"
+          ],
+          "exp": "Audio: 'about 33 km west of central London'."
+        },
+        {
+          "pre": "Heathrow has around",
+          "post": "million passengers per year.",
+          "ans": [
+            "28"
+          ],
+          "exp": "Audio: 'around 28 million passengers per year'."
+        }
+      ]
+    }
+  ],
+  "quizBank": [
+    {
+      "q": "The room at the very top of a house, right under the roof, is the ___.",
+      "opts": [
+        "basement",
+        "loft / attic",
+        "utility room",
+        "hallway"
+      ],
+      "a": 1,
+      "exp": "loft / attic = gác mái, tầng áp mái."
+    },
+    {
+      "q": "Preposition: 'I live ___ number 9 Castle Street.'",
+      "opts": [
+        "in",
+        "on",
+        "at",
+        "under"
+      ],
+      "a": 2,
+      "exp": "Dùng 'at' trước địa chỉ có số nhà cụ thể."
+    }
+  ],
+  "localDict": {
+    "basement": [
+      "n",
+      "tầng hầm"
+    ],
+    "passenger": [
+      "n",
+      "hành khách"
+    ],
+    "ground floor": [
+      "n",
+      "tầng trệt"
+    ]
+  }
+}
