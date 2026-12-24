@@ -12,7 +12,10 @@
   "vocabListTitle": "Vocab List - Tổng hợp từ vựng & cấu trúc Lesson 09",
   "vocabActiveBanner": "A. Active Vocab - Từ khóa ngữ pháp & Từ vựng ôn tập (Nói & Viết)",
   "vocabPassiveBanner": "B. Passive Vocab - Từ vựng Nghe hiểu & Đọc hiểu",
-  "svgs": {},
+  "svgs": {
+    "cond_0_1": "<svg viewBox=\"0 0 760 230\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:760px;height:auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <defs>\n    <linearGradient id=\"g0\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#e0f2fe\"/><stop offset=\"100%\" stop-color=\"#bae6fd\"/></linearGradient>\n    <linearGradient id=\"g1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef3c7\"/><stop offset=\"100%\" stop-color=\"#fde68a\"/></linearGradient>\n  </defs>\n  <!-- Zero Conditional Card -->\n  <rect x=\"8\" y=\"8\" width=\"362\" height=\"156\" rx=\"14\" fill=\"url(#g0)\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n  <rect x=\"22\" y=\"20\" width=\"128\" height=\"24\" rx=\"12\" fill=\"#0284c7\"/>\n  <text x=\"86\" y=\"36\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"700\">ZERO · 100% ĐÚNG</text>\n  <text x=\"22\" y=\"66\" fill=\"#0c4a6e\" font-size=\"14\" font-weight=\"700\">Sự thật hiển nhiên / Thói quen</text>\n  <rect x=\"22\" y=\"78\" width=\"334\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#7dd3fc\"/>\n  <text x=\"189\" y=\"99\" text-anchor=\"middle\" fill=\"#0369a1\" font-size=\"13\" font-weight=\"700\">If / When + Hiện tại đơn,  Hiện tại đơn</text>\n  <text x=\"22\" y=\"132\" fill=\"#0f172a\" font-size=\"13\">💧 If you heat water to 100°C, it boils.</text>\n  <text x=\"22\" y=\"152\" fill=\"#475569\" font-size=\"12\">→ Luôn đúng ở mọi lúc, mọi nơi (If = When)</text>\n\n  <!-- First Conditional Card -->\n  <rect x=\"390\" y=\"8\" width=\"362\" height=\"156\" rx=\"14\" fill=\"url(#g1)\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <rect x=\"404\" y=\"20\" width=\"150\" height=\"24\" rx=\"12\" fill=\"#d97706\"/>\n  <text x=\"479\" y=\"36\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"700\">FIRST · CÓ THỂ XẢY RA</text>\n  <text x=\"404\" y=\"66\" fill=\"#78350f\" font-size=\"14\" font-weight=\"700\">Tình huống thực tế ở tương lai</text>\n  <rect x=\"404\" y=\"78\" width=\"334\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fcd34d\"/>\n  <text x=\"571\" y=\"99\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"12.5\" font-weight=\"700\">If + Hiện tại đơn,  will / can / may / might + V</text>\n  <text x=\"404\" y=\"132\" fill=\"#0f172a\" font-size=\"13\">☀️ If it is sunny tomorrow, we'll go cycling.</text>\n  <text x=\"404\" y=\"152\" fill=\"#475569\" font-size=\"12\">→ Không dùng will trong vế If!</text>\n\n  <!-- Unless Banner -->\n  <rect x=\"8\" y=\"176\" width=\"744\" height=\"44\" rx=\"10\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.5\"/>\n  <text x=\"380\" y=\"203\" text-anchor=\"middle\" fill=\"#9f1239\" font-size=\"13.5\" font-weight=\"700\">⚡ UNLESS = IF ... NOT   |   If you don't hurry  =  Unless you hurry  (sau Unless luôn dùng khẳng định)</text>\n</svg>",
+    "cond_2_wish": "<svg viewBox=\"0 0 760 215\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:760px;height:auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <defs>\n    <linearGradient id=\"g2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f3e8ff\"/><stop offset=\"100%\" stop-color=\"#e9d5ff\"/></linearGradient>\n    <linearGradient id=\"g3\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#dcfce7\"/><stop offset=\"100%\" stop-color=\"#bbf7d0\"/></linearGradient>\n  </defs>\n  <!-- Second Conditional Card -->\n  <rect x=\"8\" y=\"8\" width=\"362\" height=\"196\" rx=\"14\" fill=\"url(#g2)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <rect x=\"22\" y=\"20\" width=\"166\" height=\"24\" rx=\"12\" fill=\"#7c3aed\"/>\n  <text x=\"105\" y=\"36\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"700\">SECOND · GIẢ ĐỊNH HIỆN TẠI</text>\n  <text x=\"22\" y=\"66\" fill=\"#4c1d95\" font-size=\"13.5\" font-weight=\"700\">Trái thực tế hiện tại / Khó xảy ra</text>\n  <rect x=\"22\" y=\"78\" width=\"334\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#c4b5fd\"/>\n  <text x=\"189\" y=\"99\" text-anchor=\"middle\" fill=\"#6d28d9\" font-size=\"13\" font-weight=\"700\">If + Quá khứ đơn (were),  would / could + V</text>\n  <text x=\"22\" y=\"132\" fill=\"#0f172a\" font-size=\"13\">💭 If I had more time, I'd go hiking.</text>\n  <text x=\"22\" y=\"152\" fill=\"#5b21b6\" font-size=\"12\">(Thực tế hiện tại: Tôi không có thời gian)</text>\n  <text x=\"22\" y=\"182\" fill=\"#0f172a\" font-size=\"12.5\" font-weight=\"600\">💡 Lời khuyên: If I were you, I'd stay at a resort.</text>\n\n  <!-- I Wish Card -->\n  <rect x=\"390\" y=\"8\" width=\"362\" height=\"196\" rx=\"14\" fill=\"url(#g3)\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <rect x=\"404\" y=\"20\" width=\"150\" height=\"24\" rx=\"12\" fill=\"#16a34a\"/>\n  <text x=\"479\" y=\"36\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"700\">I WISH · ƯỚC CHO HIỆN TẠI</text>\n  <text x=\"404\" y=\"66\" fill=\"#14532d\" font-size=\"13.5\" font-weight=\"700\">Muốn hiện tại khác đi (cùng lùi thì V2/ed)</text>\n  <rect x=\"404\" y=\"78\" width=\"334\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"571\" y=\"99\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"13\" font-weight=\"700\">S + wish(es) + S + V2/ed  /  could + V</text>\n  <text x=\"404\" y=\"132\" fill=\"#0f172a\" font-size=\"13\">🌟 I wish I lived near the beach.</text>\n  <text x=\"404\" y=\"152\" fill=\"#166534\" font-size=\"12\">(Thực tế hiện tại: Tôi không sống gần biển)</text>\n  <text x=\"404\" y=\"182\" fill=\"#0f172a\" font-size=\"12.5\" font-weight=\"600\">🌟 I wish I could speak English fluently.</text>\n</svg>"
+  },
   "slides": [
     {
       "id": "s1",
@@ -20,22 +23,22 @@
       "type": "this_or_that",
       "badge": "Warm-up · 3-5 phút",
       "title": "If you had a free weekend... (This or That?)",
-      "direction": "Chọn A hoặc B cho mỗi cặp dưới đây và gõ nhanh vào ô Chat (vd: 1A-2B-3A). Sau đó thử nói 1 câu bắt đầu bằng: <b>If I had a free weekend, I would...</b>",
+      "direction": "Chọn A hoặc B cho mỗi cặp dưới đây và gõ nhanh vào ô Chat (vd: 1A-2B-3A). Sau đó thử nói 1 câu bắt đầu bằng: If I had a free weekend, I would...",
       "pairs": [
         {
           "title": "Cặp 1 – Chuyến đi (Travel)",
-          "a": "A. Go on a <b>beach holiday</b> to a peaceful island",
-          "b": "B. Go on a <b>city break</b> to visit local attractions"
+          "a": "A. Go on a beach holiday to a peaceful island",
+          "b": "B. Go on a city break to visit local attractions"
         },
         {
           "title": "Cặp 2 – Hoạt động (Hobbies & House)",
-          "a": "A. Go <b>cycling</b> or <b>hiking</b> outdoors to get fit",
-          "b": "B. Stay in my <b>bedroom</b> and relax my mind"
+          "a": "A. Go cycling or hiking outdoors to get fit",
+          "b": "B. Stay in my bedroom and relax my mind"
         },
         {
           "title": "Cặp 3 – Chỗ ở (Accommodation)",
-          "a": "A. Stay at a luxury <b>resort</b> with great facilities",
-          "b": "B. Stay with a friendly <b>host family</b> to try local food"
+          "a": "A. Stay at a luxury resort with great facilities",
+          "b": "B. Stay with a friendly host family to try local food"
         }
       ]
     },
@@ -45,51 +48,34 @@
       "type": "grammar_table",
       "badge": "Grammar 1",
       "title": "Zero & First Conditional (+ Unless & When)",
-      "direction": "Nắm chắc công thức câu điều kiện Loại 0, Loại 1 và quy tắc đổi <b>Unless</b>. Chú ý: không dùng <b>will</b> ngay trong vế <b>If / Unless / When</b>!",
-      "formulaHtml": "<b>Loại 0 (100% sự thật):</b> If / When + S + V<sub>(hiện tại đơn)</sub>, S + V<sub>(hiện tại đơn)</sub><br><b>Loại 1 (Có thể xảy ra ở tương lai):</b> If + S + V<sub>(hiện tại đơn)</sub>, S + will / won't / can + V<sub>(nguyên mẫu)</sub>",
+      "direction": "Nắm chắc sơ đồ công thức Loại 0, Loại 1 và quy tắc đổi Unless. Lưu ý: không dùng will ngay trong vế If / Unless / When!",
+      "imageSvg": "cond_0_1",
+      "imagePos": "top",
+      "imageMaxH": 260,
+      "formulaHtml": "<div style='display:grid;gap:8px;'><div><span style='background:#0284c7;color:#fff;padding:2px 8px;border-radius:6px;font-size:12px;margin-right:6px;'>LOẠI 0</span> <b>If / When + S + V<sub>(hiện tại đơn)</sub></b> , <b>S + V<sub>(hiện tại đơn)</sub></b></div><div><span style='background:#d97706;color:#fff;padding:2px 8px;border-radius:6px;font-size:12px;margin-right:6px;'>LOẠI 1</span> <b>If + S + V<sub>(hiện tại đơn)</sub></b> , <b>S + will / won't / can / may / might + V<sub>(nguyên mẫu)</sub></b></div></div>",
       "tables": [
         {
-          "caption": "Nhắc nhanh: Thì tương lai đơn (will / won't) dùng trong vế kết quả của Loại 1",
+          "caption": "Nhắc nhanh: Thì tương lai đơn (will / won't) & Modal verbs (can / may / might)",
           "headers": [
-            "Dạng câu",
-            "Cấu trúc",
+            "Động từ vế chính",
+            "Ý nghĩa",
             "Ví dụ thực tế"
           ],
           "rows": [
             [
-              "Khẳng định (+)",
-              "S + will ('ll) + V",
-              "If you study hard, you<b>'ll pass</b> the exam."
+              "will / won't + V",
+              "Chắc chắn sẽ / không xảy ra",
+              "If you study hard, you'll pass the exam."
             ],
             [
-              "Phủ định (-)",
-              "S + won't (will not) + V",
-              "If it rains, we <b>won't go</b> cycling."
+              "can + V",
+              "Có thể (khả năng / cơ hội)",
+              "If we stay with a host family, we can practise English."
             ],
             [
-              "Câu hỏi (?)",
-              "Will + S + V?",
-              "What <b>will you do</b> if you finish early?"
-            ]
-          ]
-        },
-        {
-          "caption": "Phân biệt Zero Conditional vs. First Conditional",
-          "headers": [
-            "Loại câu",
-            "Cách dùng",
-            "Ví dụ"
-          ],
-          "rows": [
-            [
-              "<b>Zero (Loại 0)</b>",
-              "Sự thật hiển nhiên, thói quen luôn đúng (100%). Có thể thay <i>If</i> = <i>When</i>.",
-              "If you heat water to 100°C, it <b>boils</b>.<br>Customers <b>get</b> annoyed if they <b>have</b> to wait."
-            ],
-            [
-              "<b>First (Loại 1)</b>",
-              "Tình huống cụ thể có thể xảy ra ở hiện tại hoặc tương lai.",
-              "If we <b>book</b> early, we<b>'ll save</b> money on accommodation.<br>If the beach <b>is</b> crowded, we<b>'ll visit</b> a museum."
+              "may / might + V",
+              "Có lẽ sẽ xảy ra (chưa chắc 100%)",
+              "If everyone learns online, teachers might disappear."
             ]
           ]
         },
@@ -102,14 +88,14 @@
           ],
           "rows": [
             [
-              "<b>Unless = If ... not</b>",
-              "<i>Trừ khi / Nếu... không</i>. Động từ sau <b>Unless</b> luôn ở dạng <b>khẳng định</b>.",
-              "If you <b>don't hurry</b>, you'll miss the train.<br>= <b>Unless</b> you <b>hurry</b>, you'll miss the train."
+              "Unless = If ... not",
+              "Trừ khi / Nếu... không. Động từ sau Unless luôn ở dạng khẳng định.",
+              "If you don't hurry, you'll miss the train. = Unless you hurry, you'll miss the train."
             ],
             [
-              "<b>If vs. When</b>",
-              "<b>If</b> = có thể xảy ra hoặc không.<br><b>When</b> = chắc chắn sẽ xảy ra.",
-              "<b>If</b> I save £2,000, I'll travel to Europe. (chưa chắc)<br><b>When</b> I finish school, I'll look for a job. (chắc chắn)"
+              "If vs. When",
+              "If = có thể xảy ra hoặc không. When = chắc chắn sẽ xảy ra.",
+              "If I save £2,000, I'll travel to Europe. | When I finish school, I'll look for a job."
             ]
           ]
         }
@@ -122,7 +108,7 @@
       "type": "reading_sentences",
       "badge": "IELTS Reading Mini-Check",
       "title": "First Conditional in Context: Future Jobs",
-      "direction": "Đọc nhanh đoạn văn ngắn dưới đây và điền <b>ONE WORD ONLY</b> từ bài đọc vào chỗ trống. Bấm vào câu để xem dẫn chứng (Evidence).",
+      "direction": "Đọc nhanh đoạn văn ngắn dưới đây và điền ONE WORD ONLY từ bài đọc vào chỗ trống. Bấm vào câu để xem dẫn chứng (Evidence).",
       "limit": "ONE WORD ONLY",
       "leftPct": 54,
       "passageHtml": "<p>A hundred years ago, every lift had an operator who stopped the lift at different floors and opened and closed the doors. That job no longer exists because lifts are now automatic.</p><p>Which jobs that people do today will disappear because of technology? Most people now <span class=\"ev-span\" data-ev=\"q1\">book their holidays online. If this trend continues, travel agents will probably become unnecessary</span>. Self-service check-outs at supermarkets are also becoming very common.</p><p>In addition, many people read the news on their phones or computers. <span class=\"ev-span\" data-ev=\"q2\">If newspapers disappear completely, we won't need newsagents</span>. Similarly, <span class=\"ev-span\" data-ev=\"q3\">if people can find flats and houses online, we won't need estate agents</span>.</p><p>And what will happen <span class=\"ev-span\" data-ev=\"q4\">if everyone learns online instead of in a classroom? Teachers might disappear</span> too!</p>",
@@ -189,35 +175,35 @@
       "type": "blank_list",
       "badge": "Practice · Loại 0, 1 & Unless",
       "title": "Quick Check 1: Chia động từ (House, Hobbies & Travel)",
-      "direction": "Chia dạng đúng của động từ trong ngoặc (dùng Loại 0 hoặc Loại 1). Bấm vào từng chỗ trống để hiện đáp án.",
+      "direction": "Chia dạng đúng của động từ trong ngoặc (tự phân biệt Loại 0 hay Loại 1). Bấm vào từng chỗ trống để hiện đáp án.",
       "items": [
         {
-          "pre": "1. If you put water in the freezer, it ",
-          "post": " (turn) into ice. <i>[Loại 0 – sự thật khoa học]</i>",
+          "pre": "If you put water in the freezer, it ",
+          "post": " (turn) into ice.",
           "ans": "turns"
         },
         {
-          "pre": "2. If the weather is sunny tomorrow, we ",
+          "pre": "If the weather is sunny tomorrow, we ",
           "post": " (go) cycling in the park.",
           "ans": "'ll go / will go"
         },
         {
-          "pre": "3. You'll get fit faster if you ",
+          "pre": "You'll get fit faster if you ",
           "post": " (do) exercise three times a week.",
           "ans": "do"
         },
         {
-          "pre": "4. If we stay with a host family, we ",
+          "pre": "If we stay with a host family, we ",
           "post": " (save) money on accommodation.",
           "ans": "'ll save / will save"
         },
         {
-          "pre": "5. Unless you ",
+          "pre": "Unless you ",
           "post": " (reserve) a room early, the beach resort will be full.",
           "ans": "reserve"
         },
         {
-          "pre": "6. If the washing machine ",
+          "pre": "If the washing machine ",
           "post": " (not work), I'll wash my clothes by hand.",
           "ans": "doesn't work"
         }
@@ -226,44 +212,10 @@
     {
       "id": "s5",
       "navTitle": "5. Class Listening",
-      "type": "listening_slide",
+      "type": "html",
       "badge": "Listening · Recording 22",
       "title": "Class Listening: Edina's Job Interview",
-      "direction": "Nghe hội thoại giữa <b>Edina</b> (sinh viên xin việc làm thêm) và <b>Mrs Scott</b> (chủ cửa hàng quà lưu niệm). Điền <b>1–2 TỪ</b> vào mỗi chỗ trống.<br><b>Glossary:</b> <i>souvenir shop</i> (cửa hàng quà lưu niệm) · <i>wages</i> (tiền lương) · <i>annoyed</i> (bực mình) · <i>recommend</i> (giới thiệu, tiến cử)",
-      "audio": "audio/09-conditionals/s5.mp3",
-      "transcriptHtml": "<p><b>Mrs Scott:</b> Good morning Edina, please have a seat.<br><b>Edina:</b> Thank you, Mrs Scott.<br><b>Mrs Scott:</b> OK, so you'd like a job in my souvenir shop for six months.<br><b>Edina:</b> Yes. I've finished school and I want to work and travel before I go to university next year. <b>When I finish working here, I'll probably travel abroad.</b> That's why I want to earn some money.<br><b>Mrs Scott:</b> I see. Well, you know the wages aren't very high, but <b>if you work here on Sundays, you'll earn extra money.</b> And we close at six, so your evenings will be free if you work here. Have you worked in a shop before?<br><b>Edina:</b> Yes, well, the camera shop. Do you know it? The one near the park.<br><b>Mrs Scott:</b> Oh, right. Yes, I know the owner. Simon Brown, isn't it? So, Edina, what's the most important thing about working in a shop?<br><b>Edina:</b> You have to serve people quickly. <b>Customers get annoyed if they have to wait.</b><br><b>Mrs Scott:</b> That's quite right.<br><b>Edina:</b> And you must also smile and be friendly.<br><b>Mrs Scott:</b> Mm. <b>If the shop assistants aren't friendly, the shop loses customers.</b><br><b>Edina:</b> Yes.<br><b>Mrs Scott:</b> If I phone the camera shop, will Simon recommend you?<br><b>Edina:</b> Yes, I think so.<br><b>Mrs Scott:</b> OK. <b>You'll start work on Monday unless I phone you.</b> I just want to have a quick chat with Simon first, but I'm sure everything will be fine. You can start on Monday?<br><b>Edina:</b> Oh, yes. What time do I need to be here?<br><b>Mrs Scott:</b> <b>If I don't phone you tomorrow, you'll start at nine o'clock.</b><br><b>Edina:</b> OK. Thanks very much.<br><b>Mrs Scott:</b> So, what about this trip you want the money for? Where do you plan to go?<br><b>Edina:</b> Well, <b>if I save two thousand pounds, I'll go to South America.</b> But if not, I mean, if I don't save as much as that, I'll go round Europe.<br><b>Mrs Scott:</b> Oh, that sounds very exciting.<br><b>Edina:</b> I hope it will be.<br><b>Mrs Scott:</b> I'm sure it will. So, OK, that's it for now.<br><b>Edina:</b> Thanks, goodbye.<br><b>Mrs Scott:</b> Bye.</p>",
-      "items": [
-        {
-          "pre": "1. If Edina works on Sundays, she'll earn ",
-          "post": ".",
-          "ans": "extra money"
-        },
-        {
-          "pre": "2. Customers get annoyed if they have to ",
-          "post": ". <i>(Loại 0)</i>",
-          "ans": "wait"
-        },
-        {
-          "pre": "3. If the shop assistants aren't friendly, the shop loses ",
-          "post": ". <i>(Loại 0)</i>",
-          "ans": "customers"
-        },
-        {
-          "pre": "4. Edina will start work on Monday unless Mrs Scott ",
-          "post": "s her. <i>(động từ nguyên mẫu)</i>",
-          "ans": "phone"
-        },
-        {
-          "pre": "5. If Mrs Scott doesn't call tomorrow, Edina will start at ",
-          "post": ".",
-          "ans": "nine o'clock / 9 o'clock"
-        },
-        {
-          "pre": "6. If Edina saves £2,000, she'll go to ",
-          "post": ".",
-          "ans": "South America"
-        }
-      ]
+      "html": "<div style=\"font-size:14px;color:#475569;margin-bottom:12px;line-height:1.6;\">\n  Nghe hội thoại giữa <b>Edina</b> (sinh viên xin việc làm thêm) và <b>Mrs Scott</b> (chủ cửa hàng quà lưu niệm). Điền <b>1–2 từ</b> vào mỗi chỗ trống (tự chia động từ nếu cần), sau đó chọn xem câu đó là <b>Loại 0</b> hay <b>Loại 1</b> ở ô bên cạnh.<br>\n  <b>Glossary:</b> <i>souvenir shop</i> (cửa hàng quà lưu niệm) · <i>wages</i> (tiền lương) · <i>annoyed</i> (bực mình) · <i>recommend</i> (giới thiệu, tiến cử)\n</div>\n<div style=\"display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 14px;margin-bottom:14px;\">\n  <audio controls src=\"audio/09-conditionals/rec22.mp3\" style=\"flex:1;min-width:240px;height:38px;\"></audio>\n  <button type=\"button\" onclick=\"var t=document.getElementById('s5-tr');t.style.display=(t.style.display==='none'?'block':'none');\" style=\"padding:7px 13px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;font-weight:600;cursor:pointer;font-size:13px;\">📄 Hiện / Ẩn Transcript</button>\n</div>\n<div id=\"s5-tr\" style=\"display:none;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 16px;margin-bottom:14px;font-size:13.5px;line-height:1.7;color:#1e293b;\">\n  <b>Mrs Scott:</b> Good morning Edina, please have a seat. OK, so you'd like a job in my souvenir shop for six months.<br>\n  <b>Edina:</b> Yes. I've finished school and I want to work and travel before I go to university next year. When I finish working here, I'll probably travel abroad. That's why I want to earn some money.<br>\n  <b>Mrs Scott:</b> I see. Well, you know the wages aren't very high, but <u>if you work here on Sundays, you'll earn extra money</u>. And we close at six, so your evenings will be free if you work here. Have you worked in a shop before?<br>\n  <b>Edina:</b> Yes, well, the camera shop near the park. You have to serve people quickly. <u>Customers get annoyed if they have to wait.</u><br>\n  <b>Mrs Scott:</b> That's quite right. <u>If the shop assistants aren't friendly, the shop loses customers.</u> If I phone the camera shop, will Simon recommend you?<br>\n  <b>Edina:</b> Yes, I think so.<br>\n  <b>Mrs Scott:</b> OK. <u>You'll start work on Monday unless I phone you.</u> <u>If I don't phone you tomorrow, you'll start at nine o'clock.</u><br>\n  <b>Edina:</b> OK. Thanks very much. Well, <u>if I save two thousand pounds, I'll go to South America.</u> If I don't save as much as that, I'll go round Europe.\n</div>\n<div style=\"display:flex;flex-direction:column;gap:9px;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>1.</b> If Edina works on Sundays, she'll earn <button type=\"button\" onclick=\"this.textContent='extra money';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button>.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='1'?'#16a34a':'#dc2626');this.style.background=(this.value==='1'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>2.</b> Customers get annoyed if they have to <button type=\"button\" onclick=\"this.textContent='wait';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button>.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='0'?'#16a34a':'#dc2626');this.style.background=(this.value==='0'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>3.</b> If the shop assistants aren't friendly, the shop loses <button type=\"button\" onclick=\"this.textContent='customers';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button>.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='0'?'#16a34a':'#dc2626');this.style.background=(this.value==='0'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>4.</b> Edina will start work on Monday unless Mrs Scott <button type=\"button\" onclick=\"this.textContent='phones';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button> her.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='1'?'#16a34a':'#dc2626');this.style.background=(this.value==='1'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>5.</b> If Mrs Scott doesn't call tomorrow, Edina will start at <button type=\"button\" onclick=\"this.textContent='nine o\\'clock / 9 o\\'clock';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button>.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='1'?'#16a34a':'#dc2626');this.style.background=(this.value==='1'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>6.</b> If Edina saves £2,000, she'll go to <button type=\"button\" onclick=\"this.textContent='South America';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button>.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='1'?'#16a34a':'#dc2626');this.style.background=(this.value==='1'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n</div>"
     },
     {
       "id": "s6",
@@ -271,8 +223,11 @@
       "type": "grammar_table",
       "badge": "Grammar 2",
       "title": "Second Conditional & Cấu trúc I wish (Hiện tại)",
-      "direction": "Cả <b>Loại 2</b> và <b>I wish</b> đều dùng <b>Quá khứ đơn (V2/ed)</b> để nói về điều <b>trái ngược với thực tế ở HIỆN TẠI</b> (không phải quá khứ!).",
-      "formulaHtml": "<b>Loại 2 (Giả định hiện tại):</b> If + S + V2/ed (were), S + would / could + V<sub>(nguyên mẫu)</sub><br><b>Ước muốn hiện tại (Wish):</b> S + wish(es) + S + V2/ed / could + V<sub>(nguyên mẫu)</sub>",
+      "direction": "Cả Loại 2 và I wish đều dùng Quá khứ đơn (V2/ed) để nói về điều trái ngược với thực tế ở HIỆN TẠI (không phải quá khứ!).",
+      "imageSvg": "cond_2_wish",
+      "imagePos": "top",
+      "imageMaxH": 250,
+      "formulaHtml": "<div style='display:grid;gap:8px;'><div><span style='background:#7c3aed;color:#fff;padding:2px 8px;border-radius:6px;font-size:12px;margin-right:6px;'>LOẠI 2</span> <b>If + S + V2/ed (were)</b> , <b>S + would / could / might + V<sub>(nguyên mẫu)</sub></b></div><div><span style='background:#16a34a;color:#fff;padding:2px 8px;border-radius:6px;font-size:12px;margin-right:6px;'>I WISH</span> <b>S + wish(es) + S + V2/ed (were) / could + V<sub>(nguyên mẫu)</sub></b></div></div>",
       "tables": [
         {
           "caption": "Second Conditional – Câu điều kiện loại 2",
@@ -284,17 +239,17 @@
           "rows": [
             [
               "Giả định trái thực tế",
-              "If I <b>had</b> more free time, I<b>'d go</b> hiking every weekend.",
+              "If I had more free time, I'd go hiking every weekend.",
               "Thực tế: Tôi không có nhiều thời gian rảnh."
             ],
             [
               "Tưởng tượng khó xảy ra",
-              "If I <b>won</b> the lottery, I <b>could buy</b> a big house with a garden.",
+              "If I won the lottery, I could buy a big house with a garden.",
               "Thực tế: Tôi chưa trúng số."
             ],
             [
-              "Đưa lời khuyên (<i>If I were you</i>)",
-              "<b>If I were you</b>, I<b>'d stay</b> in a peaceful guesthouse.",
+              "Đưa lời khuyên (If I were you)",
+              "If I were you, I'd stay in a peaceful guesthouse.",
               "Khuyên ai đó nên làm gì."
             ]
           ]
@@ -309,17 +264,17 @@
           "rows": [
             [
               "wish + S + V2/ed",
-              "I wish I <b>lived</b> near the beach.",
+              "I wish I lived near the beach.",
               "Tôi không sống gần biển."
             ],
             [
-              "wish + S + didn't + V",
-              "I wish my bedroom <b>weren't</b> so small.",
+              "wish + S + weren't / didn't V",
+              "I wish my bedroom weren't so small.",
               "Phòng ngủ của tôi hiện rất nhỏ."
             ],
             [
               "wish + S + could + V",
-              "I wish I <b>could speak</b> English fluently.",
+              "I wish I could speak English fluently.",
               "Hiện tại tôi chưa nói trôi chảy."
             ]
           ]
@@ -333,10 +288,10 @@
       "type": "inline_choice_slide",
       "badge": "IELTS Error Check",
       "title": "Spot the IELTS Mistake! (3 lỗi sai kinh điển)",
-      "direction": "Chọn đáp án đúng để sửa 3 lỗi học viên Việt Nam hay mắc nhất: <b>(1) dùng will sau If</b>, <b>(2) trộn Loại 1 & Loại 2</b>, <b>(3) dùng phủ định sau Unless</b>.",
+      "direction": "Chọn đáp án đúng để sửa 3 lỗi học viên Việt Nam hay mắc nhất: (1) dùng will sau If, (2) trộn Loại 1 & Loại 2, (3) dùng phủ định sau Unless.",
       "items": [
         {
-          "pre": "1. If it ",
+          "pre": "If it ",
           "opts": [
             "rains",
             "will rain"
@@ -345,7 +300,7 @@
           "ans": "rains"
         },
         {
-          "pre": "2. If I ",
+          "pre": "If I ",
           "opts": [
             "have",
             "had"
@@ -354,7 +309,7 @@
           "ans": "had"
         },
         {
-          "pre": "3. Unless you ",
+          "pre": "Unless you ",
           "opts": [
             "book",
             "don't book"
@@ -363,7 +318,7 @@
           "ans": "book"
         },
         {
-          "pre": "4. If my flat had a big garden, I ",
+          "pre": "If my flat had a big garden, I ",
           "opts": [
             "will grow",
             "would grow"
@@ -372,7 +327,7 @@
           "ans": "would grow"
         },
         {
-          "pre": "5. I wish I ",
+          "pre": "I wish I ",
           "opts": [
             "can",
             "could"
@@ -381,7 +336,7 @@
           "ans": "could"
         },
         {
-          "pre": "6. If I ",
+          "pre": "If I ",
           "opts": [
             "am",
             "were"
@@ -397,7 +352,7 @@
       "type": "speaking",
       "badge": "IELTS Speaking Part 1",
       "title": "Speaking Practice: Conditionals & Wishes",
-      "direction": "Luyện nói theo cặp (hoặc trả lời trực tiếp trên lớp). Mỗi câu trả lời dài <b>2–3 câu</b>: Dùng đúng câu điều kiện + mở rộng lý do bằng <b>because / so</b>.",
+      "direction": "Luyện nói theo cặp (hoặc trả lời trực tiếp trên lớp). Mỗi câu trả lời dài 2–3 câu: Dùng đúng câu điều kiện + mở rộng lý do bằng because / so.",
       "tipHtml": "<b>Mẹo ăn điểm IELTS Speaking:</b> Khi giám khảo hỏi <i>'What will you do if...?'</i> → trả lời <b>Loại 1 (will)</b>. Khi giám khảo hỏi <i>'If you could / had...?'</i> → trả lời <b>Loại 2 (would / could)</b>.",
       "promptsHtml": [
         "<b>1. Weekend Plans (Loại 1):</b> What will you do if it rains all day this weekend?",
@@ -668,18 +623,18 @@
         "id": "track-rec22",
         "title": "Class Audio: Recording 22 - Edina's Job Interview (Conditionals 1)",
         "scope": "class",
-        "audio": "audio/09-conditionals/s5.mp3",
-        "isNumbered": false,
+        "audio": "audio/09-conditionals/rec22.mp3",
+        "isNumbered": true,
         "sentences": [
           {
-            "en": "Mrs Scott: Good morning Edina, please have a seat. OK, so you'd like a job in my souvenir shop for six months.",
+            "en": "MRS SCOTT: Good morning Edina, please have a seat. OK, so you'd like a job in my souvenir shop for six months.",
             "vi": "Cô Scott: Chào buổi sáng Edina, mời cháu ngồi. Vậy là cháu muốn xin việc ở cửa hàng quà lưu niệm của cô trong 6 tháng.",
             "vocab": [
               "souvenir shop: cửa hàng quà lưu niệm"
             ]
           },
           {
-            "en": "Edina: Yes. When I finish working here, I'll probably travel abroad. That's why I want to earn some money.",
+            "en": "EDINA: Yes. When I finish working here, I'll probably travel abroad. That's why I want to earn some money.",
             "vi": "Edina: Vâng ạ. Khi làm xong ở đây, có lẽ cháu sẽ đi du lịch nước ngoài. Đó là lý do cháu muốn kiếm tiền.",
             "vocab": [
               "travel abroad: du lịch nước ngoài",
@@ -687,30 +642,23 @@
             ]
           },
           {
-            "en": "Mrs Scott: Well, you know the wages aren't very high, but if you work here on Sundays, you'll earn extra money.",
-            "vi": "Cô Scott: Cháu biết đó, lương không cao lắm đâu, nhưng nếu cháu làm vào Chủ nhật thì sẽ kiếm thêm được tiền.",
+            "en": "MRS SCOTT: Well, you know the wages aren't very high, but if you work here on Sundays, you'll earn extra money. And we close at six, so your evenings will be free if you work here.",
+            "vi": "Cô Scott: Cháu biết đó, lương không cao lắm đâu, nhưng nếu cháu làm vào Chủ nhật thì sẽ kiếm thêm được tiền. Cửa hàng đóng cửa lúc 6 giờ nên buổi tối cháu sẽ rảnh.",
             "vocab": [
               "wages: tiền lương",
               "earn extra money: kiếm thêm tiền"
             ]
           },
           {
-            "en": "Mrs Scott: And we close at six, so your evenings will be free if you work here. Have you worked in a shop before?",
-            "vi": "Cô Scott: Và cửa hàng đóng cửa lúc 6 giờ, nên các buổi tối của cháu sẽ rảnh nếu làm ở đây. Cháu từng làm ở cửa hàng nào chưa?",
-            "vocab": [
-              "close at six: đóng cửa lúc 6 giờ"
-            ]
-          },
-          {
-            "en": "Edina: Yes, the camera shop near the park. You have to serve people quickly. Customers get annoyed if they have to wait.",
-            "vi": "Edina: Dạ rồi, cửa hàng máy ảnh gần công viên ạ. Phải phục vụ khách nhanh. Khách hàng sẽ bực mình nếu họ phải chờ đợi.",
+            "en": "EDINA: Yes, I worked in the camera shop near the park. You have to serve people quickly. Customers get annoyed if they have to wait.",
+            "vi": "Edina: Dạ cháu từng làm ở cửa hàng máy ảnh gần công viên. Phải phục vụ khách nhanh. Khách hàng sẽ bực mình nếu họ phải chờ đợi.",
             "vocab": [
               "serve: phục vụ",
               "get annoyed: bị bực mình"
             ]
           },
           {
-            "en": "Mrs Scott: Mm. If the shop assistants aren't friendly, the shop loses customers. If I phone the camera shop, will Simon recommend you?",
+            "en": "MRS SCOTT: Mm. If the shop assistants aren't friendly, the shop loses customers. If I phone the camera shop, will Simon recommend you?",
             "vi": "Cô Scott: Ừm. Nếu nhân viên bán hàng không thân thiện, cửa hàng sẽ mất khách. Nếu cô gọi cho tiệm máy ảnh, Simon có giới thiệu cháu không?",
             "vocab": [
               "shop assistant: nhân viên bán hàng",
@@ -718,14 +666,14 @@
             ]
           },
           {
-            "en": "Mrs Scott: OK. You'll start work on Monday unless I phone you. If I don't phone you tomorrow, you'll start at nine o'clock.",
+            "en": "MRS SCOTT: OK. You'll start work on Monday unless I phone you. If I don't phone you tomorrow, you'll start at nine o'clock.",
             "vi": "Cô Scott: Được rồi. Cháu sẽ bắt đầu làm vào thứ Hai trừ khi cô gọi điện báo lại. Nếu ngày mai cô không gọi, cháu đến làm lúc 9 giờ nhé.",
             "vocab": [
               "unless I phone you = if I don't phone you"
             ]
           },
           {
-            "en": "Edina: Well, if I save two thousand pounds, I'll go to South America. If I don't save as much as that, I'll go round Europe.",
+            "en": "EDINA: Well, if I save two thousand pounds, I'll go to South America. If I don't save as much as that, I'll go round Europe.",
             "vi": "Edina: Dạ, nếu cháu tiết kiệm được 2.000 bảng, cháu sẽ đi Nam Mỹ. Nếu không tiết kiệm đủ mức đó, cháu sẽ đi vòng quanh châu Âu.",
             "vocab": [
               "save money: tiết kiệm tiền",
@@ -738,19 +686,19 @@
         "id": "track-rec23",
         "title": "HW 1 Audio: Recording 23 - Interview with Carl Ryder (Conditionals 2 & Wish)",
         "scope": "hw",
-        "audio": "audio/09-conditionals/hw1.mp3",
-        "isNumbered": false,
+        "audio": "audio/09-conditionals/rec23.mp3",
+        "isNumbered": true,
         "sentences": [
           {
-            "en": "Patti: Welcome to Music World. Our guest this week is every band's favourite songwriter, Carl Ryder. Is life in the music business all fun, or are there any disadvantages?",
-            "vi": "Patti: Chào mừng đến với Thế giới Âm nhạc. Khách mời tuần này là nhạc sĩ yêu thích của mọi ban nhạc, Carl Ryder. Cuộc sống trong ngành âm nhạc toàn niềm vui, hay cũng có những bất lợi?",
+            "en": "PATTI: Welcome to Music World. Our guest this week is every band's favourite songwriter, Carl Ryder. Is life in the music business all fun, or are there any disadvantages?",
+            "vi": "Patti: Chào mừng đến với Thế giới Âm nhạc. Khách mời tuần này là nhạc sĩ Carl Ryder. Cuộc sống trong ngành âm nhạc toàn niềm vui, hay cũng có những bất lợi?",
             "vocab": [
               "songwriter: nhạc sĩ sáng tác",
               "disadvantage: điểm bất lợi"
             ]
           },
           {
-            "en": "Carl: Well, it is fun, yes, but if you want to be successful it's hard work. For example, I wish I had more free time.",
+            "en": "CARL: Well, it is fun, yes, but if you want to be successful it's hard work. For example, I wish I had more free time.",
             "vi": "Carl: Cũng vui lắm, nhưng nếu muốn thành công thì phải làm việc vất vả. Ví dụ, tôi ước mình có nhiều thời gian rảnh hơn.",
             "vocab": [
               "successful: thành công",
@@ -758,49 +706,54 @@
             ]
           },
           {
-            "en": "Patti: What would you do, if you didn't have so much work? — Carl: Well, if I had time, I'd go to more concerts. It's good for me to hear new bands.",
-            "vi": "Patti: Anh sẽ làm gì nếu không có nhiều việc như vậy? — Carl: Nếu có thời gian, tôi sẽ đi xem nhiều buổi hòa nhạc hơn. Nghe các ban nhạc mới rất tốt cho tôi.",
+            "en": "PATTI: What would you do, if you didn't have so much work?",
+            "vi": "Patti: Anh sẽ làm gì nếu không có nhiều việc như vậy?",
+            "vocab": [
+              "What would you do if...?: Bạn sẽ làm gì nếu...?"
+            ]
+          },
+          {
+            "en": "CARL: Well, if I had time, I'd go to more concerts. It's good for me to hear new bands. It's tiring because I'm always going to meetings. I wish I wasn't so busy.",
+            "vi": "Carl: Nếu có thời gian, tôi sẽ đi xem nhiều buổi hòa nhạc hơn. Khá mệt vì tôi luôn phải đi họp. Tôi ước mình không quá bận rộn như vậy.",
             "vocab": [
               "concert: buổi hòa nhạc",
-              "I'd go = I would go"
+              "tiring: gây mệt mỏi"
             ]
           },
           {
-            "en": "Carl: It's tiring, because I'm trying to write new songs in the evening and in the day I'm going to meetings. I wish I wasn't so busy.",
-            "vi": "Carl: Khá mệt, vì buổi tối tôi cố viết nhạc mới còn ban ngày thì đi họp. Tôi ước mình không quá bận rộn như vậy.",
+            "en": "PATTI: If you could go anywhere in the world, where would you go?",
+            "vi": "Patti: Nếu anh có thể đi bất cứ đâu trên thế giới, anh sẽ đi đâu?",
             "vocab": [
-              "tiring: gây mệt mỏi",
-              "I wish I wasn't...: tôi ước mình không..."
+              "anywhere in the world: bất cứ đâu trên thế giới"
             ]
           },
           {
-            "en": "Patti: If you could go anywhere in the world, where would you go? — Carl: If I went away now, I'd choose somewhere warm and sunny, but quiet.",
-            "vi": "Patti: Nếu anh có thể đi bất cứ đâu trên thế giới, anh sẽ đi đâu? — Carl: Nếu bây giờ đi nghỉ, tôi sẽ chọn một nơi ấm áp, có nắng nhưng yên tĩnh.",
+            "en": "CARL: If I went away now, I'd choose somewhere warm and sunny, but quiet. I wouldn't want to talk to people if I had songs to write.",
+            "vi": "Carl: Nếu bây giờ đi nghỉ, tôi sẽ chọn một nơi ấm áp, có nắng nhưng yên tĩnh. Tôi sẽ không muốn nói chuyện với ai nếu có bài hát cần viết.",
             "vocab": [
               "go away: đi nghỉ / đi xa",
               "quiet: yên tĩnh"
             ]
           },
           {
-            "en": "Carl: I wouldn't want to talk to people if I had songs to write. Of course I'd go somewhere lively if I didn't have any work to do at all, somewhere with lots of clubs and good shops!",
-            "vi": "Carl: Tôi sẽ không muốn nói chuyện với ai nếu có bài hát cần viết. Tất nhiên nếu không có chút việc nào thì tôi sẽ đến một nơi sôi động, có nhiều câu lạc bộ và cửa hàng đẹp!",
+            "en": "CARL: Of course I'd go somewhere lively if I didn't have any work to do at all, somewhere with lots of clubs and good shops!",
+            "vi": "Carl: Tất nhiên nếu không có chút việc nào thì tôi sẽ đến một nơi sôi động, có nhiều câu lạc bộ và cửa hàng đẹp!",
             "vocab": [
               "lively: sôi động, náo nhiệt"
             ]
           },
           {
-            "en": "Patti: Apart from your songwriting, if you weren't a songwriter, what would you be? — Carl: Mm. If I wasn't a songwriter, I'd be a fashion designer.",
-            "vi": "Patti: Ngoài việc sáng tác, nếu không làm nhạc sĩ thì anh sẽ làm nghề gì? — Carl: Ừm. Nếu không làm nhạc sĩ, tôi sẽ làm nhà thiết kế thời trang.",
+            "en": "PATTI: Apart from your songwriting, if you weren't a songwriter, what would you be?",
+            "vi": "Patti: Ngoài việc sáng tác, nếu không làm nhạc sĩ thì anh sẽ làm nghề gì?",
             "vocab": [
-              "apart from: ngoài... ra",
-              "fashion designer: nhà thiết kế thời trang"
+              "apart from: ngoài... ra"
             ]
           },
           {
-            "en": "Carl: Yeah, I studied design at university for a year before I had my first successful song. I really like unusual clothes.",
-            "vi": "Carl: Đúng vậy, tôi từng học thiết kế ở đại học 1 năm trước khi có bài hát thành công đầu tiên. Tôi rất thích những bộ quần áo độc đáo.",
+            "en": "CARL: Mm. If I wasn't a songwriter, I'd be a fashion designer. I studied design at university for a year before I had my first successful song.",
+            "vi": "Carl: Ừm. Nếu không làm nhạc sĩ, tôi sẽ làm nhà thiết kế thời trang. Tôi từng học thiết kế ở đại học 1 năm trước khi có bài hát thành công đầu tiên.",
             "vocab": [
-              "unusual: khác lạ, độc đáo"
+              "fashion designer: nhà thiết kế thời trang"
             ]
           }
         ]
@@ -814,8 +767,8 @@
       "optional": false,
       "type": "listening_gap",
       "title": "HW 1 - Listening: Interview with Carl Ryder (Recording 23) [Bắt buộc]",
-      "direction": "Nghe bài phỏng vấn nhạc sĩ <b>Carl Ryder</b> (Recording 23) và điền <b>NO MORE THAN TWO WORDS</b> vào mỗi chỗ trống. <i>(Chú ý chia đúng thì của câu điều kiện Loại 2 và I wish như trong băng nhé!)</i>",
-      "audio": "audio/09-conditionals/hw1.mp3",
+      "direction": "Nghe bài phỏng vấn nhạc sĩ Carl Ryder (Recording 23) và điền NO MORE THAN TWO WORDS vào mỗi chỗ trống. Chú ý chia đúng thì của câu điều kiện Loại 2 và I wish như trong băng nhé!",
+      "audio": "audio/09-conditionals/rec23.mp3",
       "linkedTrackId": "track-rec23",
       "compactInput": true,
       "glossary": [
@@ -888,17 +841,7 @@
           "exp": "Trong băng Carl nói: 'I wouldn't want to talk to people if I had songs to write.' (Loại 2 → 'had')."
         },
         {
-          "pre": "6. 'If I ",
-          "post": " a songwriter, I'd be a fashion designer.'",
-          "ans": [
-            "wasn't",
-            "weren't"
-          ],
-          "display": "wasn't (hoặc weren't)",
-          "exp": "Trong băng Carl nói: 'If I wasn't a songwriter, I'd be a fashion designer.' (Văn viết chuẩn dùng 'weren't')."
-        },
-        {
-          "pre": "7. If Carl weren't a songwriter, his job would be a ",
+          "pre": "6. If Carl weren't a songwriter, his job would be a ",
           "post": ".",
           "ans": [
             "fashion designer"
@@ -913,7 +856,7 @@
       "optional": false,
       "type": "inline_choice",
       "title": "HW 2 - Choose the Correct Form (Zero, 1st, 2nd & Unless) [Bắt buộc]",
-      "direction": "Chọn đáp án đúng cho mỗi câu điều kiện sau. Chú ý xác định rõ câu là <b>Loại 0</b> (sự thật), <b>Loại 1</b> (có thể xảy ra), hay <b>Loại 2</b> (giả định hiện tại).",
+      "direction": "Chọn đáp án đúng cho mỗi câu điều kiện sau. Chú ý xác định rõ câu là Loại 0 (sự thật), Loại 1 (có thể xảy ra), hay Loại 2 (giả định hiện tại).",
       "items": [
         {
           "pre": "1. If you drop ice in water, it ",
@@ -1027,7 +970,7 @@
       "optional": false,
       "type": "cloze",
       "title": "HW 3 - First Conditional & Unless in Context (After the Exams) [Bắt buộc]",
-      "direction": "Chọn động từ thích hợp trong khung và <b>chia đúng thì</b> (Hiện tại đơn hoặc <b>will / won't + V</b>) để hoàn thành đoạn hội thoại về kế hoạch sau kỳ thi. <i>Mỗi động từ chỉ dùng 1 lần.</i>",
+      "direction": "Chọn động từ thích hợp trong khung và chia đúng thì (Hiện tại đơn hoặc will / won't + V) để hoàn thành đoạn hội thoại về kế hoạch sau kỳ thi. Mỗi động từ chỉ dùng 1 lần.",
       "words": [
         "enjoy",
         "find",
@@ -1064,16 +1007,16 @@
         ]
       ],
       "blocks": [
-        "<b>A:</b> What <u>will you do</u> when you <u>finish</u> the exams?",
-        "<b>B:</b> I'm not sure. If I {{1}} good enough results, I {{2}} to university.",
-        "<b>A:</b> Me too, but if I can, I {{3}} a year off to work and then I {{4}} for 6 months.",
-        "<b>B:</b> Where to?",
-        "<b>A:</b> That depends. If I {{5}} enough money, I {{6}} Australia and the Far East.",
-        "<b>B:</b> Won't you find it difficult to study again if you {{7}} for a year?",
-        "<b>A:</b> I don't think so. I think I {{8}} my studies more if I {{9}} a break first.",
-        "<b>B:</b> Anyway, unless you {{10}} a job first, you won't have enough money to travel.",
-        "<b>A:</b> I know. I'll start to look for work straight away when we finish here in June.",
-        "<b>B:</b> Well, you might be lucky. Come on, unless we do some studying now, we {{11}} places at university."
+        "A: What will you do when you finish the exams?",
+        "B: I'm not sure. If I {{1}} good enough results, I {{2}} to university.",
+        "A: Me too, but if I can, I {{3}} a year off to work and then I {{4}} for 6 months.",
+        "B: Where to?",
+        "A: That depends. If I {{5}} enough money, I {{6}} Australia and the Far East.",
+        "B: Won't you find it difficult to study again if you {{7}} for a year?",
+        "A: I don't think so. I think I {{8}} my studies more if I {{9}} a break first.",
+        "B: Anyway, unless you {{10}} a job first, you won't have enough money to travel.",
+        "A: I know. I'll start to look for work straight away when we finish here in June.",
+        "B: Well, you might be lucky. Come on, unless we do some studying now, we {{11}} places at university."
       ],
       "items": [
         {
@@ -1172,11 +1115,11 @@
       "optional": false,
       "type": "text",
       "title": "HW 4 - Second Conditional: IELTS Topics (House, Hobbies & Travel) [Bắt buộc]",
-      "direction": "Đọc tình huống thực tế ở câu đầu, sau đó chia dạng đúng của động từ trong ngoặc để hoàn thành câu điều kiện <b>Loại 2</b>.",
+      "direction": "Đọc tình huống thực tế ở câu đầu, sau đó chia dạng đúng của động từ trong ngoặc để hoàn thành câu điều kiện Loại 2.",
       "compactInput": true,
       "items": [
         {
-          "pre": "1. I don't live near the city centre, so I spend a lot of time on the bus.<br>→ If I ",
+          "pre": "1. I don't live near the city centre, so I spend a lot of time on the bus. → If I ",
           "post": " (live) near the city centre, I wouldn't spend so much time on the bus.",
           "ans": [
             "lived"
@@ -1184,7 +1127,7 @@
           "exp": "Vế If của Loại 2 chia Quá khứ đơn → 'lived' (trái thực tế: hiện tại không sống gần trung tâm)."
         },
         {
-          "pre": "2. The beach resort is very expensive, so we can't afford it.<br>→ If the beach resort ",
+          "pre": "2. The beach resort is very expensive, so we can't afford it. → If the beach resort ",
           "post": " (not be) so expensive, we would stay there.",
           "ans": [
             "weren't",
@@ -1194,7 +1137,7 @@
           "exp": "Vế If của Loại 2 dạng phủ định với động từ 'to be' → 'weren't' (hoặc 'wasn't' trong văn nói)."
         },
         {
-          "pre": "3. Minh works long hours, so he doesn't have time to go swimming.<br>→ Minh ",
+          "pre": "3. Minh works long hours, so he doesn't have time to go swimming. → Minh ",
           "post": " (go) swimming more often if he didn't work long hours.",
           "ans": [
             "would go",
@@ -1204,7 +1147,7 @@
           "exp": "Vế chính của Loại 2 → 'would + V nguyên mẫu' ('would go')."
         },
         {
-          "pre": "4. You never exercise, so you don't feel fit and energetic.<br>→ You ",
+          "pre": "4. You never exercise, so you don't feel fit and energetic. → You ",
           "post": " (feel) much fitter if you exercised regularly.",
           "ans": [
             "would feel",
@@ -1214,7 +1157,7 @@
           "exp": "Vế chính của Loại 2 → 'would feel' (vế If đã có 'exercised' ở Quá khứ đơn)."
         },
         {
-          "pre": "5. My sister doesn't speak English well, so she is shy when talking to tourists.<br>→ If my sister ",
+          "pre": "5. My sister doesn't speak English well, so she is shy when talking to tourists. → If my sister ",
           "post": " (speak) English well, she wouldn't be shy with tourists.",
           "ans": [
             "spoke"
@@ -1222,7 +1165,7 @@
           "exp": "Vế If của Loại 2 → Quá khứ đơn của động từ bất quy tắc 'speak' là 'spoke'."
         },
         {
-          "pre": "6. Our flat is too crowded, so we can't invite friends for dinner.<br>→ If we had a bigger dining room, we ",
+          "pre": "6. Our flat is too crowded, so we can't invite friends for dinner. → If we had a bigger dining room, we ",
           "post": " (invite) our friends for dinner.",
           "ans": [
             "would invite",
@@ -1240,11 +1183,11 @@
       "optional": false,
       "type": "text",
       "title": "HW 5 - I wish in Daily Life [Bắt buộc]",
-      "direction": "Đọc tình huống thực tế ở hiện tại, sau đó chia dạng đúng của động từ trong ngoặc với cấu trúc <b>wish + S + V2/ed / could + V</b>.",
+      "direction": "Đọc tình huống thực tế ở hiện tại, sau đó chia dạng đúng của động từ trong ngoặc với cấu trúc wish + S + V2/ed hoặc could + V.",
       "compactInput": true,
       "items": [
         {
-          "pre": "1. My flat is small and doesn't have a garden.<br>→ I wish my flat ",
+          "pre": "1. My flat is small and doesn't have a garden. → I wish my flat ",
           "post": " (have) a small garden.",
           "ans": [
             "had"
@@ -1252,7 +1195,7 @@
           "exp": "Ước cho hiện tại: 'wish + S + V2/ed' → quá khứ đơn của 'have' là 'had'."
         },
         {
-          "pre": "2. I can't play badminton well because I rarely practise.<br>→ I wish I ",
+          "pre": "2. I can't play badminton well because I rarely practise. → I wish I ",
           "post": " (can / play) badminton better.",
           "ans": [
             "could play"
@@ -1260,7 +1203,7 @@
           "exp": "Ước có khả năng làm gì ở hiện tại: 'wish + S + could + V' → 'could play'."
         },
         {
-          "pre": "3. The city streets are always so noisy and crowded.<br>→ I wish the city ",
+          "pre": "3. The city streets are always so noisy and crowded. → I wish the city ",
           "post": " (be) more peaceful.",
           "ans": [
             "were",
@@ -1270,7 +1213,7 @@
           "exp": "Sau 'wish' với động từ 'to be' ưu tiên dùng 'were' cho mọi chủ ngữ (văn nói chấp nhận 'was')."
         },
         {
-          "pre": "4. Nam has to share a small bedroom with his younger brother.<br>→ Nam wishes he ",
+          "pre": "4. Nam has to share a small bedroom with his younger brother. → Nam wishes he ",
           "post": " (not / have to) share his bedroom.",
           "ans": [
             "didn't have to"
@@ -1278,7 +1221,7 @@
           "exp": "Phủ định Quá khứ đơn của động từ thường 'have to' → 'didn't have to'."
         },
         {
-          "pre": "5. I don't know how to cook traditional Vietnamese dishes.<br>→ I wish I ",
+          "pre": "5. I don't know how to cook traditional Vietnamese dishes. → I wish I ",
           "post": " (know) how to cook traditional food.",
           "ans": [
             "knew"
@@ -1286,7 +1229,7 @@
           "exp": "Quá khứ đơn của động từ bất quy tắc 'know' là 'knew'."
         },
         {
-          "pre": "6. We can't go on a beach holiday this month because we have final exams.<br>→ We wish we ",
+          "pre": "6. We can't go on a beach holiday this month because we have final exams. → We wish we ",
           "post": " (can / go) on a beach holiday this month.",
           "ans": [
             "could go"
@@ -1301,7 +1244,7 @@
       "optional": true,
       "type": "choice_matrix",
       "title": "Bonus 1 - IELTS Reading: The Adventure Race (True / False) [Điểm cộng ⭐]",
-      "direction": "Đọc bài viết về cuộc đua thể thao ngoài trời <b>The Adventure Race</b> (chứa rất nhiều cấu trúc <i>If / Unless / When</i>) và chọn <b>True</b> (Đúng) hoặc <b>False</b> (Sai) cho mỗi câu sau.",
+      "direction": "Đọc bài viết về cuộc đua thể thao ngoài trời The Adventure Race (chứa rất nhiều cấu trúc If / Unless / When) và chọn True (Đúng) hoặc False (Sai) cho mỗi câu sau.",
       "choices": [
         "True",
         "False"
@@ -1356,21 +1299,21 @@
           "ans": [
             "False"
           ],
-          "exp": "Sai. Đoạn 1 nói: 'takes place in a different part of the world every year. This year, the race is in Canada' (mỗi năm tổ chức ở 1 nơi, không phải nhiều nước cùng lúc)."
+          "exp": "Sai. Đoạn 1 nói: 'takes place in a different part of the world every year. This year, the race is in Canada'."
         },
         {
           "text": "2. Unless you pass a special skills test, you won't be able to do the race.",
           "ans": [
             "True"
           ],
-          "exp": "Đúng. Đoạn 2: 'Everyone must pass a skills test before they're allowed to start the race.' (Unless = Nếu không vượt qua bài kiểm tra kỹ năng...)."
+          "exp": "Đúng. Đoạn 2: 'Everyone must pass a skills test before they're allowed to start the race.'"
         },
         {
           "text": "3. You should bring all the equipment on the list you receive.",
           "ans": [
             "True"
           ],
-          "exp": "Đúng. Đoạn 2: 'everything on that list is essential' (mọi thứ trong danh sách dụng cụ đều bắt buộc)."
+          "exp": "Đúng. Đoạn 2: 'everything on that list is essential'."
         },
         {
           "text": "4. Everyone in your team must come from the same country.",
@@ -1384,14 +1327,14 @@
           "ans": [
             "False"
           ],
-          "exp": "Sai. Đoạn 3: 'remain secret ... until approximately 24 hours before the start' (chỉ biết trước khoảng 24 tiếng, không phải 1 tuần)."
+          "exp": "Sai. Đoạn 3: 'remain secret ... until approximately 24 hours before the start' (24 tiếng, không phải 1 tuần)."
         },
         {
           "text": "6. It won't matter if you miss one checkpoint.",
           "ans": [
             "False"
           ],
-          "exp": "Sai. Đoạn 3: 'You won't be allowed to continue if you fail to reach each checkpoint by a certain time' (bỏ lỡ trạm sẽ bị loại)."
+          "exp": "Sai. Đoạn 3: 'You won't be allowed to continue if you fail to reach each checkpoint by a certain time'."
         },
         {
           "text": "7. If one person in your team stops, the rest of the team will have to stop too.",
@@ -1405,7 +1348,7 @@
           "ans": [
             "False"
           ],
-          "exp": "Sai. Đoạn 4: 'All four members receive a plane ticket worth £500' (nhận vé máy bay trị giá £500, không phải tiền mặt)."
+          "exp": "Sai. Đoạn 4: 'All four members receive a plane ticket worth £500' (vé máy bay trị giá £500, không phải tiền mặt)."
         }
       ]
     },
@@ -1415,10 +1358,10 @@
       "optional": true,
       "type": "writing",
       "title": "Bonus 2 - Mini-Writing: Conditionals & Wishes about You [Điểm cộng ⭐]",
-      "direction": "Viết <b>4 câu hoàn chỉnh</b> về bản thân (mỗi câu ít nhất 8 từ), kết hợp đúng công thức câu điều kiện và từ vựng đã học (House, Hobbies, Travel).",
+      "direction": "Viết 4 câu hoàn chỉnh về bản thân (mỗi câu ít nhất 8 từ), kết hợp đúng công thức câu điều kiện và từ vựng đã học (House, Hobbies, Travel).",
       "items": [
         {
-          "prompt": "1. Viết 1 câu <b>Điều kiện loại 1</b> về kế hoạch cuối tuần của bạn nếu trời đẹp / trời mưa (dùng <i>If ..., ... will/'ll ...</i>).",
+          "prompt": "1. Viết 1 câu Điều kiện loại 1 về kế hoạch cuối tuần của bạn nếu trời đẹp / trời mưa (dùng If ..., ... will/'ll ...).",
           "sample": "If the weather is sunny this weekend, I will go cycling in the park with my friends.",
           "exp": "Nhớ chia vế If ở Hiện tại đơn và vế chính dùng 'will / 'll + V'.",
           "rules": {
@@ -1442,7 +1385,7 @@
           }
         },
         {
-          "prompt": "2. Viết 1 câu dùng <b>Unless</b> về việc học tiếng Anh hoặc đi du lịch (vd: <i>Unless I study hard / Unless we book early...</i>).",
+          "prompt": "2. Viết 1 câu dùng Unless về việc học tiếng Anh hoặc đi du lịch (vd: Unless I study hard / Unless we book early...).",
           "sample": "Unless I practise listening every day, I won't improve my IELTS score.",
           "exp": "Lưu ý: Động từ ngay sau 'Unless' luôn ở dạng khẳng định (không dùng don't / doesn't).",
           "rules": {
@@ -1466,7 +1409,7 @@
           }
         },
         {
-          "prompt": "3. Viết 1 câu <b>Điều kiện loại 2</b> về một chuyến du lịch hoặc sở thích mơ ước của bạn (dùng <i>If ... V2/ed, ... would / could ...</i>).",
+          "prompt": "3. Viết 1 câu Điều kiện loại 2 về một chuyến du lịch hoặc sở thích mơ ước của bạn (dùng If ... V2/ed, ... would / could ...).",
           "sample": "If I had enough money, I would stay at a peaceful beach resort in Phu Quoc.",
           "exp": "Loại 2 dùng Quá khứ đơn ở vế If và 'would / could + V' ở vế chính.",
           "rules": {
@@ -1484,7 +1427,7 @@
           }
         },
         {
-          "prompt": "4. Viết 1 câu dùng <b>I wish</b> để nói 1 điều bạn ước thay đổi ở hiện tại (nhà cửa, thời gian rảnh, hoặc tiếng Anh).",
+          "prompt": "4. Viết 1 câu dùng I wish để nói 1 điều bạn ước thay đổi ở hiện tại (nhà cửa, thời gian rảnh, hoặc tiếng Anh).",
           "sample": "I wish my bedroom had a bigger window and a nice view of the garden.",
           "exp": "Sau 'I wish' chia động từ ở Quá khứ đơn (had, lived, were, could...).",
           "rules": {
@@ -1512,9 +1455,9 @@
         "If it will rain tomorrow, we will stay at home."
       ],
       "a": 0,
-      "target": "First Conditional",
-      "pos": "grammar",
-      "vi": "Câu điều kiện loại 1",
+      "target": "If it rains tomorrow, we will stay at home.",
+      "pos": "sentence",
+      "vi": "Nếu ngày mai trời mưa, chúng tôi sẽ ở nhà.",
       "exp": "Loại 1: If + Hiện tại đơn (rains), S + will + V (will stay). Không bao giờ dùng 'will' trong vế If."
     },
     {
@@ -1527,9 +1470,9 @@
         "boiled"
       ],
       "a": 0,
-      "target": "Zero Conditional",
-      "pos": "grammar",
-      "vi": "Câu điều kiện loại 0",
+      "target": "If you heat water to 100 degrees, it boils.",
+      "pos": "sentence",
+      "vi": "Nếu bạn đun nước tới 100°C, nước sẽ sôi.",
       "exp": "Sự thật khoa học 100% (Loại 0) → cả hai vế đều chia Hiện tại đơn ('boils')."
     },
     {
@@ -1542,9 +1485,9 @@
         "Although"
       ],
       "a": 0,
-      "target": "unless",
-      "pos": "conj",
-      "vi": "trừ khi (= if ... not)",
+      "target": "Unless you hurry, we'll miss the bus to the airport.",
+      "pos": "sentence",
+      "vi": "Trừ khi bạn nhanh lên, chúng ta sẽ lỡ xe buýt ra sân bay.",
       "exp": "'Unless you hurry' = 'If you don't hurry' (Nếu bạn không nhanh lên...)."
     },
     {
@@ -1557,9 +1500,9 @@
         "When you book early, you won't get a room."
       ],
       "a": 0,
-      "target": "unless",
-      "pos": "conj",
-      "vi": "trừ khi (= if ... not)",
+      "target": "Unless you book early, you won't get a room.",
+      "pos": "sentence",
+      "vi": "Trừ khi bạn đặt sớm, bạn sẽ không có phòng.",
       "exp": "Unless = If... not, nên động từ sau Unless chuyển sang khẳng định ('book')."
     },
     {
@@ -1572,9 +1515,9 @@
         "would be"
       ],
       "a": 0,
-      "target": "If I were you",
-      "pos": "grammar",
-      "vi": "Nếu tôi là bạn (đưa lời khuyên)",
+      "target": "If I were you, I would stay with a host family.",
+      "pos": "sentence",
+      "vi": "Nếu tôi là bạn, tôi sẽ ở với gia đình bản xứ.",
       "exp": "Cấu trúc đưa lời khuyên Loại 2: 'If I were you, I would + V'."
     },
     {
@@ -1587,9 +1530,9 @@
         "went"
       ],
       "a": 0,
-      "target": "Second Conditional",
-      "pos": "grammar",
-      "vi": "Câu điều kiện loại 2",
+      "target": "If I had more free time, I would go cycling every morning.",
+      "pos": "sentence",
+      "vi": "Nếu tôi có nhiều thời gian rảnh hơn, tôi sẽ đi đạp xe mỗi sáng.",
       "exp": "Vế If có 'had' (Quá khứ đơn) → Loại 2 → vế chính dùng 'would + V' ('would go')."
     },
     {
@@ -1602,9 +1545,9 @@
         "would have"
       ],
       "a": 0,
-      "target": "I wish + V2/ed",
-      "pos": "grammar",
-      "vi": "Ước muốn trái thực tế hiện tại",
+      "target": "I wish I had a big garden.",
+      "pos": "sentence",
+      "vi": "Tôi ước mình có một khu vườn lớn.",
       "exp": "Sau 'I wish' (ước ở hiện tại) chia Quá khứ đơn → 'had'."
     },
     {
@@ -1617,9 +1560,9 @@
         "did"
       ],
       "a": 0,
-      "target": "I wish + could + V",
-      "pos": "grammar",
-      "vi": "Ước có thể làm gì ở hiện tại",
+      "target": "I wish I could swim like my brother.",
+      "pos": "sentence",
+      "vi": "Tôi ước mình có thể bơi giỏi như anh trai.",
       "exp": "Ước có khả năng làm gì ở hiện tại dùng 'wish + S + could + V'."
     },
     {
