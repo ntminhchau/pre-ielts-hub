@@ -633,16 +633,26 @@ function toggleTimer() {
 }
 
 /* ============================================================================
-   ANNOTATION ENGINE (COMPACT)
+   ANNOTATION ENGINE (PEN, HIGHLIGHTER, RULER/LINE, TEXT NOTE, ERASER, UNDO)
+   Normalized coordinates [0..1] locked to #presSlideCard across Zoom & Resize!
    ============================================================================ */
-let annotTool = "cursor", annotColor = "#d32f2f", annotHlColor = "#fbc02d", annotSizeLvl = 2;
-let annotDrawing = false, currentStroke = null, slideAnnotations = {}, annotClearArmed = false, annotClearTimer = null;
+let annotTool = "cursor";
+let annotColor = "#d32f2f";
+let annotHlColor = "#fbc02d";
+let annotSizeLvl = 2;
+let annotDrawing = false;
+let currentStroke = null;
+let slideAnnotations = {}; // { [slideIdx]: { strokes: [], notes: [] } }
+let annotClearArmed = false;
+let annotClearTimer = null;
+let annotResizeObs = null;
 
 function getSlideAnnot(idx = currentSlideIdx) {
   if (!slideAnnotations[idx]) slideAnnotations[idx] = { strokes: [], notes: [], vocab: [], undoStack: [] };
   if (!slideAnnotations[idx].vocab) slideAnnotations[idx].vocab = [];
   return slideAnnotations[idx];
 }
+
 function toggleAnnotBar() {
   const bar = document.getElementById("annotToolbar");
   const btn = document.getElementById("annotToggleBtn");
@@ -651,76 +661,223 @@ function toggleAnnotBar() {
   if (!open) setAnnotTool("cursor");
   syncAnnotCanvasSize();
 }
+
+function syncAnnotColorSwatches() {
+  const activeHex = (annotTool === "highlighter") ? annotHlColor : annotColor;
+  document.querySelectorAll("#annotToolbar .at-swatch").forEach(b => {
+    b.classList.toggle("active", b.dataset.color === activeHex);
+  });
+}
+
 function setAnnotTool(tool) {
   annotTool = tool;
-  document.querySelectorAll("#annotToolbar .at-btn[data-tool]").forEach(b => b.classList.toggle("active", b.dataset.tool === tool));
+  document.querySelectorAll("#annotToolbar .at-btn[data-tool]").forEach(b => {
+    b.classList.toggle("active", b.dataset.tool === tool);
+  });
   const canvas = document.getElementById("annotCanvas");
   canvas.classList.remove("drawing", "erasing", "placing-text");
   document.body.classList.remove("annot-hl-mode", "annot-erasing-mode", "annot-vocab-mode");
-  if (tool === "pen" || tool === "line") canvas.classList.add("drawing");
-  else if (tool === "highlighter") document.body.classList.add("annot-hl-mode");
-  else if (tool === "text") canvas.classList.add("placing-text");
-  else if (tool === "vocab") document.body.classList.add("annot-vocab-mode");
-  else if (tool === "eraser") { canvas.classList.add("erasing"); document.body.classList.add("annot-erasing-mode"); }
-  const activeHex = tool === "highlighter" ? annotHlColor : annotColor;
-  document.querySelectorAll("#annotToolbar .at-swatch").forEach(b => b.classList.toggle("active", b.dataset.color === activeHex));
+  if (tool === "pen" || tool === "line") {
+    canvas.classList.add("drawing");
+  } else if (tool === "highlighter") {
+    document.body.classList.add("annot-hl-mode");
+  } else if (tool === "text") {
+    canvas.classList.add("placing-text");
+  } else if (tool === "vocab") {
+    document.body.classList.add("annot-vocab-mode");
+  } else if (tool === "eraser") {
+    canvas.classList.add("erasing");
+    document.body.classList.add("annot-erasing-mode");
+  }
+  syncAnnotColorSwatches();
 }
-function setAnnotColor(hex) {
-  if (annotTool === "highlighter") annotHlColor = hex; else annotColor = hex;
-  document.querySelectorAll("#annotToolbar .at-swatch").forEach(b => b.classList.toggle("active", b.dataset.color === hex));
-}
-function setAnnotSize(lvl) {
-  annotSizeLvl = lvl;
-  document.querySelectorAll("#annotToolbar .at-size").forEach(b => b.classList.toggle("active", Number(b.dataset.sz) === lvl));
-}
-function getStrokePx(lvl) { return lvl === 1 ? 2 : (lvl === 2 ? 3.5 : 6); }
+
 function hexToRgba(hex, alpha) {
   const h = (hex || "#fbc02d").replace("#", "");
-  return `rgba(${parseInt(h.slice(0,2),16)||251}, ${parseInt(h.slice(2,4),16)||192}, ${parseInt(h.slice(4,6),16)||45}, ${alpha})`;
+  const r = parseInt(h.substring(0, 2), 16) || 251;
+  const g = parseInt(h.substring(2, 4), 16) || 192;
+  const b = parseInt(h.substring(4, 6), 16) || 45;
+  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
 }
+
 function unwrapMarkEl(mark) {
   if (!mark || !mark.parentNode) return;
-  const p = mark.parentNode;
-  while (mark.firstChild) p.insertBefore(mark.firstChild, mark);
-  p.removeChild(mark); p.normalize();
+  const parent = mark.parentNode;
+  while (mark.firstChild) parent.insertBefore(mark.firstChild, mark);
+  parent.removeChild(mark);
+  parent.normalize();
 }
+
+function applyTextHighlightFromSelection() {
+  if (annotTool !== "highlighter") return;
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed || !sel.rangeCount) return;
+  const slideContent = document.getElementById("presSlideContent");
+  const range = sel.getRangeAt(0);
+  if (!slideContent || !slideContent.contains(range.commonAncestorContainer)) return;
+
+  const bg = hexToRgba(annotHlColor, 0.48);
+  const createdMarks = [];
+  try {
+    const walker = document.createTreeWalker(range.commonAncestorContainer, NodeFilter.SHOW_TEXT, null);
+    const textNodes = [];
+    let node;
+    while ((node = walker.nextNode())) {
+      if (node.nodeValue && node.nodeValue.trim().length > 0 && range.intersectsNode(node)) {
+        textNodes.push(node);
+      }
+    }
+    if (!textNodes.length && range.startContainer.nodeType === 3) {
+      textNodes.push(range.startContainer);
+    }
+    textNodes.forEach(tn => {
+      const startOff = (tn === range.startContainer) ? range.startOffset : 0;
+      const endOff = (tn === range.endContainer) ? range.endOffset : tn.nodeValue.length;
+      if (endOff <= startOff) return;
+      const subRange = document.createRange();
+      subRange.setStart(tn, startOff);
+      subRange.setEnd(tn, endOff);
+      const mark = document.createElement("mark");
+      mark.className = "hl-text";
+      mark.style.background = bg;
+      try {
+        subRange.surroundContents(mark);
+        createdMarks.push(mark);
+      } catch (_) {}
+    });
+  } catch (_) {}
+
+  if (createdMarks.length) {
+    getSlideAnnot(currentSlideIdx).undoStack.push({ type: "add_hl", marks: createdMarks });
+  }
+  sel.removeAllRanges();
+}
+
+function setAnnotColor(hex) {
+  if (annotTool === "highlighter") annotHlColor = hex;
+  else annotColor = hex;
+  syncAnnotColorSwatches();
+}
+
+function setAnnotSize(lvl) {
+  annotSizeLvl = lvl;
+  document.querySelectorAll("#annotToolbar .at-size").forEach(b => {
+    b.classList.toggle("active", Number(b.dataset.sz) === lvl);
+  });
+}
+
+function getStrokePx(tool, lvl) {
+  if (tool === "highlighter") return lvl === 1 ? 12 : (lvl === 2 ? 20 : 30);
+  if (tool === "line") return lvl === 1 ? 2 : (lvl === 2 ? 3.5 : 6);
+  return lvl === 1 ? 2 : (lvl === 2 ? 3.5 : 6);
+}
+
 function syncAnnotCanvasSize() {
-  const card = document.getElementById("presSlideCard"), canvas = document.getElementById("annotCanvas");
-  if (!card || !canvas || !card.offsetWidth || !card.offsetHeight) return;
+  const card = document.getElementById("presSlideCard");
+  const canvas = document.getElementById("annotCanvas");
+  if (!card || !canvas) return;
+  const w = card.offsetWidth;
+  const h = card.offsetHeight;
+  if (!w || !h) return;
+  const curAnn = getSlideAnnot(currentSlideIdx);
+  curAnn.refW = w;
+  curAnn.refH = h;
   const dpr = Math.min(2, window.devicePixelRatio || 1);
-  if (canvas.width !== Math.round(card.offsetWidth * dpr) || canvas.height !== Math.round(card.offsetHeight * dpr)) {
-    canvas.width = Math.round(card.offsetWidth * dpr); canvas.height = Math.round(card.offsetHeight * dpr);
+  if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
   }
   redrawAnnotCanvas();
 }
+
 function drawStrokeOnCtx(ctx, st, w, h) {
   if (!st || !st.pts || !st.pts.length) return;
-  ctx.save(); ctx.lineCap = "round"; ctx.lineJoin = "round"; ctx.strokeStyle = st.color;
-  ctx.lineWidth = Math.max(1.5, st.px * (w / 1000));
+  ctx.save();
+  ctx.lineCap = "round";
+  ctx.lineJoin = "round";
+  ctx.strokeStyle = st.color;
+  ctx.globalAlpha = st.tool === "highlighter" ? 0.34 : 1;
+  ctx.lineWidth = st.px * (w / 1000);
+  if (ctx.lineWidth < 1.5) ctx.lineWidth = 1.5;
+
   ctx.beginPath();
   if (st.tool === "line" && st.pts.length >= 2) {
     ctx.moveTo(st.pts[0][0] * w, st.pts[0][1] * h);
     ctx.lineTo(st.pts[st.pts.length - 1][0] * w, st.pts[st.pts.length - 1][1] * h);
   } else {
     ctx.moveTo(st.pts[0][0] * w, st.pts[0][1] * h);
-    for (let i = 1; i < st.pts.length; i++) ctx.lineTo(st.pts[i][0] * w, st.pts[i][1] * h);
-    if (st.pts.length === 1) ctx.lineTo(st.pts[0][0] * w + 0.5, st.pts[0][1] * h + 0.5);
+    for (let i = 1; i < st.pts.length; i++) {
+      ctx.lineTo(st.pts[i][0] * w, st.pts[i][1] * h);
+    }
+    if (st.pts.length === 1) {
+      ctx.lineTo(st.pts[0][0] * w + 0.5, st.pts[0][1] * h + 0.5);
+    }
   }
-  ctx.stroke(); ctx.restore();
+  ctx.stroke();
+  ctx.restore();
 }
+
 function redrawAnnotCanvas() {
-  const card = document.getElementById("presSlideCard"), canvas = document.getElementById("annotCanvas");
+  const card = document.getElementById("presSlideCard");
+  const canvas = document.getElementById("annotCanvas");
   if (!card || !canvas) return;
-  const ctx = canvas.getContext("2d"), dpr = Math.min(2, window.devicePixelRatio || 1);
+  const ctx = canvas.getContext("2d");
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const w = card.offsetWidth;
+  const h = card.offsetHeight;
   ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  ctx.clearRect(0, 0, card.offsetWidth, card.offsetHeight);
-  getSlideAnnot(currentSlideIdx).strokes.forEach(st => drawStrokeOnCtx(ctx, st, card.offsetWidth, card.offsetHeight));
-  if (currentStroke) drawStrokeOnCtx(ctx, currentStroke, card.offsetWidth, card.offsetHeight);
+  ctx.clearRect(0, 0, w, h);
+
+  const data = getSlideAnnot(currentSlideIdx);
+  data.strokes.forEach(st => drawStrokeOnCtx(ctx, st, w, h));
+  if (currentStroke) drawStrokeOnCtx(ctx, currentStroke, w, h);
 }
+
 function getNormPoint(e) {
-  const r = document.getElementById("annotCanvas").getBoundingClientRect();
-  return [Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)), Math.max(0, Math.min(1, (e.clientY - r.top) / r.height))];
+  const canvas = document.getElementById("annotCanvas");
+  const rect = canvas.getBoundingClientRect();
+  return [
+    Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width)),
+    Math.max(0, Math.min(1, (e.clientY - rect.top) / rect.height))
+  ];
 }
+
+function eraseStrokeNear(nx, ny) {
+  const card = document.getElementById("presSlideCard");
+  const w = card.offsetWidth || 1000;
+  const h = card.offsetHeight || 600;
+  const px = nx * w, py = ny * h;
+  const data = getSlideAnnot(currentSlideIdx);
+  const threshold = 16;
+
+  for (let i = data.strokes.length - 1; i >= 0; i--) {
+    const st = data.strokes[i];
+    const pts = st.pts;
+    let hit = false;
+    if (st.tool === "line" && pts.length >= 2) {
+      const x1 = pts[0][0] * w, y1 = pts[0][1] * h;
+      const x2 = pts[pts.length - 1][0] * w, y2 = pts[pts.length - 1][1] * h;
+      const dx = x2 - x1, dy = y2 - y1;
+      const lenSq = dx * dx + dy * dy || 1;
+      const t = Math.max(0, Math.min(1, ((px - x1) * dx + (py - y1) * dy) / lenSq));
+      const dist = Math.hypot(px - (x1 + t * dx), py - (y1 + t * dy));
+      if (dist <= threshold + (st.px * 0.5)) hit = true;
+    } else {
+      for (let j = 0; j < pts.length; j++) {
+        if (Math.hypot(px - pts[j][0] * w, py - pts[j][1] * h) <= threshold + (st.px * 0.45)) {
+          hit = true; break;
+        }
+      }
+    }
+    if (hit) {
+      const removed = data.strokes.splice(i, 1)[0];
+      data.undoStack.push({ type: "erase_stroke", item: removed, index: i });
+      redrawAnnotCanvas();
+      break;
+    }
+  }
+}
+
 function renderAnnotNotes() {
   const layer = document.getElementById("annotNotesLayer");
   if (!layer) return;
@@ -729,66 +886,241 @@ function renderAnnotNotes() {
   data.notes.forEach((n, idx) => {
     const box = document.createElement("div");
     box.className = "annot-note";
-    box.style.left = (n.x * 100) + "%"; box.style.top = (n.y * 100) + "%";
+    box.style.left = (n.x * 100) + "%";
+    box.style.top = (n.y * 100) + "%";
+
+    if (!n.fontSize) n.fontSize = 14.5;
     const bar = document.createElement("div");
     bar.className = "annot-note-bar";
-    bar.innerHTML = `<span>⋮ Ghi chú</span><button class="annot-note-del" type="button">×</button>`;
-    bar.querySelector("button").onclick = () => { data.notes.splice(idx, 1); renderAnnotNotes(); };
+    bar.innerHTML = `<span>⋮ Ghi chú</span>`;
+    const tools = document.createElement("span");
+    tools.className = "annot-note-tools";
+
+    const spkBtn = document.createElement("button");
+    spkBtn.className = "annot-note-sz";
+    spkBtn.type = "button";
+    spkBtn.textContent = "🔊";
+    spkBtn.title = "Đọc phát âm";
+    spkBtn.onclick = () => {
+      const rawTxt = (n.text || "").split(":")[0].replace(/\([^)]*\)/g, "").trim();
+      if (rawTxt) speakEnglish(rawTxt);
+    };
+
+    const decBtn = document.createElement("button");
+    decBtn.className = "annot-note-sz";
+    decBtn.type = "button";
+    decBtn.textContent = "A−";
+    decBtn.title = "Thu nhỏ chữ";
+    decBtn.onclick = () => {
+      n.fontSize = Math.max(11, (n.fontSize || 14.5) - 2);
+      ta.style.fontSize = n.fontSize + "px";
+    };
+
+    const incBtn = document.createElement("button");
+    incBtn.className = "annot-note-sz";
+    incBtn.type = "button";
+    incBtn.textContent = "A+";
+    incBtn.title = "Phóng to chữ";
+    incBtn.onclick = () => {
+      n.fontSize = Math.min(34, (n.fontSize || 14.5) + 2);
+      ta.style.fontSize = n.fontSize + "px";
+    };
+
+    const delBtn = document.createElement("button");
+    delBtn.className = "annot-note-del";
+    delBtn.type = "button";
+    delBtn.textContent = "×";
+    delBtn.onclick = () => {
+      const removed = data.notes.splice(idx, 1)[0];
+      data.undoStack.push({ type: "del_note", item: removed, index: idx });
+      renderAnnotNotes();
+    };
+    tools.appendChild(spkBtn);
+    tools.appendChild(decBtn);
+    tools.appendChild(incBtn);
+    tools.appendChild(delBtn);
+    bar.appendChild(tools);
+
+    let dragStart = null;
+    bar.addEventListener("pointerdown", (ev) => {
+      if (ev.target.closest("button")) return;
+      ev.preventDefault();
+      const card = document.getElementById("presSlideCard");
+      const r = card.getBoundingClientRect();
+      dragStart = { ox: ev.clientX, oy: ev.clientY, sx: n.x, sy: n.y, w: r.width, h: r.height };
+      const onMv = (mv) => {
+        if (!dragStart) return;
+        n.x = Math.max(0.01, Math.min(0.86, dragStart.sx + (mv.clientX - dragStart.ox) / dragStart.w));
+        n.y = Math.max(0.01, Math.min(0.88, dragStart.sy + (mv.clientY - dragStart.oy) / dragStart.h));
+        box.style.left = (n.x * 100) + "%";
+        box.style.top = (n.y * 100) + "%";
+      };
+      const onUp = () => {
+        dragStart = null;
+        document.removeEventListener("pointermove", onMv);
+        document.removeEventListener("pointerup", onUp);
+      };
+      document.addEventListener("pointermove", onMv);
+      document.addEventListener("pointerup", onUp);
+    });
+
     const ta = document.createElement("textarea");
-    ta.className = "annot-note-ta"; ta.value = n.text || ""; ta.style.color = n.color || "#d32f2f";
+    ta.className = "annot-note-ta";
+    ta.spellcheck = false;
+    ta.placeholder = "Gõ ghi chú...";
+    ta.value = n.text || "";
+    ta.style.color = n.color || "#d32f2f";
     ta.style.fontSize = (n.fontSize || 14.5) + "px";
-    ta.oninput = () => { n.text = ta.value; };
-    box.appendChild(bar); box.appendChild(ta); layer.appendChild(box);
+    ta.addEventListener("input", () => { n.text = ta.value; });
+
+    box.appendChild(bar);
+    box.appendChild(ta);
+    layer.appendChild(box);
   });
 }
+
 function undoAnnot() {
-  const d = getSlideAnnot(currentSlideIdx);
-  if (d.strokes.length) { d.strokes.pop(); redrawAnnotCanvas(); }
-}
-function clearSlideAnnot() {
-  const d = getSlideAnnot(currentSlideIdx);
-  if (!d.strokes.length && !d.notes.length) return;
-  const btn = document.getElementById("annotClearBtn");
-  if (!annotClearArmed) {
-    annotClearArmed = true; btn.classList.add("confirming"); btn.textContent = "Bấm lại xóa";
-    annotClearTimer = setTimeout(() => { annotClearArmed = false; btn.classList.remove("confirming"); btn.textContent = "🗑️ Xóa slide"; }, 3000);
+  const data = getSlideAnnot(currentSlideIdx);
+  if (!data.undoStack.length) {
+    if (data.strokes.length) { data.strokes.pop(); redrawAnnotCanvas(); }
     return;
   }
-  annotClearArmed = false; btn.classList.remove("confirming"); btn.textContent = "🗑️ Xóa slide";
-  d.strokes = []; d.notes = []; redrawAnnotCanvas(); renderAnnotNotes();
+  const act = data.undoStack.pop();
+  if (act.type === "add_stroke") {
+    data.strokes.pop();
+    redrawAnnotCanvas();
+  } else if (act.type === "erase_stroke") {
+    data.strokes.splice(Math.min(act.index, data.strokes.length), 0, act.item);
+    redrawAnnotCanvas();
+  } else if (act.type === "add_note") {
+    data.notes.pop();
+    renderAnnotNotes();
+  } else if (act.type === "del_note") {
+    data.notes.splice(Math.min(act.index, data.notes.length), 0, act.item);
+    renderAnnotNotes();
+  } else if (act.type === "add_hl") {
+    (act.marks || []).forEach(m => unwrapMarkEl(m));
+  } else if (act.type === "clear_all") {
+    data.strokes = act.strokes;
+    data.notes = act.notes;
+    redrawAnnotCanvas();
+    renderAnnotNotes();
+  }
 }
+
+function clearSlideAnnot() {
+  const btn = document.getElementById("annotClearBtn");
+  const data = getSlideAnnot(currentSlideIdx);
+  if (!data.strokes.length && !data.notes.length) return;
+  if (!annotClearArmed) {
+    annotClearArmed = true;
+    btn.classList.add("confirming");
+    btn.textContent = "Bấm lại xóa";
+    if (annotClearTimer) clearTimeout(annotClearTimer);
+    annotClearTimer = setTimeout(() => {
+      annotClearArmed = false;
+      btn.classList.remove("confirming");
+      btn.textContent = "🗑️ Xóa slide";
+    }, 3000);
+    return;
+  }
+  annotClearArmed = false;
+  btn.classList.remove("confirming");
+  btn.textContent = "🗑️ Xóa slide";
+  data.undoStack.push({ type: "clear_all", strokes: [...data.strokes], notes: [...data.notes] });
+  data.strokes = [];
+  data.notes = [];
+  document.querySelectorAll("#presSlideContent mark.hl-text").forEach(m => unwrapMarkEl(m));
+  redrawAnnotCanvas();
+  renderAnnotNotes();
+}
+
 function initAnnotListeners() {
   const canvas = document.getElementById("annotCanvas");
-  if (!canvas) return;
-  canvas.addEventListener("pointerdown", e => {
+  const card = document.getElementById("presSlideCard");
+  if (!canvas || !card) return;
+
+  canvas.addEventListener("pointerdown", (e) => {
     if (annotTool === "cursor") return;
     e.preventDefault();
     const pt = getNormPoint(e);
     if (annotTool === "text") {
-      getSlideAnnot(currentSlideIdx).notes.push({ x: Math.min(0.78, pt[0]), y: Math.min(0.84, pt[1]), text: "", color: annotColor });
-      renderAnnotNotes(); setAnnotTool("cursor"); return;
+      const data = getSlideAnnot(currentSlideIdx);
+      const note = { x: Math.min(0.78, pt[0]), y: Math.min(0.84, pt[1]), text: "", color: annotColor };
+      data.notes.push(note);
+      data.undoStack.push({ type: "add_note" });
+      renderAnnotNotes();
+      const tas = document.querySelectorAll("#annotNotesLayer .annot-note-ta");
+      if (tas.length) tas[tas.length - 1].focus();
+      setAnnotTool("cursor");
+      return;
     }
-    if (annotTool === "eraser") { undoAnnot(); return; }
+    if (annotTool === "eraser") {
+      annotDrawing = true;
+      canvas.style.pointerEvents = "none";
+      const under = document.elementFromPoint(e.clientX, e.clientY);
+      canvas.style.pointerEvents = "";
+      const markEl = under && under.closest ? under.closest("mark.hl-text") : null;
+      if (markEl) {
+        unwrapMarkEl(markEl);
+      } else {
+        eraseStrokeNear(pt[0], pt[1]);
+      }
+      return;
+    }
     annotDrawing = true;
-    currentStroke = { tool: annotTool, color: annotColor, px: getStrokePx(annotSizeLvl), pts: [pt] };
+    try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
+    currentStroke = {
+      tool: annotTool,
+      color: annotColor,
+      px: getStrokePx(annotTool, annotSizeLvl),
+      pts: [pt]
+    };
     redrawAnnotCanvas();
   });
-  canvas.addEventListener("pointermove", e => {
-    if (!annotDrawing || !currentStroke) return;
+
+  canvas.addEventListener("pointermove", (e) => {
+    if (!annotDrawing) return;
+    e.preventDefault();
     const pt = getNormPoint(e);
-    if (currentStroke.tool === "line") currentStroke.pts = [currentStroke.pts[0], pt];
-    else currentStroke.pts.push(pt);
+    if (annotTool === "eraser") {
+      eraseStrokeNear(pt[0], pt[1]);
+      return;
+    }
+    if (!currentStroke) return;
+    if (currentStroke.tool === "line") {
+      currentStroke.pts = [currentStroke.pts[0], pt];
+    } else {
+      currentStroke.pts.push(pt);
+    }
     redrawAnnotCanvas();
   });
-  const fin = () => {
+
+  const finishDraw = () => {
     if (!annotDrawing) return;
     annotDrawing = false;
-    if (currentStroke) { getSlideAnnot(currentSlideIdx).strokes.push(currentStroke); currentStroke = null; redrawAnnotCanvas(); }
+    if (currentStroke) {
+      const data = getSlideAnnot(currentSlideIdx);
+      data.strokes.push(currentStroke);
+      data.undoStack.push({ type: "add_stroke" });
+      currentStroke = null;
+      redrawAnnotCanvas();
+    }
   };
-  canvas.addEventListener("pointerup", fin);
-  canvas.addEventListener("pointercancel", fin);
+  canvas.addEventListener("pointerup", finishDraw);
+  canvas.addEventListener("pointercancel", finishDraw);
+
+  if (typeof ResizeObserver !== "undefined") {
+    annotResizeObs = new ResizeObserver(() => syncAnnotCanvasSize());
+    annotResizeObs.observe(card);
+  }
+  const slideContentEl = document.getElementById("presSlideContent");
+  if (slideContentEl) {
+    slideContentEl.addEventListener("mouseup", () => applyTextHighlightFromSelection());
+  }
   window.addEventListener("resize", () => syncAnnotCanvasSize());
 }
+
 function renderSlideVocabFooter() {
   const box = document.getElementById("slideVocabFooter");
   if (!box) return;
@@ -969,29 +1301,261 @@ function exportVocabTableExcel(source) {
 }
 
 /* ============================================================================
-   HOMEWORK HIGHLIGHTER (LIGHTWEIGHT)
+   V13: HOMEWORK TEXT HIGHLIGHTER (QUICK MODE, FAB DOTS, ERASE, UNDO, PERSIST)
    ============================================================================ */
-let hwHlColor = "#ffeb3b", hwHlQuickMode = false, hwHlEraseMode = false, hwHlUndoStack = [];
-function initHwHighlighter() {}
+let hwHlColor = "#ffeb3b";
+let hwHlQuickMode = false;
+let hwHlEraseMode = false;
+let hwLastSelRange = null;
+let hwHlCounter = 0;
+const hwHlUndoStack = [];
+let hwHlClearArmed = false, hwHlClearTimer = null;
+
+function hwHlRgba(hex, alpha) {
+  const h = (hex || "#ffeb3b").replace("#", "");
+  const r = parseInt(h.slice(0, 2), 16) || 255;
+  const g = parseInt(h.slice(2, 4), 16) || 235;
+  const b = parseInt(h.slice(4, 6), 16) || 59;
+  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+}
+
+let hwHlActiveKey = "";
+function initHwHighlighter(skipLoad) {
+  document.documentElement.style.setProperty("--hw-hl-sel", hwHlRgba(hwHlColor, 0.52));
+  document.addEventListener("click", (e) => {
+    if (!hwHlEraseMode) return;
+    const mk = e.target && e.target.closest ? e.target.closest("mark.hw-hl") : null;
+    if (!mk) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const hid = mk.dataset.hlId;
+    if (hid) unwrapHwMarkGroup(hid);
+    else unwrapMarkEl(mk);
+    saveHwHighlights();
+  }, true);
+  if (!skipLoad) loadHwHighlights();
+}
+
 function setHwHlColor(hex) {
   hwHlColor = hex;
-  document.querySelectorAll("#hwHlBar .hw-hl-swatch").forEach(b => b.classList.toggle("active", b.dataset.hcolor === hex));
+  document.documentElement.style.setProperty("--hw-hl-sel", hwHlRgba(hex, 0.52));
+  document.querySelectorAll("#hwHlBar .hw-hl-swatch").forEach(b => {
+    b.classList.toggle("active", b.dataset.hcolor === hex);
+  });
 }
+
 function toggleHwHlQuickMode() {
   hwHlQuickMode = !hwHlQuickMode;
-  document.getElementById("hwHlQuickBtn").classList.toggle("active", hwHlQuickMode);
+  if (hwHlQuickMode && hwHlEraseMode) toggleHwHlEraseMode();
+  const btn = document.getElementById("hwHlQuickBtn");
+  if (btn) btn.classList.toggle("active", hwHlQuickMode);
+  document.body.classList.toggle("hw-hl-quick-mode", hwHlQuickMode);
+  setToast(hwHlQuickMode ? "✨ Đã bật Bôi đen tô ngay (kéo chuột qua chữ là tô)." : "Đã tắt Bôi đen tô ngay.", "#92400e");
 }
+
 function toggleHwHlEraseMode() {
   hwHlEraseMode = !hwHlEraseMode;
-  document.getElementById("hwHlEraseBtn").classList.toggle("erase-active", hwHlEraseMode);
+  if (hwHlEraseMode && hwHlQuickMode) {
+    hwHlQuickMode = false;
+    const qbtn = document.getElementById("hwHlQuickBtn");
+    if (qbtn) qbtn.classList.remove("active");
+    document.body.classList.remove("hw-hl-quick-mode");
+  }
+  const btn = document.getElementById("hwHlEraseBtn");
+  if (btn) btn.classList.toggle("erase-active", hwHlEraseMode);
+  document.body.classList.toggle("hw-hl-erase-mode", hwHlEraseMode);
+  setToast(hwHlEraseMode ? "🧹 Đang bật chế độ xóa: bấm vào chỗ đã tô để bỏ màu." : "Đã tắt chế độ xóa highlight.", "#1565c0");
 }
-function applyHwHighlightFromFab() {}
+
+const HW_HL_SKIP_SEL = "input, select, textarea, button, .hw-hl-bar, .word-bank-bar, .slide-vocab-footer, .exp-box, .dict-pop, .dict-fab, .sel-action-pill, .vn-drawer, .vn-fab, .top-bar, .annot-toolbar, .pres-topbar, .pres-footer";
+
+function applyHwRangeHighlight(range, colorHex, skipSave) {
+  if (!range || range.collapsed) return 0;
+  const bg = hwHlRgba(colorHex || hwHlColor, 0.52);
+  const root = range.commonAncestorContainer.nodeType === 1 ? range.commonAncestorContainer : range.commonAncestorContainer.parentElement;
+  if (!root) return 0;
+
+  const targets = [];
+  if (root.nodeType === 1) {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+    let node;
+    while ((node = walker.nextNode())) {
+      if (!node.nodeValue || !node.nodeValue.trim()) continue;
+      const par = node.parentElement;
+      if (!par || par.closest(HW_HL_SKIP_SEL)) continue;
+      if (!range.intersectsNode(node)) continue;
+      const sOff = (node === range.startContainer) ? range.startOffset : 0;
+      const eOff = (node === range.endContainer) ? range.endOffset : node.nodeValue.length;
+      if (sOff >= eOff || !node.nodeValue.slice(sOff, eOff).trim()) continue;
+      targets.push({ node, sOff, eOff });
+    }
+  }
+  if (!targets.length) return 0;
+
+  const hid = `hwhl-${++hwHlCounter}`;
+  const created = [];
+  targets.forEach(({ node: tn, sOff, eOff }) => {
+    if (tn.parentElement && tn.parentElement.classList.contains("hw-hl")) {
+      tn.parentElement.style.backgroundColor = bg;
+      tn.parentElement.dataset.hlColor = colorHex || hwHlColor;
+      return;
+    }
+    try {
+      if (eOff < tn.nodeValue.length) tn.splitText(eOff);
+      const mid = sOff > 0 ? tn.splitText(sOff) : tn;
+      const mark = document.createElement("mark");
+      mark.className = "hw-hl";
+      mark.dataset.hlId = hid;
+      mark.dataset.hlColor = colorHex || hwHlColor;
+      mark.style.backgroundColor = bg;
+      mid.parentNode.insertBefore(mark, mid);
+      mark.appendChild(mid);
+      created.push(mark);
+    } catch (_) {}
+  });
+
+  if (created.length) {
+    hwHlUndoStack.push(hid);
+    if (!skipSave) saveHwHighlights();
+  }
+  return created.length;
+}
+
+function applyHwHighlightFromFab(colorHex) {
+  setHwHlColor(colorHex);
+  const sel = window.getSelection();
+  let range = (sel && sel.rangeCount > 0 && !sel.isCollapsed) ? sel.getRangeAt(0) : hwLastSelRange;
+  if (range) applyHwRangeHighlight(range, colorHex);
+  if (sel) sel.removeAllRanges();
+  hwLastSelRange = null;
+  hideDictFab();
+}
+
+function unwrapHwMarkGroup(hid) {
+  document.querySelectorAll(`mark.hw-hl[data-hl-id="${hid}"]`).forEach(m => unwrapMarkEl(m));
+}
+
 function undoHwHighlight() {
-  const id = hwHlUndoStack.pop();
-  if (id) document.querySelectorAll(`mark.hw-hl[data-hl-id="${id}"]`).forEach(m => unwrapMarkEl(m));
+  while (hwHlUndoStack.length) {
+    const hid = hwHlUndoStack.pop();
+    if (document.querySelector(`mark.hw-hl[data-hl-id="${hid}"]`)) {
+      unwrapHwMarkGroup(hid);
+      saveHwHighlights();
+      return;
+    }
+  }
+  setToast("Không còn nét highlight nào để hoàn tác.", "#546e7a");
 }
-function clearAllHwHighlights() { document.querySelectorAll("mark.hw-hl").forEach(m => unwrapMarkEl(m)); hwHlUndoStack = []; }
-function loadHwHighlights() {}
+
+function clearAllHwHighlights(btnEl) {
+  const allMarks = document.querySelectorAll("mark.hw-hl");
+  if (!allMarks.length) return;
+  if (!hwHlClearArmed) {
+    hwHlClearArmed = true;
+    btnEl.classList.add("confirming");
+    btnEl.textContent = "Bấm lại xóa";
+    if (hwHlClearTimer) clearTimeout(hwHlClearTimer);
+    hwHlClearTimer = setTimeout(() => {
+      hwHlClearArmed = false;
+      btnEl.classList.remove("confirming");
+      btnEl.textContent = "Xóa hết HL";
+    }, 3000);
+    return;
+  }
+  hwHlClearArmed = false;
+  btnEl.classList.remove("confirming");
+  btnEl.textContent = "Xóa hết HL";
+  const hids = new Set([...allMarks].map(m => m.dataset.hlId));
+  hids.forEach(h => { if (h) unwrapHwMarkGroup(h); });
+  hwHlUndoStack.length = 0;
+  saveHwHighlights();
+  setToast("✓ Đã xóa sạch highlight trong bài.", "#1565c0");
+}
+
+function hwHlStorageKey() {
+  const em = (verifiedStudent && verifiedStudent.email) || (document.getElementById("stuEmailInp") && document.getElementById("stuEmailInp").value.trim().toLowerCase()) || "guest";
+  return `hw_hl_${LESSON_KEY}_${em}`;
+}
+
+function getEligibleTextNodes(scopeEl) {
+  const arr = [];
+  const w = document.createTreeWalker(scopeEl, NodeFilter.SHOW_TEXT, null);
+  let n;
+  while ((n = w.nextNode())) {
+    const par = n.parentElement;
+    if (!par || par.closest(HW_HL_SKIP_SEL)) continue;
+    arr.push(n);
+  }
+  return arr;
+}
+
+function saveHwHighlights() {
+  if (isTeacherPreview) return;
+  try {
+    const items = [];
+    HW_SECTIONS.map(s => `card-${s.id}`).forEach(cid => {
+      const card = document.getElementById(cid);
+      if (!card) return;
+      const nodes = getEligibleTextNodes(card);
+      let cursor = 0;
+      const seen = new Set();
+      nodes.forEach((tn, idx) => {
+        const len = tn.nodeValue.length;
+        const mk = tn.parentElement && tn.parentElement.closest ? tn.parentElement.closest("mark.hw-hl") : null;
+        if (mk && mk.dataset.hlId && !seen.has(mk.dataset.hlId)) {
+          seen.add(mk.dataset.hlId);
+          const hid = mk.dataset.hlId;
+          let end = cursor + len;
+          let j = idx + 1;
+          while (j < nodes.length) {
+            const m2 = nodes[j].parentElement && nodes[j].parentElement.closest ? nodes[j].parentElement.closest("mark.hw-hl") : null;
+            if (m2 && m2.dataset.hlId === hid) { end += nodes[j].nodeValue.length; j++; }
+            else break;
+          }
+          items.push({ cid, s: cursor, e: end, c: mk.dataset.hlColor || "#ffeb3b" });
+        }
+        cursor += len;
+      });
+    });
+    localStorage.setItem(hwHlStorageKey(), JSON.stringify(items));
+  } catch (_) {}
+}
+
+function loadHwHighlights() {
+  if (isTeacherPreview) return;
+  try {
+    const key = hwHlStorageKey();
+    if (key === hwHlActiveKey) return;
+    hwHlActiveKey = key;
+    const raw = localStorage.getItem(key);
+    if (!raw) return;
+    const items = JSON.parse(raw);
+    if (!Array.isArray(items) || !items.length) return;
+    // Unwrap any prior HW marks before restoring this account's highlights
+    const oldHids = new Set([...document.querySelectorAll("#homeworkContentLock mark.hw-hl")].map(m => m.dataset.hlId).filter(Boolean));
+    oldHids.forEach(h => unwrapHwMarkGroup(h));
+    hwHlUndoStack.length = 0;
+
+    items.forEach(it => {
+      const card = document.getElementById(it.cid);
+      if (!card) return;
+      const nodes = getEligibleTextNodes(card);
+      let cursor = 0, sNode = null, sOff = 0, eNode = null, eOff = 0;
+      for (const tn of nodes) {
+        const len = tn.nodeValue.length;
+        if (!sNode && it.s >= cursor && it.s <= cursor + len) { sNode = tn; sOff = it.s - cursor; }
+        if (sNode && it.e >= cursor && it.e <= cursor + len) { eNode = tn; eOff = it.e - cursor; break; }
+        cursor += len;
+      }
+      if (sNode && eNode) {
+        const r = document.createRange();
+        r.setStart(sNode, sOff);
+        r.setEnd(eNode, eOff);
+        applyHwRangeHighlight(r, it.c || "#ffeb3b", true);
+      }
+    });
+  } catch (_) {}
+}
 
 /* ============================================================================
    HOMEWORK AUTH, AUTO-SAVE, GRADING & CLASSROOM SYNC
