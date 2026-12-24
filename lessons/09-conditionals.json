@@ -20,27 +20,10 @@
     {
       "id": "s1",
       "navTitle": "1. Warm-up",
-      "type": "this_or_that",
+      "type": "html",
       "badge": "Warm-up · 3-5 phút",
-      "title": "If you had a free weekend... (This or That?)",
-      "direction": "Chọn A hoặc B cho mỗi cặp dưới đây và gõ nhanh vào ô Chat (vd: 1A-2B-3A). Sau đó thử nói 1 câu bắt đầu bằng: If I had a free weekend, I would...",
-      "pairs": [
-        {
-          "title": "Cặp 1 – Chuyến đi (Travel)",
-          "a": "A. Go on a beach holiday to a peaceful island",
-          "b": "B. Go on a city break to visit local attractions"
-        },
-        {
-          "title": "Cặp 2 – Hoạt động (Hobbies & House)",
-          "a": "A. Go cycling or hiking outdoors to get fit",
-          "b": "B. Stay in my bedroom and relax my mind"
-        },
-        {
-          "title": "Cặp 3 – Chỗ ở (Accommodation)",
-          "a": "A. Stay at a luxury resort with great facilities",
-          "b": "B. Stay with a friendly host family to try local food"
-        }
-      ]
+      "title": "If you have free time this weekend... (This or That?)",
+      "html": "<div style=\"font-size:14.5px;color:#475569;margin-bottom:14px;line-height:1.5;\">\n  Chọn <b>A</b> hoặc <b>B</b> cho mỗi cặp dưới đây và gõ nhanh vào ô Chat (vd: <b>1A-2B-3A</b>).\n</div>\n<div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:18px;\">\n  <div style=\"background:#fff5f2;border:1.5px solid #f5c2b3;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;\">\n    <div style=\"text-align:center;font-weight:800;color:#9a3412;font-size:14px;margin-bottom:2px;\">Cặp 1 – Ở nhà (House &amp; Home)</div>\n    <div style=\"background:#ffffff;border:1px solid #e2e8f0;border-radius:10px;padding:11px 12px;text-align:center;font-size:14px;color:#1e293b;line-height:1.45;\">\n      <b>A.</b> Tidy my <b>bedroom</b> and clean the <b>living room</b>\n    </div>\n    <div style=\"text-align:center;font-weight:700;color:#9a3412;font-size:12.5px;\">vs.</div>\n    <div style=\"background:#ffffff;border:1px solid #e2e8f0;border-radius:10px;padding:11px 12px;text-align:center;font-size:14px;color:#1e293b;line-height:1.45;\">\n      <b>B.</b> Relax on the <b>sofa</b> or sit in the <b>garden</b>\n    </div>\n  </div>\n\n  <div style=\"background:#fff5f2;border:1.5px solid #f5c2b3;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;\">\n    <div style=\"text-align:center;font-weight:800;color:#9a3412;font-size:14px;margin-bottom:2px;\">Cặp 2 – Thể thao (Hobbies)</div>\n    <div style=\"background:#ffffff;border:1px solid #e2e8f0;border-radius:10px;padding:11px 12px;text-align:center;font-size:14px;color:#1e293b;line-height:1.45;\">\n      <b>A.</b> Play <b>badminton</b> or <b>table tennis</b> in a team\n    </div>\n    <div style=\"text-align:center;font-weight:700;color:#9a3412;font-size:12.5px;\">vs.</div>\n    <div style=\"background:#ffffff;border:1px solid #e2e8f0;border-radius:10px;padding:11px 12px;text-align:center;font-size:14px;color:#1e293b;line-height:1.45;\">\n      <b>B.</b> Go <b>cycling</b> or <b>hiking</b> outdoors to <b>get fit</b>\n    </div>\n  </div>\n\n  <div style=\"background:#fff5f2;border:1.5px solid #f5c2b3;border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;\">\n    <div style=\"text-align:center;font-weight:800;color:#9a3412;font-size:14px;margin-bottom:2px;\">Cặp 3 – Đi chơi (Travel)</div>\n    <div style=\"background:#ffffff;border:1px solid #e2e8f0;border-radius:10px;padding:11px 12px;text-align:center;font-size:14px;color:#1e293b;line-height:1.45;\">\n      <b>A.</b> Go on a <b>day trip</b> to a <b>peaceful</b> countryside town\n    </div>\n    <div style=\"text-align:center;font-weight:700;color:#9a3412;font-size:12.5px;\">vs.</div>\n    <div style=\"background:#ffffff;border:1px solid #e2e8f0;border-radius:10px;padding:11px 12px;text-align:center;font-size:14px;color:#1e293b;line-height:1.45;\">\n      <b>B.</b> <b>Try local food</b> at a <b>popular</b> night market\n    </div>\n  </div>\n</div>\n\n<div style=\"background:#fffbeb;border:2px solid #d97706;border-radius:14px;padding:16px 20px;box-shadow:0 2px 6px rgba(217,119,6,0.08);\">\n  <div style=\"font-size:13.5px;font-weight:800;color:#b45309;text-transform:uppercase;letter-spacing:0.4px;margin-bottom:6px;\">\n    🎤 Nói nhanh 1 câu theo mẫu (First Conditional – Loại 1)\n  </div>\n  <div style=\"font-size:17.5px;font-weight:700;color:#0f172a;line-height:1.5;margin-bottom:8px;\">\n    \"If I <span style=\"color:#b45309;text-decoration:underline;\">have</span> free time this weekend, I<span style=\"color:#b45309;text-decoration:underline;\">'ll</span> [chọn hoạt động A hoặc B] because...\"\n  </div>\n  <div style=\"font-size:14px;color:#475569;line-height:1.5;\">\n    <b>Ví dụ:</b> <i>\"If I have free time this weekend, I'll go cycling outdoors to get fit because I sit at my desk all week.\"</i>\n  </div>\n</div>"
     },
     {
       "id": "s2",
@@ -222,7 +205,7 @@
       "id": "s5",
       "navTitle": "5. Class Listening",
       "type": "html",
-      "badge": "Listening · Recording 22",
+      "badge": "Class Listening",
       "title": "Class Listening: Edina's Job Interview",
       "html": "<div style=\"font-size:14px;color:#475569;margin-bottom:12px;line-height:1.6;\">\n  Nghe hội thoại giữa <b>Edina</b> (sinh viên xin việc làm thêm) và <b>Mrs Scott</b> (chủ cửa hàng quà lưu niệm). Điền <b>1–2 từ</b> vào mỗi chỗ trống (tự chia động từ nếu cần), sau đó chọn xem câu đó là <b>Loại 0</b> hay <b>Loại 1</b> ở ô bên cạnh.<br>\n  <b>Glossary:</b> <i>souvenir shop</i> (cửa hàng quà lưu niệm) · <i>wages</i> (tiền lương) · <i>annoyed</i> (bực mình) · <i>recommend</i> (giới thiệu, tiến cử)\n</div>\n<div style=\"display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:10px 14px;margin-bottom:14px;\">\n  <audio controls src=\"audio/09-conditionals/s5.mp3\" style=\"flex:1;min-width:240px;height:38px;\"></audio>\n  <button type=\"button\" onclick=\"var t=document.getElementById('s5-tr');t.style.display=(t.style.display==='none'?'block':'none');\" style=\"padding:7px 13px;border-radius:8px;border:1px solid #cbd5e1;background:#fff;font-weight:600;cursor:pointer;font-size:13px;\">📄 Hiện / Ẩn Transcript</button>\n</div>\n<div id=\"s5-tr\" style=\"display:none;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 16px;margin-bottom:14px;font-size:13.5px;line-height:1.7;color:#1e293b;\">\n  <b>Mrs Scott:</b> Good morning Edina, please have a seat. OK, so you'd like a job in my souvenir shop for six months.<br>\n  <b>Edina:</b> Yes. I've finished school and I want to work and travel before I go to university next year. When I finish working here, I'll probably travel abroad. That's why I want to earn some money.<br>\n  <b>Mrs Scott:</b> I see. Well, you know the wages aren't very high, but <u>if you work here on Sundays, you'll earn extra money</u>. And we close at six, so your evenings will be free if you work here. Have you worked in a shop before?<br>\n  <b>Edina:</b> Yes, well, the camera shop near the park. You have to serve people quickly. <u>Customers get annoyed if they have to wait.</u><br>\n  <b>Mrs Scott:</b> That's quite right. <u>If the shop assistants aren't friendly, the shop loses customers.</u> If I phone the camera shop, will Simon recommend you?<br>\n  <b>Edina:</b> Yes, I think so.<br>\n  <b>Mrs Scott:</b> OK. <u>You'll start work on Monday unless I phone you.</u> <u>If I don't phone you tomorrow, you'll start at nine o'clock.</u><br>\n  <b>Edina:</b> OK. Thanks very much. Well, <u>if I save two thousand pounds, I'll go to South America.</u> If I don't save as much as that, I'll go round Europe.\n</div>\n<div style=\"display:flex;flex-direction:column;gap:9px;\">\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>1.</b> If Edina works on Sundays, she'll earn <button type=\"button\" onclick=\"this.textContent='extra money';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button>.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='1'?'#16a34a':'#dc2626');this.style.background=(this.value==='1'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>2.</b> Customers get annoyed if they have to <button type=\"button\" onclick=\"this.textContent='wait';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button>.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='0'?'#16a34a':'#dc2626');this.style.background=(this.value==='0'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>3.</b> If the shop assistants aren't friendly, the shop loses <button type=\"button\" onclick=\"this.textContent='customers';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button>.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='0'?'#16a34a':'#dc2626');this.style.background=(this.value==='0'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>4.</b> Edina will start work on Monday unless Mrs Scott <button type=\"button\" onclick=\"this.textContent='phones';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button> her.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='1'?'#16a34a':'#dc2626');this.style.background=(this.value==='1'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>5.</b> If Mrs Scott doesn't call tomorrow, Edina will start at <button type=\"button\" onclick=\"this.textContent='nine o\\'clock / 9 o\\'clock';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button>.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='1'?'#16a34a':'#dc2626');this.style.background=(this.value==='1'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n  <div style=\"display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px 14px;font-size:14.5px;\">\n    <div><b>6.</b> If Edina saves £2,000, she'll go to <button type=\"button\" onclick=\"this.textContent='South America';this.style.color='#15803d';this.style.borderStyle='solid';\" style=\"border:1.5px dashed #94a3b8;background:#f8fafc;color:#64748b;border-radius:6px;padding:2px 10px;cursor:pointer;font-weight:600;font-style:italic;\">bấm xem</button>.</div>\n    <select onchange=\"this.style.borderColor=(this.value==='1'?'#16a34a':'#dc2626');this.style.background=(this.value==='1'?'#f0fdf4':'#fef2f2');\" style=\"padding:4px 8px;border-radius:7px;border:1.5px solid #cbd5e1;font-size:13px;font-weight:600;\">\n      <option value=\"\">-- Loại 0 hay 1? --</option><option value=\"0\">Loại 0</option><option value=\"1\">Loại 1</option>\n    </select>\n  </div>\n</div>"
     },
@@ -532,7 +515,7 @@
       "id": "g3",
       "band": "passive",
       "shortLabel": "Passive",
-      "title": "3. Listening & Reading Vocabulary (Rec 22, Rec 23 & Bonus Reading)",
+      "title": "3. Listening & Reading Vocabulary (Class Audio, HW 1 & HW 6)",
       "isChipGroup": false,
       "cols": [
         "Từ / Cụm từ",
@@ -545,86 +528,86 @@
           "en": "souvenir shop",
           "pos": "n.phr",
           "vi": "cửa hàng quà lưu niệm",
-          "note": "Recording 22"
+          "note": "Class Audio (Edina)"
         },
         {
           "en": "wages",
           "pos": "n",
           "vi": "tiền lương (theo giờ/tuần)",
-          "note": "Recording 22"
+          "note": "Class Audio (Edina)"
         },
         {
           "en": "annoyed",
           "pos": "adj",
           "vi": "bực mình, khó chịu",
-          "note": "Recording 22"
+          "note": "Class Audio (Edina)"
         },
         {
           "en": "recommend",
           "pos": "v",
           "vi": "giới thiệu, tiến cử",
-          "note": "Recording 22"
+          "note": "Class Audio (Edina)"
         },
         {
           "en": "songwriter",
           "pos": "n",
           "vi": "nhạc sĩ sáng tác bài hát",
-          "note": "Recording 23 (HW 1)"
+          "note": "HW 1 (Carl Ryder)"
         },
         {
           "en": "disadvantage",
           "pos": "n",
           "vi": "điểm bất lợi, nhược điểm",
-          "note": "Recording 23 (HW 1)"
+          "note": "HW 1 (Carl Ryder)"
         },
         {
           "en": "lively",
           "pos": "adj",
           "vi": "sôi động, náo nhiệt",
-          "note": "Recording 23 (HW 1)"
+          "note": "HW 1 (Carl Ryder)"
         },
         {
           "en": "apart from",
           "pos": "prep",
           "vi": "ngoài... ra",
-          "note": "Recording 23 (HW 1)"
+          "note": "HW 1 (Carl Ryder)"
         },
         {
           "en": "fashion designer",
           "pos": "n.phr",
           "vi": "nhà thiết kế thời trang",
-          "note": "Recording 23 (HW 1)"
+          "note": "HW 1 (Carl Ryder)"
         },
         {
           "en": "scenery",
           "pos": "n",
           "vi": "phong cảnh thiên nhiên",
-          "note": "Bonus Reading"
+          "note": "HW 6 Reading"
         },
         {
           "en": "equipment",
           "pos": "n",
           "vi": "thiết bị, dụng cụ",
-          "note": "Bonus Reading"
+          "note": "HW 6 Reading"
         },
         {
           "en": "checkpoint",
           "pos": "n",
           "vi": "trạm kiểm soát (trong cuộc đua)",
-          "note": "Bonus Reading"
+          "note": "HW 6 Reading"
         },
         {
           "en": "injured",
           "pos": "adj",
           "vi": "bị thương",
-          "note": "Bonus Reading"
+          "note": "HW 6 Reading"
         }
       ]
     }
   ],
   "listeningLab": {
     "title": "Listening Lab - Audio & Transcript",
-    "subtitle": "Bài trên lớp (Recording 22) mở tự do | Bài về nhà (Recording 23) tự mở khóa sau khi nộp HW",
+    "subtitle": "Bài nghe trên lớp mở tự do | Bài nghe về nhà tự mở khóa sau khi nộp HW",
     "unlockAllTranscripts": false,
     "tracks": [
       {
@@ -774,8 +757,8 @@
       "shortLabel": "HW 1",
       "optional": false,
       "type": "listening_gap",
-      "title": "Homework 1 – Listening: Interview with Carl Ryder (Recording 23)",
-      "direction": "Nghe bài phỏng vấn nhạc sĩ Carl Ryder (Recording 23) và điền NO MORE THAN TWO WORDS vào mỗi chỗ trống. Chú ý chia đúng thì của câu điều kiện Loại 2 và I wish như trong băng nhé!",
+      "title": "Homework 1 – Listening: Interview with Carl Ryder",
+      "direction": "Nghe bài phỏng vấn nhạc sĩ Carl Ryder và điền NO MORE THAN TWO WORDS vào mỗi chỗ trống. Chú ý chia đúng thì của câu điều kiện Loại 2 và I wish như trong băng nhé!",
       "audio": "audio/09-conditionals/hw1.mp3",
       "linkedTrackId": "track-rec23",
       "compactInput": true,
@@ -1647,7 +1630,7 @@
       "target": "annoyed",
       "pos": "adj",
       "vi": "bực mình, khó chịu",
-      "exp": "Từ Recording 22: 'Customers get annoyed if they have to wait.'"
+      "exp": "Từ bài nghe trên lớp: 'Customers get annoyed if they have to wait.'"
     },
     {
       "type": "passive",
@@ -1662,7 +1645,7 @@
       "target": "lively",
       "pos": "adj",
       "vi": "sôi động, náo nhiệt",
-      "exp": "Từ Recording 23: 'somewhere lively ... with lots of clubs and good shops'."
+      "exp": "Từ bài nghe HW 1: 'somewhere lively ... with lots of clubs and good shops'."
     },
     {
       "type": "passive",
