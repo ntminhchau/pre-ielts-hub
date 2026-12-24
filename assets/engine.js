@@ -297,6 +297,197 @@ function renderStructuredSlide(s, ctx) {
     `;
   }
 
+  if (type === "grammar_table") {
+    return `
+      <div class="ls-head"><h3 class="ls-title">${esc(s.title)}</h3></div>
+      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.formulaHtml ? `<div class="gram-formula">${s.formulaHtml}</div>` : ""}
+      ${(s.tables || []).map(tb => `
+        ${tb.caption ? `<div style="font-weight:800; color:var(--primary-dark); margin:8px 0 5px;">${esc(tb.caption)}</div>` : ""}
+        <div style="overflow-x:auto; margin-bottom:10px;">
+          <table class="clean-tbl">
+            <thead><tr>${(tb.headers || []).map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead>
+            <tbody>${(tb.rows || []).map(r => `<tr>${r.map(cell => `<td>${cell}</td>`).join("")}</tr>`).join("")}</tbody>
+          </table>
+        </div>
+      `).join("")}
+      ${s.tipHtml ? `<div class="tip-strip">${s.tipHtml}</div>` : ""}
+    `;
+  }
+
+  if (type === "inline_choice_slide") {
+    const scopeId = `${prefix}_ics`;
+    return `
+      <div class="ls-head">
+        <h3 class="ls-title">${esc(s.title)}</h3>
+        <div style="display:flex; gap:6px;">
+          <button class="reveal-btn-sm" type="button" onclick="revealAllInlineSlide('${scopeId}', true)">Hiện tất cả</button>
+          <button class="reveal-btn-sm amber" type="button" onclick="revealAllInlineSlide('${scopeId}', false)">Ẩn lại</button>
+        </div>
+      </div>
+      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      <div class="pres-q-list" id="${scopeId}">
+        ${(s.items || []).map((it, i) => `
+          <div class="pres-q-item">
+            <b>${i+1}.</b> ${esc(it.pre || "")}
+            <span class="ic-group">${(it.opts || []).map(o => `<button class="ic-opt" type="button" data-ok="${norm(o) === norm(it.ans) ? "1" : "0"}" onclick="clickInlineSlideOpt(this)">${esc(o)}</button>`).join("")}</span>
+            ${esc(it.post || "")}
+          </div>
+        `).join("")}
+      </div>
+    `;
+  }
+
+  if (type === "short_answer_slide") {
+    const scopeId = `${prefix}_sas`;
+    const pct = s.leftPct || 54;
+    const qsHtml = `<div class="pres-q-unified">${(s.questions || []).map((q, i) => `
+      <div class="pres-q-row">
+        <div><b>${i+1}.</b> ${esc(q.q || q.text || "")}</div>
+        <div style="margin-top:4px;">→ <span class="reveal-blank" data-ans="${esc(q.ans)}" data-ev="${esc(q.ev || "")}" onclick="revealReadingOne(this, '${scopeId}')">bấm xem</span></div>
+        ${q.note ? `<div class="para-note" data-evnote="${esc(q.ev || "")}">💡 ${esc(q.note)}</div>` : ""}
+      </div>`).join("")}</div>`;
+    const glossHtml = (s.glossary && s.glossary.length) ? `<div class="glossary-strip" style="margin-top:10px;"><strong class="gl-tag">GLOSSARY:</strong> ${renderGlossaryHtml(s.glossary)}</div>` : "";
+    return `
+      <div class="ls-head">
+        <h3 class="ls-title">${esc(s.title)}</h3>
+        <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+          <button class="reveal-btn-sm" type="button" onclick="revealAllReading('${scopeId}', true)">Hiện tất cả + dẫn chứng</button>
+          <button class="reveal-btn-sm amber" type="button" onclick="revealAllReading('${scopeId}', false)">Ẩn lại</button>
+        </div>
+      </div>
+      ${s.limit ? `<p class="ls-dir">Answer with <b>${esc(s.limit)}</b>. Bấm <i>bấm xem</i> để mở đáp án &amp; tô vàng dẫn chứng.</p>` : ""}
+      ${s.passageHtml ? `<div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
+        <div class="split-left"><div class="passage-box">${s.passageHtml}</div></div>
+        <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
+        <div class="split-right">${qsHtml}${glossHtml}</div>
+      </div>` : `<div id="${scopeId}">${qsHtml}${glossHtml}</div>`}
+    `;
+  }
+
+  if (type === "cloze_slide") {
+    const scopeId = `${prefix}_cls`;
+    const pct = s.leftPct || 52;
+    const ansMap = {};
+    (s.items || []).forEach((it, idx) => { ansMap[it.num || (idx + 1)] = it; });
+    const blocksHtml = (s.blocks || []).map(b => {
+      const rendered = esc(b).replace(/\{\{(\d+)\}\}/g, (_, nStr) => {
+        const it = ansMap[Number(nStr)] || {};
+        return `<span class="reveal-blank compact" data-ans="${esc(it.ans || "")}" data-ev="${esc(it.ev || "")}" onclick="revealReadingOne(this, '${scopeId}')">(${nStr})</span>`;
+      });
+      return `<p class="cloze-block">${rendered}</p>`;
+    }).join("");
+    const glossHtml = (s.glossary && s.glossary.length) ? `<div class="glossary-strip" style="margin-top:10px;"><strong class="gl-tag">GLOSSARY:</strong> ${renderGlossaryHtml(s.glossary)}</div>` : "";
+    return `
+      <div class="ls-head">
+        <h3 class="ls-title">${esc(s.title)}</h3>
+        <div style="display:flex; gap:6px;">
+          <button class="reveal-btn-sm" type="button" onclick="revealAllReading('${scopeId}', true)">Hiện tất cả</button>
+          <button class="reveal-btn-sm amber" type="button" onclick="revealAllReading('${scopeId}', false)">Ẩn lại</button>
+        </div>
+      </div>
+      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.audio ? `<div class="hw-audio-inline"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      ${s.passageHtml ? `<div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
+        <div class="split-left"><div class="passage-box">${s.passageHtml}</div></div>
+        <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
+        <div class="split-right"><div class="cloze-body">${blocksHtml}</div>${glossHtml}</div>
+      </div>` : `<div id="${scopeId}"><div class="cloze-body">${blocksHtml}</div>${glossHtml}</div>`}
+    `;
+  }
+
+  if (type === "tfng_slide") {
+    const scopeId = `${prefix}_tfng`;
+    const pct = s.leftPct || 54;
+    const tblHtml = `<table class="clean-tbl"><thead><tr><th>Statement</th><th style="width:125px;text-align:center;">Đáp án</th></tr></thead><tbody>
+      ${(s.items || []).map((it, i) => `<tr>
+        <td><b>${i+1}.</b> ${esc(it.text || "")}${it.note ? `<div class="para-note" data-evnote="${esc(it.ev || "")}">💡 ${esc(it.note)}</div>` : ""}</td>
+        <td style="text-align:center;"><span class="reveal-blank" data-ans="${esc(it.ans || "")}" data-ev="${esc(it.ev || "")}" onclick="revealReadingOne(this, '${scopeId}')">bấm xem</span></td>
+      </tr>`).join("")}
+    </tbody></table>`;
+    return `
+      <div class="ls-head">
+        <h3 class="ls-title">${esc(s.title)}</h3>
+        <div style="display:flex; gap:6px;">
+          <button class="reveal-btn-sm" type="button" onclick="revealAllReading('${scopeId}', true)">Hiện tất cả</button>
+          <button class="reveal-btn-sm amber" type="button" onclick="revealAllReading('${scopeId}', false)">Ẩn lại</button>
+        </div>
+      </div>
+      ${s.audio ? `<div class="hw-audio-inline"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      ${s.passageHtml ? `<div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
+        <div class="split-left"><div class="passage-box">${s.passageHtml}</div></div>
+        <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
+        <div class="split-right">${tblHtml}</div>
+      </div>` : `<div id="${scopeId}">${tblHtml}</div>`}
+    `;
+  }
+
+  if (type === "diagram_map_slide") {
+    const scopeId = `${prefix}_dm`;
+    const trId = `${prefix}_dm_tr`;
+    const pct = s.leftPct || 52;
+    const imgHtml = renderDiagramImageBox(s);
+    const listHtml = `<div class="pres-q-unified">${(s.items || []).map((it, i) => `
+      <div class="pres-q-row">
+        <b>${esc(it.label || (i + 1) + ".")}</b> ${esc(it.pre || "")}
+        <span class="reveal-blank" data-ans="${esc(it.ans || "")}" data-ev="${esc(it.ev || "")}" onclick="revealReadingOne(this, '${scopeId}')">bấm xem</span>
+        ${esc(it.post || "")}
+        ${it.note ? `<div class="para-note" data-evnote="${esc(it.ev || "")}">💡 ${esc(it.note)}</div>` : ""}
+      </div>`).join("")}</div>`;
+    return `
+      <div class="ls-head">
+        <h3 class="ls-title">${esc(s.title)}</h3>
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          ${s.transcriptHtml ? `<button class="reveal-btn-sm" type="button" onclick="toggleSlideTranscript(this, '${trId}')">📄 Hiện Transcript</button>` : ""}
+          <button class="reveal-btn-sm" type="button" onclick="revealAllReading('${scopeId}', true)">Hiện tất cả</button>
+          <button class="reveal-btn-sm amber" type="button" onclick="revealAllReading('${scopeId}', false)">Ẩn lại</button>
+        </div>
+      </div>
+      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.audio ? `<div class="hw-audio-inline"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      <div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
+        <div class="split-left">${s.passageHtml ? `<div class="passage-box">${s.passageHtml}</div>` : imgHtml}</div>
+        <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
+        <div class="split-right">${s.passageHtml ? imgHtml : ""}${listHtml}</div>
+      </div>
+      ${s.transcriptHtml ? `<div id="${trId}" class="passage-box" style="display:none; margin-top:10px;">${s.transcriptHtml}</div>` : ""}
+    `;
+  }
+
+  if (type === "flowchart_slide") {
+    const scopeId = `${prefix}_fcs`;
+    const pct = s.leftPct || 50;
+    const ansMap = {};
+    (s.items || []).forEach((it, idx) => { ansMap[it.num || (idx + 1)] = it; });
+    const rep = (txt) => esc(txt || "").replace(/\{\{(\d+)\}\}/g, (_, nStr) => {
+      const it = ansMap[Number(nStr)] || {};
+      return `<span class="reveal-blank compact" data-ans="${esc(it.ans || "")}" data-ev="${esc(it.ev || "")}" onclick="revealReadingOne(this, '${scopeId}')">(${it.label || nStr})</span>`;
+    });
+    const fcHtml = `<div class="fc-wrap">${(s.stages || []).map((st, idx) => {
+      const hasLeft = Boolean(st.branchLeft), hasSide = Boolean(st.side);
+      const rowCls = hasLeft ? "fc-stage-row" : (hasSide ? "fc-stage-row no-left" : "fc-stage-row only-center");
+      return `${idx > 0 ? `<div class="fc-arrow">↓</div>` : ""}<div class="${rowCls}">
+        ${hasLeft ? `<div class="fc-branch-left">${rep(st.branchLeft)}</div>` : ""}
+        <div class="fc-box">${st.title ? `<div class="fc-box-title">${esc(st.title)}</div>` : ""}<div>${rep(st.text)}</div></div>
+        ${hasSide ? `<div class="fc-side">${rep(st.side)}</div>` : (hasLeft ? `<div></div>` : "")}
+      </div>`;
+    }).join("")}</div>`;
+    return `
+      <div class="ls-head">
+        <h3 class="ls-title">${esc(s.title)}</h3>
+        <div style="display:flex; gap:6px;">
+          <button class="reveal-btn-sm" type="button" onclick="revealAllReading('${scopeId}', true)">Hiện tất cả</button>
+          <button class="reveal-btn-sm amber" type="button" onclick="revealAllReading('${scopeId}', false)">Ẩn lại</button>
+        </div>
+      </div>
+      ${s.passageHtml ? `<div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
+        <div class="split-left"><div class="passage-box">${s.passageHtml}</div></div>
+        <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
+        <div class="split-right">${fcHtml}</div>
+      </div>` : `<div id="${scopeId}">${fcHtml}</div>`}
+    `;
+  }
+
   return `<div class="ls-head"><h3 class="ls-title">${esc(s.title)}</h3></div>${s.html || ""}`;
 }
 
@@ -1469,8 +1660,12 @@ function exportLessonNotesPDF() {
 
 
 /* ============================================================================
-   PART B: GENERIC HOMEWORK RENDERER, TEACHER PREVIEW, AUTO-SAVE, GRADING & SYNC
-   Supports: select, text, listening_gap, table_completion, matching, writing
+   PART B: COMPLETE GENERIC HOMEWORK ENGINE (V2.1)
+   Supports: select, text, listening_gap, table_completion, matching (+options),
+             writing, short_answer, cloze (paragraph/multi-blank/mcq),
+             inline_choice, mcq (single & multi-select), choice_matrix (TFNG/Speaker),
+             diagram_map (Listening Map + Reading Diagram + Body Label),
+             flowchart, ordering, classify
    ============================================================================ */
 const activeSlotMap = {};
 let isTeacherPreview = false;
@@ -1478,6 +1673,187 @@ let pendingModalAction = null;
 let verifiedStudent = null;
 let isSubmittedLocked = false;
 let teacherUnlocked = false, teacherPinValue = "", cachedTeacherRecords = [];
+
+/* Flexible Grammar Contraction Normalization */
+const CONTRACTION_PAIRS = [
+  [/\bwon't\b/g, "will not"], [/\bcan't\b/g, "cannot"], [/\bcan not\b/g, "cannot"],
+  [/\bdon't\b/g, "do not"], [/\bdoesn't\b/g, "does not"], [/\bdidn't\b/g, "did not"],
+  [/\bshouldn't\b/g, "should not"], [/\bmustn't\b/g, "must not"], [/\bcouldn't\b/g, "could not"],
+  [/\bwouldn't\b/g, "would not"], [/\bisn't\b/g, "is not"], [/\baren't\b/g, "are not"],
+  [/\bwasn't\b/g, "was not"], [/\bweren't\b/g, "were not"], [/\bhaven't\b/g, "have not"],
+  [/\bhasn't\b/g, "has not"], [/\bhadn't\b/g, "had not"],
+  [/\bi'll\b/g, "i will"], [/\byou'll\b/g, "you will"], [/\bhe'll\b/g, "he will"],
+  [/\bshe'll\b/g, "she will"], [/\bwe'll\b/g, "we will"], [/\bthey'll\b/g, "they will"], [/\bit'll\b/g, "it will"],
+  [/\bi'd\b/g, "i would"], [/\byou'd\b/g, "you would"], [/\bhe'd\b/g, "he would"],
+  [/\bshe'd\b/g, "she would"], [/\bwe'd\b/g, "we would"], [/\bthey'd\b/g, "they would"],
+  [/\bi'm\b/g, "i am"], [/\byou're\b/g, "you are"], [/\bwe're\b/g, "we are"], [/\bthey're\b/g, "they are"],
+  [/\bhe's\b/g, "he is"], [/\bshe's\b/g, "she is"], [/\bit's\b/g, "it is"]
+];
+function normAns(s) {
+  let t = norm(s).replace(/[?!,]+$/g, "").trim();
+  CONTRACTION_PAIRS.forEach(([re, rep]) => { t = t.replace(re, rep); });
+  return t.replace(/\s+/g, " ").trim();
+}
+function matchAnswerKey(userVal, ansSpec) {
+  const keys = Array.isArray(ansSpec) ? ansSpec : [ansSpec];
+  const u1 = norm(userVal), u2 = normAns(userVal);
+  return keys.some(k => {
+    const k1 = norm(k), k2 = normAns(k);
+    return (u1 && u1 === k1) || (u2 && u2 === k2);
+  });
+}
+
+/* Image Lightbox for Diagrams, Maps, Posters, Signs */
+function ensureImgLightbox() {
+  let lb = document.getElementById("imgLightboxBg");
+  if (!lb) {
+    lb = document.createElement("div");
+    lb.id = "imgLightboxBg";
+    lb.className = "img-lightbox-bg";
+    lb.onclick = (e) => { if (e.target === lb) closeImgLightbox(); };
+    lb.innerHTML = `<div class="img-lightbox-inner" id="imgLightboxInner"></div>`;
+    document.body.appendChild(lb);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && lb.classList.contains("open")) closeImgLightbox();
+    });
+  }
+  return lb;
+}
+function openImgLightboxFromEl(el) {
+  const lb = ensureImgLightbox();
+  const inner = document.getElementById("imgLightboxInner");
+  inner.innerHTML = `<button class="img-lightbox-close" type="button" onclick="closeImgLightbox()">×</button>`;
+  const clone = el.cloneNode(true);
+  clone.style.cursor = "default";
+  clone.removeAttribute("onclick");
+  inner.appendChild(clone);
+  lb.classList.add("open");
+}
+function closeImgLightbox() {
+  const lb = document.getElementById("imgLightboxBg");
+  if (lb) lb.classList.remove("open");
+}
+
+function renderDiagramImageBox(obj) {
+  let visual = "";
+  if (obj.imageUrl) {
+    visual = `<img src="${esc(obj.imageUrl)}" alt="${esc(obj.title || "Diagram")}" onclick="openImgLightboxFromEl(this)" />`;
+  } else if (obj.imageSvg) {
+    const svgRaw = SVGS[obj.imageSvg] || obj.imageSvg;
+    visual = `<div onclick="openImgLightboxFromEl(this)" style="cursor:zoom-in;">${svgRaw}</div>`;
+  }
+  if (!visual) return "";
+  return `<div class="diagram-frame">${visual}<div class="diagram-cap">🔍 ${esc(obj.imageCaption || "Bấm vào hình để phóng to xem chi tiết")}</div></div>`;
+}
+
+function updateWordCountPill(inpEl, maxWords) {
+  if (!inpEl || !maxWords) return;
+  const pill = document.getElementById(`wc-${inpEl.id}`);
+  if (!pill) return;
+  const cnt = inpEl.value.trim() ? inpEl.value.trim().split(/\s+/).length : 0;
+  pill.textContent = `${cnt}/${maxWords} từ`;
+  pill.classList.toggle("over", cnt > maxWords);
+}
+
+/* Part A Inline Choice Slide handlers */
+function clickInlineSlideOpt(btn) {
+  const grp = btn.closest(".ic-group");
+  if (!grp) return;
+  grp.querySelectorAll(".ic-opt").forEach(b => b.classList.remove("ok", "err", "picked"));
+  if (btn.dataset.ok === "1") btn.classList.add("ok");
+  else {
+    btn.classList.add("err");
+    const right = grp.querySelector('.ic-opt[data-ok="1"]');
+    if (right) right.classList.add("key-hint");
+  }
+}
+function revealAllInlineSlide(scopeId, show) {
+  const sc = document.getElementById(scopeId);
+  if (!sc) return;
+  sc.querySelectorAll(".ic-opt").forEach(b => {
+    b.classList.remove("ok", "err", "picked", "key-hint");
+    if (show && b.dataset.ok === "1") b.classList.add("ok");
+  });
+}
+
+/* Interactive HW Pickers (Inline Choice, MCQ, Multi-MCQ, Choice Matrix) */
+function pickHwInlineOpt(secId, idx, val) {
+  if (isSubmittedLocked && !isTeacherPreview) return;
+  const inp = document.getElementById(`inp-${secId}-${idx}`);
+  if (!inp) return;
+  inp.value = val;
+  const grp = document.getElementById(`icgrp-${secId}-${idx}`);
+  if (grp) {
+    grp.querySelectorAll(".ic-opt").forEach(b => b.classList.toggle("picked", b.dataset.val === val));
+  }
+  if (!isTeacherPreview) saveLocalProgress();
+}
+
+function pickHwMcqOpt(secId, idx, letter, pickCount) {
+  if (isSubmittedLocked && !isTeacherPreview) return;
+  const inp = document.getElementById(`inp-${secId}-${idx}`);
+  const box = document.getElementById(`mcqbox-${secId}-${idx}`);
+  if (!inp || !box) return;
+  const maxPick = Math.max(1, Number(pickCount || 1));
+  if (maxPick === 1) {
+    inp.value = letter;
+  } else {
+    let cur = inp.value ? inp.value.split(",").filter(Boolean) : [];
+    if (cur.includes(letter)) cur = cur.filter(x => x !== letter);
+    else {
+      if (cur.length >= maxPick) cur.shift();
+      cur.push(letter);
+    }
+    cur.sort();
+    inp.value = cur.join(",");
+  }
+  const pickedSet = new Set(inp.value ? inp.value.split(",").filter(Boolean) : []);
+  box.querySelectorAll(".mcq-opt-btn").forEach(b => b.classList.toggle("picked", pickedSet.has(b.dataset.letter)));
+  if (!isTeacherPreview) saveLocalProgress();
+}
+
+function pickHwMatrixOpt(secId, idx, val) {
+  if (isSubmittedLocked && !isTeacherPreview) return;
+  const inp = document.getElementById(`inp-${secId}-${idx}`);
+  const row = document.getElementById(`q-${secId}-${idx}`);
+  if (!inp || !row) return;
+  inp.value = val;
+  row.querySelectorAll(".mx-pill").forEach(b => b.classList.toggle("picked", b.dataset.val === val));
+  if (!isTeacherPreview) saveLocalProgress();
+}
+
+function syncAllInteractiveUiFromInputs() {
+  HW_SECTIONS.forEach(sec => {
+    const items = sec.items || [];
+    if (sec.type === "inline_choice") {
+      items.forEach((_, i) => {
+        const inp = document.getElementById(`inp-${sec.id}-${i}`);
+        const grp = document.getElementById(`icgrp-${sec.id}-${i}`);
+        if (inp && grp) grp.querySelectorAll(".ic-opt").forEach(b => b.classList.toggle("picked", b.dataset.val === inp.value));
+      });
+    } else if (sec.type === "mcq") {
+      items.forEach((_, i) => {
+        const inp = document.getElementById(`inp-${sec.id}-${i}`);
+        const box = document.getElementById(`mcqbox-${sec.id}-${i}`);
+        if (inp && box) {
+          const picked = new Set(inp.value ? inp.value.split(",").filter(Boolean) : []);
+          box.querySelectorAll(".mcq-opt-btn").forEach(b => b.classList.toggle("picked", picked.has(b.dataset.letter)));
+        }
+      });
+    } else if (sec.type === "choice_matrix") {
+      items.forEach((_, i) => {
+        const inp = document.getElementById(`inp-${sec.id}-${i}`);
+        const row = document.getElementById(`q-${sec.id}-${i}`);
+        if (inp && row) row.querySelectorAll(".mx-pill").forEach(b => b.classList.toggle("picked", b.dataset.val === inp.value));
+      });
+    } else if (sec.maxWords) {
+      items.forEach((_, i) => {
+        const inp = document.getElementById(`inp-${sec.id}-${i}`);
+        if (inp) updateWordCountPill(inp, sec.maxWords);
+      });
+    }
+  });
+}
 
 function getTableSlots(sec) {
   const arr = [];
@@ -1514,6 +1890,25 @@ function renderSectionGlossaryHtml(sec) {
   return parts.length ? `<div class="glossary-strip" style="margin-top:10px;">${parts.join("")}</div>` : "";
 }
 
+function fillHwWord(secKey, word, totalLen) {
+  if (isSubmittedLocked && !isTeacherPreview) return;
+  let idx = activeSlotMap[secKey];
+  if (idx === null || idx === undefined) {
+    idx = Array.from({ length: totalLen }, (_, i) => i).find(i => {
+      const el = document.getElementById(`inp-${secKey}-${i}`);
+      return el && !el.value;
+    });
+    if (idx === undefined) idx = 0;
+  }
+  const sel = document.getElementById(`inp-${secKey}-${idx}`);
+  if (sel) {
+    sel.value = word;
+    sel.focus();
+    activeSlotMap[secKey] = (idx + 1) % totalLen;
+    if (!isTeacherPreview) saveLocalProgress();
+  }
+}
+
 function renderAllHomeworkSections() {
   const nav = document.getElementById("hwSecNav");
   const wrap = document.getElementById("hwCardsContainer");
@@ -1546,29 +1941,40 @@ function renderAllHomeworkSections() {
     }
 
     const cardCls = sec.optional ? "ex-card opt-card" : "ex-card req-card";
-    const hasSplit = Boolean(sec.passageHtml || sec.type === "matching");
+    const hasSplit = Boolean(sec.passageHtml || sec.type === "matching" || sec.type === "diagram_map");
     const badgeHtml = sec.optional ? `<span class="tag-opt">Tự chọn</span>` : `<span class="tag-req">Bắt buộc</span>`;
     const headRight = hasSplit
       ? `<div style="display:flex; gap:8px; align-items:center;"><span class="resize-hint">Kéo thanh dọc giữa để chỉnh rộng/hẹp</span>${badgeHtml}</div>`
       : badgeHtml;
 
     const audioHtml = sec.audio ? `
-      <div class="hw-audio-inline">
+      <div class="hw-audio-inline sticky-audio">
         <div style="font-size:12.5px; font-weight:800; color:#6a1b9a;">🔊 Audio: ${esc(sec.title)}</div>
         <audio controls preload="metadata" src="${esc(sec.audio)}"></audio>
       </div>
     ` : "";
 
-    let bodyHtml = "";
     const glossHtml = renderSectionGlossaryHtml(sec);
+    const wrapSplitIfPassage = (rightHtml, defaultPct = 50) => {
+      if (!sec.passageHtml) return rightHtml + glossHtml;
+      const pct = sec.leftPct || defaultPct;
+      return `<div class="split-reading hw-split" style="--left-pct:${pct}%;">
+        <div class="split-left"><div class="passage-box" ${sec.optional ? 'style="border-left-color:var(--amber-accent);"' : ""}>${sec.passageHtml}</div></div>
+        <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})" title="Kéo trái/phải để chỉnh kích thước • Nhấp đúp để đặt lại"></div>
+        <div class="split-right">${rightHtml}${glossHtml}</div>
+      </div>`;
+    };
+
+    const wordsBarHtml = (sec.words && sec.words.length)
+      ? `<div class="word-bank-bar"><strong style="color:var(--primary-dark);">Word Box:</strong>${sec.words.map(w => `<button class="wb-pill" type="button" onclick="fillHwWord('${esc(sec.id)}', '${esc(w).replace(/'/g, "\\'")}', ${getSectionSlotCount(sec)})">${esc(w)}</button>`).join("")}</div>`
+      : "";
+
+    let bodyHtml = "";
 
     if (sec.type === "select") {
       const words = sec.words || [];
-      const wbHtml = words.length
-        ? `<div class="word-bank-bar"><strong style="color:var(--primary-dark);">Word Box:</strong>${words.map(w => `<button class="wb-pill" type="button" onclick="fillHwWord('${esc(sec.id)}', '${esc(w).replace(/'/g, "\\'")}', ${sec.items.length})">${esc(w)}</button>`).join("")}</div>`
-        : "";
       const optsHtml = `<option value="">-- Chọn từ --</option>` + words.map(w => `<option value="${esc(w)}">${esc(w)}</option>`).join("");
-      bodyHtml = `${wbHtml}<div id="list-${esc(sec.id)}" class="hw-q-unified">${(sec.items || []).map((it, i) => `
+      bodyHtml = `${wordsBarHtml}<div id="list-${esc(sec.id)}" class="hw-q-unified">${(sec.items || []).map((it, i) => `
         <div class="q-item" id="q-${esc(sec.id)}-${i}">
           <div class="q-line">
             <span class="q-badge">${i+1}</span>
@@ -1578,27 +1984,224 @@ function renderAllHomeworkSections() {
           </div>
           <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
         </div>`).join("")}</div>${glossHtml}`;
+
     } else if (sec.type === "text" || sec.type === "listening_gap") {
-      const listHtml = `<div id="list-${esc(sec.id)}" class="${sec.passageHtml ? "" : "hw-q-unified"}">${(sec.items || []).map((it, i) => `
+      const listHtml = `${wordsBarHtml}<div id="list-${esc(sec.id)}" class="${sec.passageHtml ? "" : "hw-q-unified"}">${(sec.items || []).map((it, i) => `
         <div class="q-item" id="q-${esc(sec.id)}-${i}">
           <div class="q-line">
             <span class="q-badge">${i+1}</span>
             <span>${esc(it.pre || "")}</span>
-            <input class="ans-inp ${sec.compactInput ? "sm" : "md"}" id="inp-${esc(sec.id)}-${i}" type="text" placeholder="" spellcheck="false" />
+            <input class="ans-inp ${sec.compactInput ? "sm" : "md"}" id="inp-${esc(sec.id)}-${i}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${i}" ${sec.maxWords ? `oninput="updateWordCountPill(this, ${sec.maxWords})"` : ""} />
             <span>${esc(it.post || "")}</span>
+            ${sec.maxWords ? `<span class="wc-pill" id="wc-inp-${esc(sec.id)}-${i}">0/${sec.maxWords} từ</span>` : ""}
+          </div>
+          <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
+        </div>`).join("")}</div>`;
+      bodyHtml = wrapSplitIfPassage(listHtml, 50);
+
+    } else if (sec.type === "short_answer") {
+      const listHtml = `${wordsBarHtml}<div id="list-${esc(sec.id)}">${(sec.items || []).map((it, i) => {
+        const imgTag = it.imgUrl
+          ? `<img class="sa-img-thumb" src="${esc(it.imgUrl)}" alt="" onclick="openImgLightboxFromEl(this)" />`
+          : (it.img && SVGS[it.img] ? `<div class="sa-img-thumb" onclick="openImgLightboxFromEl(this)">${SVGS[it.img]}</div>` : "");
+        return `<div class="q-item sa-item" id="q-${esc(sec.id)}-${i}">
+          <div class="sa-q-row">
+            <span class="q-badge">${i+1}</span>
+            ${imgTag}
+            <div style="flex:1;">${esc(it.q || it.prompt || "")} ${it.hint ? `<span style="color:var(--primary); font-weight:700;">${esc(it.hint)}</span>` : ""}</div>
+          </div>
+          <div class="sa-inp-row">
+            <input class="ans-inp sa-inp" id="inp-${esc(sec.id)}-${i}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${i}" ${sec.maxWords ? `oninput="updateWordCountPill(this, ${sec.maxWords})"` : ""} />
+            ${sec.maxWords ? `<span class="wc-pill" id="wc-inp-${esc(sec.id)}-${i}">0/${sec.maxWords} từ</span>` : ""}
+          </div>
+          <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
+        </div>`;
+      }).join("")}</div>`;
+      bodyHtml = wrapSplitIfPassage(listHtml, 52);
+
+    } else if (sec.type === "cloze") {
+      const items = sec.items || [];
+      const numToIdx = {};
+      items.forEach((it, idx) => { numToIdx[it.num || (idx + 1)] = idx; });
+      const blocksHtml = (sec.blocks || []).map(b => {
+        const htmlLine = esc(b).replace(/\{\{(\d+)\}\}/g, (_, nStr) => {
+          const idx = numToIdx[Number(nStr)];
+          if (idx === undefined) return `(${nStr})`;
+          const it = items[idx];
+          const lblNum = it.label || nStr;
+          if (it.opts && it.opts.length) {
+            const oHtml = `<option value="">-- (${lblNum}) --</option>` + it.opts.map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("");
+            return `<span class="cloze-num-tag">${esc(lblNum)}</span><select class="hw-sel cloze-sel" id="inp-${esc(sec.id)}-${idx}" onfocus="activeSlotMap['${esc(sec.id)}']=${idx}">${oHtml}</select>`;
+          }
+          return `<span class="cloze-num-tag">${esc(lblNum)}</span><input class="ans-inp cloze-inp" id="inp-${esc(sec.id)}-${idx}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${idx}" />`;
+        });
+        return `<p class="cloze-block">${htmlLine}</p>`;
+      }).join("");
+      const fbHtml = `<div class="cloze-fb-list">${items.map((it, i) => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>`).join("")}</div>`;
+      bodyHtml = wrapSplitIfPassage(`${wordsBarHtml}<div class="cloze-body">${blocksHtml}</div>${fbHtml}`, 50);
+
+    } else if (sec.type === "inline_choice") {
+      const items = sec.items || [];
+      const renderIcGrp = (it, i) => `
+        <input type="hidden" id="inp-${esc(sec.id)}-${i}" value="" />
+        <span class="ic-group" id="icgrp-${esc(sec.id)}-${i}">
+          ${(it.opts || []).map(o => `<button class="ic-opt" type="button" data-val="${esc(o)}" onclick="pickHwInlineOpt('${esc(sec.id)}', ${i}, '${esc(o).replace(/'/g, "\\'")}')">${esc(o)}</button>`).join("")}
+        </span>`;
+      if (sec.blocks && sec.blocks.length) {
+        const blocksHtml = sec.blocks.map(b => {
+          const line = esc(b).replace(/\{\{(\d+)\}\}/g, (_, nStr) => {
+            const idx = Number(nStr) - 1;
+            return items[idx] ? `<span class="cloze-num-tag">${nStr}</span>${renderIcGrp(items[idx], idx)}` : "";
+          });
+          return `<p class="cloze-block">${line}</p>`;
+        }).join("");
+        const fbHtml = `<div class="cloze-fb-list">${items.map((_, i) => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>`).join("")}</div>`;
+        bodyHtml = wrapSplitIfPassage(`<div class="cloze-body">${blocksHtml}</div>${fbHtml}`, 50);
+      } else {
+        const listHtml = `<div class="hw-q-unified">${items.map((it, i) => `
+          <div class="q-item" id="q-${esc(sec.id)}-${i}">
+            <div class="q-line">
+              <span class="q-badge">${i+1}</span>
+              <span>${esc(it.pre || "")}</span>${renderIcGrp(it, i)}<span>${esc(it.post || "")}</span>
+            </div>
+            <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
+          </div>`).join("")}</div>`;
+        bodyHtml = wrapSplitIfPassage(listHtml, 50);
+      }
+
+    } else if (sec.type === "mcq") {
+      const letters = ["A", "B", "C", "D", "E", "F", "G", "H"];
+      const listHtml = `<div class="mcq-list">${(sec.items || []).map((it, i) => {
+        const pickCnt = Math.max(1, Number(it.pickCount || 1));
+        return `<div class="q-item" id="q-${esc(sec.id)}-${i}">
+          <input type="hidden" id="inp-${esc(sec.id)}-${i}" value="" />
+          <div class="q-line">
+            <span class="q-badge">${i+1}</span>
+            <span style="font-weight:700;">${esc(it.q || "")}</span>
+            ${pickCnt > 1 ? `<span class="wc-pill">Chọn ${pickCnt} đáp án</span>` : ""}
+          </div>
+          <div class="mcq-opts" id="mcqbox-${esc(sec.id)}-${i}">
+            ${(it.opts || []).map((optText, oIdx) => {
+              const mLet = String(optText).match(/^([A-H])[\.\)\s]+([\s\S]+)$/);
+              const letter = mLet ? mLet[1] : letters[oIdx];
+              const cleanTxt = mLet ? mLet[2] : optText;
+              return `<button class="mcq-opt-btn" type="button" data-letter="${letter}" onclick="pickHwMcqOpt('${esc(sec.id)}', ${i}, '${letter}', ${pickCnt})">
+                <span class="mcq-letter">${letter}</span><span>${esc(cleanTxt)}</span>
+              </button>`;
+            }).join("")}
+          </div>
+          <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
+        </div>`;
+      }).join("")}</div>`;
+      bodyHtml = wrapSplitIfPassage(listHtml, 52);
+
+    } else if (sec.type === "choice_matrix") {
+      const choices = sec.choices || ["True", "False", "Not Given"];
+      const tblHtml = `<div style="overflow-x:auto;"><table class="matrix-tbl">
+        <thead><tr><th>Statement</th>${choices.map(c => `<th class="mx-cell">${esc(c)}</th>`).join("")}</tr></thead>
+        <tbody>${(sec.items || []).map((it, i) => `
+          <tr id="q-${esc(sec.id)}-${i}">
+            <td>
+              <input type="hidden" id="inp-${esc(sec.id)}-${i}" value="" />
+              <div style="display:flex; gap:7px; align-items:flex-start;">
+                <span class="q-badge">${i+1}</span>
+                <span style="flex:1;">${esc(it.text || "")}</span>
+              </div>
+              <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
+            </td>
+            ${choices.map(c => `<td class="mx-cell"><button class="mx-pill" type="button" data-val="${esc(c)}" onclick="pickHwMatrixOpt('${esc(sec.id)}', ${i}, '${esc(c).replace(/'/g, "\\'")}')">${esc(c)}</button></td>`).join("")}
+          </tr>`).join("")}
+        </tbody></table></div>`;
+      bodyHtml = wrapSplitIfPassage(tblHtml, 52);
+
+    } else if (sec.type === "diagram_map") {
+      const pct = sec.leftPct || 52;
+      const imgHtml = renderDiagramImageBox(sec);
+      const isLetterSelect = Array.isArray(sec.choices) && sec.choices.length > 0;
+      const optsHtml = isLetterSelect
+        ? `<option value="">-- Chọn --</option>` + sec.choices.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("")
+        : "";
+      const qHtml = `${wordsBarHtml}<div id="list-${esc(sec.id)}" class="hw-q-unified">${(sec.items || []).map((it, i) => `
+        <div class="q-item" id="q-${esc(sec.id)}-${i}">
+          <div class="q-line">
+            <span class="q-badge">${esc(it.numLabel || (i + 1))}</span>
+            ${it.label ? `<b style="color:var(--primary-dark);">${esc(it.label)}</b>` : ""}
+            ${it.pre ? `<span>${esc(it.pre)}</span>` : ""}
+            ${isLetterSelect
+              ? `<select class="hw-sel" style="min-width:84px; margin-left:auto;" id="inp-${esc(sec.id)}-${i}">${optsHtml}</select>`
+              : `<input class="ans-inp md" id="inp-${esc(sec.id)}-${i}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${i}" ${sec.maxWords ? `oninput="updateWordCountPill(this, ${sec.maxWords})"` : ""} />`}
+            ${it.post ? `<span>${esc(it.post)}</span>` : ""}
+            ${(!isLetterSelect && sec.maxWords) ? `<span class="wc-pill" id="wc-inp-${esc(sec.id)}-${i}">0/${sec.maxWords} từ</span>` : ""}
           </div>
           <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
         </div>`).join("")}</div>`;
       if (sec.passageHtml) {
-        const pct = sec.leftPct || 50;
         bodyHtml = `<div class="split-reading hw-split" style="--left-pct:${pct}%;">
           <div class="split-left"><div class="passage-box" ${sec.optional ? 'style="border-left-color:var(--amber-accent);"' : ""}>${sec.passageHtml}</div></div>
-          <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})" title="Kéo trái/phải để chỉnh kích thước • Nhấp đúp để đặt lại"></div>
-          <div class="split-right">${listHtml}${glossHtml}</div>
+          <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
+          <div class="split-right">${imgHtml}${qHtml}${glossHtml}</div>
         </div>`;
       } else {
-        bodyHtml = listHtml + glossHtml;
+        bodyHtml = `<div class="split-reading hw-split" style="--left-pct:${pct}%;">
+          <div class="split-left">${imgHtml}</div>
+          <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
+          <div class="split-right">${qHtml}${glossHtml}</div>
+        </div>`;
       }
+
+    } else if (sec.type === "flowchart") {
+      const items = sec.items || [];
+      const numToIdx = {};
+      items.forEach((it, idx) => { numToIdx[it.num || (idx + 1)] = idx; });
+      const repInp = (txt) => esc(txt || "").replace(/\{\{(\d+)\}\}/g, (_, nStr) => {
+        const idx = numToIdx[Number(nStr)];
+        if (idx === undefined) return `(${nStr})`;
+        const it = items[idx];
+        return `<span class="cloze-num-tag">${esc(it.label || nStr)}</span><input class="ans-inp cloze-inp" id="inp-${esc(sec.id)}-${idx}" type="text" placeholder="" spellcheck="false" />`;
+      });
+      const fcHtml = `<div class="fc-wrap">${(sec.stages || []).map((st, idx) => {
+        const hasLeft = Boolean(st.branchLeft), hasSide = Boolean(st.side);
+        const rowCls = hasLeft ? "fc-stage-row" : (hasSide ? "fc-stage-row no-left" : "fc-stage-row only-center");
+        return `${idx > 0 ? `<div class="fc-arrow">↓</div>` : ""}<div class="${rowCls}">
+          ${hasLeft ? `<div class="fc-branch-left">${repInp(st.branchLeft)}</div>` : ""}
+          <div class="fc-box">${st.title ? `<div class="fc-box-title">${esc(st.title)}</div>` : ""}<div>${repInp(st.text)}</div></div>
+          ${hasSide ? `<div class="fc-side">${repInp(st.side)}</div>` : (hasLeft ? `<div></div>` : "")}
+        </div>`;
+      }).join("")}</div><div class="cloze-fb-list">${items.map((_, i) => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>`).join("")}</div>`;
+      bodyHtml = wrapSplitIfPassage(fcHtml, 48);
+
+    } else if (sec.type === "ordering") {
+      const pool = sec.pool || [];
+      const hasImgs = pool.some(p => p.imgUrl || (p.img && SVGS[p.img]));
+      const poolHtml = hasImgs
+        ? `<div class="ord-pool-grid">${pool.map(p => `<div class="ord-pic-card"><div style="font-weight:800;color:var(--primary-dark);margin-bottom:3px;">${esc(p.key)}</div>${p.imgUrl ? `<img src="${esc(p.imgUrl)}" onclick="openImgLightboxFromEl(this)" />` : (p.img && SVGS[p.img] ? `<div onclick="openImgLightboxFromEl(this)">${SVGS[p.img]}</div>` : "")}${p.text ? `<div style="font-size:12.5px;margin-top:4px;">${esc(p.text)}</div>` : ""}</div>`).join("")}</div>`
+        : `<div class="match-opt-list" style="margin-bottom:10px;">${pool.map(p => `<div class="match-opt-row"><span class="match-opt-key">${esc(p.key)}.</span><span>${esc(p.text || "")}</span></div>`).join("")}</div>`;
+      const opts = `<option value="">--</option>` + pool.map(p => `<option value="${esc(p.key)}">${esc(p.key)}</option>`).join("");
+      const exSlot = sec.exampleSlot
+        ? `<div class="ord-slot" style="background:#e6f4ea;border-color:#81c784;"><b style="font-size:12px;color:#137333;">${esc(sec.exampleSlot.label)} (Mẫu)</b><div style="font-weight:800;font-size:16px;color:#137333;text-align:center;">${esc(sec.exampleSlot.val)}</div></div>`
+        : "";
+      const slotsHtml = `<div class="ord-seq-bar">${exSlot}${(sec.items || []).map((it, i) => `
+        <div class="ord-slot" id="q-${esc(sec.id)}-${i}">
+          <b style="font-size:12px;color:var(--primary-dark);">${esc(it.label || `Bước ${i+1}`)}</b>
+          <select class="hw-sel" id="inp-${esc(sec.id)}-${i}">${opts}</select>
+        </div>`).join("")}</div>
+        <div class="cloze-fb-list">${(sec.items || []).map((_, i) => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>`).join("")}</div>`;
+      bodyHtml = poolHtml + slotsHtml + glossHtml;
+
+    } else if (sec.type === "classify") {
+      const cats = sec.categories || [];
+      const opts = `<option value="">-- Chọn nhóm --</option>` + cats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
+      bodyHtml = `<div class="cls-grid">${(sec.items || []).map((it, i) => `
+        <div class="cls-word-row" id="q-${esc(sec.id)}-${i}">
+          <div style="min-width:0;">
+            <button class="svf-spk" type="button" onclick="speakEnglish('${esc(it.word).replace(/'/g, "\\'")}')">🔊</button>
+            <b style="color:var(--primary-dark);">${esc(it.word)}</b>
+            ${it.ipa ? `<span style="font-size:12px;color:var(--muted);font-style:italic;margin-left:3px;">${esc(it.ipa)}</span>` : ""}
+            <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
+          </div>
+          <select class="hw-sel" style="min-width:130px;" id="inp-${esc(sec.id)}-${i}">${opts}</select>
+        </div>`).join("")}</div>${glossHtml}`;
+
     } else if (sec.type === "table_completion") {
       const pct = sec.leftPct || 46;
       const inpHtml = (obj) => `<span>${esc(obj.pre || "")}</span> <input class="ans-inp sm" id="inp-${esc(sec.id)}-${obj.num-1}" type="text" placeholder="(${obj.num})" spellcheck="false" /> <span>${esc(obj.post || "")}</span><div class="exp-box" id="exp-${esc(sec.id)}-${obj.num-1}"></div>`;
@@ -1628,13 +2231,16 @@ function renderAllHomeworkSections() {
           ${glossHtml}
         </div>
       </div>`;
+
     } else if (sec.type === "matching") {
-      const pct = sec.leftPct || 56;
-      const opts = `<option value="">--</option>` + (sec.choices || ["A","B","C","D","E","F"]).map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join("");
+      const pct = sec.leftPct || 54;
+      const choiceKeys = sec.choices || (sec.options ? sec.options.map(o => o.key) : ["A","B","C","D","E","F"]);
+      const opts = `<option value="">--</option>` + choiceKeys.map(l => `<option value="${esc(l)}">${esc(l)}</option>`).join("");
+      const leftPanelHtml = (sec.cards && sec.cards.length)
+        ? `<div class="ads-grid">${sec.cards.map(ad => `<div class="ad-card"><h4>${esc(ad.title)}</h4><div>${esc(ad.body)}</div></div>`).join("")}</div>`
+        : `<div class="match-opt-list">${(sec.options || []).map(o => `<div class="match-opt-row"><span class="match-opt-key">${esc(o.key)}.</span><span>${esc(o.text)}</span></div>`).join("")}</div>`;
       bodyHtml = `<div class="split-reading hw-split" style="--left-pct:${pct}%;">
-        <div class="split-left">
-          <div class="ads-grid">${(sec.cards || []).map(ad => `<div class="ad-card"><h4>${esc(ad.title)}</h4><div>${esc(ad.body)}</div></div>`).join("")}</div>
-        </div>
+        <div class="split-left">${leftPanelHtml}</div>
         <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})" title="Kéo trái/phải để chỉnh kích thước • Nhấp đúp để đặt lại"></div>
         <div class="split-right">
           <div id="list-${esc(sec.id)}">
@@ -1652,6 +2258,7 @@ function renderAllHomeworkSections() {
           ${glossHtml}
         </div>
       </div>`;
+
     } else if (sec.type === "writing") {
       bodyHtml = `<div id="list-${esc(sec.id)}">${(sec.items || []).map((it, i) => `
         <div class="q-item" id="q-${esc(sec.id)}-${i}">
@@ -1691,22 +2298,6 @@ function revealPostSubmitListeningLinks() {
   });
   if (LISTENING_TRACKS.length && document.getElementById("listeningLabAccBody").classList.contains("open")) {
     renderListeningLab(curLLTrackIdx);
-  }
-}
-
-function fillHwWord(secKey, word, totalLen) {
-  if (isSubmittedLocked && !isTeacherPreview) return;
-  let idx = activeSlotMap[secKey];
-  if (idx === null || idx === undefined) {
-    idx = Array.from({ length: totalLen }, (_, i) => i).find(i => !document.getElementById(`inp-${secKey}-${i}`).value);
-    if (idx === undefined) idx = 0;
-  }
-  const sel = document.getElementById(`inp-${secKey}-${idx}`);
-  if (sel) {
-    sel.value = word;
-    sel.focus();
-    activeSlotMap[secKey] = (idx + 1) % totalLen;
-    if (!isTeacherPreview) saveLocalProgress();
   }
 }
 
@@ -1783,22 +2374,30 @@ function togglePreviewAnswerKeys(show) {
               expEl.classList.remove("err"); expEl.classList.add("ok", "show");
               expEl.innerHTML = `<span class="ans-tag">Câu mẫu tham khảo:</span> <b>${esc(it.sample || "")}</b><br/><span>${esc(it.exp || "")}</span>`;
             }
+          } else if (sec.type === "mcq" && Number(it.pickCount || 1) > 1) {
+            const keys = (Array.isArray(it.ans) ? it.ans : [it.ans]).map(x => String(x).toUpperCase()).sort();
+            el.value = keys.join(",");
+            showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, true, keys.join(" & "), it.exp || "");
           } else {
             const firstAns = it.display ? it.display.split(" / ")[0] : (Array.isArray(it.ans) ? it.ans[0] : it.ans);
             el.value = firstAns || "";
             el.classList.remove("err"); el.classList.add("ok");
-            showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, true, it.display || firstAns, it.exp || "");
+            const prefixNum = (sec.type === "cloze" || sec.type === "flowchart" || sec.type === "ordering" || sec.blocks) ? `(${it.label || it.num || (i + 1)}) ` : "";
+            showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, true, prefixNum + (it.display || firstAns), it.exp || "");
           }
         });
       }
     });
+    syncAllInteractiveUiFromInputs();
     setToast("👁️ Đang hiện toàn bộ đáp án để GV kiểm tra.", "#137333");
   } else {
-    document.querySelectorAll("#homeworkContentLock input.ans-inp").forEach(i => { i.value = ""; i.classList.remove("ok", "err"); });
+    document.querySelectorAll("#homeworkContentLock input.ans-inp, #homeworkContentLock input[type='hidden']").forEach(i => { i.value = ""; i.classList.remove("ok", "err"); });
     document.querySelectorAll("#homeworkContentLock select.hw-sel").forEach(s => { s.value = ""; s.classList.remove("ok", "err"); });
-    document.querySelectorAll("#homeworkContentLock .q-item").forEach(q => q.classList.remove("is-ok", "is-err"));
+    document.querySelectorAll("#homeworkContentLock .q-item, #homeworkContentLock tr, #homeworkContentLock .cls-word-row").forEach(q => q.classList.remove("is-ok", "is-err"));
+    document.querySelectorAll("#homeworkContentLock .ic-opt, #homeworkContentLock .mcq-opt-btn, #homeworkContentLock .mx-pill").forEach(b => b.classList.remove("picked", "ok", "err", "key-hint"));
     document.querySelectorAll("#homeworkContentLock .exp-box").forEach(e => { e.classList.remove("show", "ok", "err"); e.innerHTML = ""; });
     document.getElementById("scoreSummary").classList.remove("show");
+    syncAllInteractiveUiFromInputs();
     setToast("Đã ẩn đáp án — đang xem giao diện học sinh.", "#1565c0");
   }
 }
@@ -1823,6 +2422,7 @@ function applyAnswersSnapshot(snap) {
       if (el) el.value = v || "";
     });
   });
+  syncAllInteractiveUiFromInputs();
 }
 
 function storageKeyForStudent() {
@@ -1981,8 +2581,8 @@ function showFeedback(qId, expId, isOk, ansText, expText) {
   expEl.classList.remove("ok", "err", "show");
   expEl.classList.add(isOk ? "ok" : "err", "show");
   expEl.innerHTML = isOk
-    ? `<span class="ans-tag">✓ Đúng (${esc(ansText)})</span> — ${esc(expText)}`
-    : `<span style="color:var(--red); font-weight:800;">✗ Sai</span> — Đáp án: <span class="ans-tag">${esc(ansText)}</span>. ${esc(expText)}`;
+    ? `<span class="ans-tag">✓ Đúng (${esc(ansText)})</span>${expText ? " — " + esc(expText) : ""}`
+    : `<span style="color:var(--red); font-weight:800;">✗ Sai</span> — Đáp án: <span class="ans-tag">${esc(ansText)}</span>.${expText ? " " + esc(expText) : ""}`;
 }
 
 async function submitHomework(isTeacherReview = false) {
@@ -2001,12 +2601,12 @@ async function submitHomework(isTeacherReview = false) {
         const el = document.getElementById(`inp-${sec.id}-${idx}`);
         if (!el) return;
         el.classList.remove("ok", "err");
-        const keys = Array.isArray(slot.ans) ? slot.ans : [slot.ans];
-        const ok = keys.map(norm).includes(norm(el.value));
+        const ok = matchAnswerKey(el.value, slot.ans);
         el.classList.add(ok ? "ok" : "err");
         if (!sec.optional) { reqTotal++; if (ok) reqCorrect++; }
         else if (ok) bonusCorrect++;
-        showFeedback(`q-${sec.id}-${idx}`, `exp-${sec.id}-${idx}`, ok, slot.display || keys[0], slot.exp || "");
+        const disp = slot.display || (Array.isArray(slot.ans) ? slot.ans[0] : slot.ans);
+        showFeedback(`q-${sec.id}-${idx}`, `exp-${sec.id}-${idx}`, ok, disp, slot.exp || "");
       });
     } else {
       (sec.items || []).forEach((it, i) => {
@@ -2014,6 +2614,9 @@ async function submitHomework(isTeacherReview = false) {
         if (!el) return;
         el.classList.remove("ok", "err");
         let ok = false;
+        const numPrefix = (sec.type === "cloze" || sec.type === "flowchart" || sec.type === "ordering" || (sec.type === "inline_choice" && sec.blocks))
+          ? `(${it.label || it.num || (i + 1)}) ` : "";
+
         if (sec.type === "writing") {
           const chk = checkWritingItem(it, el.value);
           ok = chk.ok;
@@ -2024,16 +2627,61 @@ async function submitHomework(isTeacherReview = false) {
             expEl.classList.remove("ok", "err"); expEl.classList.add(ok ? "ok" : "err", "show");
             expEl.innerHTML = `<span class="ans-tag">${ok ? "✓ Đạt yêu cầu" : "✗ Chưa đạt"}</span> — Mẫu: <b>${esc(it.sample || "")}</b><br/><span>${esc(chk.reason)} ${esc(it.exp || "")}</span>`;
           }
-        } else if (sec.type === "matching") {
-          ok = String(el.value || "").trim().toUpperCase() === String(it.ans || "").trim().toUpperCase();
+        } else if (sec.type === "mcq") {
+          const pickCnt = Math.max(1, Number(it.pickCount || 1));
+          const keys = (Array.isArray(it.ans) ? it.ans : [it.ans]).map(x => String(x).trim().toUpperCase()).sort();
+          const picked = el.value ? el.value.split(",").map(x => x.trim().toUpperCase()).filter(Boolean).sort() : [];
+          ok = pickCnt === 1 ? (picked.length === 1 && keys.includes(picked[0])) : (picked.join(",") === keys.join(","));
+          const box = document.getElementById(`mcqbox-${sec.id}-${i}`);
+          if (box) {
+            box.querySelectorAll(".mcq-opt-btn").forEach(b => {
+              b.classList.remove("ok", "err");
+              const letKey = b.dataset.letter;
+              if (keys.includes(letKey)) b.classList.add("ok");
+              else if (picked.includes(letKey)) b.classList.add("err");
+            });
+          }
+          showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, ok, keys.join(" & "), it.exp || "");
+        } else if (sec.type === "inline_choice") {
+          ok = matchAnswerKey(el.value, it.ans);
+          const grp = document.getElementById(`icgrp-${sec.id}-${i}`);
+          if (grp) {
+            grp.querySelectorAll(".ic-opt").forEach(b => {
+              b.classList.remove("ok", "err", "key-hint");
+              const isKey = matchAnswerKey(b.dataset.val, it.ans);
+              const isPicked = b.dataset.val === el.value;
+              if (isPicked && isKey) b.classList.add("ok");
+              else if (isPicked && !isKey) b.classList.add("err");
+              else if (!isPicked && isKey) b.classList.add("key-hint");
+            });
+          }
+          const disp = it.display || (Array.isArray(it.ans) ? it.ans[0] : it.ans);
+          showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, ok, numPrefix + disp, it.exp || "");
+        } else if (sec.type === "choice_matrix") {
+          ok = matchAnswerKey(el.value, it.ans);
+          const row = document.getElementById(`q-${sec.id}-${i}`);
+          if (row) {
+            row.querySelectorAll(".mx-pill").forEach(b => {
+              b.classList.remove("ok", "err");
+              const isKey = matchAnswerKey(b.dataset.val, it.ans);
+              if (b.dataset.val === el.value) b.classList.add(isKey ? "ok" : "err");
+              else if (isKey) b.classList.add("ok");
+            });
+          }
+          const disp = it.display || (Array.isArray(it.ans) ? it.ans[0] : it.ans);
+          showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, ok, disp, it.exp || "");
+        } else if (sec.type === "matching" || sec.type === "ordering") {
+          const keys = (Array.isArray(it.ans) ? it.ans : [it.ans]).map(x => String(x).trim().toUpperCase());
+          ok = keys.includes(String(el.value || "").trim().toUpperCase());
           el.classList.add(ok ? "ok" : "err");
-          showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, ok, it.ans, it.exp || "");
+          showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, ok, numPrefix + keys[0], it.exp || "");
         } else {
-          const keys = Array.isArray(it.ans) ? it.ans : [it.ans];
-          ok = keys.map(norm).includes(norm(el.value));
+          ok = matchAnswerKey(el.value, it.ans);
           el.classList.add(ok ? "ok" : "err");
-          showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, ok, it.display || keys[0], it.exp || "");
+          const disp = it.display || (Array.isArray(it.ans) ? it.ans[0] : it.ans);
+          showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, ok, numPrefix + disp, it.exp || "");
         }
+
         if (!sec.optional) { reqTotal++; if (ok) reqCorrect++; }
         else if (ok) bonusCorrect++;
       });
@@ -2128,7 +2776,28 @@ function exportSubmittedPDF() {
 
   const contentClone = document.getElementById("homeworkContentLock").cloneNode(true);
   contentClone.classList.remove("locked-zone", "after-submit-locked");
-  contentClone.querySelectorAll(".word-bank-bar, .hw-hl-bar, button, .split-resizer, .resize-hint, audio").forEach(n => n.remove());
+  // Convert interactive pill/MCQ/matrix buttons to clean static text before removing generic buttons
+  contentClone.querySelectorAll(".ic-group").forEach(grp => {
+    const picked = grp.querySelector(".ic-opt.picked, .ic-opt.ok, .ic-opt.err");
+    const sp = document.createElement("strong");
+    sp.textContent = picked ? picked.textContent : "—";
+    sp.style.cssText = "padding:1px 6px; border-bottom:1px solid #0d47a1; color:#0f172a;";
+    grp.replaceWith(sp);
+  });
+  contentClone.querySelectorAll(".mcq-opts").forEach(box => {
+    const picked = [...box.querySelectorAll(".mcq-opt-btn.picked")].map(b => b.textContent.trim()).join(" | ");
+    const div = document.createElement("div");
+    div.innerHTML = `Đã chọn: <b>${esc(picked || "—")}</b>`;
+    div.style.cssText = "margin-top:4px; font-size:12.5px;";
+    box.replaceWith(div);
+  });
+  contentClone.querySelectorAll(".mx-pill").forEach(b => {
+    const sp = document.createElement("span");
+    sp.textContent = b.classList.contains("picked") ? "● " + b.textContent : "○";
+    sp.style.fontWeight = b.classList.contains("picked") ? "800" : "400";
+    b.replaceWith(sp);
+  });
+  contentClone.querySelectorAll(".word-bank-bar, .hw-hl-bar, button, .split-resizer, .resize-hint, audio, .wc-pill, input[type='hidden']").forEach(n => n.remove());
   contentClone.querySelectorAll("input, select").forEach(inp => {
     const val = inp.value || "";
     const span = document.createElement("strong");
@@ -2164,8 +2833,9 @@ function exportSubmittedPDF() {
   .exp-box { display: block !important; background: #f8fafc; border-left: 3px solid #1565c0; padding: 5px 9px; margin-top: 5px; font-size: 12.5px; }
   .ads-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .ad-card { border: 1px solid #cbd5e1; border-radius: 8px; padding: 8px; font-size: 12.5px; }
-  table.clean-tbl { width: 100%; border-collapse: collapse; font-size: 12.5px; }
-  table.clean-tbl th, table.clean-tbl td { border: 1px solid #cbd5e1; padding: 6px; text-align: left; }
+  table.clean-tbl, table.matrix-tbl { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  table.clean-tbl th, table.clean-tbl td, table.matrix-tbl th, table.matrix-tbl td { border: 1px solid #cbd5e1; padding: 6px; text-align: left; }
+  .diagram-frame img, .diagram-frame svg { max-width: 100%; max-height: 360px; }
   .glossary-strip { font-size: 11.5px; background: #fef7e0; padding: 6px 8px; border-radius: 6px; margin-top: 6px; }
   .glossary-strip b.gl-en { color: #0d47a1; }
   @media print { .toolbar { display: none !important; } }
