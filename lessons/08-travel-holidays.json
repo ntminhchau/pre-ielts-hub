@@ -1,0 +1,4453 @@
+{
+  "lessonKey": "08-travel-holidays",
+  "title": "Lesson 08: Travel & Holidays — Slides, Vocab & Homework | Pre-IELTS Corner",
+  "shortTitle": "Lesson 08: Travel & Holidays",
+  "brandTitle": "✈️ Lesson 08 — Travel & Holidays (Vocab & Reading)",
+  "theme": "vocab",
+  "publicUrl": "https://sites.google.com/view/hwfeedback/homework/08-travel-holidays",
+  "hasHomework": true,
+  "classroomTitle": "Homework 08 — Travel & Holidays (Vocab & Reading)",
+  "classroomDesc": "Các bạn vào link đính kèm, đăng nhập bằng đúng Gmail đã tham gia lớp Google Classroom để làm bài tập về nhà (có thể bấm \"Bung ra xem\" ở mục Part A để xem lại toàn bộ bài giảng trên lớp và làm Quiz ở phần Vocab List ở đầu trang).",
+  "partATitle": "Part A — Xem lại bài giảng trên lớp",
+  "vocabListTitle": "Vocab List — Tổng hợp từ vựng Lesson 08",
+  "vocabActiveBanner": "A. Active Vocab — 35 từ/cụm dùng cho Nói & Viết",
+  "vocabPassiveBanner": "B. Passive Vocab — Đọc hiểu & IELTS Paraphrase",
+  "svgs": {
+    "type_1": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#E3F2FD\"/><circle cx=\"144\" cy=\"28\" r=\"14\" fill=\"#FFB300\"/><circle cx=\"144\" cy=\"28\" r=\"18\" fill=\"#FFB300\" opacity=\"0.25\"/><rect x=\"0\" y=\"64\" width=\"180\" height=\"28\" fill=\"#1E88E5\"/><path d=\"M0,74 Q22,68 45,74 T90,74 T135,74 T180,74 L180,92 L0,92 Z\" fill=\"#42A5F5\"/><path d=\"M0,88 Q85,78 180,94 L180,120 L0,120 Z\" fill=\"#FFE082\"/><path d=\"M0,96 Q90,88 180,104 L180,120 L0,120 Z\" fill=\"#FFD54F\"/><path d=\"M36,102 Q30,72 42,46\" stroke=\"#8D6E63\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M42,46 Q20,38 12,50 Q26,48 42,46 Z\" fill=\"#26A69A\"/><path d=\"M42,46 Q24,26 18,32 Q32,36 42,46 Z\" fill=\"#00897B\"/><path d=\"M42,46 Q62,32 72,44 Q56,44 42,46 Z\" fill=\"#26A69A\"/><path d=\"M42,46 Q58,52 64,62 Q50,54 42,46 Z\" fill=\"#00897B\"/><rect x=\"92\" y=\"99\" width=\"44\" height=\"10\" rx=\"4\" fill=\"#1565C0\"/><rect x=\"98\" y=\"102\" width=\"32\" height=\"4\" rx=\"2\" fill=\"#90CAF9\"/><line x1=\"114\" y1=\"62\" x2=\"114\" y2=\"100\" stroke=\"#455A64\" stroke-width=\"3\"/><path d=\"M84,68 Q114,40 144,68 Z\" fill=\"#FF7043\"/><path d=\"M98,68 Q114,44 130,68 Z\" fill=\"#FFFFFF\"/><path d=\"M108,68 Q114,48 120,68 Z\" fill=\"#1565C0\"/><path d=\"M72,30 h24 a6,6 0 0 0 0,-12 a8,8 0 0 0 -15,-3 a6,6 0 0 0 -9,15 z\" fill=\"#FFFFFF\" opacity=\"0.9\"/></svg>",
+    "type_2": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#E8F1FC\"/><path d=\"M24,30 h22 a5,5 0 0 0 0,-10 a7,7 0 0 0 -13,-2 a5,5 0 0 0 -9,12 z\" fill=\"#FFFFFF\"/><path d=\"M132,26 h24 a5,5 0 0 0 0,-10 a7,7 0 0 0 -14,-2 a5,5 0 0 0 -10,12 z\" fill=\"#FFFFFF\"/><rect x=\"0\" y=\"96\" width=\"180\" height=\"24\" fill=\"#B0BEC5\"/><rect x=\"0\" y=\"96\" width=\"180\" height=\"4\" fill=\"#78909C\"/><rect x=\"18\" y=\"54\" width=\"28\" height=\"42\" rx=\"2\" fill=\"#42A5F5\"/><rect x=\"23\" y=\"60\" width=\"6\" height=\"6\" fill=\"#E3F2FD\"/><rect x=\"34\" y=\"60\" width=\"6\" height=\"6\" fill=\"#E3F2FD\"/><rect x=\"23\" y=\"71\" width=\"6\" height=\"6\" fill=\"#E3F2FD\"/><rect x=\"34\" y=\"71\" width=\"6\" height=\"6\" fill=\"#E3F2FD\"/><rect x=\"23\" y=\"82\" width=\"6\" height=\"6\" fill=\"#E3F2FD\"/><rect x=\"34\" y=\"82\" width=\"6\" height=\"6\" fill=\"#E3F2FD\"/><rect x=\"48\" y=\"34\" width=\"32\" height=\"62\" rx=\"2\" fill=\"#1565C0\"/><rect x=\"54\" y=\"42\" width=\"8\" height=\"5\" fill=\"#90CAF9\"/><rect x=\"66\" y=\"42\" width=\"8\" height=\"5\" fill=\"#90CAF9\"/><rect x=\"54\" y=\"52\" width=\"8\" height=\"5\" fill=\"#90CAF9\"/><rect x=\"66\" y=\"52\" width=\"8\" height=\"5\" fill=\"#90CAF9\"/><rect x=\"54\" y=\"62\" width=\"8\" height=\"5\" fill=\"#90CAF9\"/><rect x=\"66\" y=\"62\" width=\"8\" height=\"5\" fill=\"#90CAF9\"/><rect x=\"54\" y=\"72\" width=\"8\" height=\"5\" fill=\"#90CAF9\"/><rect x=\"66\" y=\"72\" width=\"8\" height=\"5\" fill=\"#90CAF9\"/><rect x=\"59\" y=\"83\" width=\"10\" height=\"13\" fill=\"#0D47A1\"/><path d=\"M104,22 L108,22 L114,68 L124,96 L114,96 L110,82 L102,82 L98,96 L88,96 L98,68 Z\" fill=\"#0D47A1\"/><rect x=\"96\" y=\"56\" width=\"20\" height=\"4\" fill=\"#FFB300\"/><rect x=\"92\" y=\"74\" width=\"28\" height=\"4\" fill=\"#FFB300\"/><path d=\"M132,68 Q148,48 164,68 Z\" fill=\"#1E88E5\"/><rect x=\"128\" y=\"68\" width=\"40\" height=\"28\" fill=\"#FFFFFF\" stroke=\"#1565C0\" stroke-width=\"2\"/><rect x=\"135\" y=\"74\" width=\"4\" height=\"18\" fill=\"#90CAF9\"/><rect x=\"146\" y=\"74\" width=\"4\" height=\"18\" fill=\"#90CAF9\"/><rect x=\"157\" y=\"74\" width=\"4\" height=\"18\" fill=\"#90CAF9\"/><rect x=\"74\" y=\"84\" width=\"22\" height=\"18\" rx=\"3\" fill=\"#FF7043\"/><path d=\"M81,84 v-4 h8 v4\" fill=\"none\" stroke=\"#37474F\" stroke-width=\"2\"/><line x1=\"80\" y1=\"84\" x2=\"80\" y2=\"102\" stroke=\"#D84315\" stroke-width=\"2\"/><line x1=\"90\" y1=\"84\" x2=\"90\" y2=\"102\" stroke=\"#D84315\" stroke-width=\"2\"/></svg>",
+    "type_3": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#E3F2FD\"/><circle cx=\"145\" cy=\"24\" r=\"11\" fill=\"#FFB300\"/><polygon points=\"58,92 108,24 162,92\" fill=\"#1976D2\"/><polygon points=\"108,24 94,44 103,40 108,47 115,40 123,44\" fill=\"#FFFFFF\"/><polygon points=\"12,94 64,34 118,94\" fill=\"#0D47A1\"/><polygon points=\"64,34 52,49 60,46 65,52 72,46 77,49\" fill=\"#FFFFFF\"/><path d=\"M0,90 Q90,82 180,90 L180,120 L0,120 Z\" fill=\"#26A69A\"/><polygon points=\"24,95 34,68 44,95\" fill=\"#00695C\"/><polygon points=\"142,95 153,66 164,95\" fill=\"#00695C\"/><polygon points=\"154,98 163,76 172,98\" fill=\"#00796B\"/><polygon points=\"68,104 94,68 120,104\" fill=\"#FF7043\"/><polygon points=\"84,104 94,80 104,104\" fill=\"#37474F\"/><rect x=\"126\" y=\"88\" width=\"15\" height=\"18\" rx=\"4\" fill=\"#FFB300\"/><rect x=\"129\" y=\"96\" width=\"9\" height=\"6\" rx=\"2\" fill=\"#F57C00\"/></svg>",
+    "type_4": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#E8F1FC\"/><circle cx=\"90\" cy=\"60\" r=\"23\" fill=\"#42A5F5\"/><ellipse cx=\"90\" cy=\"60\" rx=\"10.5\" ry=\"23\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.8\"/><line x1=\"67\" y1=\"60\" x2=\"113\" y2=\"60\" stroke=\"#FFFFFF\" stroke-width=\"1.8\"/><path d=\"M72,49 Q90,53 108,49\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><path d=\"M72,71 Q90,67 108,71\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"1.5\"/><path d=\"M24,112 Q26,88 42,88 Q58,88 60,112 Z\" fill=\"#1565C0\"/><circle cx=\"42\" cy=\"73\" r=\"11\" fill=\"#FFCCBC\"/><path d=\"M31,71 C31,59 53,59 53,71 C49,66 35,66 31,71 Z\" fill=\"#37474F\"/><circle cx=\"38.5\" cy=\"74\" r=\"1.3\" fill=\"#37474F\"/><circle cx=\"45.5\" cy=\"74\" r=\"1.3\" fill=\"#37474F\"/><path d=\"M39,79 Q42,81.5 45,79\" fill=\"none\" stroke=\"#8D6E63\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><path d=\"M124,72 C124,58 152,58 152,72 L152,85 L124,85 Z\" fill=\"#5D4037\"/><path d=\"M120,112 Q122,88 138,88 Q154,88 156,112 Z\" fill=\"#26A69A\"/><circle cx=\"138\" cy=\"73\" r=\"10.5\" fill=\"#FFCCBC\"/><path d=\"M128,70 C132,64 144,64 148,70 C145,62 131,62 128,70 Z\" fill=\"#5D4037\"/><circle cx=\"134.5\" cy=\"74\" r=\"1.3\" fill=\"#37474F\"/><circle cx=\"141.5\" cy=\"74\" r=\"1.3\" fill=\"#37474F\"/><path d=\"M135,79 Q138,81.5 141,79\" fill=\"none\" stroke=\"#8D6E63\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><rect x=\"14\" y=\"14\" width=\"54\" height=\"24\" rx=\"8\" fill=\"#1565C0\"/><polygon points=\"36,38 44,38 40,46\" fill=\"#1565C0\"/><text x=\"41\" y=\"30\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#FFFFFF\" text-anchor=\"middle\">Hello!</text><rect x=\"112\" y=\"14\" width=\"54\" height=\"24\" rx=\"8\" fill=\"#FFB300\"/><polygon points=\"136,38 144,38 140,46\" fill=\"#FFB300\"/><text x=\"139\" y=\"30\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#0D47A1\" text-anchor=\"middle\">Hola!</text></svg>",
+    "type_5": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#E3F2FD\"/><circle cx=\"30\" cy=\"24\" r=\"11\" fill=\"#FFB300\"/><path d=\"M0,78 Q45,58 95,78 T180,72 L180,120 L0,120 Z\" fill=\"#64B5F6\"/><path d=\"M0,88 Q90,78 180,92 L180,120 L0,120 Z\" fill=\"#66BB6A\"/><polygon points=\"122,88 144,58 166,88\" fill=\"#1565C0\"/><polygon points=\"138,88 144,68 150,88\" fill=\"#90CAF9\"/><circle cx=\"48\" cy=\"54\" r=\"9\" fill=\"#FFCCBC\"/><rect x=\"38\" y=\"65\" width=\"20\" height=\"26\" rx=\"6\" fill=\"#0D47A1\"/><rect x=\"40\" y=\"91\" width=\"7\" height=\"16\" rx=\"2\" fill=\"#37474F\"/><rect x=\"49\" y=\"91\" width=\"7\" height=\"16\" rx=\"2\" fill=\"#37474F\"/><circle cx=\"76\" cy=\"57\" r=\"8.5\" fill=\"#FFCCBC\"/><polygon points=\"66,93 76,67 86,93\" fill=\"#FF7043\"/><rect x=\"70\" y=\"93\" width=\"5\" height=\"14\" rx=\"2\" fill=\"#37474F\"/><rect x=\"77\" y=\"93\" width=\"5\" height=\"14\" rx=\"2\" fill=\"#37474F\"/><circle cx=\"100\" cy=\"70\" r=\"6.5\" fill=\"#FFCCBC\"/><rect x=\"93\" y=\"78\" width=\"14\" height=\"17\" rx=\"4\" fill=\"#FFB300\"/><rect x=\"95\" y=\"95\" width=\"4\" height=\"12\" rx=\"1.5\" fill=\"#37474F\"/><rect x=\"101\" y=\"95\" width=\"4\" height=\"12\" rx=\"1.5\" fill=\"#37474F\"/><circle cx=\"118\" cy=\"74\" r=\"5.8\" fill=\"#FFCCBC\"/><rect x=\"112\" y=\"81\" width=\"12\" height=\"15\" rx=\"4\" fill=\"#26A69A\"/><rect x=\"114\" y=\"96\" width=\"3.5\" height=\"11\" rx=\"1.5\" fill=\"#37474F\"/><rect x=\"119\" y=\"96\" width=\"3.5\" height=\"11\" rx=\"1.5\" fill=\"#37474F\"/></svg>",
+    "type_6": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#E3F2FD\"/><circle cx=\"144\" cy=\"28\" r=\"14\" fill=\"#FFB300\"/><path d=\"M0,88 Q90,80 180,88 L180,120 L0,120 Z\" fill=\"#AED581\"/><path d=\"M36,92 L36,56 M36,68 L22,56 M36,64 L50,54\" stroke=\"#6D4C41\" stroke-width=\"4\" stroke-linecap=\"round\"/><ellipse cx=\"36\" cy=\"50\" rx=\"24\" ry=\"8\" fill=\"#2E7D32\"/><rect x=\"86\" y=\"68\" width=\"28\" height=\"16\" rx=\"7\" fill=\"#FFB300\"/><rect x=\"89\" y=\"82\" width=\"4\" height=\"22\" fill=\"#F57C00\"/><rect x=\"96\" y=\"82\" width=\"4\" height=\"22\" fill=\"#FFB300\"/><rect x=\"104\" y=\"82\" width=\"4\" height=\"22\" fill=\"#F57C00\"/><rect x=\"109\" y=\"82\" width=\"4\" height=\"22\" fill=\"#FFB300\"/><rect x=\"106\" y=\"34\" width=\"9\" height=\"40\" rx=\"4\" fill=\"#FFB300\"/><ellipse cx=\"115\" cy=\"34\" rx=\"10\" ry=\"6\" fill=\"#FFB300\"/><circle cx=\"118\" cy=\"33\" r=\"1.5\" fill=\"#212121\"/><line x1=\"109\" y1=\"29\" x2=\"108\" y2=\"23\" stroke=\"#6D4C41\" stroke-width=\"2\"/><line x1=\"113\" y1=\"29\" x2=\"114\" y2=\"23\" stroke=\"#6D4C41\" stroke-width=\"2\"/><circle cx=\"94\" cy=\"74\" r=\"2.5\" fill=\"#E65100\"/><circle cx=\"102\" cy=\"78\" r=\"2.5\" fill=\"#E65100\"/><circle cx=\"110\" cy=\"54\" r=\"2\" fill=\"#E65100\"/><circle cx=\"110\" cy=\"64\" r=\"2\" fill=\"#E65100\"/><rect x=\"18\" y=\"82\" width=\"32\" height=\"22\" rx=\"4\" fill=\"#1565C0\"/><rect x=\"25\" y=\"78\" width=\"12\" height=\"5\" rx=\"2\" fill=\"#0D47A1\"/><circle cx=\"34\" cy=\"93\" r=\"6.5\" fill=\"#FFFFFF\"/><circle cx=\"34\" cy=\"93\" r=\"4\" fill=\"#42A5F5\"/></svg>",
+    "act_1": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><path d=\"M74,30 Q70,22 76,16\" stroke=\"#90CAF9\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M90,28 Q86,20 92,14\" stroke=\"#90CAF9\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M106,30 Q102,22 108,16\" stroke=\"#90CAF9\" stroke-width=\"2.5\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"94\" y1=\"54\" x2=\"146\" y2=\"22\" stroke=\"#5D4037\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><line x1=\"96\" y1=\"60\" x2=\"152\" y2=\"34\" stroke=\"#795548\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><ellipse cx=\"90\" cy=\"62\" rx=\"42\" ry=\"12\" fill=\"#FFE082\"/><path d=\"M62,60 Q72,50 82,60 T102,60 T118,58\" stroke=\"#FFB300\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"72\" cy=\"56\" r=\"6\" fill=\"#FF7043\"/><circle cx=\"88\" cy=\"54\" r=\"6.5\" fill=\"#FFFFFF\" stroke=\"#FFB300\" stroke-width=\"1.5\"/><circle cx=\"88\" cy=\"54\" r=\"3\" fill=\"#FFB300\"/><circle cx=\"105\" cy=\"57\" r=\"5\" fill=\"#43A047\"/><path d=\"M44,62 Q48,100 90,100 Q132,100 136,62 Z\" fill=\"#1565C0\"/><path d=\"M48,70 L132,70\" stroke=\"#90CAF9\" stroke-width=\"3\"/><rect x=\"72\" y=\"98\" width=\"36\" height=\"6\" rx=\"2\" fill=\"#0D47A1\"/></svg>",
+    "act_2": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><path d=\"M0,94 Q90,82 180,94 L180,120 L0,120 Z\" fill=\"#81C784\"/><rect x=\"64\" y=\"60\" width=\"46\" height=\"22\" rx=\"10\" fill=\"#8D6E63\"/><line x1=\"70\" y1=\"80\" x2=\"64\" y2=\"104\" stroke=\"#6D4C41\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"79\" y1=\"80\" x2=\"82\" y2=\"104\" stroke=\"#8D6E63\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"80\" x2=\"96\" y2=\"104\" stroke=\"#6D4C41\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"106\" y1=\"80\" x2=\"114\" y2=\"104\" stroke=\"#8D6E63\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M64,66 Q50,68 48,84\" stroke=\"#4E342E\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M104,64 L118,38 L134,46 L128,54 L118,52 L110,72 Z\" fill=\"#8D6E63\"/><circle cx=\"122\" cy=\"44\" r=\"1.5\" fill=\"#FFFFFF\"/><rect x=\"78\" y=\"57\" width=\"18\" height=\"8\" rx=\"3\" fill=\"#0D47A1\"/><circle cx=\"88\" cy=\"32\" r=\"8\" fill=\"#FFCCBC\"/><path d=\"M80,31 Q88,20 97,29 Z\" fill=\"#0D47A1\"/><rect x=\"81\" y=\"40\" width=\"14\" height=\"20\" rx=\"5\" fill=\"#1565C0\"/><line x1=\"94\" y1=\"47\" x2=\"114\" y2=\"48\" stroke=\"#37474F\" stroke-width=\"2\"/></svg>",
+    "act_3": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><circle cx=\"148\" cy=\"24\" r=\"10\" fill=\"#FFB300\"/><rect x=\"28\" y=\"34\" width=\"24\" height=\"58\" fill=\"#1565C0\"/><polygon points=\"22,34 40,18 58,34\" fill=\"#FF7043\"/><rect x=\"34\" y=\"44\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#90CAF9\"/><path d=\"M48,46 C86,46 68,72 114,72 C130,72 138,84 146,92\" stroke=\"#FFB300\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M48,46 C86,46 68,72 114,72 C130,72 138,84 146,92\" stroke=\"#FFE082\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"82\" y1=\"66\" x2=\"82\" y2=\"92\" stroke=\"#78909C\" stroke-width=\"3\"/><line x1=\"118\" y1=\"76\" x2=\"118\" y2=\"92\" stroke=\"#78909C\" stroke-width=\"3\"/><rect x=\"0\" y=\"88\" width=\"180\" height=\"32\" fill=\"#1E88E5\"/><path d=\"M0,94 Q22,88 45,94 T90,94 T135,94 T180,94 L180,120 L0,120 Z\" fill=\"#42A5F5\"/><circle cx=\"148\" cy=\"86\" r=\"5\" fill=\"#FFFFFF\" opacity=\"0.9\"/><circle cx=\"156\" cy=\"82\" r=\"3\" fill=\"#FFFFFF\" opacity=\"0.9\"/><circle cx=\"138\" cy=\"82\" r=\"3\" fill=\"#FFFFFF\" opacity=\"0.9\"/></svg>",
+    "act_4": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><polygon points=\"10,120 70,34 128,120\" fill=\"#90CAF9\"/><polygon points=\"82,120 112,24 180,18 180,120\" fill=\"#1565C0\"/><polygon points=\"112,24 134,120 180,120 180,18\" fill=\"#0D47A1\"/><line x1=\"126\" y1=\"22\" x2=\"126\" y2=\"6\" stroke=\"#37474F\" stroke-width=\"2\"/><polygon points=\"126,6 144,11 126,16\" fill=\"#FF7043\"/><line x1=\"112\" y1=\"26\" x2=\"88\" y2=\"74\" stroke=\"#FFB300\" stroke-width=\"2.5\" stroke-dasharray=\"4,2\"/><circle cx=\"94\" cy=\"54\" r=\"7\" fill=\"#FFCCBC\"/><path d=\"M87,52 Q94,44 101,52 Z\" fill=\"#FFB300\"/><rect x=\"86\" y=\"61\" width=\"13\" height=\"19\" rx=\"4\" fill=\"#FF7043\"/><line x1=\"97\" y1=\"64\" x2=\"108\" y2=\"54\" stroke=\"#FF7043\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"96\" y1=\"80\" x2=\"104\" y2=\"92\" stroke=\"#37474F\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"88\" y1=\"80\" x2=\"82\" y2=\"96\" stroke=\"#37474F\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+    "act_5": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><path d=\"M0,90 Q90,80 180,90 L180,120 L0,120 Z\" fill=\"#81C784\"/><rect x=\"0\" y=\"96\" width=\"180\" height=\"14\" fill=\"#90A4AE\"/><circle cx=\"62\" cy=\"88\" r=\"18\" fill=\"none\" stroke=\"#0D47A1\" stroke-width=\"4\"/><circle cx=\"62\" cy=\"88\" r=\"4\" fill=\"#0D47A1\"/><circle cx=\"122\" cy=\"88\" r=\"18\" fill=\"none\" stroke=\"#0D47A1\" stroke-width=\"4\"/><circle cx=\"122\" cy=\"88\" r=\"4\" fill=\"#0D47A1\"/><polyline points=\"62,88 86,88 106,62 76,62 62,88\" fill=\"none\" stroke=\"#FF7043\" stroke-width=\"4\" stroke-linejoin=\"round\"/><line x1=\"122\" y1=\"88\" x2=\"104\" y2=\"54\" stroke=\"#FF7043\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"54\" x2=\"112\" y2=\"54\" stroke=\"#37474F\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"94\" cy=\"30\" r=\"8\" fill=\"#FFCCBC\"/><path d=\"M85,28 Q94,18 104,28 Z\" fill=\"#FFB300\"/><path d=\"M78,56 L92,38 L104,48\" fill=\"none\" stroke=\"#1565C0\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><line x1=\"78\" y1=\"58\" x2=\"86\" y2=\"82\" stroke=\"#0D47A1\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+    "act_6": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><circle cx=\"30\" cy=\"24\" r=\"10\" fill=\"#FFB300\"/><rect x=\"0\" y=\"68\" width=\"180\" height=\"22\" fill=\"#42A5F5\"/><rect x=\"0\" y=\"88\" width=\"180\" height=\"32\" fill=\"#FFE082\"/><rect x=\"52\" y=\"34\" width=\"76\" height=\"54\" rx=\"4\" fill=\"#FFFFFF\" stroke=\"#1565C0\" stroke-width=\"2\"/><rect x=\"52\" y=\"34\" width=\"76\" height=\"12\" rx=\"3\" fill=\"#1565C0\"/><text x=\"90\" y=\"43\" font-family=\"Arial\" font-size=\"8\" font-weight=\"bold\" fill=\"#FFFFFF\" text-anchor=\"middle\">RESORT</text><rect x=\"60\" y=\"52\" width=\"14\" height=\"11\" fill=\"#90CAF9\"/><rect x=\"83\" y=\"52\" width=\"14\" height=\"11\" fill=\"#90CAF9\"/><rect x=\"106\" y=\"52\" width=\"14\" height=\"11\" fill=\"#90CAF9\"/><rect x=\"60\" y=\"68\" width=\"14\" height=\"11\" fill=\"#90CAF9\"/><rect x=\"83\" y=\"68\" width=\"14\" height=\"20\" fill=\"#0D47A1\"/><rect x=\"106\" y=\"68\" width=\"14\" height=\"11\" fill=\"#90CAF9\"/><ellipse cx=\"90\" cy=\"104\" rx=\"46\" ry=\"9\" fill=\"#29B6F6\" stroke=\"#FFFFFF\" stroke-width=\"2\"/><path d=\"M150,94 Q154,70 144,50\" stroke=\"#8D6E63\" stroke-width=\"5\" fill=\"none\"/><path d=\"M144,50 Q126,44 122,54 Q134,52 144,50 Z\" fill=\"#26A69A\"/><path d=\"M144,50 Q162,42 168,52 Q156,52 144,50 Z\" fill=\"#26A69A\"/><path d=\"M144,50 Q144,34 156,36 Q148,44 144,50 Z\" fill=\"#00897B\"/></svg>",
+    "act_7": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><path d=\"M56,42 Q56,22 75,22 Q94,22 94,42\" fill=\"none\" stroke=\"#0D47A1\" stroke-width=\"4\"/><rect x=\"42\" y=\"40\" width=\"66\" height=\"62\" rx=\"6\" fill=\"#1565C0\"/><circle cx=\"57\" cy=\"50\" r=\"3\" fill=\"#90CAF9\"/><circle cx=\"93\" cy=\"50\" r=\"3\" fill=\"#90CAF9\"/><path d=\"M68,62 L82,62 L89,69 L75,83 L61,69 Z\" fill=\"#FFFFFF\" opacity=\"0.9\"/><circle cx=\"71\" cy=\"68\" r=\"2.2\" fill=\"#1565C0\"/><path d=\"M110,58 Q110,43 123,43 Q136,43 136,58\" fill=\"none\" stroke=\"#D84315\" stroke-width=\"3.5\"/><rect x=\"100\" y=\"56\" width=\"46\" height=\"46\" rx=\"5\" fill=\"#FF7043\"/><circle cx=\"111\" cy=\"64\" r=\"2.5\" fill=\"#FFE0B2\"/><circle cx=\"135\" cy=\"64\" r=\"2.5\" fill=\"#FFE0B2\"/><text x=\"123\" y=\"85\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#FFFFFF\" text-anchor=\"middle\">SHOP</text><path d=\"M32,74 Q32,64 41,64 Q50,64 50,74\" fill=\"none\" stroke=\"#F57C00\" stroke-width=\"3\"/><rect x=\"24\" y=\"72\" width=\"34\" height=\"30\" rx=\"4\" fill=\"#FFB300\"/><line x1=\"41\" y1=\"72\" x2=\"41\" y2=\"102\" stroke=\"#FFFFFF\" stroke-width=\"2.5\"/></svg>",
+    "act_8": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><rect x=\"0\" y=\"98\" width=\"180\" height=\"22\" fill=\"#B0BEC5\"/><path d=\"M38,18 L42,18 L48,66 L60,98 L49,98 L44,82 L36,82 L31,98 L20,98 L32,66 Z\" fill=\"#1565C0\"/><rect x=\"29\" y=\"54\" width=\"22\" height=\"4\" fill=\"#FFB300\"/><polygon points=\"62,98 92,50 122,98\" fill=\"#FFB300\"/><polygon points=\"92,50 106,98 122,98\" fill=\"#F57C00\"/><rect x=\"130\" y=\"34\" width=\"26\" height=\"64\" fill=\"#0D47A1\"/><polygon points=\"128,34 143,14 158,34\" fill=\"#1E88E5\"/><circle cx=\"143\" cy=\"50\" r=\"8\" fill=\"#FFFFFF\"/><line x1=\"143\" y1=\"50\" x2=\"143\" y2=\"45\" stroke=\"#0D47A1\" stroke-width=\"2\"/><line x1=\"143\" y1=\"50\" x2=\"147\" y2=\"50\" stroke=\"#0D47A1\" stroke-width=\"2\"/><rect x=\"135\" y=\"66\" width=\"5\" height=\"12\" fill=\"#90CAF9\"/><rect x=\"146\" y=\"66\" width=\"5\" height=\"12\" fill=\"#90CAF9\"/></svg>",
+    "act_9": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><circle cx=\"148\" cy=\"24\" r=\"10\" fill=\"#FFB300\"/><path d=\"M0,84 Q60,58 120,84 T180,76 L180,104 L0,104 Z\" fill=\"#81C784\"/><rect x=\"0\" y=\"96\" width=\"180\" height=\"24\" fill=\"#78909C\"/><line x1=\"10\" y1=\"108\" x2=\"170\" y2=\"108\" stroke=\"#FFFFFF\" stroke-width=\"2\" stroke-dasharray=\"12,10\"/><rect x=\"28\" y=\"48\" width=\"118\" height=\"44\" rx=\"8\" fill=\"#FFB300\"/><rect x=\"28\" y=\"74\" width=\"118\" height=\"8\" fill=\"#1565C0\"/><rect x=\"36\" y=\"54\" width=\"20\" height=\"16\" rx=\"3\" fill=\"#E3F2FD\"/><rect x=\"61\" y=\"54\" width=\"20\" height=\"16\" rx=\"3\" fill=\"#E3F2FD\"/><rect x=\"86\" y=\"54\" width=\"20\" height=\"16\" rx=\"3\" fill=\"#E3F2FD\"/><rect x=\"111\" y=\"54\" width=\"26\" height=\"18\" rx=\"3\" fill=\"#BBDEFB\"/><circle cx=\"54\" cy=\"94\" r=\"10\" fill=\"#263238\"/><circle cx=\"54\" cy=\"94\" r=\"4.5\" fill=\"#CFD8DC\"/><circle cx=\"122\" cy=\"94\" r=\"10\" fill=\"#263238\"/><circle cx=\"122\" cy=\"94\" r=\"4.5\" fill=\"#CFD8DC\"/></svg>",
+    "act_10": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><polygon points=\"28,46 90,18 152,46\" fill=\"#0D47A1\"/><circle cx=\"90\" cy=\"34\" r=\"5\" fill=\"#FFB300\"/><rect x=\"34\" y=\"46\" width=\"112\" height=\"7\" fill=\"#1565C0\"/><rect x=\"38\" y=\"53\" width=\"104\" height=\"42\" fill=\"#FFFFFF\" stroke=\"#90CAF9\" stroke-width=\"1.5\"/><rect x=\"44\" y=\"53\" width=\"10\" height=\"42\" fill=\"#1976D2\"/><rect x=\"68\" y=\"53\" width=\"10\" height=\"42\" fill=\"#1976D2\"/><rect x=\"102\" y=\"53\" width=\"10\" height=\"42\" fill=\"#1976D2\"/><rect x=\"126\" y=\"53\" width=\"10\" height=\"42\" fill=\"#1976D2\"/><rect x=\"82\" y=\"60\" width=\"16\" height=\"20\" fill=\"#FFE082\" stroke=\"#8D6E63\" stroke-width=\"2.5\"/><circle cx=\"90\" cy=\"68\" r=\"3\" fill=\"#FF7043\"/><rect x=\"30\" y=\"95\" width=\"120\" height=\"6\" fill=\"#90CAF9\"/><rect x=\"22\" y=\"101\" width=\"136\" height=\"7\" fill=\"#1565C0\"/></svg>",
+    "act_11": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><polygon points=\"24,54 78,18 132,54\" fill=\"#1565C0\"/><rect x=\"36\" y=\"54\" width=\"84\" height=\"50\" fill=\"#FFFFFF\" stroke=\"#1565C0\" stroke-width=\"2\"/><rect x=\"46\" y=\"64\" width=\"18\" height=\"16\" rx=\"2\" fill=\"#90CAF9\"/><rect x=\"70\" y=\"68\" width=\"18\" height=\"36\" rx=\"2\" fill=\"#FFB300\"/><path d=\"M78,34 C78,30 72,28 70,32 C68,36 78,43 78,43 C78,43 88,36 86,32 C84,28 78,30 78,34 Z\" fill=\"#FF7043\"/><circle cx=\"136\" cy=\"64\" r=\"8\" fill=\"#FFCCBC\"/><path d=\"M124,104 Q126,76 136,76 Q146,76 148,104 Z\" fill=\"#26A69A\"/><circle cx=\"156\" cy=\"69\" r=\"7\" fill=\"#FFCCBC\"/><path d=\"M146,104 Q148,80 156,80 Q164,80 166,104 Z\" fill=\"#1976D2\"/></svg>",
+    "act_12": "<svg viewBox=\"0 0 180 120\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"180\" height=\"120\" rx=\"12\" fill=\"#EDF5FD\"/><rect x=\"0\" y=\"96\" width=\"180\" height=\"24\" fill=\"#81C784\"/><rect x=\"36\" y=\"52\" width=\"86\" height=\"44\" fill=\"#78909C\"/><rect x=\"30\" y=\"34\" width=\"22\" height=\"62\" fill=\"#546E7A\"/><polygon points=\"27,34 41,16 55,34\" fill=\"#1565C0\"/><rect x=\"106\" y=\"34\" width=\"22\" height=\"62\" fill=\"#546E7A\"/><polygon points=\"103,34 117,16 131,34\" fill=\"#1565C0\"/><rect x=\"56\" y=\"45\" width=\"9\" height=\"8\" fill=\"#78909C\"/><rect x=\"74\" y=\"45\" width=\"9\" height=\"8\" fill=\"#78909C\"/><rect x=\"92\" y=\"45\" width=\"9\" height=\"8\" fill=\"#78909C\"/><path d=\"M68,96 V74 A11,11 0 0 1 90,74 V96 Z\" fill=\"#37474F\"/><path d=\"M150,42 C139,42 132,50 132,60 C132,74 150,92 150,92 C150,92 168,74 168,60 C168,50 161,42 150,42 Z\" fill=\"#FF7043\"/><circle cx=\"150\" cy=\"59\" r=\"7\" fill=\"#FFFFFF\"/></svg>"
+  },
+  "slides": [
+    {
+      "id": "s0",
+      "navTitle": "Warm-up — This or That?",
+      "type": "this_or_that",
+      "title": "Warm-up — \"This or That?\" (Chat Waterfall — 5 phút)",
+      "badge": "Chọn A hoặc B rồi nói \"Why?\"",
+      "direction": "Chọn A hoặc B cho mỗi cặp dưới đây và gõ nhanh vào ô Chat (vd: 1B – 2A – 3A). GV gọi nhanh 2–3 bạn bật mic giải thích lý do!",
+      "pairs": [
+        {
+          "title": "Cặp 1 — Địa điểm",
+          "a": "A. Beach holiday (biển)",
+          "b": "B. City break (thành phố)"
+        },
+        {
+          "title": "Cặp 2 — Chỗ ở",
+          "a": "A. Luxury resort (nghỉ dưỡng)",
+          "b": "B. Host family (nhà bản xứ)"
+        },
+        {
+          "title": "Cặp 3 — Phong cách",
+          "a": "A. Relaxing (thư giãn)",
+          "b": "B. Adventure (mạo hiểm)"
+        }
+      ]
+    },
+    {
+      "id": "s1",
+      "navTitle": "1. Types of Holidays (6 hình)",
+      "type": "vocab_illus",
+      "title": "1. Active Vocab — Types of Holidays (Look & Label)",
+      "direction": "Bấm vào từng từ bên trái để gạch khi đã dùng; bấm vào từng hình để hiện đáp án & nghĩa tiếng Việt!",
+      "revealLabel": "Hiện cả 6 nhãn",
+      "wbTitle": "Word Box (6)",
+      "gridCols": 3,
+      "items": [
+        {
+          "img": "type_1",
+          "en": "a beach holiday",
+          "vi": "kỳ nghỉ biển"
+        },
+        {
+          "img": "type_2",
+          "en": "a city break",
+          "vi": "kỳ nghỉ ngắn ở thành phố"
+        },
+        {
+          "img": "type_3",
+          "en": "an adventure holiday",
+          "vi": "kỳ nghỉ mạo hiểm"
+        },
+        {
+          "img": "type_4",
+          "en": "a language exchange",
+          "vi": "trao đổi ngôn ngữ"
+        },
+        {
+          "img": "type_5",
+          "en": "a family holiday",
+          "vi": "kỳ nghỉ gia đình"
+        },
+        {
+          "img": "type_6",
+          "en": "a wildlife holiday",
+          "vi": "du lịch động vật hoang dã"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "navTitle": "Exercise 1 — Types of Holidays (6 câu)",
+      "type": "blank_list",
+      "title": "Exercise 1 — Quick Check: Types of Holidays (6 câu)",
+      "direction": "Hoàn thành cả 6 câu bằng 6 loại kỳ nghỉ vừa học ở mục 1. Bấm vào ô trống để kiểm tra từng câu.",
+      "items": [
+        {
+          "pre": "You can do lots of active outdoor sports, like cycling and horse-riding, on",
+          "post": ".",
+          "ans": "an adventure holiday"
+        },
+        {
+          "pre": "My friends want to go on",
+          "post": ", but I don't enjoy relaxing by the sea all the time.",
+          "ans": "a beach holiday"
+        },
+        {
+          "pre": "I went on",
+          "post": "to Paris. It was interesting to visit all the famous museums.",
+          "ans": "a city break"
+        },
+        {
+          "pre": "My sister is going on",
+          "post": "and will stay with a host family in Italy.",
+          "ans": "a language exchange"
+        },
+        {
+          "pre": "I went on",
+          "post": "with my parents and we camped by a lake.",
+          "ans": "a family holiday"
+        },
+        {
+          "pre": "You can see lions, giraffes and other wild animals in their natural environment on",
+          "post": ".",
+          "ans": "a wildlife holiday"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "navTitle": "2. Holiday Activities (12 hình)",
+      "type": "vocab_illus",
+      "title": "2. Active Vocab — Holiday Activities (Look & Label)",
+      "revealLabel": "Hiện cả 12 nhãn",
+      "wbTitle": "Word Box (12)",
+      "layoutClass": "acts-layout",
+      "gridCols": 4,
+      "wbTipHtml": "<strong>Collocations:</strong><br/>• <b>go + V-ing</b><br/>• <b>go on + chuyến đi</b>",
+      "items": [
+        {
+          "img": "act_1",
+          "verb": "try",
+          "rest": "local/traditional food",
+          "vi": "thử món ăn địa phương/truyền thống"
+        },
+        {
+          "img": "act_2",
+          "verb": "go",
+          "rest": "horse-riding",
+          "vi": "cưỡi ngựa"
+        },
+        {
+          "img": "act_3",
+          "verb": "visit",
+          "rest": "water parks",
+          "vi": "đi công viên nước"
+        },
+        {
+          "img": "act_4",
+          "verb": "go",
+          "rest": "mountain climbing",
+          "vi": "leo núi"
+        },
+        {
+          "img": "act_5",
+          "verb": "go on",
+          "rest": "a cycling tour",
+          "vi": "đạp xe tham quan"
+        },
+        {
+          "img": "act_6",
+          "verb": "visit",
+          "rest": "beach resorts",
+          "vi": "tới khu nghỉ dưỡng biển"
+        },
+        {
+          "img": "act_7",
+          "verb": "go",
+          "rest": "shopping",
+          "vi": "đi mua sắm"
+        },
+        {
+          "img": "act_8",
+          "verb": "see",
+          "rest": "famous buildings",
+          "vi": "ngắm công trình nổi tiếng"
+        },
+        {
+          "img": "act_9",
+          "verb": "go on",
+          "rest": "day trips",
+          "vi": "đi chơi trong ngày"
+        },
+        {
+          "img": "act_10",
+          "verb": "go on",
+          "rest": "cultural visits",
+          "vi": "tham quan văn hóa"
+        },
+        {
+          "img": "act_11",
+          "verb": "stay with",
+          "rest": "a host family",
+          "vi": "ở cùng gia đình bản xứ"
+        },
+        {
+          "img": "act_12",
+          "verb": "visit",
+          "rest": "local attractions",
+          "vi": "thăm điểm du lịch địa phương"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "navTitle": "3. Key Places & Adjectives (14 từ)",
+      "type": "two_col_ref",
+      "title": "3. Active Vocab — Key Places & Adjectives (14 từ cốt lõi)",
+      "direction": "Toàn bộ 14 từ này sẽ dùng ngay trong Exercise 2 (Travel Forum) và mẫu Speaking (Exercise 3).",
+      "columns": [
+        {
+          "header": "A. Places & Stay (5 danh từ)",
+          "rowsHtml": [
+            "<span class='ref-word'>destination</span> <span class='ref-ipa'>/ˌdestɪˈneɪʃn/ (n)</span>: điểm đến du lịch",
+            "<span class='ref-word'>accommodation</span> <span class='ref-ipa'>/əˌkɒməˈdeɪʃn/ (n, U)</span>: chỗ ở <i>(không thêm -s)</i>",
+            "<span class='ref-word'>resort</span> <span class='ref-ipa'>/rɪˈzɔːt/ (n)</span>: khu nghỉ dưỡng",
+            "<span class='ref-word'>guesthouse</span> <span class='ref-ipa'>(n)</span>: nhà nghỉ bình dân",
+            "<span class='ref-word'>facilities</span> <span class='ref-ipa'>/fəˈsɪlətiz/ (n, pl)</span>: tiện ích (hồ bơi, gym,…)"
+          ]
+        },
+        {
+          "header": "B. Travel Adjectives (9 tính từ)",
+          "rowsHtml": [
+            "<span class='ref-word'>peaceful ↔ crowded</span>: yên bình ↔ đông đúc",
+            "<span class='ref-word'>popular (with)</span> • <span class='ref-word'>famous (for)</span>: phổ biến • nổi tiếng (về...)",
+            "<span class='ref-word'>cultural</span> • <span class='ref-word'>traditional</span>: thuộc văn hóa • truyền thống",
+            "<span class='ref-word'>delicious</span> • <span class='ref-word'>natural</span>: ngon miệng • tự nhiên",
+            "<span class='ref-word'>boring</span>: nhàm chán"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "navTitle": "Exercise 2 — Travel Forum (14/14 từ)",
+      "type": "drag_forum",
+      "title": "Exercise 2 — Travel Forum Advice",
+      "direction": "Kéo thả từ bên trái vào chỗ trống (sai sẽ báo đỏ, đúng sẽ tự khớp). Hoặc bấm trực tiếp vào ô trống để mở đáp án.",
+      "revealLabel": "Hiện cả 14 từ",
+      "wbTitle": "Word Box (14 từ — Kéo thả)",
+      "words": [
+        "accommodation",
+        "boring",
+        "crowded",
+        "cultural",
+        "delicious",
+        "destination",
+        "facilities",
+        "famous",
+        "guesthouse",
+        "natural",
+        "peaceful",
+        "popular",
+        "resort",
+        "traditional"
+      ],
+      "answers": [
+        "destination",
+        "popular",
+        "famous",
+        "resort",
+        "facilities",
+        "crowded",
+        "peaceful",
+        "natural",
+        "accommodation",
+        "guesthouse",
+        "boring",
+        "cultural",
+        "traditional",
+        "delicious"
+      ],
+      "rows": [
+        {
+          "cls": "post",
+          "tagCls": "t-post",
+          "tag": "Traveler",
+          "text": "Hi everyone! I'm choosing a summer holiday {{1}} in Vietnam. Any advice? I want somewhere relaxing, not too busy!"
+        },
+        {
+          "cls": "",
+          "tagCls": "t-r1",
+          "tag": "Reply 1 • Phu Quoc",
+          "text": "I recommend Phu Quoc! It's a very {{2}} island with tourists, and it's {{3}} for its clear blue sea. We stayed at a beach {{4}} with great {{5}}, like two big swimming pools and a gym. The only problem is that the main beach can be very {{6}} in July!"
+        },
+        {
+          "cls": "",
+          "tagCls": "t-r2",
+          "tag": "Reply 2 • Da Lat",
+          "text": "If you want a quieter trip, go to Da Lat! It's much more {{7}} than big cities because you can walk in the {{8}} pine forests and mountains. If you want cheaper {{9}}, stay in a small {{10}} instead of a big hotel — the rooms are clean and cozy!"
+        },
+        {
+          "cls": "",
+          "tagCls": "t-r3",
+          "tag": "Reply 3 • Hoi An",
+          "text": "Don't miss Hoi An! I'm not a fan of lying on the beach all day because I find it {{11}}, so I prefer doing {{12}} activities like visiting the Old Town and museums. At night, try the {{13}} dishes at the local market — the noodles are {{14}}!"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "navTitle": "Exercise 3 — Speaking: 3-Word Pitch",
+      "type": "speaking",
+      "title": "Exercise 3 — Speaking Challenge: \"3-Word Travel Pitch\"",
+      "badge": "Dùng đồng hồ 2p / 40s ở góc trên!",
+      "tipHtml": "<strong>Bước 1:</strong> Gõ tên 1 địa điểm + 3 từ Active (ở mục 1–3) bạn sẽ dùng vào ô Chat.<br/><strong>Bước 2:</strong> Tự nói 30–40 giây dùng 3 từ đó + 1 từ nối (<b>because / so / as</b>) theo mẫu câu phía dưới.<br/><strong>Bước 3:</strong> Bật mic nói — cả lớp nghe và gõ lại các từ Active bạn mình vừa dùng vào ô Chat!",
+      "promptsHtml": [
+        "<b>1.</b> Which destination and type of holiday would you like to go on next? Why? <i>(dùng because / as)</i>",
+        "<b>2.</b> What holiday activities do you want to do there? <i>(chọn ít nhất 2 cụm từ mục 2)</i>",
+        "<b>3.</b> Where would you stay — a resort, a guesthouse, or with a host family? Describe it using 2 adjectives from section 3!"
+      ],
+      "frameTitle": "Khung nói nhanh (Speaking Frame)",
+      "framesHtml": [
+        "• I'd love to go on <span class='sf-hl'>[a city break / a beach holiday]</span> to <span class='sf-hl'>[địa điểm]</span> because it is very <span class='sf-hl'>[peaceful / popular / famous for...]</span>.",
+        "• During the trip, I want to <span class='sf-hl'>[go on day trips / visit local attractions]</span> and try <span class='sf-hl'>[traditional / delicious]</span> local food.",
+        "• I'd stay in <span class='sf-hl'>[a beach resort / a small guesthouse]</span> so I can enjoy <span class='sf-hl'>[great facilities / clean accommodation]</span>."
+      ]
+    },
+    {
+      "id": "s7",
+      "navTitle": "4. Paraphrase Detective (Mini-Game)",
+      "type": "paraphrase_match",
+      "title": "4. Pre-Reading Mini-Game — \"Paraphrase Detective\"",
+      "direction": "Nối từ ở Cột A với cụm đồng nghĩa tương ứng ở Cột B!",
+      "pairs": [
+        {
+          "id": 1,
+          "a": "1. afford (v)",
+          "bKey": "C",
+          "b": "C. have enough money to pay for (đủ tiền chi trả)"
+        },
+        {
+          "id": 2,
+          "a": "2. purchase (v)",
+          "bKey": "E",
+          "b": "E. buy / be sold (mua / được bán)"
+        },
+        {
+          "id": 3,
+          "a": "3. entrance (n)",
+          "bKey": "B",
+          "b": "B. gate (cổng vào)"
+        },
+        {
+          "id": 4,
+          "a": "4. admire (v)",
+          "bKey": "G",
+          "b": "G. look at with enjoyment (chiêm ngưỡng, ngắm nhìn)"
+        },
+        {
+          "id": 5,
+          "a": "5. huge crowds (n)",
+          "bKey": "D",
+          "b": "D. large numbers of people (đám đông lớn)"
+        },
+        {
+          "id": 6,
+          "a": "6. be made of (phr)",
+          "bKey": "H",
+          "b": "H. be built from (được làm / xây từ)"
+        },
+        {
+          "id": 7,
+          "a": "7. on their own (phr)",
+          "bKey": "A",
+          "b": "A. alone / without a group (một mình, tự túc)"
+        },
+        {
+          "id": 8,
+          "a": "8. enter for free (phr)",
+          "bKey": "F",
+          "b": "F. free entry / pay nothing (vào cửa miễn phí)"
+        }
+      ],
+      "bOrder": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H"
+      ],
+      "extraLabel": "4 từ đọc hiểu thêm:",
+      "extraWords": [
+        "venue (địa điểm tổ chức sự kiện)",
+        "available (có sẵn)",
+        "includes (bao gồm)",
+        "luxury (sang trọng, xa xỉ)"
+      ]
+    },
+    {
+      "id": "s8",
+      "navTitle": "5. Reading Strategy — 3 Bước",
+      "type": "html",
+      "title": "5. Reading Strategy — Sentence & Table Completion",
+      "html": "<div class='tip-strip' style='font-size:1.02em; line-height:1.7; padding:16px 20px;'><div style='font-weight:800; color:var(--amber); font-size:1.08em; margin-bottom:8px;'>QUY TRÌNH LÀM BÀI 3 BƯỚC (IELTS READING)</div><div><strong>Bước 1 — Đọc kỹ giới hạn từ (Word Limit):</strong> Gạch chân yêu cầu (<b>ONE WORD ONLY</b>, <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b>). Điền dư từ = <b>0 điểm</b>.</div><div style='margin-top:6px;'><strong>Bước 2 — Dự đoán chỗ trống (Grammar &amp; Meaning):</strong> Nhìn từ trước/sau chỗ trống để đoán <b>loại từ</b> (Danh từ số ít/nhiều, Động từ, Tính từ, Con số) và <b>nội dung</b> (địa điểm, mùa, giá tiền, hoạt động...).</div><div style='margin-top:6px;'><strong>Bước 3 — Quét từ khóa &amp; Bắt Paraphrase (Scan &amp; Match):</strong> Dùng từ khóa \"cứng\" (tên riêng, năm, con số, tên mùa) để tìm đúng đoạn, rồi đối chiếu Paraphrase để chốt từ cần điền.</div><div style='margin-top:10px; color:var(--primary-dark); font-style:italic;'><b>Lưu ý vàng:</b> Chép <b>NGUYÊN VĂN</b> từ trong bài đọc (đúng chính tả, không tự đổi dạng từ) và đọc lại cả câu xem có khớp ngữ pháp không.</div></div>"
+    },
+    {
+      "id": "s9",
+      "navTitle": "Ex 4 — The Nature Museum (Sentence)",
+      "type": "reading_sentences",
+      "title": "Ex 4 — Warm-up Reading: Sentence Completion",
+      "limit": "ONE WORD OR A NUMBER from the passage.",
+      "leftPct": 54,
+      "passageHtml": "<h4>The Nature Museum</h4>\n  <p>At the Nature Museum, you can find out about many different animals, from dinosaurs to dolphins. The animals in the museum are not only to look at. Visitors are welcome to play with them, learn how they eat, and of course, <span class=\"ev-span\" data-ev=\"ex4-1\">take lots of photos</span>. From May until September, on the second floor, visitors can learn about how dinosaurs lived in the past, <span class=\"ev-span\" data-ev=\"ex4-2\">play with our friendly model dinosaur</span>, and even make their own dinosaur.</p>\n  <p>Visitors can <span class=\"ev-span\" data-ev=\"ex4-3\">take a group tour</span> of the museum, or explore the museum on their own with our new mobile phone app. If you get tired, you can visit <span class=\"ev-span\" data-ev=\"ex4-4\">our café on the third floor</span> for hot drinks, sandwiches and cakes. There is also a shop on the ground floor, where you can buy presents for your friends and family.</p>\n  <p>The museum is open from 9:00 a.m. until 5:00 p.m. from Monday to Friday, and <span class=\"ev-span\" data-ev=\"ex4-5\">10:00 a.m. until 4:00 p.m. at the weekend</span>. Tickets cost £6.00 for adults and £3.00 for children. <span class=\"ev-span\" data-ev=\"ex4-6\">A family ticket for two adults and two children costs £12.00.</span> The museum is free on the first Saturday of every month.</p>",
+      "glossary": [
+        [
+          "find out (phr v)",
+          "tìm hiểu, khám phá thông tin"
+        ],
+        [
+          "be welcome to + V",
+          "được chào đón, thoải mái làm gì"
+        ],
+        [
+          "dinosaur (n)",
+          "khủng long"
+        ],
+        [
+          "model (n)",
+          "mô hình"
+        ],
+        [
+          "take a group tour",
+          "đi tham quan theo đoàn"
+        ],
+        [
+          "explore (v)",
+          "khám phá, tự tìm hiểu"
+        ],
+        [
+          "ground floor (n)",
+          "tầng trệt (kiểu Anh, khác \"first floor\")"
+        ],
+        [
+          "adult (n)",
+          "người lớn"
+        ]
+      ],
+      "questions": [
+        {
+          "text": "1. Visitors to the Nature Museum are welcome to take ___________.",
+          "ans": "photos",
+          "note": "take lots of photos → take photos",
+          "ev": "ex4-1"
+        },
+        {
+          "text": "2. From May until September, there is a model of a ___________ that visitors can play with.",
+          "ans": "dinosaur",
+          "note": "friendly model dinosaur",
+          "ev": "ex4-2"
+        },
+        {
+          "text": "3. Visitors can take a tour of the museum in a ___________ or on their own.",
+          "ans": "group",
+          "note": "take a group tour → tour in a group",
+          "ev": "ex4-3"
+        },
+        {
+          "text": "4. The café is on the ___________ floor of the museum.",
+          "ans": "third",
+          "note": "our café on the third floor",
+          "ev": "ex4-4"
+        },
+        {
+          "text": "5. The museum closes at ___________ p.m. at the weekend.",
+          "ans": "4 / 4:00",
+          "note": "until 4:00 p.m. at the weekend → closes at",
+          "ev": "ex4-5"
+        },
+        {
+          "text": "6. A family ticket to the museum costs £ ___________.",
+          "ans": "12 / 12.00",
+          "note": "A family ticket ... costs £12.00",
+          "ev": "ex4-6"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "navTitle": "Ex 5 — Tivoli Gardens (Table)",
+      "type": "reading_table",
+      "title": "Ex 5 — Core Practice: Table Completion (Tivoli Gardens)",
+      "limit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "leftPct": 52,
+      "passageHtml": "<h4>Tivoli Gardens — Copenhagen's Historic Fun Park</h4>\n  <p>Tivoli Gardens is a famous fun park in Copenhagen, the capital city of Denmark. <span class=\"ev-span\" data-ev=\"ex5-1\">The park was built a very long time ago in 1843.</span> Today, it is still one of the most popular tourist attractions in Copenhagen, and people of all ages enjoy visiting the park.</p>\n  <p>There are many things to do at Tivoli Gardens. It is most famous for its rides. The oldest ride in the park was built in 1914, and people can still ride on it today. One scary ride is called 'Vertigo' and <span class=\"ev-span\" data-ev=\"ex5-2\">it travels at 100 km per hour</span>. There are also many restaurants serving food from all over the world, as well as beautiful gardens where visitors can relax.</p>\n  <p>Tivoli Gardens is open all year, and there are different things to see and do in every season. In spring, <span class=\"ev-span\" data-ev=\"ex5-3\">visitors can enjoy the beautiful flowers in the gardens</span>. In summer, <span class=\"ev-span\" data-ev=\"ex5-4\">the park stays open until late, and there are dance shows</span>. In autumn, there are pumpkins and spiders for Halloween, and in winter there are many coloured lights on the trees and a festive market. <span class=\"ev-span\" data-ev=\"ex5-5\">It is also a popular venue to celebrate the New Year, with fireworks at midnight.</span></p>\n  <p>There are two different types of ticket available. Visitors can pay just to enter the gardens and pay for rides later, or they can buy a ticket which includes unlimited rides. This second option saves spending extra money. <span class=\"ev-span\" data-ev=\"ex5-6\">Guests who have a Copenhagen visitor card can enter the park for free.</span> <span class=\"ev-span\" data-ev=\"ex5-7\">Tickets can be purchased at the entrance or on the internet.</span></p>",
+      "glossary": [
+        [
+          "historic (adj)",
+          "mang tính lịch sử, lâu đời"
+        ],
+        [
+          "tourist attraction (n)",
+          "điểm thu hút khách du lịch"
+        ],
+        [
+          "all ages",
+          "mọi lứa tuổi"
+        ],
+        [
+          "ride (n)",
+          "trò chơi cảm giác mạnh (tàu lượn, đu quay)"
+        ],
+        [
+          "scary (adj)",
+          "đáng sợ, gây hồi hộp"
+        ],
+        [
+          "travels at",
+          "di chuyển với tốc độ (= moves at a speed of)"
+        ],
+        [
+          "serve (v)",
+          "phục vụ (đồ ăn, thức uống)"
+        ],
+        [
+          "festive (adj)",
+          "mang không khí lễ hội"
+        ],
+        [
+          "celebrate (v)",
+          "ăn mừng, kỷ niệm"
+        ],
+        [
+          "fireworks (n)",
+          "pháo hoa"
+        ],
+        [
+          "unlimited (adj)",
+          "không giới hạn"
+        ],
+        [
+          "option (n)",
+          "sự lựa chọn"
+        ]
+      ],
+      "rows": [
+        {
+          "cat": "Opening year",
+          "pre": "Built in (1)",
+          "post": "",
+          "ans": "1843",
+          "note": "Opening year = built in 1843",
+          "ev": "ex5-1"
+        },
+        {
+          "cat": "Famous ride",
+          "pre": "'Vertigo' moves at a speed of (2)",
+          "post": "per hour",
+          "ans": "100 km",
+          "note": "moves at a speed of = travels at",
+          "ev": "ex5-2"
+        },
+        {
+          "cat": "Spring",
+          "pre": "Visitors can look at (3)",
+          "post": "in the gardens",
+          "ans": "beautiful flowers / flowers",
+          "note": "look at = enjoy",
+          "ev": "ex5-3"
+        },
+        {
+          "cat": "Summer",
+          "pre": "Open late in the evening with (4)",
+          "post": "",
+          "ans": "dance shows",
+          "note": "open late = stays open until late",
+          "ev": "ex5-4"
+        },
+        {
+          "cat": "Winter",
+          "pre": "Trees have coloured lights; there is a market and (5)",
+          "post": "on New Year's Eve",
+          "ans": "fireworks",
+          "note": "on New Year's Eve = celebrate the New Year",
+          "ev": "ex5-5"
+        },
+        {
+          "cat": "Tickets",
+          "pre": "Free entry with a Copenhagen (6)",
+          "post": "; tickets are sold at the gate or on the (7)",
+          "ans": "visitor card",
+          "note": "free entry = enter for free",
+          "ev": "ex5-6",
+          "second": {
+            "ans": "internet",
+            "note": "sold = purchased; at the gate = at the entrance",
+            "ev": "ex5-7"
+          }
+        }
+      ]
+    }
+  ],
+  "vocabGroups": [
+    {
+      "id": "g1",
+      "band": "active",
+      "shortLabel": "Active 1",
+      "title": "1. Types of Holidays (6 loại kỳ nghỉ)",
+      "cols": [
+        "Từ / Cụm",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Ghi chú dùng"
+      ],
+      "items": [
+        {
+          "en": "a beach holiday",
+          "pos": "n.phr",
+          "vi": "kỳ nghỉ biển",
+          "note": "go on + ..."
+        },
+        {
+          "en": "a city break",
+          "pos": "n.phr",
+          "vi": "kỳ nghỉ ngắn ở thành phố",
+          "note": "go on + ..."
+        },
+        {
+          "en": "an adventure holiday",
+          "pos": "n.phr",
+          "vi": "kỳ nghỉ mạo hiểm",
+          "note": "go on + ..."
+        },
+        {
+          "en": "a language exchange",
+          "pos": "n.phr",
+          "vi": "chương trình trao đổi ngôn ngữ",
+          "note": "go on + ..."
+        },
+        {
+          "en": "a family holiday",
+          "pos": "n.phr",
+          "vi": "kỳ nghỉ gia đình",
+          "note": "go on + ..."
+        },
+        {
+          "en": "a wildlife holiday",
+          "pos": "n.phr",
+          "vi": "du lịch động vật hoang dã",
+          "note": "go on + ..."
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "band": "active",
+      "shortLabel": "Active 2",
+      "title": "2. Holiday Activities (12 cụm hoạt động)",
+      "cols": [
+        "Từ / Cụm",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Collocation"
+      ],
+      "items": [
+        {
+          "en": "try local / traditional food",
+          "pos": "v.phr",
+          "vi": "thử món ăn địa phương / truyền thống",
+          "note": "try + food"
+        },
+        {
+          "en": "go horse-riding",
+          "pos": "v.phr",
+          "vi": "cưỡi ngựa",
+          "note": "go + V-ing"
+        },
+        {
+          "en": "visit water parks",
+          "pos": "v.phr",
+          "vi": "đi công viên nước",
+          "note": "visit + place"
+        },
+        {
+          "en": "go mountain climbing",
+          "pos": "v.phr",
+          "vi": "leo núi",
+          "note": "go + V-ing"
+        },
+        {
+          "en": "go on a cycling tour",
+          "pos": "v.phr",
+          "vi": "đạp xe tham quan",
+          "note": "go on + chuyến đi"
+        },
+        {
+          "en": "visit beach resorts",
+          "pos": "v.phr",
+          "vi": "tới khu nghỉ dưỡng biển",
+          "note": "visit + place"
+        },
+        {
+          "en": "go shopping",
+          "pos": "v.phr",
+          "vi": "đi mua sắm",
+          "note": "go + V-ing"
+        },
+        {
+          "en": "see famous buildings",
+          "pos": "v.phr",
+          "vi": "ngắm công trình nổi tiếng",
+          "note": "see + sights"
+        },
+        {
+          "en": "go on day trips",
+          "pos": "v.phr",
+          "vi": "đi chơi trong ngày",
+          "note": "go on + chuyến đi"
+        },
+        {
+          "en": "go on cultural visits / a cultural trip",
+          "pos": "v.phr",
+          "vi": "tham quan / du lịch văn hóa",
+          "note": "cả 2 dạng ở bài học & HW 1"
+        },
+        {
+          "en": "stay with a host family",
+          "pos": "v.phr",
+          "vi": "ở cùng gia đình bản xứ",
+          "note": "stay with + người"
+        },
+        {
+          "en": "visit local attractions",
+          "pos": "v.phr",
+          "vi": "thăm điểm du lịch địa phương",
+          "note": "visit + place"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "band": "active",
+      "shortLabel": "Active 3",
+      "title": "3. Key Places & Stay (5 danh từ)",
+      "cols": [
+        "Từ",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Lưu ý"
+      ],
+      "items": [
+        {
+          "en": "destination",
+          "pos": "n",
+          "vi": "điểm đến du lịch",
+          "note": "tourist / holiday destination"
+        },
+        {
+          "en": "accommodation",
+          "pos": "n (U)",
+          "vi": "chỗ ở",
+          "note": "không đếm được, không thêm -s"
+        },
+        {
+          "en": "resort",
+          "pos": "n",
+          "vi": "khu nghỉ dưỡng",
+          "note": "beach resort"
+        },
+        {
+          "en": "guesthouse",
+          "pos": "n",
+          "vi": "nhà nghỉ bình dân",
+          "note": "nhỏ, rẻ hơn hotel"
+        },
+        {
+          "en": "facilities",
+          "pos": "n (pl)",
+          "vi": "tiện ích, cơ sở vật chất",
+          "note": "hồ bơi, gym, spa..."
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "band": "active",
+      "shortLabel": "Active 4",
+      "title": "4. Travel Adjectives (12 tính từ: 9 Ex 2 + 3 HW 2)",
+      "cols": [
+        "Từ",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Lưu ý"
+      ],
+      "items": [
+        {
+          "en": "peaceful",
+          "pos": "adj",
+          "vi": "yên bình",
+          "note": "↔ crowded"
+        },
+        {
+          "en": "crowded",
+          "pos": "adj",
+          "vi": "đông đúc",
+          "note": "↔ peaceful"
+        },
+        {
+          "en": "popular",
+          "pos": "adj",
+          "vi": "phổ biến, được ưa chuộng",
+          "note": "popular with + người"
+        },
+        {
+          "en": "famous",
+          "pos": "adj",
+          "vi": "nổi tiếng",
+          "note": "famous for + lý do (= well-known)"
+        },
+        {
+          "en": "cultural",
+          "pos": "adj",
+          "vi": "thuộc về văn hóa",
+          "note": "cultural activities"
+        },
+        {
+          "en": "traditional",
+          "pos": "adj",
+          "vi": "truyền thống",
+          "note": "traditional dishes/food"
+        },
+        {
+          "en": "delicious",
+          "pos": "adj",
+          "vi": "ngon miệng",
+          "note": "tả đồ ăn / bữa ăn"
+        },
+        {
+          "en": "natural",
+          "pos": "adj",
+          "vi": "tự nhiên",
+          "note": "natural environment"
+        },
+        {
+          "en": "boring",
+          "pos": "adj",
+          "vi": "nhàm chán",
+          "note": "—"
+        },
+        {
+          "en": "fun",
+          "pos": "adj",
+          "vi": "vui vẻ",
+          "note": "bổ sung từ HW 2"
+        },
+        {
+          "en": "interesting",
+          "pos": "adj",
+          "vi": "thú vị",
+          "note": "bổ sung từ HW 2"
+        },
+        {
+          "en": "local",
+          "pos": "adj",
+          "vi": "địa phương",
+          "note": "bổ sung từ HW 2"
+        }
+      ]
+    },
+    {
+      "id": "g5",
+      "band": "passive",
+      "shortLabel": "Passive 5",
+      "title": "5. Core Paraphrases (20 mục bắt buộc từ PD & HW 3)",
+      "cols": [
+        "Từ / Cụm (bài đọc)",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Paraphrase / Đồng nghĩa"
+      ],
+      "items": [
+        {
+          "en": "afford",
+          "pos": "v",
+          "vi": "đủ tiền chi trả",
+          "note": "have enough money to pay for (adj: affordable)"
+        },
+        {
+          "en": "purchase",
+          "pos": "v",
+          "vi": "mua",
+          "note": "buy / be sold"
+        },
+        {
+          "en": "entrance",
+          "pos": "n",
+          "vi": "cổng vào, lối vào",
+          "note": "gate"
+        },
+        {
+          "en": "admire",
+          "pos": "v",
+          "vi": "chiêm ngưỡng, ngắm nhìn",
+          "note": "look at with enjoyment"
+        },
+        {
+          "en": "huge crowds",
+          "pos": "n.phr",
+          "vi": "đám đông lớn",
+          "note": "large numbers of people"
+        },
+        {
+          "en": "be made of",
+          "pos": "phr",
+          "vi": "được làm từ",
+          "note": "be built from"
+        },
+        {
+          "en": "on their own",
+          "pos": "phr",
+          "vi": "một mình, tự túc",
+          "note": "alone / without a group"
+        },
+        {
+          "en": "enter for free",
+          "pos": "phr",
+          "vi": "vào cửa miễn phí",
+          "note": "free entry / pay nothing"
+        },
+        {
+          "en": "venue",
+          "pos": "n",
+          "vi": "địa điểm tổ chức sự kiện",
+          "note": "place where an event is held"
+        },
+        {
+          "en": "available",
+          "pos": "adj",
+          "vi": "có sẵn",
+          "note": "ready to get / buy / use"
+        },
+        {
+          "en": "include / included",
+          "pos": "v/adj",
+          "vi": "bao gồm / đã bao gồm",
+          "note": "already in the total price / cover"
+        },
+        {
+          "en": "luxury",
+          "pos": "adj",
+          "vi": "sang trọng, xa xỉ",
+          "note": "high-end, expensive"
+        },
+        {
+          "en": "a variety of",
+          "pos": "phr",
+          "vi": "nhiều loại khác nhau",
+          "note": "many different types of"
+        },
+        {
+          "en": "admission",
+          "pos": "n",
+          "vi": "vé / chi phí vào cổng",
+          "note": "entry ticket / cost to enter"
+        },
+        {
+          "en": "essential",
+          "pos": "adj",
+          "vi": "thiết yếu, bắt buộc",
+          "note": "necessary (cannot join without it)"
+        },
+        {
+          "en": "fee",
+          "pos": "n",
+          "vi": "lệ phí, phí phát sinh",
+          "note": "cost / charge"
+        },
+        {
+          "en": "get away from it all",
+          "pos": "phr",
+          "vi": "trốn khỏi nhịp sống bận rộn",
+          "note": "escape from busy daily life"
+        },
+        {
+          "en": "qualified",
+          "pos": "adj",
+          "vi": "đủ năng lực, có chuyên môn",
+          "note": "trained and experienced"
+        },
+        {
+          "en": "reserve",
+          "pos": "v",
+          "vi": "đặt trước vé / chỗ",
+          "note": "book in advance"
+        },
+        {
+          "en": "runs over",
+          "pos": "phr v",
+          "vi": "kéo dài trong khoảng",
+          "note": "lasts for"
+        }
+      ]
+    },
+    {
+      "id": "g6a",
+      "band": "passive",
+      "shortLabel": "Đọc hiểu — Địa điểm",
+      "isChipGroup": true,
+      "title": "6A. Reading Keywords — Địa điểm & Di chuyển",
+      "items": [
+        {
+          "en": "explore",
+          "pos": "v",
+          "vi": "khám phá"
+        },
+        {
+          "en": "find out",
+          "pos": "phr v",
+          "vi": "tìm hiểu"
+        },
+        {
+          "en": "take a group tour",
+          "pos": "phr",
+          "vi": "đi tour theo đoàn"
+        },
+        {
+          "en": "ground floor",
+          "pos": "n",
+          "vi": "tầng trệt (kiểu Anh, khác first floor)"
+        },
+        {
+          "en": "tourist attraction",
+          "pos": "n",
+          "vi": "điểm hút khách du lịch"
+        },
+        {
+          "en": "historic",
+          "pos": "adj",
+          "vi": "lâu đời, mang tính lịch sử"
+        },
+        {
+          "en": "ancient",
+          "pos": "adj",
+          "vi": "cổ kính"
+        },
+        {
+          "en": "highland",
+          "pos": "n",
+          "vi": "cao nguyên"
+        },
+        {
+          "en": "harbour",
+          "pos": "n",
+          "vi": "bến cảng"
+        },
+        {
+          "en": "skyscraper",
+          "pos": "n",
+          "vi": "tòa chọc trời"
+        },
+        {
+          "en": "lift",
+          "pos": "n",
+          "vi": "thang máy (= elevator)"
+        },
+        {
+          "en": "view / look out over",
+          "pos": "n/phr v",
+          "vi": "cảnh quan / nhìn bao quát"
+        },
+        {
+          "en": "apartment",
+          "pos": "n",
+          "vi": "căn hộ (= flat)"
+        },
+        {
+          "en": "resident",
+          "pos": "n",
+          "vi": "cư dân"
+        },
+        {
+          "en": "wooden cabin",
+          "pos": "n",
+          "vi": "nhà gỗ nhỏ"
+        },
+        {
+          "en": "pine forest",
+          "pos": "n",
+          "vi": "rừng thông"
+        },
+        {
+          "en": "path",
+          "pos": "n",
+          "vi": "đường mòn"
+        }
+      ]
+    },
+    {
+      "id": "g6b",
+      "band": "passive",
+      "shortLabel": "Đọc hiểu — Sự kiện",
+      "isChipGroup": true,
+      "title": "6B. Reading Keywords — Sự kiện, Gói tour & Hoạt động",
+      "items": [
+        {
+          "en": "escape / retreat",
+          "pos": "n",
+          "vi": "kỳ nghỉ ngắn thư giãn / nơi nghỉ dưỡng"
+        },
+        {
+          "en": "package",
+          "pos": "n",
+          "vi": "gói du lịch trọn gói"
+        },
+        {
+          "en": "on a budget",
+          "pos": "phr",
+          "vi": "tiết kiệm, ngân sách hạn hẹp"
+        },
+        {
+          "en": "transport",
+          "pos": "n (U)",
+          "vi": "đưa đón / phương tiện"
+        },
+        {
+          "en": "snorkelling",
+          "pos": "n",
+          "vi": "lặn ống thở"
+        },
+        {
+          "en": "kayaking",
+          "pos": "n",
+          "vi": "chèo kayak"
+        },
+        {
+          "en": "unlimited",
+          "pos": "adj",
+          "vi": "không giới hạn"
+        },
+        {
+          "en": "option",
+          "pos": "n",
+          "vi": "lựa chọn"
+        },
+        {
+          "en": "celebrate",
+          "pos": "v",
+          "vi": "ăn mừng"
+        },
+        {
+          "en": "festive",
+          "pos": "adj",
+          "vi": "không khí lễ hội"
+        },
+        {
+          "en": "fireworks",
+          "pos": "n",
+          "vi": "pháo hoa"
+        },
+        {
+          "en": "special occasion",
+          "pos": "n",
+          "vi": "dịp đặc biệt"
+        },
+        {
+          "en": "gather",
+          "pos": "v",
+          "vi": "tụ tập"
+        },
+        {
+          "en": "performance",
+          "pos": "n",
+          "vi": "buổi biểu diễn"
+        },
+        {
+          "en": "production",
+          "pos": "n",
+          "vi": "vở diễn"
+        },
+        {
+          "en": "fair",
+          "pos": "n",
+          "vi": "hội chợ"
+        },
+        {
+          "en": "serve",
+          "pos": "v",
+          "vi": "phục vụ đồ ăn"
+        },
+        {
+          "en": "cuisine",
+          "pos": "n",
+          "vi": "ẩm thực"
+        },
+        {
+          "en": "social activities",
+          "pos": "n.phr",
+          "vi": "hoạt động giao lưu"
+        },
+        {
+          "en": "organise",
+          "pos": "v",
+          "vi": "tổ chức"
+        },
+        {
+          "en": "experience",
+          "pos": "v",
+          "vi": "trải nghiệm"
+        },
+        {
+          "en": "session",
+          "pos": "n",
+          "vi": "buổi học / tập"
+        },
+        {
+          "en": "training",
+          "pos": "n",
+          "vi": "khóa học (= lessons)"
+        },
+        {
+          "en": "recommend",
+          "pos": "v",
+          "vi": "khuyên dùng"
+        }
+      ]
+    },
+    {
+      "id": "g6c",
+      "band": "passive",
+      "shortLabel": "Đọc hiểu — Bẫy Paraphrase",
+      "isChipGroup": true,
+      "title": "6C. Reading Keywords — Cụm Paraphrase & bẫy câu hỏi",
+      "items": [
+        {
+          "en": "be held at",
+          "pos": "phr",
+          "vi": "được tổ chức tại"
+        },
+        {
+          "en": "kick off",
+          "pos": "phr v",
+          "vi": "khai mạc / bắt đầu"
+        },
+        {
+          "en": "scheduled for",
+          "pos": "phr",
+          "vi": "lên lịch vào"
+        },
+        {
+          "en": "turn up",
+          "pos": "phr v",
+          "vi": "đến / xuất hiện"
+        },
+        {
+          "en": "ring",
+          "pos": "v",
+          "vi": "gọi điện (= call)"
+        },
+        {
+          "en": "available at the door",
+          "pos": "phr",
+          "vi": "bán vé trực tiếp tại cửa"
+        },
+        {
+          "en": "emerged from",
+          "pos": "phr v",
+          "vi": "bắt nguồn từ (= influenced by)"
+        },
+        {
+          "en": "influence",
+          "pos": "v",
+          "vi": "ảnh hưởng"
+        },
+        {
+          "en": "attend",
+          "pos": "v",
+          "vi": "tham dự"
+        },
+        {
+          "en": "cover",
+          "pos": "v",
+          "vi": "bao gồm chi phí (= include)"
+        },
+        {
+          "en": "opportunity",
+          "pos": "n",
+          "vi": "cơ hội (= chance)"
+        },
+        {
+          "en": "live alongside",
+          "pos": "phr",
+          "vi": "sống cùng"
+        },
+        {
+          "en": "nearby",
+          "pos": "adj",
+          "vi": "gần đó (= close by)"
+        },
+        {
+          "en": "apart from",
+          "pos": "prep",
+          "vi": "ngoài... ra"
+        },
+        {
+          "en": "instead of",
+          "pos": "prep",
+          "vi": "thay vì"
+        },
+        {
+          "en": "for the night",
+          "pos": "phr",
+          "vi": "qua đêm (= stay overnight)"
+        },
+        {
+          "en": "inspire",
+          "pos": "v",
+          "vi": "truyền cảm hứng"
+        },
+        {
+          "en": "private",
+          "pos": "adj",
+          "vi": "riêng tư (≠ public)"
+        },
+        {
+          "en": "well-known",
+          "pos": "adj",
+          "vi": "nổi tiếng (= famous)"
+        },
+        {
+          "en": "travels at",
+          "pos": "phr",
+          "vi": "di chuyển với tốc độ (= moves at a speed of)"
+        },
+        {
+          "en": "last",
+          "pos": "v",
+          "vi": "kéo dài"
+        },
+        {
+          "en": "series",
+          "pos": "n",
+          "vi": "chuỗi sự kiện"
+        },
+        {
+          "en": "silence",
+          "pos": "n",
+          "vi": "sự yên tĩnh"
+        },
+        {
+          "en": "basics",
+          "pos": "n",
+          "vi": "kiến thức cơ bản"
+        },
+        {
+          "en": "play",
+          "pos": "n",
+          "vi": "vở kịch (lưu ý danh từ)"
+        }
+      ]
+    }
+  ],
+  "homework": [
+    {
+      "id": "hw1",
+      "shortLabel": "HW 1",
+      "optional": false,
+      "type": "select",
+      "title": "Homework 1 — Active Vocabulary: Holiday Activities",
+      "direction": "Complete the sentences with the holiday activities in the box.",
+      "words": [
+        "go horse-riding",
+        "go mountain climbing",
+        "go on a beach holiday",
+        "go on a cultural trip",
+        "go on a cycling tour",
+        "go on day trips",
+        "go shopping",
+        "stay with a host family",
+        "visit local attractions",
+        "visit water parks"
+      ],
+      "items": [
+        {
+          "pre": "We often",
+          "post": "in the airport where you can buy things more cheaply.",
+          "ans": [
+            "go shopping"
+          ],
+          "exp": "Mua sắm ở sân bay (khu miễn thuế) → go shopping."
+        },
+        {
+          "pre": "When I visit my aunt on her farm, we often",
+          "post": "in the countryside. I love animals.",
+          "ans": [
+            "go horse-riding"
+          ],
+          "exp": "Ở trang trại và yêu động vật → go horse-riding (cưỡi ngựa)."
+        },
+        {
+          "pre": "You can",
+          "post": "like an old castle in my town.",
+          "ans": [
+            "visit local attractions"
+          ],
+          "exp": "Lâu đài cổ là một điểm du lịch địa phương → visit local attractions."
+        },
+        {
+          "pre": "Families like to",
+          "post": "when the weather is hot so they can cool down.",
+          "ans": [
+            "visit water parks"
+          ],
+          "exp": "Thời tiết nóng muốn giải nhiệt → visit water parks (công viên nước)."
+        },
+        {
+          "pre": "From the city, you can",
+          "post": "by coach to the countryside.",
+          "ans": [
+            "go on day trips"
+          ],
+          "exp": "Đi xe khách từ thành phố ra ngoại ô trong ngày → go on day trips."
+        },
+        {
+          "pre": "It is often cheaper to",
+          "post": "in their own home than in a hotel.",
+          "ans": [
+            "stay with a host family"
+          ],
+          "exp": "'in their own home' → stay with a host family (ở cùng gia đình bản xứ)."
+        },
+        {
+          "pre": "If you are fit, a good way to see more of a country is to",
+          "post": ".",
+          "ans": [
+            "go on a cycling tour"
+          ],
+          "exp": "Cần sức khỏe tốt để đi khám phá nhiều nơi → go on a cycling tour."
+        },
+        {
+          "pre": "You shouldn't",
+          "post": "alone as it can be a dangerous sport.",
+          "ans": [
+            "go mountain climbing"
+          ],
+          "exp": "Môn thể thao nguy hiểm không nên đi một mình → go mountain climbing."
+        },
+        {
+          "pre": "When you",
+          "post": "to a city, you have the chance to see museums and art galleries.",
+          "ans": [
+            "go on a cultural trip"
+          ],
+          "exp": "Xem bảo tàng và phòng tranh → go on a cultural trip."
+        },
+        {
+          "pre": "If you",
+          "post": ", you can enjoy being by the sea and doing sports like surfing and water-skiing.",
+          "ans": [
+            "go on a beach holiday"
+          ],
+          "exp": "Ở gần biển và chơi lướt sóng → go on a beach holiday."
+        }
+      ]
+    },
+    {
+      "id": "hw2",
+      "shortLabel": "HW 2",
+      "optional": false,
+      "type": "select",
+      "title": "Homework 2 — Active Vocabulary: Travel Adjectives",
+      "direction": "Complete the sentences with the adjectives in the box.",
+      "words": [
+        "boring",
+        "cultural",
+        "delicious",
+        "famous",
+        "fun",
+        "interesting",
+        "local",
+        "natural",
+        "popular",
+        "traditional"
+      ],
+      "items": [
+        {
+          "pre": "The USA is a very",
+          "post": "country to visit. Last year, it had over 70 million visitors.",
+          "ans": [
+            "popular"
+          ],
+          "exp": "Trên 70 triệu lượt khách → popular (được ưa chuộng, phổ biến)."
+        },
+        {
+          "pre": "I think it is more",
+          "post": "to go on holiday with friends than with family because you enjoy similar activities.",
+          "ans": [
+            "fun"
+          ],
+          "exp": "Đi chơi cùng bạn có cùng sở thích → fun (vui vẻ)."
+        },
+        {
+          "pre": "I would prefer to see animals in their",
+          "post": "environment than in a zoo.",
+          "ans": [
+            "natural"
+          ],
+          "exp": "Môi trường tự nhiên (đối lập sở thú) → natural environment."
+        },
+        {
+          "pre": "If you go on a language exchange programme, you can learn a lot about the",
+          "post": "area where your host family lives.",
+          "ans": [
+            "local"
+          ],
+          "exp": "Khu vực địa phương nơi gia đình bản xứ sống → local area."
+        },
+        {
+          "pre": "A lot of people like going to the beach for holidays, but I find it",
+          "post": ".",
+          "ans": [
+            "boring"
+          ],
+          "exp": "Đối lập với 'like' qua từ 'but' → boring (nhàm chán)."
+        },
+        {
+          "pre": "I prefer to do",
+          "post": "activities on holiday, like visiting museums and art galleries, rather than spending all my time on the beach.",
+          "ans": [
+            "cultural"
+          ],
+          "exp": "Tham quan bảo tàng, phòng tranh → cultural activities."
+        },
+        {
+          "pre": "Barcelona has a lot of",
+          "post": "buildings. Many of them were designed by the artist Antoni Gaudí.",
+          "ans": [
+            "interesting"
+          ],
+          "exp": "Các công trình thiết kế bởi Antoni Gaudí rất thú vị → interesting."
+        },
+        {
+          "pre": "On the last night of my holiday, I ate the most",
+          "post": "meal in a restaurant by the sea.",
+          "ans": [
+            "delicious"
+          ],
+          "exp": "Miêu tả bữa ăn → delicious (ngon miệng)."
+        },
+        {
+          "pre": "The Eiffel Tower is the most",
+          "post": "building in Paris — people all over the world know what it looks like.",
+          "ans": [
+            "famous"
+          ],
+          "exp": "Cả thế giới đều biết đến → famous (nổi tiếng)."
+        },
+        {
+          "pre": "I love to eat",
+          "post": "food when I go on holiday. I don't always like it, but it is fun to try it.",
+          "ans": [
+            "traditional"
+          ],
+          "exp": "Món ăn truyền thống của nơi mình đến → traditional food."
+        }
+      ]
+    },
+    {
+      "id": "hw3",
+      "shortLabel": "HW 3",
+      "optional": false,
+      "type": "select",
+      "title": "Homework 3 — Passive Vocabulary: IELTS Paraphrase for HW 4 & HW 6",
+      "direction": "Thay cụm từ <b>in đậm</b> bằng từ/cụm đồng nghĩa thích hợp trong khung.",
+      "words": [
+        "a variety of",
+        "admission",
+        "essential",
+        "fee",
+        "get away from it all",
+        "included",
+        "qualified",
+        "reserve",
+        "runs over",
+        "venue"
+      ],
+      "items": [
+        {
+          "pre": "Belmore Park is the",
+          "bold": "place where the festival is held",
+          "post": "this Sunday.",
+          "ans": [
+            "venue"
+          ],
+          "exp": "venue (n) = địa điểm tổ chức sự kiện (xuất hiện ở HW 4 Q1)."
+        },
+        {
+          "pre": "The weekend fair",
+          "bold": "lasts for",
+          "post": "two full days, from Saturday to Sunday.",
+          "ans": [
+            "runs over"
+          ],
+          "exp": "runs over = kéo dài trong khoảng thời gian (xuất hiện ở HW 4 Q2)."
+        },
+        {
+          "pre": "You should",
+          "bold": "book in advance",
+          "post": "your seats online to save money.",
+          "ans": [
+            "reserve"
+          ],
+          "exp": "reserve (v) = đặt trước vé/chỗ (xuất hiện ở HW 4 Q3 & HW 6)."
+        },
+        {
+          "pre": "There is an extra",
+          "bold": "cost / charge",
+          "post": "of $40 for the private sunset boat trip.",
+          "ans": [
+            "fee"
+          ],
+          "exp": "fee (n) = lệ phí, phí phát sinh thêm (xuất hiện ở HW 4 Q3 & HW 6)."
+        },
+        {
+          "pre": "Advance booking is",
+          "bold": "necessary (you cannot join without it)",
+          "post": "for the skate class.",
+          "ans": [
+            "essential"
+          ],
+          "exp": "essential (adj) = thiết yếu, bắt buộc (xuất hiện ở HW 4 Q5)."
+        },
+        {
+          "pre": "The",
+          "bold": "entry ticket / cost to enter",
+          "post": "the outdoor concert is completely free.",
+          "ans": [
+            "admission"
+          ],
+          "exp": "admission (n) = vé / chi phí vào cổng (xuất hiện ở HW 4)."
+        },
+        {
+          "pre": "Breakfast and airport transport are",
+          "bold": "already in the total price",
+          "post": ".",
+          "ans": [
+            "included"
+          ],
+          "exp": "included (adj) = đã bao gồm trong tổng giá (xuất hiện ở HW 6)."
+        },
+        {
+          "pre": "The resort offers",
+          "bold": "many different types of",
+          "post": "water sports every afternoon.",
+          "ans": [
+            "a variety of"
+          ],
+          "exp": "a variety of = nhiều loại khác nhau (xuất hiện ở HW 6)."
+        },
+        {
+          "pre": "After a busy term at school, I just want to",
+          "bold": "escape from busy daily life",
+          "post": ".",
+          "ans": [
+            "get away from it all"
+          ],
+          "exp": "get away from it all = đi trốn khỏi nhịp sống bận rộn (xuất hiện ở HW 6)."
+        },
+        {
+          "pre": "Our tour is led by",
+          "bold": "trained and experienced",
+          "post": "local guides.",
+          "ans": [
+            "qualified"
+          ],
+          "exp": "qualified (adj) = đủ năng lực/bằng cấp chuyên môn (xuất hiện ở HW 6)."
+        }
+      ]
+    },
+    {
+      "id": "hw4",
+      "shortLabel": "HW 4",
+      "optional": false,
+      "type": "text",
+      "title": "Homework 4 — Reading: Sentence Completion (Weekend City Guide)",
+      "direction": "Read the weekend guide below. Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+      "leftPct": 50,
+      "passageHtml": "<h4>5 Very Different Things to Do This Weekend</h4>\n<p><b>Chinese New Year:</b> Ring in the Year of the Dog this weekend as the local Chinese community kicks off Chinese New Year. Belmore Park is the venue for a kids' fair (music, acrobats, a show of Chinese dog breeds) and a market with Asian cuisine. Runs over the two days, 11am to 6pm, with more activities scheduled for later in the week in China Town.</p>\n<p><b>Nigel Kennedy:</b> The UK violinist who meshes a rock star persona with violin virtuosity brings his magnificent repertoire of Vivaldi's music to town tonight (8pm) and Monday night (7pm). For bookings, ring 02 8215 4699 or reserve your seats online and save the telephone booking fee. Tickets also available at the door. Opera House Concert Hall.</p>\n<p><b>Opera in the Park:</b> Last but not least in the season of outdoor concerts is this stunning production of <i>Madame Butterfly</i>, with Russian soprano Elena Prokina. Performance starts 8pm. Admission: Free.</p>\n<p><b>Skateboard Lessons:</b> Use the last weekend of the school holidays to improve your board skills: four sessions, today and tomorrow, from 10am to 6pm. $30 a lesson. Helmets &amp; knee pads recommended. Moore Park Skate School. Booking essential: 1800 509 956.</p>\n<p><b>Feathered Images:</b> These paintings and sculptures emerged from Trevor Walker's time spent at the Natural History Museum of France, whose collection includes some 80,000 specimens of birds. Daily 8.30am to 5pm. Free. Eden Gardens, Lane Cove Road, North Ryde.</p>",
+      "items": [
+        {
+          "pre": "The opening celebrations for Chinese New Year are being held at",
+          "post": ".",
+          "ans": [
+            "belmore park"
+          ],
+          "display": "Belmore Park",
+          "exp": "being held at = is the venue for → Belmore Park."
+        },
+        {
+          "pre": "The children's fair lasts for",
+          "post": ".",
+          "ans": [
+            "two days",
+            "2 days"
+          ],
+          "display": "two days / 2 days",
+          "exp": "lasts for = Runs over → two days."
+        },
+        {
+          "pre": "Tickets for Nigel Kennedy cost less if you buy them",
+          "post": ".",
+          "ans": [
+            "online"
+          ],
+          "display": "online",
+          "exp": "cost less = save the telephone booking fee → reserve your seats online."
+        },
+        {
+          "pre": "Today's performance of Madame Butterfly is the last in the series of",
+          "post": ".",
+          "ans": [
+            "outdoor concerts"
+          ],
+          "display": "outdoor concerts",
+          "exp": "last in the series = Last but not least in the season of outdoor concerts."
+        },
+        {
+          "pre": "You cannot turn up for the skateboarding lessons without a",
+          "post": ".",
+          "ans": [
+            "booking"
+          ],
+          "display": "booking",
+          "exp": "cannot turn up without = Booking essential → booking."
+        },
+        {
+          "pre": "Trevor Walker was influenced by the different types of",
+          "post": "in the French Natural History Museum.",
+          "ans": [
+            "birds"
+          ],
+          "display": "birds",
+          "exp": "influenced by = emerged from; different types = 80,000 specimens of birds."
+        }
+      ],
+      "glossaryText": [
+        [
+          "kick off (phr v)",
+          "bắt đầu, khai mạc"
+        ],
+        [
+          "fair (n)",
+          "hội chợ"
+        ],
+        [
+          "cuisine (n)",
+          "ẩm thực"
+        ],
+        [
+          "scheduled for",
+          "được lên lịch vào"
+        ],
+        [
+          "ring (v)",
+          "gọi điện (= call)"
+        ],
+        [
+          "available at the door",
+          "có bán vé trực tiếp tại cửa"
+        ],
+        [
+          "last but not least",
+          "cuối cùng nhưng không kém phần quan trọng"
+        ],
+        [
+          "production (n)",
+          "vở diễn, tác phẩm dàn dựng"
+        ],
+        [
+          "performance (n)",
+          "buổi biểu diễn"
+        ],
+        [
+          "session (n)",
+          "buổi học, phiên tập"
+        ],
+        [
+          "recommend (v)",
+          "khuyên dùng, khuyến nghị"
+        ],
+        [
+          "sculpture (n)",
+          "tác phẩm điêu khắc"
+        ],
+        [
+          "collection (n)",
+          "bộ sưu tập"
+        ],
+        [
+          "emerged from",
+          "bắt nguồn từ (= influenced by)"
+        ],
+        [
+          "specimen (n)",
+          "mẫu vật"
+        ]
+      ],
+      "glossaryQ": [
+        [
+          "opening celebrations",
+          "hoạt động khai mạc"
+        ],
+        [
+          "be held at",
+          "được tổ chức tại"
+        ],
+        [
+          "last (v)",
+          "kéo dài"
+        ],
+        [
+          "series (n)",
+          "chuỗi (sự kiện, buổi diễn)"
+        ],
+        [
+          "turn up (phr v)",
+          "đến, xuất hiện"
+        ],
+        [
+          "influence (v)",
+          "ảnh hưởng, tác động"
+        ]
+      ],
+      "glossaryNoteHtml": "<b>Lưu ý:</b> Các từ về âm nhạc (<b>meshes, virtuosity, repertoire, soprano</b>) không liên quan đáp án — cứ bỏ qua khi scan!"
+    },
+    {
+      "id": "hw5",
+      "shortLabel": "HW 5",
+      "optional": false,
+      "type": "text",
+      "title": "Homework 5 — Reading: Sentence Completion (The Burj Khalifa)",
+      "direction": "Read the passage about the Burj Khalifa. Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> from the passage for each answer.",
+      "leftPct": 50,
+      "passageHtml": "<h4>The Burj Khalifa — A Modern Wonder in Dubai</h4>\n  <p>The Burj Khalifa is a modern skyscraper in Dubai, United Arab Emirates. It is made of metal and glass and is over 800 metres high, making it the tallest building in the world. Thousands of tourists from all over the world visit the Burj Khalifa every day.</p>\n  <p>Visitors can take a high-speed lift to the 148th floor and enjoy amazing views of the city through the windows. Inside the skyscraper, guests can try delicious meals in the highest restaurant on earth. Art lovers can also admire paintings by famous artists from the Middle East. For those who can afford it, luxury accommodation is available for the night in the world's highest hotel.</p>\n  <p>However, the Burj Khalifa is not only a tourist destination. Many local residents live there in luxury apartments, and thousands of people work in the offices inside the building. It is also a famous venue for special occasions. For example, on New Year's Eve, huge crowds gather outside the Burj Khalifa to watch the fireworks at midnight. Many travellers take photos at the top and share them online, which inspires other people to book a city break to Dubai.</p>",
+      "items": [
+        {
+          "pre": "The Burj Khalifa is built from glass and",
+          "post": ".",
+          "ans": [
+            "metal"
+          ],
+          "display": "metal",
+          "exp": "built from = made of → 'It is made of metal and glass'."
+        },
+        {
+          "pre": "To look out over Dubai from the 148th floor, tourists travel up in a",
+          "post": ".",
+          "ans": [
+            "high-speed lift",
+            "high speed lift",
+            "lift"
+          ],
+          "display": "high-speed lift / lift",
+          "exp": "travel up = take a high-speed lift to the 148th floor."
+        },
+        {
+          "pre": "Inside the building, visitors can look at",
+          "post": "created by well-known Middle Eastern artists.",
+          "ans": [
+            "paintings"
+          ],
+          "display": "paintings",
+          "exp": "look at = admire; well-known = famous → 'admire paintings by famous artists'."
+        },
+        {
+          "pre": "People with enough money can stay overnight in the world's highest",
+          "post": ".",
+          "ans": [
+            "hotel"
+          ],
+          "display": "hotel",
+          "exp": "with enough money = can afford it; stay overnight = for the night → 'world's highest hotel'."
+        },
+        {
+          "pre": "Apart from tourists, the building also has apartments for residents and",
+          "post": "for people to work in.",
+          "ans": [
+            "offices"
+          ],
+          "display": "offices",
+          "exp": "apart from tourists = not only a tourist destination → 'work in the offices inside the building'."
+        },
+        {
+          "pre": "Large numbers of people come to the building on New Year's Eve to see the",
+          "post": ".",
+          "ans": [
+            "fireworks"
+          ],
+          "display": "fireworks",
+          "exp": "large numbers of people = huge crowds; see = watch → 'watch the fireworks at midnight'."
+        }
+      ],
+      "glossary": [
+        [
+          "wonder (n)",
+          "kỳ quan"
+        ],
+        [
+          "skyscraper (n)",
+          "tòa nhà chọc trời"
+        ],
+        [
+          "metal (n)",
+          "kim loại"
+        ],
+        [
+          "lift (n)",
+          "thang máy (= elevator)"
+        ],
+        [
+          "view (n) / look out over",
+          "cảnh quan / nhìn ra bao quát"
+        ],
+        [
+          "well-known (adj)",
+          "nổi tiếng (= famous)"
+        ],
+        [
+          "for the night",
+          "qua đêm (= stay overnight)"
+        ],
+        [
+          "resident (n)",
+          "cư dân"
+        ],
+        [
+          "apartment (n)",
+          "căn hộ (= flat)"
+        ],
+        [
+          "apart from",
+          "ngoài... ra"
+        ],
+        [
+          "special occasion (n)",
+          "dịp đặc biệt"
+        ],
+        [
+          "gather (v)",
+          "tụ tập, tập trung"
+        ],
+        [
+          "inspire (v)",
+          "truyền cảm hứng"
+        ]
+      ]
+    },
+    {
+      "id": "hw6",
+      "shortLabel": "HW 6",
+      "optional": true,
+      "type": "table_completion",
+      "title": "Homework 6 ★ — Reading: Table Completion (Discover Vietnam)",
+      "direction": "Read the brochure about three holiday tours in Vietnam. Complete the table below. Choose <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> from the passage for each answer.",
+      "leftPct": 46,
+      "passageHtml": "<h4>Discover Vietnam — Three Popular Short Breaks</h4>\n<p><b>1. Da Lat Highland Escape (3 days):</b> If you want to get away from it all and enjoy cool, fresh air, this peaceful mountain break is for you. Guests stay in wooden cabins inside a quiet pine forest, far from crowded tourist areas. Daily activities include morning walking tours, coffee farm visits, and trying local food at the night market. Breakfast and transport from the airport are included in the total price of $180 per person.</p>\n<p><b>2. Phu Quoc Beach &amp; Island Retreat (4 days):</b> Perfect for families and couples who want luxury accommodation by the sea. Our five-star beach resort offers excellent facilities, including two large swimming pools, a spa, and a children's water park. A variety of water sports such as snorkelling and kayaking are available every afternoon. The package costs $350, and guests can reserve a private sunset boat trip for an extra fee of $40.</p>\n<p><b>3. Hoi An Cultural &amp; Cycling Break (2 days):</b> Ideal for active travellers who want to explore local culture on a budget. Because it only costs $95, most students can afford this weekend trip. Instead of staying in a big hotel, you will stay with a friendly host family and learn how to cook traditional dishes. With our qualified local guides, you will go on a cycling tour through rice fields and visit famous ancient buildings in the Old Town.</p>",
+      "columns": [
+        "Tour Name",
+        "Length",
+        "Accommodation",
+        "Included / Highlight",
+        "Price"
+      ],
+      "rows": [
+        {
+          "tour": "Da Lat Highland Escape",
+          "len": "3 days",
+          "acc": {
+            "num": 1,
+            "pre": "",
+            "post": "",
+            "ans": [
+              "wooden cabins",
+              "cabins"
+            ],
+            "display": "wooden cabins",
+            "exp": "Guests stay in wooden cabins."
+          },
+          "act": {
+            "num": 2,
+            "pre": "Walking tours, coffee farms, trying",
+            "post": "",
+            "ans": [
+              "local food"
+            ],
+            "display": "local food",
+            "exp": "trying local food at the night market."
+          },
+          "price": {
+            "num": 3,
+            "pre": "$180 (includes breakfast & airport",
+            "post": ")",
+            "ans": [
+              "transport"
+            ],
+            "display": "transport",
+            "exp": "transport from the airport are included."
+          }
+        },
+        {
+          "tour": "Phu Quoc Beach Retreat",
+          "len": "4 days",
+          "acc": {
+            "num": 4,
+            "pre": "Five-star",
+            "post": "",
+            "ans": [
+              "beach resort",
+              "resort"
+            ],
+            "display": "beach resort",
+            "exp": "Our five-star beach resort."
+          },
+          "act": {
+            "num": 5,
+            "pre": "Pools, spa, water park, and afternoon",
+            "post": "",
+            "ans": [
+              "water sports"
+            ],
+            "display": "water sports",
+            "exp": "A variety of water sports ... every afternoon."
+          },
+          "price": {
+            "num": 6,
+            "pre": "$350 (extra $40 for a sunset",
+            "post": ")",
+            "ans": [
+              "boat trip"
+            ],
+            "display": "boat trip",
+            "exp": "private sunset boat trip for an extra fee of $40."
+          }
+        },
+        {
+          "tour": "Hoi An Cultural Break",
+          "len": "2 days",
+          "acc": {
+            "num": 7,
+            "pre": "With a",
+            "post": "",
+            "ans": [
+              "host family"
+            ],
+            "display": "host family",
+            "exp": "stay with a friendly host family (giới hạn 2 từ)."
+          },
+          "act": {
+            "num": 8,
+            "pre": "Cooking dishes & a",
+            "post": "through rice fields",
+            "ans": [
+              "cycling tour"
+            ],
+            "display": "cycling tour",
+            "exp": "go on a cycling tour through rice fields."
+          },
+          "price": "$95"
+        }
+      ],
+      "glossary": [
+        [
+          "highland (n)",
+          "vùng cao nguyên"
+        ],
+        [
+          "escape (n) / retreat (n)",
+          "kỳ nghỉ ngắn thư giãn, nơi nghỉ dưỡng"
+        ],
+        [
+          "wooden cabin (n)",
+          "nhà gỗ nhỏ"
+        ],
+        [
+          "pine forest (n)",
+          "rừng thông"
+        ],
+        [
+          "transport (n)",
+          "phương tiện di chuyển, đưa đón"
+        ],
+        [
+          "snorkelling (n)",
+          "lặn ống thở"
+        ],
+        [
+          "kayaking (n)",
+          "chèo thuyền kayak"
+        ],
+        [
+          "package (n)",
+          "gói du lịch trọn gói"
+        ],
+        [
+          "private (adj)",
+          "riêng tư (≠ public)"
+        ],
+        [
+          "sunset (n)",
+          "hoàng hôn"
+        ],
+        [
+          "on a budget (phr)",
+          "tiết kiệm, ngân sách hạn hẹp"
+        ],
+        [
+          "instead of",
+          "thay vì"
+        ],
+        [
+          "ancient (adj)",
+          "cổ kính"
+        ],
+        [
+          "length (n)",
+          "độ dài thời gian (trong bảng)"
+        ],
+        [
+          "highlight (n)",
+          "điểm nổi bật (trong bảng)"
+        ]
+      ]
+    },
+    {
+      "id": "hw7",
+      "shortLabel": "HW 7",
+      "optional": true,
+      "type": "matching",
+      "title": "Homework 7 ★ — Reading: IELTS Matching Information (Advertisements A–F)",
+      "direction": "Read the six holiday advertisements (A–F) below. Which advertisement contains the following information? Write the correct letter, <b>A–F</b>, next to questions 1–7. <i>NB: You may use any letter more than once.</i>",
+      "leftPct": 56,
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "cards": [
+        {
+          "id": "A",
+          "title": "A. Golden Sands Beach Club",
+          "body": "There's lots to do at the Golden Sands Beach Club in Mallorca. It's a holiday you can afford. Enjoy wonderful beaches and swimming in the Mediterranean or take trips to nearby villages! Then enjoy shows and make friends at the social activities in the evening. All meals and drinks are included in the price!"
+        },
+        {
+          "id": "B",
+          "title": "B. Making Waves",
+          "body": "Our learn-to-sail holiday in Greece will teach you all the basics of sailing. You'll be busy but will still have time to enjoy the silence of the open sea. We stop at a small harbour every night where you can enjoy local food in small restaurants, before sleeping on your boat. Price includes accommodation but not food."
+        },
+        {
+          "id": "C",
+          "title": "C. Forest Camp",
+          "body": "Get away from it all at Welldale Forest. Stay on a local working farm or in cabins in the forest. Join in farm life or explore the many paths through the forest with our friendly guides. For those who prefer to relax, you can just enjoy time on your own listening to the sounds of the forest."
+        },
+        {
+          "id": "D",
+          "title": "D. Culture Shock",
+          "body": "Get away from the usual tourist destinations and visit India. On this tour, you'll visit seven cities, see the famous Taj Mahal and enjoy time at a beach resort. You'll stay with families and experience daily life with them. A full programme of cultural events includes some amazing dance shows!"
+        },
+        {
+          "id": "E",
+          "title": "E. Seaview Hotel",
+          "body": "Enjoy a week at this wonderful, small, luxury hotel in Spain. The price includes all food and drinks, and the facilities include a swimming pool, tennis courts and a restaurant. We organise trips to plays and concerts in the evenings. There's also a beach where you can sit quietly and relax or read!"
+        },
+        {
+          "id": "F",
+          "title": "F. Active Fun",
+          "body": "Looking for an active holiday? This wonderful busy holiday resort offers tennis, swimming, golf and lots more. There's something for everyone. Lessons are available so you can learn something new, whether you're 5 years old or 55! Fun for all the family! Price includes accommodation and breakfast."
+        }
+      ],
+      "items": [
+        {
+          "text": "a holiday whose price does not cover meals",
+          "ans": "B",
+          "exp": "B (Making Waves): 'Price includes accommodation but not food.'"
+        },
+        {
+          "text": "a trip where guests can attend plays and concerts at night",
+          "ans": "E",
+          "exp": "E (Seaview Hotel): 'We organise trips to plays and concerts in the evenings.'"
+        },
+        {
+          "text": "a holiday that offers training for both children and older adults",
+          "ans": "F",
+          "exp": "F (Active Fun): 'Lessons are available ... whether you're 5 years old or 55!'"
+        },
+        {
+          "text": "an opportunity to live alongside local families and see how they spend each day",
+          "ans": "D",
+          "exp": "D (Culture Shock): 'stay with families and experience daily life with them.'"
+        },
+        {
+          "text": "a place where visitors can stay on a working farm or in forest cabins",
+          "ans": "C",
+          "exp": "C (Forest Camp): 'Stay on a local working farm or in cabins in the forest.'"
+        },
+        {
+          "text": "an affordable beach holiday where guests can visit villages close by",
+          "ans": "A",
+          "exp": "A (Golden Sands Beach Club): 'holiday you can afford ... take trips to nearby villages!'"
+        },
+        {
+          "text": "a quiet beach where visitors can sit peacefully and read",
+          "ans": "E",
+          "exp": "E (Seaview Hotel — lặp chữ E): 'a beach where you can sit quietly and relax or read!'"
+        }
+      ],
+      "glossaryText": [
+        [
+          "social activities (n)",
+          "hoạt động giao lưu"
+        ],
+        [
+          "basics (n)",
+          "kiến thức cơ bản"
+        ],
+        [
+          "silence (n)",
+          "sự yên tĩnh"
+        ],
+        [
+          "harbour (n)",
+          "bến cảng"
+        ],
+        [
+          "working farm (n)",
+          "trang trại đang hoạt động"
+        ],
+        [
+          "path (n)",
+          "đường mòn, lối đi bộ"
+        ],
+        [
+          "experience (v)",
+          "trải nghiệm"
+        ],
+        [
+          "organise (v)",
+          "tổ chức"
+        ]
+      ],
+      "glossaryQ": [
+        [
+          "cover (v)",
+          "bao gồm chi phí (= include)"
+        ],
+        [
+          "attend (v)",
+          "tham dự"
+        ],
+        [
+          "play (n)",
+          "vở kịch (lưu ý: danh từ)"
+        ],
+        [
+          "training (n)",
+          "khóa học, đào tạo (= lessons)"
+        ],
+        [
+          "opportunity (n)",
+          "cơ hội (= chance)"
+        ],
+        [
+          "live alongside",
+          "sống cùng với"
+        ],
+        [
+          "affordable (adj)",
+          "giá cả phải chăng (từ afford)"
+        ],
+        [
+          "nearby (adj)",
+          "gần đó (= close by)"
+        ]
+      ]
+    },
+    {
+      "id": "hw8",
+      "shortLabel": "HW 8",
+      "optional": true,
+      "type": "writing",
+      "title": "Homework 8 ★ — Mini-Writing: Active Vocabulary in Context",
+      "direction": "Viết 3 câu hoàn chỉnh về chủ đề du lịch sử dụng từ vựng vừa học kết hợp từ nối <b>because / so / as</b>.",
+      "items": [
+        {
+          "type": "holiday_because",
+          "prompt": "1. Viết 1 câu về loại kỳ nghỉ yêu thích của bạn (vd: city break / beach holiday / adventure holiday) + nêu lý do dùng because.",
+          "sample": "I prefer going on a city break because I love visiting famous museums and trying local food.",
+          "exp": "Cần có 1 cụm loại kỳ nghỉ (vd: beach holiday / city break...) + từ nối lý do 'because'.",
+          "rules": {
+            "minWords": 5,
+            "mustMatch": [
+              {
+                "pattern": "\\b(beach holiday|city break|adventure holiday|language exchange|family holiday|wildlife holiday)\\b"
+              },
+              {
+                "pattern": "\\bbecause\\b"
+              }
+            ],
+            "okReason": "Đúng mẫu: có loại kỳ nghỉ + từ nối 'because'.",
+            "failReason": "Kiểm tra lại: cần 1 loại kỳ nghỉ (vd: city break / beach holiday) và từ nối 'because'."
+          }
+        },
+        {
+          "type": "activity_so",
+          "prompt": "2. Viết 1 câu về 1 hoạt động du lịch bạn thích (vd: try local food / visit local attractions / go on day trips) + dùng so để nêu kết quả.",
+          "sample": "My family enjoys visiting local attractions, so we often go on day trips when we travel.",
+          "exp": "Cần có 1 cụm hoạt động du lịch + từ nối kết quả 'so'.",
+          "rules": {
+            "minWords": 5,
+            "mustMatch": [
+              {
+                "pattern": "\\b(try|trying|visit|visiting|go|going|see|seeing|stay|staying)\\b"
+              },
+              {
+                "pattern": "\\b(local|traditional|food|attractions|day trip|cycling|horse|mountain|climbing|shopping|water park|beach resort|famous building|cultural|host family)\\b"
+              },
+              {
+                "pattern": "\\bso\\b"
+              }
+            ],
+            "okReason": "Đúng mẫu: có hoạt động du lịch + từ nối 'so'.",
+            "failReason": "Kiểm tra lại: cần cụm hoạt động du lịch (vd: try local food / go on day trips) và từ nối 'so'."
+          }
+        },
+        {
+          "type": "stay_words",
+          "prompt": "3. Viết 1 câu dùng từ accommodation HOẶC facilities để mô tả một khách sạn / khu nghỉ dưỡng bạn từng ở hoặc muốn ở.",
+          "sample": "We chose that resort as it had great facilities and clean accommodation.",
+          "exp": "Cần chứa từ 'accommodation' (không thêm -s) hoặc 'facilities' trong câu hoàn chỉnh.",
+          "rules": {
+            "minWords": 5,
+            "mustMatch": [
+              {
+                "pattern": "\\b(accommodation|facilities)\\b"
+              }
+            ],
+            "forbid": [
+              {
+                "pattern": "\\baccommodations\\b",
+                "reason": "Chú ý: 'accommodation' là danh từ không đếm được — không thêm -s nhé!"
+              }
+            ],
+            "okReason": "Dùng đúng từ mục tiêu ('accommodation' / 'facilities').",
+            "failReason": "Kiểm tra lại: câu cần chứa từ 'accommodation' hoặc 'facilities'."
+          }
+        }
+      ]
+    }
+  ],
+  "quizBank": [
+    {
+      "type": "active",
+      "q": "Mia wants to lie on the sand, swim in the sea, and soak up the sun for a week. Which type of holiday suits her?",
+      "opts": [
+        "a beach holiday",
+        "a city break",
+        "a wildlife holiday",
+        "a language exchange"
+      ],
+      "a": 0,
+      "target": "a beach holiday",
+      "pos": "n.phr",
+      "vi": "kỳ nghỉ biển",
+      "exp": "beach holiday = kỳ nghỉ biển (nằm thư giãn bên bờ biển)."
+    },
+    {
+      "type": "active",
+      "q": "Tom only has three days off, so he is flying to Tokyo to explore museums, cafés, and busy streets. He is going on _____.",
+      "opts": [
+        "a wildlife holiday",
+        "a family holiday",
+        "a city break",
+        "a beach holiday"
+      ],
+      "a": 2,
+      "target": "a city break",
+      "pos": "n.phr",
+      "vi": "kỳ nghỉ ngắn ở thành phố",
+      "exp": "city break = kỳ nghỉ ngắn ngày ở thành phố."
+    },
+    {
+      "type": "active",
+      "q": "If you love exciting outdoor activities like trekking, kayaking, and rock climbing, you should book _____.",
+      "opts": [
+        "a beach holiday",
+        "an adventure holiday",
+        "a language exchange",
+        "a city break"
+      ],
+      "a": 1,
+      "target": "an adventure holiday",
+      "pos": "n.phr",
+      "vi": "kỳ nghỉ mạo hiểm",
+      "exp": "adventure holiday = kỳ nghỉ mạo hiểm, nhiều vận động ngoài trời."
+    },
+    {
+      "type": "active",
+      "q": "Nam spent two months in Korea attending classes and living with local hosts to improve his Korean. That trip was _____.",
+      "opts": [
+        "a family holiday",
+        "a wildlife holiday",
+        "a beach holiday",
+        "a language exchange"
+      ],
+      "a": 3,
+      "target": "a language exchange",
+      "pos": "n.phr",
+      "vi": "chương trình trao đổi ngôn ngữ",
+      "exp": "language exchange = chương trình trao đổi ngôn ngữ."
+    },
+    {
+      "type": "active",
+      "q": "Every summer, Hoa travels to Da Lat with her parents, grandparents, and little brother. They always go on _____.",
+      "opts": [
+        "a language exchange",
+        "a family holiday",
+        "an adventure holiday",
+        "a business trip"
+      ],
+      "a": 1,
+      "target": "a family holiday",
+      "pos": "n.phr",
+      "vi": "kỳ nghỉ gia đình",
+      "exp": "family holiday = kỳ nghỉ gia đình."
+    },
+    {
+      "type": "active",
+      "q": "During our trip to Kenya, we drove through national parks to watch elephants and zebras living freely. It was _____.",
+      "opts": [
+        "a wildlife holiday",
+        "a city break",
+        "a beach holiday",
+        "a language exchange"
+      ],
+      "a": 0,
+      "target": "a wildlife holiday",
+      "pos": "n.phr",
+      "vi": "du lịch động vật hoang dã",
+      "exp": "wildlife holiday = du lịch khám phá động vật hoang dã."
+    },
+    {
+      "type": "active",
+      "q": "Whenever I travel to a new province, I always visit night markets to _____ such as noodles and street snacks.",
+      "opts": [
+        "go shopping",
+        "stay with a host family",
+        "try local food",
+        "visit water parks"
+      ],
+      "a": 2,
+      "target": "try local food",
+      "pos": "v.phr",
+      "vi": "thử món ăn địa phương",
+      "exp": "try local food = thử món ăn địa phương."
+    },
+    {
+      "type": "active",
+      "q": "At the countryside ranch, visitors can _____ along quiet trails. (Chọn collocation đúng)",
+      "opts": [
+        "go on horse-riding",
+        "visit horse-riding",
+        "try horse-riding",
+        "go horse-riding"
+      ],
+      "a": 3,
+      "target": "go horse-riding",
+      "pos": "v.phr",
+      "vi": "đi cưỡi ngựa",
+      "exp": "Dùng go + V-ing → go horse-riding."
+    },
+    {
+      "type": "active",
+      "q": "Children love trips where they can _____ to slide down tall tubes and splash around in giant pools.",
+      "opts": [
+        "go mountain climbing",
+        "visit water parks",
+        "see famous buildings",
+        "go on cultural visits"
+      ],
+      "a": 1,
+      "target": "visit water parks",
+      "pos": "v.phr",
+      "vi": "đi công viên nước",
+      "exp": "visit water parks = đi công viên nước."
+    },
+    {
+      "type": "active",
+      "q": "You need strong boots, warm clothes, and good fitness before you _____. (Chọn collocation đúng)",
+      "opts": [
+        "go mountain climbing",
+        "go on mountain climbing",
+        "stay mountain climbing",
+        "visit mountain climbing"
+      ],
+      "a": 0,
+      "target": "go mountain climbing",
+      "pos": "v.phr",
+      "vi": "leo núi",
+      "exp": "Dùng go + V-ing → go mountain climbing."
+    },
+    {
+      "type": "active",
+      "q": "We decided to _____ through the countryside so we could ride past rice fields and stop for photos.",
+      "opts": [
+        "go a cycling tour",
+        "try a cycling tour",
+        "go on a cycling tour",
+        "stay with a cycling tour"
+      ],
+      "a": 2,
+      "target": "go on a cycling tour",
+      "pos": "v.phr",
+      "vi": "đạp xe tham quan",
+      "exp": "Dùng go on + chuyến đi → go on a cycling tour."
+    },
+    {
+      "type": "active",
+      "q": "Before flying home, tourists often _____ at duty-free stores to buy souvenirs and gifts.",
+      "opts": [
+        "go shopping",
+        "go on shopping",
+        "visit shopping",
+        "see shopping"
+      ],
+      "a": 0,
+      "target": "go shopping",
+      "pos": "v.phr",
+      "vi": "đi mua sắm",
+      "exp": "Dùng go + V-ing → go shopping."
+    },
+    {
+      "type": "active",
+      "q": "On our first afternoon in London, we walked around the centre to _____ like Big Ben and Tower Bridge.",
+      "opts": [
+        "try famous buildings",
+        "go famous buildings",
+        "stay with famous buildings",
+        "see famous buildings"
+      ],
+      "a": 3,
+      "target": "see famous buildings",
+      "pos": "v.phr",
+      "vi": "ngắm công trình nổi tiếng",
+      "exp": "see famous buildings = ngắm các công trình nổi tiếng."
+    },
+    {
+      "type": "active",
+      "q": "Because we stayed in Hanoi for a whole week, we had time to _____ to nearby places, leaving in the morning and returning each evening.",
+      "opts": [
+        "go day trips",
+        "go on day trips",
+        "stay day trips",
+        "try day trips"
+      ],
+      "a": 1,
+      "target": "go on day trips",
+      "pos": "v.phr",
+      "vi": "đi chơi trong ngày",
+      "exp": "Dùng go on + chuyến đi → go on day trips (đi chơi trong ngày)."
+    },
+    {
+      "type": "active",
+      "q": "To save money and practise speaking English at dinner, Lan chose to _____ instead of booking a hotel.",
+      "opts": [
+        "visit a host family",
+        "go on a host family",
+        "stay with a host family",
+        "go a host family"
+      ],
+      "a": 2,
+      "target": "stay with a host family",
+      "pos": "v.phr",
+      "vi": "ở cùng gia đình bản xứ",
+      "exp": "stay with a host family = ở cùng gia đình bản xứ."
+    },
+    {
+      "type": "active",
+      "q": "Tourists usually buy a city map so they can easily find and _____ like old temples, castles, and historic squares.",
+      "opts": [
+        "visit local attractions",
+        "go local attractions",
+        "stay with local attractions",
+        "go on local attractions"
+      ],
+      "a": 0,
+      "target": "visit local attractions",
+      "pos": "v.phr",
+      "vi": "thăm điểm du lịch địa phương",
+      "exp": "visit local attractions = thăm các điểm du lịch địa phương."
+    },
+    {
+      "type": "active",
+      "q": "Da Nang has become a top holiday _____ in central Vietnam because it has beaches, bridges, and great food.",
+      "opts": [
+        "guesthouse",
+        "admission",
+        "accommodation",
+        "destination"
+      ],
+      "a": 3,
+      "target": "destination",
+      "pos": "n",
+      "vi": "điểm đến du lịch",
+      "exp": "destination = điểm đến du lịch."
+    },
+    {
+      "type": "active",
+      "q": "Which sentence uses accommodation correctly?",
+      "opts": [
+        "We booked two nice accommodations near the sea.",
+        "Good accommodation is expensive in July.",
+        "The hotel has many comfortable accommodations for rent.",
+        "An accommodation near the station are cheap."
+      ],
+      "a": 1,
+      "target": "accommodation",
+      "pos": "n (U)",
+      "vi": "chỗ ở",
+      "exp": "accommodation là danh từ không đếm được (không thêm -s, đi với động từ số ít)."
+    },
+    {
+      "type": "active",
+      "q": "Families who want pools, a private beach, a spa, and kids' clubs all in one place usually stay at a _____.",
+      "opts": [
+        "resort",
+        "harbour",
+        "venue",
+        "guesthouse"
+      ],
+      "a": 0,
+      "target": "resort",
+      "pos": "n",
+      "vi": "khu nghỉ dưỡng",
+      "exp": "resort = khu nghỉ dưỡng đầy đủ dịch vụ."
+    },
+    {
+      "type": "active",
+      "q": "A small, friendly, low-cost place to stay — simpler and cheaper than a big hotel — is a _____.",
+      "opts": [
+        "skyscraper",
+        "resort",
+        "guesthouse",
+        "water park"
+      ],
+      "a": 2,
+      "target": "guesthouse",
+      "pos": "n",
+      "vi": "nhà nghỉ bình dân",
+      "exp": "guesthouse = nhà nghỉ bình dân."
+    },
+    {
+      "type": "active",
+      "q": "The five-star hotel offers excellent _____, including two swimming pools, a modern gym, and tennis courts.",
+      "opts": [
+        "crowds",
+        "facilities",
+        "destinations",
+        "brochures"
+      ],
+      "a": 1,
+      "target": "facilities",
+      "pos": "n (pl)",
+      "vi": "tiện ích, cơ sở vật chất",
+      "exp": "facilities = tiện ích, cơ sở vật chất (luôn ở dạng số nhiều trong ngữ cảnh này)."
+    },
+    {
+      "type": "active",
+      "q": "Unlike the noisy city centre, the tiny village in the mountains feels calm and _____.",
+      "opts": [
+        "crowded",
+        "boring",
+        "peaceful",
+        "scary"
+      ],
+      "a": 2,
+      "target": "peaceful",
+      "pos": "adj",
+      "vi": "yên bình",
+      "exp": "peaceful = yên bình (trái nghĩa noisy/crowded)."
+    },
+    {
+      "type": "active",
+      "q": "In summer, the main beach gets so _____ that it is hard to find an empty spot to sit.",
+      "opts": [
+        "peaceful",
+        "delicious",
+        "natural",
+        "crowded"
+      ],
+      "a": 3,
+      "target": "crowded",
+      "pos": "adj",
+      "vi": "đông đúc",
+      "exp": "crowded = đông đúc."
+    },
+    {
+      "type": "active",
+      "q": "Phu Quoc is very popular _____ both local and foreign tourists. (Chọn giới từ đúng)",
+      "opts": [
+        "with",
+        "at",
+        "of",
+        "for"
+      ],
+      "a": 0,
+      "target": "popular with",
+      "pos": "phr",
+      "vi": "được ưa chuộng bởi",
+      "exp": "Cấu trúc cố định: popular with + nhóm người."
+    },
+    {
+      "type": "active",
+      "q": "Hoi An is famous _____ its ancient yellow houses and colourful lanterns. (Chọn giới từ đúng)",
+      "opts": [
+        "with",
+        "for",
+        "to",
+        "in"
+      ],
+      "a": 1,
+      "target": "famous for",
+      "pos": "phr",
+      "vi": "nổi tiếng về",
+      "exp": "Cấu trúc cố định: famous for + nét đặc trưng/lý do."
+    },
+    {
+      "type": "active",
+      "q": "Visiting museums, old temples, and traditional dance shows are examples of _____ activities.",
+      "opts": [
+        "delicious",
+        "natural",
+        "cultural",
+        "crowded"
+      ],
+      "a": 2,
+      "target": "cultural",
+      "pos": "adj",
+      "vi": "thuộc về văn hóa",
+      "exp": "cultural = thuộc về văn hóa."
+    },
+    {
+      "type": "active",
+      "q": "During Tet, families wear classic clothes and cook _____ dishes that have been passed down for generations.",
+      "opts": [
+        "crowded",
+        "boring",
+        "modern",
+        "traditional"
+      ],
+      "a": 3,
+      "target": "traditional",
+      "pos": "adj",
+      "vi": "truyền thống",
+      "exp": "traditional = truyền thống."
+    },
+    {
+      "type": "active",
+      "q": "The fresh seafood soup at that small harbour restaurant was absolutely _____ — we ordered another bowl!",
+      "opts": [
+        "delicious",
+        "boring",
+        "crowded",
+        "affordable"
+      ],
+      "a": 0,
+      "target": "delicious",
+      "pos": "adj",
+      "vi": "ngon miệng",
+      "exp": "delicious = rất ngon miệng."
+    },
+    {
+      "type": "active",
+      "q": "Rather than visiting theme parks, Khoa loves hiking through forests and lakes to enjoy the _____ beauty of the area.",
+      "opts": [
+        "boring",
+        "natural",
+        "crowded",
+        "cultural"
+      ],
+      "a": 1,
+      "target": "natural",
+      "pos": "adj",
+      "vi": "tự nhiên",
+      "exp": "natural = tự nhiên, thuộc thiên nhiên."
+    },
+    {
+      "type": "active",
+      "q": "Sara hated the long bus tour because nothing exciting happened — she said it was really _____.",
+      "opts": [
+        "interesting",
+        "delicious",
+        "boring",
+        "fun"
+      ],
+      "a": 2,
+      "target": "boring",
+      "pos": "adj",
+      "vi": "nhàm chán",
+      "exp": "boring = nhàm chán (trái nghĩa interesting/fun)."
+    },
+    {
+      "type": "passive",
+      "q": "If a passage says \"most students can afford this trip\", it means they _____.",
+      "opts": [
+        "want to cancel it",
+        "can teach the tour",
+        "must book early",
+        "have enough money to pay for it"
+      ],
+      "a": 3,
+      "target": "afford",
+      "pos": "v",
+      "vi": "đủ tiền chi trả",
+      "exp": "afford = have enough money to pay for (đủ tiền chi trả)."
+    },
+    {
+      "type": "passive",
+      "q": "Which word is a synonym for purchase?",
+      "opts": [
+        "buy",
+        "pack",
+        "borrow",
+        "reserve"
+      ],
+      "a": 0,
+      "target": "purchase",
+      "pos": "v",
+      "vi": "mua",
+      "exp": "purchase = buy (mua); bị động: be sold."
+    },
+    {
+      "type": "passive",
+      "q": "\"Tickets are sold at the gate.\" Which word in the passage matches gate?",
+      "opts": [
+        "lift",
+        "entrance",
+        "harbour",
+        "floor"
+      ],
+      "a": 1,
+      "target": "entrance",
+      "pos": "n",
+      "vi": "cổng vào, lối vào",
+      "exp": "entrance = gate (cổng vào)."
+    },
+    {
+      "type": "passive",
+      "q": "\"Visitors can admire ancient paintings inside the hall.\" What does admire mean?",
+      "opts": [
+        "paint quickly",
+        "buy online",
+        "look at with enjoyment",
+        "carry outside"
+      ],
+      "a": 2,
+      "target": "admire",
+      "pos": "v",
+      "vi": "chiêm ngưỡng, ngắm nhìn",
+      "exp": "admire = look at with enjoyment (chiêm ngưỡng, ngắm nhìn)."
+    },
+    {
+      "type": "passive",
+      "q": "In an IELTS Reading question, \"large numbers of people\" is a paraphrase of _____.",
+      "opts": [
+        "huge crowds",
+        "all ages",
+        "local residents",
+        "working farms"
+      ],
+      "a": 0,
+      "target": "huge crowds",
+      "pos": "n.phr",
+      "vi": "đám đông lớn",
+      "exp": "huge crowds = large numbers of people (đám đông lớn)."
+    },
+    {
+      "type": "passive",
+      "q": "\"The tower is built from glass and steel\" paraphrases which phrase?",
+      "opts": [
+        "is close to",
+        "is famous for",
+        "is reserved by",
+        "is made of"
+      ],
+      "a": 3,
+      "target": "be made of",
+      "pos": "phr",
+      "vi": "được làm từ",
+      "exp": "be made of = be built from (được làm/xây từ)."
+    },
+    {
+      "type": "passive",
+      "q": "If tourists explore the museum on their own, they visit it _____.",
+      "opts": [
+        "with a big group",
+        "alone, without a group",
+        "only on Sundays",
+        "with a free guide"
+      ],
+      "a": 1,
+      "target": "on their own",
+      "pos": "phr",
+      "vi": "một mình, tự túc",
+      "exp": "on their own = alone / without a group (một mình, tự túc)."
+    },
+    {
+      "type": "passive",
+      "q": "Which question phrase matches \"can enter for free\"?",
+      "opts": [
+        "extra fee",
+        "high-speed lift",
+        "free entry",
+        "half-price meal"
+      ],
+      "a": 2,
+      "target": "enter for free",
+      "pos": "phr",
+      "vi": "vào cửa miễn phí",
+      "exp": "enter for free = free entry / pay nothing (vào cửa miễn phí)."
+    },
+    {
+      "type": "passive",
+      "q": "What is the closest meaning of venue?",
+      "opts": [
+        "a place where an event is held",
+        "the price of a ticket",
+        "a person who leads tours",
+        "a type of ship"
+      ],
+      "a": 0,
+      "target": "venue",
+      "pos": "n",
+      "vi": "địa điểm tổ chức sự kiện",
+      "exp": "venue = địa điểm tổ chức sự kiện."
+    },
+    {
+      "type": "passive",
+      "q": "\"Maps and audio guides are available at the front desk.\" This means they _____.",
+      "opts": [
+        "are forbidden",
+        "are broken",
+        "are very expensive",
+        "are ready to get or use"
+      ],
+      "a": 3,
+      "target": "available",
+      "pos": "adj",
+      "vi": "có sẵn",
+      "exp": "available = có sẵn (để lấy/sử dụng)."
+    },
+    {
+      "type": "passive",
+      "q": "If breakfast is included in the $180 tour price, you _____.",
+      "opts": [
+        "have to cook it yourself",
+        "don't pay extra for it",
+        "cannot eat breakfast",
+        "must pay an extra fee"
+      ],
+      "a": 1,
+      "target": "included",
+      "pos": "adj",
+      "vi": "đã bao gồm",
+      "exp": "included = already in the total price (đã bao gồm)."
+    },
+    {
+      "type": "passive",
+      "q": "Which word is the OPPOSITE of luxury accommodation?",
+      "opts": [
+        "famous",
+        "quiet",
+        "basic",
+        "ancient"
+      ],
+      "a": 2,
+      "target": "luxury",
+      "pos": "adj",
+      "vi": "sang trọng, xa xỉ",
+      "exp": "luxury (sang trọng, xa xỉ) ≠ basic (cơ bản, bình dân)."
+    },
+    {
+      "type": "passive",
+      "q": "The club offers a variety of water sports. This phrase means _____.",
+      "opts": [
+        "only one water sport",
+        "no water sports",
+        "dangerous water sports",
+        "many different types of water sports"
+      ],
+      "a": 3,
+      "target": "a variety of",
+      "pos": "phr",
+      "vi": "nhiều loại khác nhau",
+      "exp": "a variety of = many different types of (nhiều loại khác nhau)."
+    },
+    {
+      "type": "passive",
+      "q": "\"Admission to the summer concert is free.\" Here, admission refers to _____.",
+      "opts": [
+        "the cost or ticket to enter",
+        "the name of the singer",
+        "the weather outside",
+        "the car park"
+      ],
+      "a": 0,
+      "target": "admission",
+      "pos": "n",
+      "vi": "vé / phí vào cổng",
+      "exp": "admission = vé / phí vào cổng."
+    },
+    {
+      "type": "passive",
+      "q": "\"Booking is essential for the Friday workshop.\" This means _____.",
+      "opts": [
+        "booking is optional",
+        "you cannot join without booking",
+        "you should arrive late",
+        "tickets are always free"
+      ],
+      "a": 1,
+      "target": "essential",
+      "pos": "adj",
+      "vi": "thiết yếu, bắt buộc",
+      "exp": "essential = necessary / bắt buộc."
+    },
+    {
+      "type": "passive",
+      "q": "Calling to book by phone costs a $5 fee. What is a fee?",
+      "opts": [
+        "a free gift",
+        "a holiday photo",
+        "a charge / payment for a service",
+        "a hotel room"
+      ],
+      "a": 2,
+      "target": "fee",
+      "pos": "n",
+      "vi": "lệ phí, phí phát sinh",
+      "exp": "fee = lệ phí, phí dịch vụ."
+    },
+    {
+      "type": "passive",
+      "q": "After months of stressful exams, Minh just wants to get away from it all. He wants to _____.",
+      "opts": [
+        "stay at the office",
+        "invite huge crowds",
+        "buy more textbooks",
+        "escape from busy daily life"
+      ],
+      "a": 3,
+      "target": "get away from it all",
+      "pos": "phr",
+      "vi": "trốn khỏi nhịp sống bận rộn",
+      "exp": "get away from it all = escape from busy daily life (trốn khỏi nhịp sống bận rộn)."
+    },
+    {
+      "type": "passive",
+      "q": "Our hiking tours are led by qualified local guides. This means the guides are _____.",
+      "opts": [
+        "trained and experienced",
+        "completely new learners",
+        "tourists from abroad",
+        "cheap to hire"
+      ],
+      "a": 0,
+      "target": "qualified",
+      "pos": "adj",
+      "vi": "đủ năng lực, có chuyên môn",
+      "exp": "qualified = trained and experienced (đủ năng lực, có chuyên môn)."
+    },
+    {
+      "type": "passive",
+      "q": "Which phrase has the same meaning as reserve a seat?",
+      "opts": [
+        "cancel a trip",
+        "book in advance",
+        "leave immediately",
+        "stand outside"
+      ],
+      "a": 1,
+      "target": "reserve",
+      "pos": "v",
+      "vi": "đặt trước",
+      "exp": "reserve = book in advance (đặt trước)."
+    },
+    {
+      "type": "passive",
+      "q": "\"The food festival runs over three days.\" What does runs over mean here?",
+      "opts": [
+        "moves at high speed",
+        "finishes before noon",
+        "lasts for",
+        "costs too much"
+      ],
+      "a": 2,
+      "target": "runs over",
+      "pos": "phr v",
+      "vi": "kéo dài trong khoảng",
+      "exp": "runs over = lasts for (kéo dài trong khoảng thời gian)."
+    },
+    {
+      "type": "passive",
+      "q": "Students travelling on a budget try to _____.",
+      "opts": [
+        "buy the most expensive package",
+        "stay only at five-star resorts",
+        "spend as much money as possible",
+        "keep costs low and save money"
+      ],
+      "a": 3,
+      "target": "on a budget",
+      "pos": "phr",
+      "vi": "tiết kiệm, ngân sách hạn hẹp",
+      "exp": "on a budget = tiết kiệm, ngân sách hạn hẹp."
+    },
+    {
+      "type": "passive",
+      "q": "In British English (often used in IELTS), the ground floor is _____.",
+      "opts": [
+        "the level at street level (tầng trệt)",
+        "the roof of the building",
+        "the top floor",
+        "the underground car park"
+      ],
+      "a": 0,
+      "target": "ground floor",
+      "pos": "n",
+      "vi": "tầng trệt",
+      "exp": "ground floor = tầng trệt (khác first floor trong tiếng Anh-Anh)."
+    },
+    {
+      "type": "passive",
+      "q": "Boats and yachts stop safely for the night in a small _____.",
+      "opts": [
+        "skyscraper",
+        "harbour",
+        "pine forest",
+        "cabin"
+      ],
+      "a": 1,
+      "target": "harbour",
+      "pos": "n",
+      "vi": "bến cảng",
+      "exp": "harbour = bến cảng."
+    },
+    {
+      "type": "passive",
+      "q": "A resident of a building or city is someone who _____.",
+      "opts": [
+        "visits for one weekend",
+        "builds the skyscraper",
+        "lives there",
+        "takes photos outside"
+      ],
+      "a": 2,
+      "target": "resident",
+      "pos": "n",
+      "vi": "cư dân",
+      "exp": "resident = cư dân (người sinh sống tại đó)."
+    },
+    {
+      "type": "passive",
+      "q": "Buildings that are very old and important to a country's history are described as _____.",
+      "opts": [
+        "unlimited",
+        "scary",
+        "festive",
+        "historic"
+      ],
+      "a": 3,
+      "target": "historic",
+      "pos": "adj",
+      "vi": "lâu đời, mang tính lịch sử",
+      "exp": "historic = lâu đời, mang tính lịch sử."
+    },
+    {
+      "type": "passive",
+      "q": "\"The city kicks off the lantern festival this Friday.\" Kick off means _____.",
+      "opts": [
+        "start / open an event",
+        "cancel an event",
+        "pay for tickets",
+        "clean up afterwards"
+      ],
+      "a": 0,
+      "target": "kick off",
+      "pos": "phr v",
+      "vi": "khai mạc, bắt đầu",
+      "exp": "kick off = bắt đầu, khai mạc."
+    },
+    {
+      "type": "passive",
+      "q": "\"You cannot turn up without a booking.\" What does turn up mean?",
+      "opts": [
+        "leave early",
+        "arrive / appear",
+        "make a phone call",
+        "raise the price"
+      ],
+      "a": 1,
+      "target": "turn up",
+      "pos": "phr v",
+      "vi": "đến, xuất hiện",
+      "exp": "turn up = đến, xuất hiện."
+    },
+    {
+      "type": "passive",
+      "q": "\"Her style emerged from local folk art\" is closest in meaning to _____.",
+      "opts": [
+        "destroyed",
+        "forgot about",
+        "was influenced by",
+        "cost more than"
+      ],
+      "a": 2,
+      "target": "emerged from",
+      "pos": "phr v",
+      "vi": "bắt nguồn từ",
+      "exp": "emerged from = bắt nguồn từ / bị ảnh hưởng bởi (influenced by)."
+    },
+    {
+      "type": "passive",
+      "q": "\"The $95 price does not cover lunch or dinner.\" Here, cover means _____.",
+      "opts": [
+        "hide",
+        "cook",
+        "serve late",
+        "include the cost of"
+      ],
+      "a": 3,
+      "target": "cover",
+      "pos": "v",
+      "vi": "bao gồm chi phí",
+      "exp": "cover = include the cost of (bao gồm chi phí)."
+    },
+    {
+      "type": "passive",
+      "q": "In \"We organise evening trips to plays and concerts\", the word plays means _____.",
+      "opts": [
+        "stage dramas (vở kịch)",
+        "sports games",
+        "musical instruments",
+        "children's toys"
+      ],
+      "a": 0,
+      "target": "play",
+      "pos": "n",
+      "vi": "vở kịch",
+      "exp": "Bẫy từ loại: play (n) ở đây nghĩa là vở kịch, không phải động từ chơi."
+    }
+  ],
+  "localDict": {
+    "a beach holiday": [
+      "phr",
+      "kỳ nghỉ biển"
+    ],
+    "beach holiday": [
+      "n",
+      "kỳ nghỉ biển"
+    ],
+    "a city break": [
+      "phr",
+      "kỳ nghỉ ngắn ở thành phố"
+    ],
+    "city break": [
+      "n",
+      "kỳ nghỉ ngắn ở thành phố"
+    ],
+    "an adventure holiday": [
+      "phr",
+      "kỳ nghỉ mạo hiểm"
+    ],
+    "adventure holiday": [
+      "n",
+      "kỳ nghỉ mạo hiểm"
+    ],
+    "a language exchange": [
+      "phr",
+      "chương trình trao đổi ngôn ngữ"
+    ],
+    "language exchange": [
+      "n",
+      "trao đổi ngôn ngữ"
+    ],
+    "a family holiday": [
+      "phr",
+      "kỳ nghỉ gia đình"
+    ],
+    "family holiday": [
+      "n",
+      "kỳ nghỉ gia đình"
+    ],
+    "a wildlife holiday": [
+      "phr",
+      "du lịch động vật hoang dã"
+    ],
+    "wildlife holiday": [
+      "n",
+      "du lịch động vật hoang dã"
+    ],
+    "horse-riding": [
+      "n",
+      "cưỡi ngựa"
+    ],
+    "go horse-riding": [
+      "phr",
+      "đi cưỡi ngựa"
+    ],
+    "water park": [
+      "n",
+      "công viên nước"
+    ],
+    "water parks": [
+      "n",
+      "công viên nước"
+    ],
+    "mountain climbing": [
+      "n",
+      "leo núi"
+    ],
+    "cycling tour": [
+      "n",
+      "chuyến đạp xe tham quan"
+    ],
+    "beach resort": [
+      "n",
+      "khu nghỉ dưỡng biển"
+    ],
+    "beach resorts": [
+      "n",
+      "các khu nghỉ dưỡng biển"
+    ],
+    "famous buildings": [
+      "phr",
+      "các công trình nổi tiếng"
+    ],
+    "day trip": [
+      "n",
+      "chuyến đi trong ngày"
+    ],
+    "day trips": [
+      "n",
+      "các chuyến đi trong ngày"
+    ],
+    "cultural visits": [
+      "phr",
+      "chuyến tham quan văn hóa"
+    ],
+    "cultural trip": [
+      "n",
+      "chuyến đi văn hóa"
+    ],
+    "host family": [
+      "n",
+      "gia đình bản xứ"
+    ],
+    "local attractions": [
+      "phr",
+      "các điểm tham quan địa phương"
+    ],
+    "local food": [
+      "n",
+      "món ăn địa phương"
+    ],
+    "traditional food": [
+      "n",
+      "món ăn truyền thống"
+    ],
+    "destination": [
+      "n",
+      "điểm đến du lịch"
+    ],
+    "destinations": [
+      "n",
+      "các điểm đến du lịch"
+    ],
+    "accommodation": [
+      "n",
+      "chỗ ở"
+    ],
+    "resort": [
+      "n",
+      "khu nghỉ dưỡng"
+    ],
+    "guesthouse": [
+      "n",
+      "nhà nghỉ bình dân"
+    ],
+    "facilities": [
+      "n",
+      "tiện ích, cơ sở vật chất"
+    ],
+    "peaceful": [
+      "adj",
+      "yên bình, thanh bình"
+    ],
+    "crowded": [
+      "adj",
+      "đông đúc"
+    ],
+    "popular": [
+      "adj",
+      "phổ biến, được ưa chuộng"
+    ],
+    "famous": [
+      "adj",
+      "nổi tiếng"
+    ],
+    "cultural": [
+      "adj",
+      "thuộc về văn hóa"
+    ],
+    "traditional": [
+      "adj",
+      "truyền thống"
+    ],
+    "delicious": [
+      "adj",
+      "ngon miệng"
+    ],
+    "natural": [
+      "adj",
+      "tự nhiên, thiên nhiên"
+    ],
+    "boring": [
+      "adj",
+      "nhàm chán"
+    ],
+    "quieter": [
+      "adj",
+      "yên tĩnh hơn"
+    ],
+    "quiet": [
+      "adj",
+      "yên tĩnh"
+    ],
+    "cozy": [
+      "adj",
+      "ấm cúng, thoải mái"
+    ],
+    "cosy": [
+      "adj",
+      "ấm cúng, thoải mái"
+    ],
+    "pine forest": [
+      "n",
+      "rừng thông"
+    ],
+    "pine forests": [
+      "n",
+      "những khu rừng thông"
+    ],
+    "recommend": [
+      "v",
+      "giới thiệu, khuyên dùng"
+    ],
+    "instead of": [
+      "prep",
+      "thay vì"
+    ],
+    "afford": [
+      "v",
+      "đủ tiền chi trả"
+    ],
+    "affordable": [
+      "adj",
+      "giá cả phải chăng"
+    ],
+    "purchase": [
+      "v",
+      "mua"
+    ],
+    "purchased": [
+      "v",
+      "được mua"
+    ],
+    "entrance": [
+      "n",
+      "cổng vào, lối vào"
+    ],
+    "admire": [
+      "v",
+      "chiêm ngưỡng, ngắm nhìn"
+    ],
+    "huge crowds": [
+      "phr",
+      "đám đông rất lớn"
+    ],
+    "be made of": [
+      "phr",
+      "được làm từ"
+    ],
+    "made of": [
+      "phr",
+      "được làm từ"
+    ],
+    "on their own": [
+      "phr",
+      "một mình, tự túc"
+    ],
+    "enter for free": [
+      "phr",
+      "vào cửa miễn phí"
+    ],
+    "venue": [
+      "n",
+      "địa điểm tổ chức sự kiện"
+    ],
+    "available": [
+      "adj",
+      "có sẵn"
+    ],
+    "includes": [
+      "v",
+      "bao gồm"
+    ],
+    "included": [
+      "adj",
+      "đã bao gồm"
+    ],
+    "luxury": [
+      "adj",
+      "sang trọng, xa xỉ"
+    ],
+    "find out": [
+      "phr v",
+      "tìm hiểu, khám phá"
+    ],
+    "dinosaur": [
+      "n",
+      "khủng long"
+    ],
+    "model": [
+      "n",
+      "mô hình"
+    ],
+    "explore": [
+      "v",
+      "khám phá"
+    ],
+    "ground floor": [
+      "n",
+      "tầng trệt"
+    ],
+    "adult": [
+      "n",
+      "người lớn"
+    ],
+    "adults": [
+      "n",
+      "người lớn"
+    ],
+    "historic": [
+      "adj",
+      "lâu đời, mang tính lịch sử"
+    ],
+    "tourist attraction": [
+      "n",
+      "điểm thu hút khách du lịch"
+    ],
+    "tourist attractions": [
+      "n",
+      "các điểm thu hút khách du lịch"
+    ],
+    "all ages": [
+      "phr",
+      "mọi lứa tuổi"
+    ],
+    "ride": [
+      "n",
+      "trò chơi cảm giác mạnh"
+    ],
+    "rides": [
+      "n",
+      "các trò chơi cảm giác mạnh"
+    ],
+    "scary": [
+      "adj",
+      "đáng sợ, hồi hộp"
+    ],
+    "travels at": [
+      "phr",
+      "di chuyển với tốc độ"
+    ],
+    "serve": [
+      "v",
+      "phục vụ"
+    ],
+    "serving": [
+      "v",
+      "phục vụ"
+    ],
+    "festive": [
+      "adj",
+      "mang không khí lễ hội"
+    ],
+    "celebrate": [
+      "v",
+      "ăn mừng, kỷ niệm"
+    ],
+    "fireworks": [
+      "n",
+      "pháo hoa"
+    ],
+    "unlimited": [
+      "adj",
+      "không giới hạn"
+    ],
+    "option": [
+      "n",
+      "sự lựa chọn"
+    ],
+    "wonder": [
+      "n",
+      "kỳ quan"
+    ],
+    "skyscraper": [
+      "n",
+      "tòa nhà chọc trời"
+    ],
+    "metal": [
+      "n",
+      "kim loại"
+    ],
+    "lift": [
+      "n",
+      "thang máy"
+    ],
+    "high-speed lift": [
+      "n",
+      "thang máy tốc độ cao"
+    ],
+    "well-known": [
+      "adj",
+      "nổi tiếng"
+    ],
+    "resident": [
+      "n",
+      "cư dân"
+    ],
+    "residents": [
+      "n",
+      "các cư dân"
+    ],
+    "apartment": [
+      "n",
+      "căn hộ"
+    ],
+    "apartments": [
+      "n",
+      "các căn hộ"
+    ],
+    "apart from": [
+      "prep",
+      "ngoài... ra"
+    ],
+    "special occasion": [
+      "n",
+      "dịp đặc biệt"
+    ],
+    "special occasions": [
+      "n",
+      "các dịp đặc biệt"
+    ],
+    "gather": [
+      "v",
+      "tụ tập, tập trung"
+    ],
+    "inspire": [
+      "v",
+      "truyền cảm hứng"
+    ],
+    "inspires": [
+      "v",
+      "truyền cảm hứng"
+    ],
+    "kick off": [
+      "phr v",
+      "bắt đầu, khai mạc"
+    ],
+    "kicks off": [
+      "phr v",
+      "bắt đầu, khai mạc"
+    ],
+    "fair": [
+      "n",
+      "hội chợ"
+    ],
+    "cuisine": [
+      "n",
+      "ẩm thực"
+    ],
+    "scheduled": [
+      "adj",
+      "được lên lịch"
+    ],
+    "ring": [
+      "v",
+      "gọi điện"
+    ],
+    "reserve": [
+      "v",
+      "đặt trước"
+    ],
+    "fee": [
+      "n",
+      "lệ phí, phí"
+    ],
+    "essential": [
+      "adj",
+      "thiết yếu, bắt buộc"
+    ],
+    "admission": [
+      "n",
+      "vé / phí vào cổng"
+    ],
+    "production": [
+      "n",
+      "vở diễn, tác phẩm dàn dựng"
+    ],
+    "performance": [
+      "n",
+      "buổi biểu diễn"
+    ],
+    "session": [
+      "n",
+      "buổi học, phiên tập"
+    ],
+    "sessions": [
+      "n",
+      "các buổi học"
+    ],
+    "sculpture": [
+      "n",
+      "tác phẩm điêu khắc"
+    ],
+    "sculptures": [
+      "n",
+      "các tác phẩm điêu khắc"
+    ],
+    "collection": [
+      "n",
+      "bộ sưu tập"
+    ],
+    "emerged from": [
+      "phr v",
+      "bắt nguồn từ"
+    ],
+    "specimen": [
+      "n",
+      "mẫu vật"
+    ],
+    "specimens": [
+      "n",
+      "các mẫu vật"
+    ],
+    "runs over": [
+      "phr v",
+      "kéo dài trong"
+    ],
+    "a variety of": [
+      "phr",
+      "nhiều loại khác nhau"
+    ],
+    "get away from it all": [
+      "phr",
+      "đi trốn khỏi nhịp sống bận rộn"
+    ],
+    "qualified": [
+      "adj",
+      "đủ năng lực, có chuyên môn"
+    ],
+    "highland": [
+      "n",
+      "vùng cao nguyên"
+    ],
+    "escape": [
+      "n",
+      "kỳ nghỉ ngắn thư giãn"
+    ],
+    "retreat": [
+      "n",
+      "nơi nghỉ dưỡng"
+    ],
+    "wooden cabin": [
+      "n",
+      "nhà gỗ nhỏ"
+    ],
+    "wooden cabins": [
+      "n",
+      "những căn nhà gỗ nhỏ"
+    ],
+    "transport": [
+      "n",
+      "phương tiện di chuyển / đưa đón"
+    ],
+    "snorkelling": [
+      "n",
+      "lặn ống thở"
+    ],
+    "kayaking": [
+      "n",
+      "chèo thuyền kayak"
+    ],
+    "package": [
+      "n",
+      "gói du lịch trọn gói"
+    ],
+    "private": [
+      "adj",
+      "riêng tư"
+    ],
+    "sunset": [
+      "n",
+      "hoàng hôn"
+    ],
+    "on a budget": [
+      "phr",
+      "tiết kiệm, ngân sách hạn hẹp"
+    ],
+    "ancient": [
+      "adj",
+      "cổ kính"
+    ],
+    "social activities": [
+      "phr",
+      "hoạt động giao lưu"
+    ],
+    "basics": [
+      "n",
+      "kiến thức cơ bản"
+    ],
+    "silence": [
+      "n",
+      "sự yên tĩnh"
+    ],
+    "harbour": [
+      "n",
+      "bến cảng"
+    ],
+    "working farm": [
+      "n",
+      "trang trại đang hoạt động"
+    ],
+    "path": [
+      "n",
+      "đường mòn, lối đi bộ"
+    ],
+    "paths": [
+      "n",
+      "các đường mòn"
+    ],
+    "experience": [
+      "v",
+      "trải nghiệm"
+    ],
+    "organise": [
+      "v",
+      "tổ chức"
+    ],
+    "nearby": [
+      "adj",
+      "gần đó"
+    ],
+    "cover": [
+      "v",
+      "bao gồm chi phí"
+    ],
+    "attend": [
+      "v",
+      "tham dự"
+    ],
+    "training": [
+      "n",
+      "khóa học, đào tạo"
+    ],
+    "opportunity": [
+      "n",
+      "cơ hội"
+    ],
+    "live alongside": [
+      "phr",
+      "sống cùng với"
+    ],
+    "turn up": [
+      "phr v",
+      "đến, xuất hiện"
+    ],
+    "influence": [
+      "v",
+      "ảnh hưởng, tác động"
+    ],
+    "try local food": [
+      "v.phr",
+      "thử món ăn địa phương"
+    ],
+    "try traditional food": [
+      "v.phr",
+      "thử món ăn truyền thống"
+    ],
+    "go mountain climbing": [
+      "v.phr",
+      "leo núi"
+    ],
+    "go on a cycling tour": [
+      "v.phr",
+      "đạp xe tham quan"
+    ],
+    "visit water parks": [
+      "v.phr",
+      "đi công viên nước"
+    ],
+    "visit beach resorts": [
+      "v.phr",
+      "tới khu nghỉ dưỡng biển"
+    ],
+    "go shopping": [
+      "v.phr",
+      "đi mua sắm"
+    ],
+    "see famous buildings": [
+      "v.phr",
+      "ngắm công trình nổi tiếng"
+    ],
+    "go on day trips": [
+      "v.phr",
+      "đi chơi trong ngày"
+    ],
+    "go on cultural visits": [
+      "v.phr",
+      "tham quan văn hóa"
+    ],
+    "go on a cultural trip": [
+      "v.phr",
+      "đi du lịch văn hóa"
+    ],
+    "stay with a host family": [
+      "v.phr",
+      "ở cùng gia đình bản xứ"
+    ],
+    "visit local attractions": [
+      "v.phr",
+      "thăm điểm du lịch địa phương"
+    ],
+    "fun": [
+      "adj",
+      "vui vẻ"
+    ],
+    "interesting": [
+      "adj",
+      "thú vị"
+    ],
+    "local": [
+      "adj",
+      "địa phương"
+    ],
+    "include": [
+      "v",
+      "bao gồm"
+    ],
+    "take a group tour": [
+      "phr",
+      "đi tour theo đoàn"
+    ],
+    "look out over": [
+      "phr v",
+      "nhìn ra bao quát"
+    ],
+    "view": [
+      "n",
+      "cảnh quan, tầm nhìn"
+    ],
+    "views": [
+      "n",
+      "cảnh quan, tầm nhìn"
+    ],
+    "last": [
+      "v",
+      "kéo dài"
+    ],
+    "lasts for": [
+      "phr",
+      "kéo dài trong"
+    ],
+    "series": [
+      "n",
+      "chuỗi (sự kiện, buổi diễn)"
+    ],
+    "play": [
+      "n",
+      "vở kịch (danh từ)"
+    ],
+    "plays": [
+      "n",
+      "các vở kịch"
+    ],
+    "be held at": [
+      "phr",
+      "được tổ chức tại"
+    ],
+    "scheduled for": [
+      "phr",
+      "được lên lịch vào"
+    ],
+    "available at the door": [
+      "phr",
+      "bán vé trực tiếp tại cửa"
+    ],
+    "for the night": [
+      "phr",
+      "qua đêm (= stay overnight)"
+    ],
+    "stay overnight": [
+      "phr",
+      "ở lại qua đêm"
+    ],
+    "book in advance": [
+      "phr",
+      "đặt trước"
+    ],
+    "free entry": [
+      "n.phr",
+      "vào cửa miễn phí"
+    ],
+    "opening celebrations": [
+      "n.phr",
+      "hoạt động khai mạc"
+    ],
+    "highlight": [
+      "n",
+      "điểm nổi bật"
+    ],
+    "length": [
+      "n",
+      "độ dài thời gian"
+    ],
+    "close by": [
+      "adj",
+      "gần đó (= nearby)"
+    ],
+    "entry ticket": [
+      "n.phr",
+      "vé vào cổng (= admission)"
+    ],
+    "natural environment": [
+      "n.phr",
+      "môi trường tự nhiên"
+    ],
+    "holiday destination": [
+      "n.phr",
+      "điểm đến nghỉ dưỡng"
+    ],
+    "tourist destination": [
+      "n.phr",
+      "điểm đến du lịch"
+    ],
+    "popular with": [
+      "phr",
+      "được ưa chuộng bởi"
+    ],
+    "famous for": [
+      "phr",
+      "nổi tiếng về"
+    ],
+    "alone": [
+      "adv",
+      "một mình"
+    ],
+    "without a group": [
+      "phr",
+      "không đi theo nhóm"
+    ],
+    "escape from busy daily life": [
+      "phr",
+      "trốn khỏi nhịp sống bận rộn"
+    ],
+    "trained and experienced": [
+      "phr",
+      "được đào tạo và giàu kinh nghiệm"
+    ],
+    "many different types of": [
+      "phr",
+      "nhiều loại khác nhau"
+    ],
+    "last but not least": [
+      "idm",
+      "cuối cùng nhưng không kém phần quan trọng"
+    ],
+    "be welcome to": [
+      "phr",
+      "được chào đón, thoải mái làm gì"
+    ],
+    "working farms": [
+      "n",
+      "các trang trại đang hoạt động"
+    ],
+    "outdoor concerts": [
+      "n.phr",
+      "các buổi hòa nhạc ngoài trời"
+    ],
+    "sunset boat trip": [
+      "n.phr",
+      "chuyến đi thuyền ngắm hoàng hôn"
+    ],
+    "water sports": [
+      "n.phr",
+      "các môn thể thao dưới nước"
+    ],
+    "traditional dishes": [
+      "n.phr",
+      "các món ăn truyền thống"
+    ],
+    "cultural activities": [
+      "n.phr",
+      "các hoạt động văn hóa"
+    ],
+    "cultural events": [
+      "n.phr",
+      "các sự kiện văn hóa"
+    ],
+    "dance shows": [
+      "n.phr",
+      "các buổi biểu diễn múa"
+    ],
+    "swimming pool": [
+      "n",
+      "hồ bơi"
+    ],
+    "tennis courts": [
+      "n",
+      "sân quần vợt"
+    ],
+    "visitor card": [
+      "n",
+      "thẻ khách tham quan"
+    ],
+    "pine trees": [
+      "n",
+      "cây thông"
+    ],
+    "dinosaur model": [
+      "n",
+      "mô hình khủng long"
+    ],
+    "family ticket": [
+      "n",
+      "vé gia đình"
+    ],
+    "phone app": [
+      "n",
+      "ứng dụng điện thoại"
+    ],
+    "theme park": [
+      "n",
+      "công viên giải trí"
+    ],
+    "local residents": [
+      "n.phr",
+      "cư dân địa phương"
+    ],
+    "special": [
+      "adj",
+      "đặc biệt"
+    ],
+    "occasion": [
+      "n",
+      "dịp"
+    ],
+    "museum": [
+      "n",
+      "bảo tàng"
+    ],
+    "museums": [
+      "n",
+      "các bảo tàng"
+    ],
+    "art gallery": [
+      "n",
+      "phòng trưng bày nghệ thuật"
+    ],
+    "art galleries": [
+      "n",
+      "các phòng trưng bày nghệ thuật"
+    ],
+    "castle": [
+      "n",
+      "lâu đài"
+    ],
+    "coach": [
+      "n",
+      "xe khách đường dài"
+    ],
+    "countryside": [
+      "n",
+      "vùng nông thôn"
+    ],
+    "camp": [
+      "v",
+      "cắm trại"
+    ],
+    "camped": [
+      "v",
+      "đã cắm trại"
+    ],
+    "fit": [
+      "adj",
+      "khỏe mạnh, dẻo dai"
+    ],
+    "dangerous": [
+      "adj",
+      "nguy hiểm"
+    ],
+    "surfing": [
+      "n",
+      "lướt sóng"
+    ],
+    "water-skiing": [
+      "n",
+      "lướt ván nước"
+    ],
+    "relaxing": [
+      "adj",
+      "thư giãn"
+    ],
+    "active": [
+      "adj",
+      "năng động"
+    ],
+    "outdoor": [
+      "adj",
+      "ngoài trời"
+    ],
+    "wild": [
+      "adj",
+      "hoang dã"
+    ],
+    "giraffe": [
+      "n",
+      "hươu cao cổ"
+    ],
+    "giraffes": [
+      "n",
+      "hươu cao cổ"
+    ],
+    "lion": [
+      "n",
+      "sư tử"
+    ],
+    "lions": [
+      "n",
+      "sư tử"
+    ],
+    "meals": [
+      "n",
+      "bữa ăn"
+    ],
+    "meal": [
+      "n",
+      "bữa ăn"
+    ],
+    "brochure": [
+      "n",
+      "tờ rơi giới thiệu"
+    ],
+    "advertisement": [
+      "n",
+      "mẫu quảng cáo"
+    ],
+    "advertisements": [
+      "n",
+      "các mẫu quảng cáo"
+    ],
+    "villages": [
+      "n",
+      "các ngôi làng"
+    ],
+    "village": [
+      "n",
+      "ngôi làng"
+    ],
+    "quietly": [
+      "adv",
+      "một cách yên tĩnh"
+    ],
+    "peacefully": [
+      "adv",
+      "một cách yên bình"
+    ],
+    "festival": [
+      "n",
+      "lễ hội"
+    ],
+    "midnight": [
+      "n",
+      "nửa đêm"
+    ],
+    "season": [
+      "n",
+      "mùa"
+    ],
+    "autumn": [
+      "n",
+      "mùa thu"
+    ],
+    "spring": [
+      "n",
+      "mùa xuân"
+    ],
+    "summer": [
+      "n",
+      "mùa hè"
+    ],
+    "winter": [
+      "n",
+      "mùa đông"
+    ],
+    "programme": [
+      "n",
+      "chương trình"
+    ],
+    "lessons": [
+      "n",
+      "các bài học / khóa học"
+    ],
+    "lesson": [
+      "n",
+      "bài học"
+    ],
+    "save": [
+      "v",
+      "tiết kiệm"
+    ],
+    "saves": [
+      "v",
+      "tiết kiệm"
+    ],
+    "extra": [
+      "adj",
+      "thêm, phát sinh"
+    ],
+    "cheaper": [
+      "adj",
+      "rẻ hơn"
+    ],
+    "cheap": [
+      "adj",
+      "rẻ"
+    ],
+    "luxury hotel": [
+      "n.phr",
+      "khách sạn sang trọng"
+    ],
+    "telephone booking": [
+      "n.phr",
+      "đặt vé qua điện thoại"
+    ],
+    "helmet": [
+      "n",
+      "mũ bảo hiểm"
+    ],
+    "helmets": [
+      "n",
+      "mũ bảo hiểm"
+    ],
+    "knee pads": [
+      "n.phr",
+      "đệm bảo vệ đầu gối"
+    ],
+    "cost": [
+      "v/n",
+      "có giá / chi phí"
+    ],
+    "costs": [
+      "v/n",
+      "có giá / chi phí"
+    ],
+    "charge": [
+      "n",
+      "phí, lệ phí"
+    ],
+    "built from": [
+      "phr",
+      "được xây / làm từ"
+    ],
+    "buy": [
+      "v",
+      "mua"
+    ],
+    "sold": [
+      "v",
+      "được bán"
+    ],
+    "gate": [
+      "n",
+      "cổng vào"
+    ],
+    "enjoy": [
+      "v",
+      "tận hưởng, thích"
+    ],
+    "wonderful": [
+      "adj",
+      "tuyệt vời"
+    ],
+    "stunning": [
+      "adj",
+      "đẹp choáng ngợp, ấn tượng"
+    ],
+    "magnificent": [
+      "adj",
+      "tráng lệ, lộng lẫy"
+    ],
+    "amazing": [
+      "adj",
+      "tuyệt vời, đáng kinh ngạc"
+    ],
+    "friendly": [
+      "adj",
+      "thân thiện"
+    ],
+    "comfortable": [
+      "adj",
+      "thoải mái"
+    ]
+  }
+}
