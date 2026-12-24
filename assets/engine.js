@@ -1730,7 +1730,11 @@ let verifiedStudent = null;
 let isSubmittedLocked = false;
 let teacherUnlocked = false, teacherPinValue = "", cachedTeacherRecords = [];
 
-/* Flexible Grammar Contraction Normalization */
+/* ============================================================================
+   IELTS SMART GRADING ENGINE (V2.2)
+   Handles: Contractions, UK/US spelling, Hyphens, Phone Numbers, Postcodes,
+            Dates (UK & Month-Day), Times (12h/24h/am/pm), Currency, Units & %
+   ============================================================================ */
 const CONTRACTION_PAIRS = [
   [/\bwon't\b/g, "will not"], [/\bcan't\b/g, "cannot"], [/\bcan not\b/g, "cannot"],
   [/\bdon't\b/g, "do not"], [/\bdoesn't\b/g, "does not"], [/\bdidn't\b/g, "did not"],
@@ -1745,18 +1749,228 @@ const CONTRACTION_PAIRS = [
   [/\bi'm\b/g, "i am"], [/\byou're\b/g, "you are"], [/\bwe're\b/g, "we are"], [/\bthey're\b/g, "they are"],
   [/\bhe's\b/g, "he is"], [/\bshe's\b/g, "she is"], [/\bit's\b/g, "it is"]
 ];
+
+const UK_US_MAP = {
+  colour: "color", colours: "colors", colourful: "colorful",
+  centre: "center", centres: "centers", theatre: "theater", theatres: "theaters",
+  metre: "meter", metres: "meters", kilometre: "kilometer", kilometres: "kilometers",
+  centimetre: "centimeter", centimetres: "centimeters", litre: "liter", litres: "liters",
+  harbour: "harbor", harbours: "harbors", neighbour: "neighbor", neighbours: "neighbors",
+  neighbourhood: "neighborhood", favourite: "favorite", favourites: "favorites",
+  flavour: "flavor", flavours: "flavors", behaviour: "behavior", humour: "humor",
+  labour: "labor", savoury: "savory",
+  programme: "program", programmes: "programs", catalogue: "catalog", catalogues: "catalogs",
+  traveller: "traveler", travellers: "travelers", travelling: "traveling", travelled: "traveled",
+  snorkelling: "snorkeling", cancelling: "canceling", cancelled: "canceled",
+  labelled: "labeled", labelling: "labeling", modelling: "modeling", modelled: "modeled",
+  counsellor: "counselor", counsellors: "counselors", jewellery: "jewelry",
+  organise: "organize", organised: "organized", organising: "organizing", organisation: "organization",
+  recognise: "recognize", recognised: "recognized", realise: "realize", realised: "realized",
+  apologise: "apologize", specialise: "specialize", specialised: "specialized",
+  sterilise: "sterilize", sterilised: "sterilized", hospitalised: "hospitalized",
+  analyse: "analyze", analysed: "analyzed",
+  practise: "practice", defence: "defense", licence: "license", offence: "offense",
+  drier: "dryer", grey: "gray", cheque: "check", tyre: "tire", tyres: "tires",
+  aeroplane: "airplane", aeroplanes: "airplanes", yoghurt: "yogurt", cosy: "cozy",
+  fulfil: "fulfill", enrol: "enroll", enrolment: "enrollment",
+  kilogramme: "kilogram", kilogrammes: "kilograms", gramme: "gram", grammes: "grams"
+};
+
+const IELTS_MONTHS = {
+  january: 1, jan: 1, february: 2, feb: 2, march: 3, mar: 3, april: 4, apr: 4,
+  may: 5, june: 6, jun: 6, july: 7, jul: 7, august: 8, aug: 8,
+  september: 9, sep: 9, sept: 9, october: 10, oct: 10,
+  november: 11, nov: 11, december: 12, dec: 12
+};
+
 function normAns(s) {
   let t = norm(s).replace(/[?!,]+$/g, "").trim();
   CONTRACTION_PAIRS.forEach(([re, rep]) => { t = t.replace(re, rep); });
+  // Normalize hyphen inside words (not leading minus sign like -30)
+  t = t.replace(/([a-z0-9])-([a-z])/g, "$1 $2");
+  // Normalize UK -> US spelling word-by-word
+  t = t.replace(/\b[a-z]+\b/g, w => UK_US_MAP[w] || w);
+  // Strip commas inside numbers (e.g. 2,000 -> 2000)
+  t = t.replace(/(\d),(\d{3})\b/g, "$1$2").replace(/(\d),(\d{3})\b/g, "$1$2");
+  // Normalize space between number and common units/symbols
+  t = t.replace(/([£$€])\s+(\d)/g, "$1$2")
+       .replace(/(\d)\s*%/g, "$1%")
+       .replace(/(\d)\s*(?:per\s*cent|percent)\b/g, "$1%")
+       .replace(/(\d)\s*°\s*c\b/g, "$1°c")
+       .replace(/(\d)\s*(?:degrees?\s*(?:celsius|c))\b/g, "$1°c")
+       .replace(/(\d)\s*(?:kilometers?|kms?)\b/g, "$1 km")
+       .replace(/(\d)\s*(?:meters?|m)\b/g, "$1 m")
+       .replace(/(\d)\s*(?:kilograms?|kilos?|kgs?)\b/g, "$1 kg")
+       .replace(/(\d)\s*(?:grams?|g)\b/g, "$1 g");
   return t.replace(/\s+/g, " ").trim();
 }
+
+function isPhoneKey(s) {
+  const clean = String(s || "").trim();
+  if (!clean) return false;
+  if (!/^[\d\s\-\(\)\+\.]+$/.test(clean)) return false;
+  const digits = clean.replace(/\D/g, "");
+  return digits.length >= 5 && !/^\d{1,2}[\/\.\-]\d{1,2}([\/\.\-]\d{2,4})?$/.test(clean);
+}
+
+function isCodeOrPostcodeKey(s) {
+  const clean = String(s || "").trim();
+  if (!clean || clean.length > 16) return false;
+  if (!/[a-zA-Z]/.test(clean) || !/\d/.test(clean)) return false;
+  if (/[£$€%°:,]/.test(clean)) return false;
+  if (!/^[a-zA-Z0-9\s\-]+$/.test(clean)) return false;
+  const tokens = clean.split(/[\s\-]+/).filter(Boolean);
+  if (tokens.some(tk => /^[a-zA-Z]{4,}$/.test(tk))) return false;
+  if (/^\d+(?:st|nd|rd|th|am|pm|km|kg|cm|mm|ml|p|m|g|c)$/i.test(clean.replace(/\s+/g, ""))) return false;
+  return true;
+}
+
+function parseIeltsDate(raw, allowNumericUk) {
+  let s = String(raw || "").trim().toLowerCase()
+    .replace(/[’']/g, "'").replace(/,/g, " ").replace(/\s+/g, " ").trim();
+  if (!s) return null;
+  // Remove leading "the " and " of "
+  let cleaned = s.replace(/^the\s+/, "").replace(/\bof\b/g, " ").replace(/\s+/g, " ").trim();
+
+  // Pattern A: Day Month [Year] (e.g. 25 September, 25th Sept 2026)
+  let m = cleaned.match(/^(\d{1,2})(?:st|nd|rd|th)?\s+([a-z]+)\.?(?:\s+(\d{4}))?$/);
+  if (m && IELTS_MONTHS[m[2]]) {
+    const d = Number(m[1]), mo = IELTS_MONTHS[m[2]], y = m[3] ? Number(m[3]) : null;
+    if (d >= 1 && d <= 31) return { d, m: mo, y };
+  }
+  // Pattern B: Month Day [Year] (e.g. September 25, Sept 25th 2026, March the 1st 1961)
+  m = cleaned.match(/^([a-z]+)\.?\s+(?:the\s+)?(\d{1,2})(?:st|nd|rd|th)?(?:\s+(\d{4}))?$/);
+  if (m && IELTS_MONTHS[m[1]]) {
+    const mo = IELTS_MONTHS[m[1]], d = Number(m[2]), y = m[3] ? Number(m[3]) : null;
+    if (d >= 1 && d <= 31) return { d, m: mo, y };
+  }
+  // Pattern C: Numeric UK dd/mm[/yyyy] or dd.mm[.yyyy] or dd-mm[-yyyy]
+  if (allowNumericUk) {
+    m = s.match(/^(\d{1,2})[\/\.\-](\d{1,2})(?:[\/\.\-](\d{4}))?$/);
+    if (m) {
+      const d = Number(m[1]), mo = Number(m[2]), y = m[3] ? Number(m[3]) : null;
+      if (d >= 1 && d <= 31 && mo >= 1 && mo <= 12) return { d, m: mo, y };
+    }
+  }
+  return null;
+}
+
+function parseIeltsTime(raw, allowBareHour) {
+  let s = String(raw || "").trim().toLowerCase()
+    .replace(/a\.m\.?/g, "am").replace(/p\.m\.?/g, "pm")
+    .replace(/\s+/g, " ").trim();
+  if (!s) return null;
+  let m = s.match(/^(\d{1,2})(?:[:\.](\d{2}))?\s*(am|pm)$/);
+  if (m) {
+    let h = Number(m[1]), min = m[2] ? Number(m[2]) : 0, per = m[3];
+    if (h < 1 || h > 12 || min > 59) return null;
+    let h24 = (h % 12) + (per === "pm" ? 12 : 0);
+    return { h24, min, hasPeriod: true };
+  }
+  m = s.match(/^(\d{1,2})[:\.](\d{2})$/);
+  if (m) {
+    let h = Number(m[1]), min = Number(m[2]);
+    if (h > 23 || min > 59) return null;
+    return { h24: h, min, hasPeriod: h >= 13 || h === 0 };
+  }
+  if (allowBareHour) {
+    m = s.match(/^(\d{1,2})$/);
+    if (m) {
+      let h = Number(m[1]);
+      if (h >= 0 && h <= 23) return { h24: h, min: 0, hasPeriod: false };
+    }
+  }
+  return null;
+}
+
+function parseIeltsMoney(raw) {
+  let s = String(raw || "").trim().toLowerCase()
+    .replace(/(\d),(\d{3})\b/g, "$1$2").replace(/\s+/g, " ").trim();
+  if (!s) return null;
+  // £18.50, $350, €5.50
+  let m = s.match(/^([£$€])\s*(\d+(?:\.\d{1,2})?)$/);
+  if (m) {
+    const cur = m[1] === "£" ? "GBP" : (m[1] === "$" ? "USD" : "EUR");
+    return { cur, val: +Number(m[2]).toFixed(2) };
+  }
+  // 18 pounds 50 / 18 pounds 50p / 1 pound 20 / 5 euros 50
+  m = s.match(/^(\d+)\s*(pounds?|gbp|dollars?|usd|euros?|eur)\s*(\d{1,2})\s*(?:p|pence|cents?)?$/);
+  if (m) {
+    const cur = /^p|gbp/.test(m[2]) ? "GBP" : (/^d|usd/.test(m[2]) ? "USD" : "EUR");
+    const sub = Number(m[3]);
+    return { cur, val: +(Number(m[1]) + (m[3].length === 1 ? sub / 10 : sub / 100)).toFixed(2) };
+  }
+  // 25 pounds / 350 dollars / 5.50 euros
+  m = s.match(/^(\d+(?:\.\d{1,2})?)\s*(pounds?|gbp|dollars?|usd|euros?|eur)$/);
+  if (m) {
+    const cur = /^p|gbp/.test(m[2]) ? "GBP" : (/^d|usd/.test(m[2]) ? "USD" : "EUR");
+    return { cur, val: +Number(m[1]).toFixed(2) };
+  }
+  // 50p / 50 pence
+  m = s.match(/^(\d+)\s*(?:p|pence)$/);
+  if (m) return { cur: "GBP", val: +(Number(m[1]) / 100).toFixed(2) };
+  return null;
+}
+
+function matchSingleKey(userVal, key) {
+  const uRaw = String(userVal || "").trim();
+  const kRaw = String(key || "").trim();
+  if (!uRaw || !kRaw) return false;
+
+  // 1. Direct & Normalized text match (contractions, UK/US spelling, hyphens, units, commas)
+  if (norm(uRaw) === norm(kRaw)) return true;
+  const uNorm = normAns(uRaw), kNorm = normAns(kRaw);
+  if (uNorm && uNorm === kNorm) return true;
+
+  // 2. Numeric trailing .00 match (e.g. 12.00 == 12)
+  if (/^-?\d+(?:\.\d+)?$/.test(uNorm) && /^-?\d+(?:\.\d+)?$/.test(kNorm)) {
+    if (Number(uNorm) === Number(kNorm)) return true;
+  }
+
+  // 3. Phone number match (ignore spaces, hyphens, parens, dots)
+  if (isPhoneKey(kRaw)) {
+    const kd = kRaw.replace(/[\s\-\(\)\.]/g, "");
+    const ud = uRaw.replace(/[\s\-\(\)\.]/g, "");
+    if (ud && ud === kd) return true;
+  }
+
+  // 4. Postcode / Reference code match (ignore spaces & hyphens, case-insensitive)
+  if (isCodeOrPostcodeKey(kRaw)) {
+    const kc = kRaw.replace(/[\s\-]/g, "").toLowerCase();
+    const uc = uRaw.replace(/[\s\-]/g, "").toLowerCase();
+    if (uc && uc === kc) return true;
+  }
+
+  // 5. Currency match (£2.00 == £2 == 2 pounds; 50p == 50 pence == £0.50; £18.50 == 18 pounds 50)
+  const km = parseIeltsMoney(kRaw);
+  if (km) {
+    const um = parseIeltsMoney(uRaw);
+    if (um && um.cur === km.cur && Math.abs(um.val - km.val) < 0.001) return true;
+  }
+
+  // 6. Date match (25 September == 25th September == September 25 == 25 Sep == 25/09)
+  const kd = parseIeltsDate(kRaw, false);
+  if (kd) {
+    const ud = parseIeltsDate(uRaw, true);
+    if (ud && ud.d === kd.d && ud.m === kd.m && (kd.y === null ? ud.y === null : ud.y === kd.y)) return true;
+  }
+
+  // 7. Time match (4:00 p.m. == 4pm == 4 pm == 16:00; 4:00 == 4.00 == 4)
+  const kt = parseIeltsTime(kRaw, false);
+  if (kt) {
+    const ut = parseIeltsTime(uRaw, !kt.hasPeriod && kt.min === 0);
+    if (ut && ut.min === kt.min) {
+      if (kt.hasPeriod && ut.hasPeriod && ut.h24 === kt.h24) return true;
+      if (!kt.hasPeriod && !ut.hasPeriod && ut.h24 === kt.h24) return true;
+    }
+  }
+
+  return false;
+}
+
 function matchAnswerKey(userVal, ansSpec) {
   const keys = Array.isArray(ansSpec) ? ansSpec : [ansSpec];
-  const u1 = norm(userVal), u2 = normAns(userVal);
-  return keys.some(k => {
-    const k1 = norm(k), k2 = normAns(k);
-    return (u1 && u1 === k1) || (u2 && u2 === k2);
-  });
+  return keys.some(k => matchSingleKey(userVal, k));
 }
 
 /* Image Lightbox for Diagrams, Maps, Posters, Signs */
@@ -1838,15 +2052,6 @@ function renderDiagramImageBox(obj) {
   }
   if (!visual) return "";
   return `<div class="diagram-frame">${visual}<div class="diagram-cap">🔍 ${esc(obj.imageCaption || "Bấm vào hình để phóng to xem chi tiết")}</div></div>`;
-}
-
-function updateWordCountPill(inpEl, maxWords) {
-  if (!inpEl || !maxWords) return;
-  const pill = document.getElementById(`wc-${inpEl.id}`);
-  if (!pill) return;
-  const cnt = inpEl.value.trim() ? inpEl.value.trim().split(/\s+/).length : 0;
-  pill.textContent = `${cnt}/${maxWords} từ`;
-  pill.classList.toggle("over", cnt > maxWords);
 }
 
 /* Part A Inline Choice Slide handlers */
@@ -1940,12 +2145,7 @@ function syncAllInteractiveUiFromInputs() {
         const row = document.getElementById(`q-${sec.id}-${i}`);
         if (inp && row) row.querySelectorAll(".mx-pill").forEach(b => b.classList.toggle("picked", b.dataset.val === inp.value));
       });
-    } else if (sec.maxWords) {
-      items.forEach((_, i) => {
-        const inp = document.getElementById(`inp-${sec.id}-${i}`);
-        if (inp) updateWordCountPill(inp, sec.maxWords);
-      });
-    }
+
   });
 }
 
@@ -2085,9 +2285,8 @@ function renderAllHomeworkSections() {
           <div class="q-line">
             <span class="q-badge">${i+1}</span>
             <span>${esc(it.pre || "")}</span>
-            <input class="ans-inp ${sec.compactInput ? "sm" : "md"}" id="inp-${esc(sec.id)}-${i}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${i}" ${sec.maxWords ? `oninput="updateWordCountPill(this, ${sec.maxWords})"` : ""} />
+            <input class="ans-inp ${sec.compactInput ? "sm" : "md"}" id="inp-${esc(sec.id)}-${i}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${i}" />
             <span>${esc(it.post || "")}</span>
-            ${sec.maxWords ? `<span class="wc-pill" id="wc-inp-${esc(sec.id)}-${i}">0/${sec.maxWords} từ</span>` : ""}
           </div>
           <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
         </div>`).join("")}</div>`;
@@ -2105,8 +2304,7 @@ function renderAllHomeworkSections() {
             <div style="flex:1;">${esc(it.q || it.prompt || "")} ${it.hint ? `<span style="color:var(--primary); font-weight:700;">${esc(it.hint)}</span>` : ""}</div>
           </div>
           <div class="sa-inp-row">
-            <input class="ans-inp sa-inp" id="inp-${esc(sec.id)}-${i}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${i}" ${sec.maxWords ? `oninput="updateWordCountPill(this, ${sec.maxWords})"` : ""} />
-            ${sec.maxWords ? `<span class="wc-pill" id="wc-inp-${esc(sec.id)}-${i}">0/${sec.maxWords} từ</span>` : ""}
+            <input class="ans-inp sa-inp" id="inp-${esc(sec.id)}-${i}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${i}" />
           </div>
           <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
         </div>`;
@@ -2237,9 +2435,8 @@ function renderAllHomeworkSections() {
             ${it.pre ? `<span>${esc(it.pre)}</span>` : ""}
             ${isLetterSelect
               ? `<select class="hw-sel" style="min-width:84px; margin-left:auto;" id="inp-${esc(sec.id)}-${i}">${optsHtml}</select>`
-              : `<input class="ans-inp md" id="inp-${esc(sec.id)}-${i}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${i}" ${sec.maxWords ? `oninput="updateWordCountPill(this, ${sec.maxWords})"` : ""} />`}
+              : `<input class="ans-inp md" id="inp-${esc(sec.id)}-${i}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${i}" />`}
             ${it.post ? `<span>${esc(it.post)}</span>` : ""}
-            ${(!isLetterSelect && sec.maxWords) ? `<span class="wc-pill" id="wc-inp-${esc(sec.id)}-${i}">0/${sec.maxWords} từ</span>` : ""}
           </div>
           <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
         </div>`).join("")}</div>`;
