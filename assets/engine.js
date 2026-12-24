@@ -39,6 +39,53 @@ function toggleSlideTranscript(btn, boxId) {
   btn.textContent = shown ? "🙈 Ẩn Transcript" : "📄 Hiện Transcript";
 }
 
+function renderSlideMediaHtml(s) {
+  if (!s) return "";
+  if (Array.isArray(s.images) && s.images.length) {
+    const colCls = s.imageCols === 2 ? "cols-2" : (s.imageCols === 3 ? "cols-3" : "");
+    return `<div class="slide-img-grid ${colCls}">${s.images.map(im => {
+      const obj = typeof im === "string" ? { url: im } : (im || {});
+      const vis = obj.url
+        ? `<img src="${esc(obj.url)}" alt="${esc(obj.caption || "")}" onclick="openImgLightboxFromEl(this)" />`
+        : (obj.svg ? `<div onclick="openImgLightboxFromEl(this)" style="cursor:zoom-in;">${SVGS[obj.svg] || obj.svg}</div>` : "");
+      return `<div class="slide-img-card">${vis}${obj.caption ? `<div class="slide-img-cap">${esc(obj.caption)}</div>` : ""}</div>`;
+    }).join("")}</div>`;
+  }
+  if (s.imageUrl || s.imageSvg) {
+    const maxHStyle = s.imageMaxH ? ` style="max-height:${Number(s.imageMaxH)}px;"` : "";
+    const vis = s.imageUrl
+      ? `<img src="${esc(s.imageUrl)}" alt="${esc(s.title || "")}"${maxHStyle} onclick="openImgLightboxFromEl(this)" />`
+      : `<div onclick="openImgLightboxFromEl(this)" style="cursor:zoom-in;">${SVGS[s.imageSvg] || s.imageSvg}</div>`;
+    return `<div class="slide-media-wrap"><div class="diagram-frame">${vis}<div class="diagram-cap">🔍 ${esc(s.imageCaption || "Bấm vào hình để phóng to")}</div></div></div>`;
+  }
+  return "";
+}
+
+function buildFlowchartGridHtml(stages, repFn) {
+  const list = stages || [];
+  const hasAnyLeft = list.some(st => Boolean(st.branchLeft));
+  const hasAnyRight = list.some(st => Boolean(st.side));
+  const layoutCls = (hasAnyLeft && hasAnyRight) ? "fc-layout-3col"
+    : (!hasAnyLeft && hasAnyRight) ? "fc-layout-right"
+    : (hasAnyLeft && !hasAnyRight) ? "fc-layout-left" : "fc-layout-center";
+
+  const makeArrowRow = () => {
+    if (hasAnyLeft && hasAnyRight) return `<div class="fc-row"><div></div><div class="fc-arrow">↓</div><div></div></div>`;
+    if (!hasAnyLeft && hasAnyRight) return `<div class="fc-row"><div class="fc-arrow">↓</div><div></div></div>`;
+    if (hasAnyLeft && !hasAnyRight) return `<div class="fc-row"><div></div><div class="fc-arrow">↓</div></div>`;
+    return `<div class="fc-row"><div class="fc-arrow">↓</div></div>`;
+  };
+
+  const rowsHtml = list.map((st, idx) => {
+    const mainBox = `<div class="fc-box">${st.title ? `<div class="fc-box-title">${esc(st.title)}</div>` : ""}<div>${repFn(st.text)}</div></div>`;
+    const leftCell = hasAnyLeft ? (st.branchLeft ? `<div class="fc-branch-left">${repFn(st.branchLeft)}</div>` : `<div></div>`) : "";
+    const rightCell = hasAnyRight ? (st.side ? `<div class="fc-side">${repFn(st.side)}</div>` : `<div></div>`) : "";
+    return `${idx > 0 ? makeArrowRow() : ""}<div class="fc-row">${leftCell}${mainBox}${rightCell}</div>`;
+  }).join("");
+
+  return `<div class="fc-wrap ${layoutCls}">${rowsHtml}</div>`;
+}
+
 function renderStructuredSlide(s, ctx) {
   const prefix = ctx || "p";
   const type = s.type || "html";
@@ -177,6 +224,7 @@ function renderStructuredSlide(s, ctx) {
         ${s.badge ? `<span class="reveal-btn-sm">${esc(s.badge)}</span>` : ""}
       </div>
       ${s.tipHtml ? `<div class="tip-strip" style="margin-top:0; margin-bottom:10px;">${s.tipHtml}</div>` : ""}
+      ${renderSlideMediaHtml(s)}
       <div class="pres-q-list">${(s.promptsHtml || []).map(p => `<div class="pres-q-item">${p}</div>`).join("")}</div>
       ${(s.framesHtml && s.framesHtml.length) ? `<div class="speaking-frames"><h4>${esc(s.frameTitle || "Speaking Frame")}</h4>${s.framesHtml.map(f => `<div>${f}</div>`).join("")}</div>` : ""}
     `;
@@ -292,6 +340,7 @@ function renderStructuredSlide(s, ctx) {
       </div>
       ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
       ${s.audio ? `<div class="hw-audio-inline"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      ${renderSlideMediaHtml(s)}
       ${(s.items && s.items.length) ? `<div class="pres-q-list" id="${scopeId}">${s.items.map((it, i) => `<div class="pres-q-item"><b>${i+1}.</b> ${esc(it.pre || "")} <span class="reveal-blank" data-ans="${esc(it.ans || "")}" onclick="toggleRevealBlank(this)">bấm xem</span> ${esc(it.post || "")}</div>`).join("")}</div>` : ""}
       ${s.transcriptHtml ? `<div id="${trId}" class="passage-box" style="display:none; margin-top:10px;">${s.transcriptHtml}</div>` : ""}
     `;
@@ -302,6 +351,7 @@ function renderStructuredSlide(s, ctx) {
       <div class="ls-head"><h3 class="ls-title">${esc(s.title)}</h3></div>
       ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
       ${s.formulaHtml ? `<div class="gram-formula">${s.formulaHtml}</div>` : ""}
+      ${renderSlideMediaHtml(s)}
       ${(s.tables || []).map(tb => `
         ${tb.caption ? `<div style="font-weight:800; color:var(--primary-dark); margin:8px 0 5px;">${esc(tb.caption)}</div>` : ""}
         <div style="overflow-x:auto; margin-bottom:10px;">
@@ -463,15 +513,7 @@ function renderStructuredSlide(s, ctx) {
       const it = ansMap[Number(nStr)] || {};
       return `<span class="reveal-blank compact" data-ans="${esc(it.ans || "")}" data-ev="${esc(it.ev || "")}" onclick="revealReadingOne(this, '${scopeId}')">(${it.label || nStr})</span>`;
     });
-    const fcHtml = `<div class="fc-wrap">${(s.stages || []).map((st, idx) => {
-      const hasLeft = Boolean(st.branchLeft), hasSide = Boolean(st.side);
-      const rowCls = hasLeft ? "fc-stage-row" : (hasSide ? "fc-stage-row no-left" : "fc-stage-row only-center");
-      return `${idx > 0 ? `<div class="fc-arrow">↓</div>` : ""}<div class="${rowCls}">
-        ${hasLeft ? `<div class="fc-branch-left">${rep(st.branchLeft)}</div>` : ""}
-        <div class="fc-box">${st.title ? `<div class="fc-box-title">${esc(st.title)}</div>` : ""}<div>${rep(st.text)}</div></div>
-        ${hasSide ? `<div class="fc-side">${rep(st.side)}</div>` : (hasLeft ? `<div></div>` : "")}
-      </div>`;
-    }).join("")}</div>`;
+    const fcHtml = buildFlowchartGridHtml(s.stages, rep);
     return `
       <div class="ls-head">
         <h3 class="ls-title">${esc(s.title)}</h3>
@@ -488,7 +530,21 @@ function renderStructuredSlide(s, ctx) {
     `;
   }
 
-  return `<div class="ls-head"><h3 class="ls-title">${esc(s.title)}</h3></div>${s.html || ""}`;
+  if (type === "image_slide") {
+    return `
+      <div class="ls-head">
+        <h3 class="ls-title">${esc(s.title)}</h3>
+        ${s.badge ? `<span class="reveal-btn-sm">${esc(s.badge)}</span>` : ""}
+      </div>
+      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${renderSlideMediaHtml(s)}
+      ${(s.promptsHtml && s.promptsHtml.length) ? `<div class="pres-q-list">${s.promptsHtml.map(p => `<div class="pres-q-item">${p}</div>`).join("")}</div>` : ""}
+      ${s.tipHtml ? `<div class="tip-strip">${s.tipHtml}</div>` : ""}
+    `;
+  }
+
+  const mediaHtml = renderSlideMediaHtml(s);
+  return `<div class="ls-head"><h3 class="ls-title">${esc(s.title)}</h3></div>${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}${s.imagePos === "bottom" ? (s.html || "") + mediaHtml : mediaHtml + (s.html || "")}`;
 }
 
 function buildSlidesMetaFromData(rawSlides) {
@@ -1722,11 +1778,49 @@ function ensureImgLightbox() {
 function openImgLightboxFromEl(el) {
   const lb = ensureImgLightbox();
   const inner = document.getElementById("imgLightboxInner");
-  inner.innerHTML = `<button class="img-lightbox-close" type="button" onclick="closeImgLightbox()">×</button>`;
-  const clone = el.cloneNode(true);
-  clone.style.cursor = "default";
-  clone.removeAttribute("onclick");
-  inner.appendChild(clone);
+  inner.innerHTML = `
+    <div class="img-lightbox-top">
+      <span class="img-lightbox-title">🔍 Xem ảnh phóng to (bấm ra ngoài hoặc nhấn Esc để đóng)</span>
+      <button class="img-lightbox-close" type="button" onclick="closeImgLightbox()" title="Đóng">×</button>
+    </div>
+    <div class="img-lightbox-body" id="imgLightboxBody"></div>
+  `;
+  const body = document.getElementById("imgLightboxBody");
+  const svgSrc = (el.tagName && el.tagName.toLowerCase() === "svg") ? el : (el.querySelector ? el.querySelector("svg") : null);
+  const imgSrc = (el.tagName && el.tagName.toLowerCase() === "img") ? el : (el.querySelector ? el.querySelector("img") : null);
+
+  if (svgSrc) {
+    const clone = svgSrc.cloneNode(true);
+    clone.removeAttribute("onclick");
+    clone.style.cursor = "default";
+    let ar = 1.5;
+    const vb = clone.getAttribute("viewBox");
+    if (vb) {
+      const nums = vb.trim().split(/[\s,]+/).map(Number);
+      if (nums.length === 4 && nums[2] > 0 && nums[3] > 0) ar = nums[2] / nums[3];
+    } else {
+      const r = svgSrc.getBoundingClientRect();
+      if (r.width > 0 && r.height > 0) ar = r.width / r.height;
+    }
+    const maxW = Math.min(window.innerWidth * 0.84, 1020);
+    const maxH = Math.min(window.innerHeight * 0.78, 720);
+    let w = maxW, h = w / ar;
+    if (h > maxH) { h = maxH; w = h * ar; }
+    clone.setAttribute("width", String(Math.round(w)));
+    clone.setAttribute("height", String(Math.round(h)));
+    clone.style.width = Math.round(w) + "px";
+    clone.style.height = Math.round(h) + "px";
+    body.appendChild(clone);
+  } else if (imgSrc) {
+    const clone = document.createElement("img");
+    clone.src = imgSrc.currentSrc || imgSrc.src;
+    clone.alt = imgSrc.alt || "";
+    body.appendChild(clone);
+  } else {
+    const clone = el.cloneNode(true);
+    clone.removeAttribute("onclick");
+    body.appendChild(clone);
+  }
   lb.classList.add("open");
 }
 function closeImgLightbox() {
@@ -2097,22 +2191,36 @@ function renderAllHomeworkSections() {
 
     } else if (sec.type === "choice_matrix") {
       const choices = sec.choices || ["True", "False", "Not Given"];
-      const tblHtml = `<div style="overflow-x:auto;"><table class="matrix-tbl">
-        <thead><tr><th>Statement</th>${choices.map(c => `<th class="mx-cell">${esc(c)}</th>`).join("")}</tr></thead>
-        <tbody>${(sec.items || []).map((it, i) => `
-          <tr id="q-${esc(sec.id)}-${i}">
-            <td>
-              <input type="hidden" id="inp-${esc(sec.id)}-${i}" value="" />
-              <div style="display:flex; gap:7px; align-items:flex-start;">
-                <span class="q-badge">${i+1}</span>
-                <span style="flex:1;">${esc(it.text || "")}</span>
-              </div>
-              <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
-            </td>
-            ${choices.map(c => `<td class="mx-cell"><button class="mx-pill" type="button" data-val="${esc(c)}" onclick="pickHwMatrixOpt('${esc(sec.id)}', ${i}, '${esc(c).replace(/'/g, "\\'")}')">${esc(c)}</button></td>`).join("")}
-          </tr>`).join("")}
-        </tbody></table></div>`;
-      bodyHtml = wrapSplitIfPassage(tblHtml, 52);
+      if (sec.style === "matrix") {
+        const tblHtml = `<div style="overflow-x:auto;"><table class="matrix-tbl">
+          <thead><tr><th>Statement</th>${choices.map(c => `<th class="mx-cell">${esc(c)}</th>`).join("")}</tr></thead>
+          <tbody>${(sec.items || []).map((it, i) => `
+            <tr id="q-${esc(sec.id)}-${i}">
+              <td>
+                <input type="hidden" id="inp-${esc(sec.id)}-${i}" value="" />
+                <div style="display:flex; gap:7px; align-items:flex-start;">
+                  <span class="q-badge">${i+1}</span>
+                  <span style="flex:1;">${esc(it.text || "")}</span>
+                </div>
+                <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
+              </td>
+              ${choices.map(c => `<td class="mx-cell"><button class="mx-pill" type="button" data-val="${esc(c)}" onclick="pickHwMatrixOpt('${esc(sec.id)}', ${i}, '${esc(c).replace(/'/g, "\\'")}')">${esc(c)}</button></td>`).join("")}
+            </tr>`).join("")}
+          </tbody></table></div>`;
+        bodyHtml = wrapSplitIfPassage(tblHtml, 52);
+      } else {
+        const optsHtml = `<option value="">-- Chọn --</option>` + choices.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
+        const listHtml = `<div id="list-${esc(sec.id)}" class="hw-q-unified">${(sec.items || []).map((it, i) => `
+          <div class="q-item" id="q-${esc(sec.id)}-${i}">
+            <div class="q-line">
+              <span class="q-badge">${i+1}</span>
+              <span style="flex:1; min-width:160px;">${esc(it.text || "")}</span>
+              <select class="hw-sel" style="min-width:120px;" id="inp-${esc(sec.id)}-${i}">${optsHtml}</select>
+            </div>
+            <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
+          </div>`).join("")}</div>`;
+        bodyHtml = wrapSplitIfPassage(listHtml, 52);
+      }
 
     } else if (sec.type === "diagram_map") {
       const pct = sec.leftPct || 52;
@@ -2159,15 +2267,7 @@ function renderAllHomeworkSections() {
         const it = items[idx];
         return `<span class="cloze-num-tag">${esc(it.label || nStr)}</span><input class="ans-inp cloze-inp" id="inp-${esc(sec.id)}-${idx}" type="text" placeholder="" spellcheck="false" />`;
       });
-      const fcHtml = `<div class="fc-wrap">${(sec.stages || []).map((st, idx) => {
-        const hasLeft = Boolean(st.branchLeft), hasSide = Boolean(st.side);
-        const rowCls = hasLeft ? "fc-stage-row" : (hasSide ? "fc-stage-row no-left" : "fc-stage-row only-center");
-        return `${idx > 0 ? `<div class="fc-arrow">↓</div>` : ""}<div class="${rowCls}">
-          ${hasLeft ? `<div class="fc-branch-left">${repInp(st.branchLeft)}</div>` : ""}
-          <div class="fc-box">${st.title ? `<div class="fc-box-title">${esc(st.title)}</div>` : ""}<div>${repInp(st.text)}</div></div>
-          ${hasSide ? `<div class="fc-side">${repInp(st.side)}</div>` : (hasLeft ? `<div></div>` : "")}
-        </div>`;
-      }).join("")}</div><div class="cloze-fb-list">${items.map((_, i) => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>`).join("")}</div>`;
+      const fcHtml = buildFlowchartGridHtml(sec.stages, repInp) + `<div class="cloze-fb-list">${items.map((_, i) => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>`).join("")}</div>`;
       bodyHtml = wrapSplitIfPassage(fcHtml, 48);
 
     } else if (sec.type === "ordering") {
@@ -2659,6 +2759,7 @@ async function submitHomework(isTeacherReview = false) {
           showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, ok, numPrefix + disp, it.exp || "");
         } else if (sec.type === "choice_matrix") {
           ok = matchAnswerKey(el.value, it.ans);
+          if (el.tagName === "SELECT") el.classList.add(ok ? "ok" : "err");
           const row = document.getElementById(`q-${sec.id}-${i}`);
           if (row) {
             row.querySelectorAll(".mx-pill").forEach(b => {
