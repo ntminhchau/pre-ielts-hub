@@ -2145,7 +2145,7 @@ function syncAllInteractiveUiFromInputs() {
         const row = document.getElementById(`q-${sec.id}-${i}`);
         if (inp && row) row.querySelectorAll(".mx-pill").forEach(b => b.classList.toggle("picked", b.dataset.val === inp.value));
       });
-
+  }
   });
 }
 
