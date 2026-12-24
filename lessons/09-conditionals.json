@@ -13,8 +13,8 @@
   "vocabActiveBanner": "A. Active Vocab - Từ khóa ngữ pháp & Từ vựng ôn tập (Nói & Viết)",
   "vocabPassiveBanner": "B. Passive Vocab - Từ vựng Nghe hiểu & Đọc hiểu",
   "svgs": {
-    "cond_0_1": "<svg viewBox=\"0 0 760 230\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:760px;height:auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <defs>\n    <linearGradient id=\"g0\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#e0f2fe\"/><stop offset=\"100%\" stop-color=\"#bae6fd\"/></linearGradient>\n    <linearGradient id=\"g1\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#fef3c7\"/><stop offset=\"100%\" stop-color=\"#fde68a\"/></linearGradient>\n  </defs>\n  <!-- Zero Conditional Card -->\n  <rect x=\"8\" y=\"8\" width=\"362\" height=\"156\" rx=\"14\" fill=\"url(#g0)\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n  <rect x=\"22\" y=\"20\" width=\"128\" height=\"24\" rx=\"12\" fill=\"#0284c7\"/>\n  <text x=\"86\" y=\"36\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"700\">ZERO · 100% ĐÚNG</text>\n  <text x=\"22\" y=\"66\" fill=\"#0c4a6e\" font-size=\"14\" font-weight=\"700\">Sự thật hiển nhiên / Thói quen</text>\n  <rect x=\"22\" y=\"78\" width=\"334\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#7dd3fc\"/>\n  <text x=\"189\" y=\"99\" text-anchor=\"middle\" fill=\"#0369a1\" font-size=\"13\" font-weight=\"700\">If / When + Hiện tại đơn,  Hiện tại đơn</text>\n  <text x=\"22\" y=\"132\" fill=\"#0f172a\" font-size=\"13\">💧 If you heat water to 100°C, it boils.</text>\n  <text x=\"22\" y=\"152\" fill=\"#475569\" font-size=\"12\">→ Luôn đúng ở mọi lúc, mọi nơi (If = When)</text>\n\n  <!-- First Conditional Card -->\n  <rect x=\"390\" y=\"8\" width=\"362\" height=\"156\" rx=\"14\" fill=\"url(#g1)\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <rect x=\"404\" y=\"20\" width=\"150\" height=\"24\" rx=\"12\" fill=\"#d97706\"/>\n  <text x=\"479\" y=\"36\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"700\">FIRST · CÓ THỂ XẢY RA</text>\n  <text x=\"404\" y=\"66\" fill=\"#78350f\" font-size=\"14\" font-weight=\"700\">Tình huống thực tế ở tương lai</text>\n  <rect x=\"404\" y=\"78\" width=\"334\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#fcd34d\"/>\n  <text x=\"571\" y=\"99\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"12.5\" font-weight=\"700\">If + Hiện tại đơn,  will / can / may / might + V</text>\n  <text x=\"404\" y=\"132\" fill=\"#0f172a\" font-size=\"13\">☀️ If it is sunny tomorrow, we'll go cycling.</text>\n  <text x=\"404\" y=\"152\" fill=\"#475569\" font-size=\"12\">→ Không dùng will trong vế If!</text>\n\n  <!-- Unless Banner -->\n  <rect x=\"8\" y=\"176\" width=\"744\" height=\"44\" rx=\"10\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.5\"/>\n  <text x=\"380\" y=\"203\" text-anchor=\"middle\" fill=\"#9f1239\" font-size=\"13.5\" font-weight=\"700\">⚡ UNLESS = IF ... NOT   |   If you don't hurry  =  Unless you hurry  (sau Unless luôn dùng khẳng định)</text>\n</svg>",
-    "cond_2_wish": "<svg viewBox=\"0 0 760 215\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:760px;height:auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <defs>\n    <linearGradient id=\"g2\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#f3e8ff\"/><stop offset=\"100%\" stop-color=\"#e9d5ff\"/></linearGradient>\n    <linearGradient id=\"g3\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0%\" stop-color=\"#dcfce7\"/><stop offset=\"100%\" stop-color=\"#bbf7d0\"/></linearGradient>\n  </defs>\n  <!-- Second Conditional Card -->\n  <rect x=\"8\" y=\"8\" width=\"362\" height=\"196\" rx=\"14\" fill=\"url(#g2)\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <rect x=\"22\" y=\"20\" width=\"166\" height=\"24\" rx=\"12\" fill=\"#7c3aed\"/>\n  <text x=\"105\" y=\"36\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"700\">SECOND · GIẢ ĐỊNH HIỆN TẠI</text>\n  <text x=\"22\" y=\"66\" fill=\"#4c1d95\" font-size=\"13.5\" font-weight=\"700\">Trái thực tế hiện tại / Khó xảy ra</text>\n  <rect x=\"22\" y=\"78\" width=\"334\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#c4b5fd\"/>\n  <text x=\"189\" y=\"99\" text-anchor=\"middle\" fill=\"#6d28d9\" font-size=\"13\" font-weight=\"700\">If + Quá khứ đơn (were),  would / could + V</text>\n  <text x=\"22\" y=\"132\" fill=\"#0f172a\" font-size=\"13\">💭 If I had more time, I'd go hiking.</text>\n  <text x=\"22\" y=\"152\" fill=\"#5b21b6\" font-size=\"12\">(Thực tế hiện tại: Tôi không có thời gian)</text>\n  <text x=\"22\" y=\"182\" fill=\"#0f172a\" font-size=\"12.5\" font-weight=\"600\">💡 Lời khuyên: If I were you, I'd stay at a resort.</text>\n\n  <!-- I Wish Card -->\n  <rect x=\"390\" y=\"8\" width=\"362\" height=\"196\" rx=\"14\" fill=\"url(#g3)\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <rect x=\"404\" y=\"20\" width=\"150\" height=\"24\" rx=\"12\" fill=\"#16a34a\"/>\n  <text x=\"479\" y=\"36\" text-anchor=\"middle\" fill=\"#fff\" font-size=\"12\" font-weight=\"700\">I WISH · ƯỚC CHO HIỆN TẠI</text>\n  <text x=\"404\" y=\"66\" fill=\"#14532d\" font-size=\"13.5\" font-weight=\"700\">Muốn hiện tại khác đi (cùng lùi thì V2/ed)</text>\n  <rect x=\"404\" y=\"78\" width=\"334\" height=\"32\" rx=\"8\" fill=\"#ffffff\" stroke=\"#86efac\"/>\n  <text x=\"571\" y=\"99\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"13\" font-weight=\"700\">S + wish(es) + S + V2/ed  /  could + V</text>\n  <text x=\"404\" y=\"132\" fill=\"#0f172a\" font-size=\"13\">🌟 I wish I lived near the beach.</text>\n  <text x=\"404\" y=\"152\" fill=\"#166534\" font-size=\"12\">(Thực tế hiện tại: Tôi không sống gần biển)</text>\n  <text x=\"404\" y=\"182\" fill=\"#0f172a\" font-size=\"12.5\" font-weight=\"600\">🌟 I wish I could speak English fluently.</text>\n</svg>"
+    "cond_0_1": "<svg viewBox=\"0 0 820 435\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:820px;height:auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"820\" height=\"435\" rx=\"16\" fill=\"#ffffff\"/>\n  <!-- Title Banner -->\n  <text x=\"410\" y=\"30\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"800\" fill=\"#0f172a\">\n    <tspan fill=\"#15803d\">ZERO</tspan>  <tspan fill=\"#475569\" font-size=\"15\">VS</tspan>  <tspan fill=\"#d97706\">FIRST CONDITIONAL</tspan>\n  </text>\n  <rect x=\"275\" y=\"39\" width=\"270\" height=\"22\" rx=\"11\" fill=\"#1e293b\"/>\n  <text x=\"410\" y=\"54\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11.5\" font-weight=\"700\">HAI ĐIỀU KIỆN · KHÁC MỐC THỜI GIAN</text>\n\n  <!-- LEFT COLUMN: ZERO CONDITIONAL -->\n  <rect x=\"14\" y=\"72\" width=\"388\" height=\"302\" rx=\"14\" fill=\"#f0fdf4\" stroke=\"#16a34a\" stroke-width=\"2\"/>\n  <path d=\"M14 86 a14 14 0 0 1 14 -14 h360 a14 14 0 0 1 14 14 v20 h-388 z\" fill=\"#16a34a\"/>\n  <text x=\"208\" y=\"95\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"800\">ZERO CONDITIONAL (LOẠI 0)</text>\n  <text x=\"208\" y=\"126\" text-anchor=\"middle\" fill=\"#166534\" font-size=\"13\" font-weight=\"700\">Luôn luôn đúng (100% · It ALWAYS happens)</text>\n\n  <!-- Uses icons row -->\n  <text x=\"64\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">🔬</text>\n  <text x=\"64\" y=\"165\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"10.5\" font-weight=\"700\">KHOA HỌC</text>\n  <text x=\"160\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">📖</text>\n  <text x=\"160\" y=\"165\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"10.5\" font-weight=\"700\">SỰ THẬT</text>\n  <text x=\"256\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">📏</text>\n  <text x=\"256\" y=\"165\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"10.5\" font-weight=\"700\">QUY TẮC</text>\n  <text x=\"352\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">🔄</text>\n  <text x=\"352\" y=\"165\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"10.5\" font-weight=\"700\">THÓI QUEN</text>\n\n  <!-- Formula Box -->\n  <rect x=\"28\" y=\"176\" width=\"360\" height=\"60\" rx=\"10\" fill=\"#ffffff\" stroke=\"#86efac\" stroke-width=\"1.5\"/>\n  <rect x=\"148\" y=\"167\" width=\"120\" height=\"18\" rx=\"9\" fill=\"#15803d\"/>\n  <text x=\"208\" y=\"180\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10.5\" font-weight=\"700\">CÔNG THỨC</text>\n  <text x=\"208\" y=\"203\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14.5\" font-weight=\"800\">If / When + S + V (hiện tại đơn),</text>\n  <text x=\"208\" y=\"225\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"15\" font-weight=\"800\">S + V (hiện tại đơn)</text>\n\n  <!-- Examples -->\n  <text x=\"32\" y=\"258\" fill=\"#0f172a\" font-size=\"13\">💧 If you <tspan font-weight=\"700\" fill=\"#15803d\">heat</tspan> water to 100°C, it <tspan font-weight=\"700\" fill=\"#15803d\">boils</tspan>.</text>\n  <text x=\"32\" y=\"281\" fill=\"#0f172a\" font-size=\"13\">🧊 If you <tspan font-weight=\"700\" fill=\"#15803d\">freeze</tspan> water, it <tspan font-weight=\"700\" fill=\"#15803d\">becomes</tspan> ice.</text>\n  <text x=\"32\" y=\"304\" fill=\"#0f172a\" font-size=\"13\">😴 If people <tspan font-weight=\"700\" fill=\"#15803d\">don't sleep</tspan>, they <tspan font-weight=\"700\" fill=\"#15803d\">get</tspan> tired.</text>\n\n  <!-- Ask Yourself -->\n  <rect x=\"28\" y=\"320\" width=\"360\" height=\"42\" rx=\"10\" fill=\"#dcfce7\" stroke=\"#4ade80\"/>\n  <text x=\"208\" y=\"338\" text-anchor=\"middle\" fill=\"#14532d\" font-size=\"12\" font-weight=\"700\">🤔 Tự hỏi: Điều này có đúng MỌI LÚC không?</text>\n  <text x=\"208\" y=\"354\" text-anchor=\"middle\" fill=\"#15803d\" font-size=\"12\" font-weight=\"800\">✅ Có (If = When) → Dùng LOẠI 0</text>\n\n  <!-- RIGHT COLUMN: FIRST CONDITIONAL -->\n  <rect x=\"418\" y=\"72\" width=\"388\" height=\"302\" rx=\"14\" fill=\"#fffbeb\" stroke=\"#d97706\" stroke-width=\"2\"/>\n  <path d=\"M418 86 a14 14 0 0 1 14 -14 h360 a14 14 0 0 1 14 14 v20 h-388 z\" fill=\"#d97706\"/>\n  <text x=\"612\" y=\"95\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"800\">FIRST CONDITIONAL (LOẠI 1)</text>\n  <text x=\"612\" y=\"126\" text-anchor=\"middle\" fill=\"#92400e\" font-size=\"13\" font-weight=\"700\">Có thể xảy ra ở tương lai (Future possibility)</text>\n\n  <!-- Uses icons row -->\n  <text x=\"468\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">📋</text>\n  <text x=\"468\" y=\"165\" text-anchor=\"middle\" fill=\"#78350f\" font-size=\"10.5\" font-weight=\"700\">KẾ HOẠCH</text>\n  <text x=\"564\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">🔮</text>\n  <text x=\"564\" y=\"165\" text-anchor=\"middle\" fill=\"#78350f\" font-size=\"10.5\" font-weight=\"700\">DỰ ĐOÁN</text>\n  <text x=\"660\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">⚠️</text>\n  <text x=\"660\" y=\"165\" text-anchor=\"middle\" fill=\"#78350f\" font-size=\"10.5\" font-weight=\"700\">CẢNH BÁO</text>\n  <text x=\"756\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">🤝</text>\n  <text x=\"756\" y=\"165\" text-anchor=\"middle\" fill=\"#78350f\" font-size=\"10.5\" font-weight=\"700\">LỜI HỨA</text>\n\n  <!-- Formula Box -->\n  <rect x=\"432\" y=\"176\" width=\"360\" height=\"60\" rx=\"10\" fill=\"#ffffff\" stroke=\"#fcd34d\" stroke-width=\"1.5\"/>\n  <rect x=\"552\" y=\"167\" width=\"120\" height=\"18\" rx=\"9\" fill=\"#b45309\"/>\n  <text x=\"612\" y=\"180\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10.5\" font-weight=\"700\">CÔNG THỨC</text>\n  <text x=\"612\" y=\"203\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14.5\" font-weight=\"800\">If + S + V (hiện tại đơn),</text>\n  <text x=\"612\" y=\"225\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"14.5\" font-weight=\"800\">S + will / won't / can / may / might + V</text>\n\n  <!-- Examples -->\n  <text x=\"436\" y=\"258\" fill=\"#0f172a\" font-size=\"13\">🌧️ If it <tspan font-weight=\"700\" fill=\"#b45309\">rains</tspan> tomorrow, we<tspan font-weight=\"700\" fill=\"#b45309\">'ll stay</tspan> home.</text>\n  <text x=\"436\" y=\"281\" fill=\"#0f172a\" font-size=\"13\">📚 If you <tspan font-weight=\"700\" fill=\"#b45309\">study</tspan> hard, you <tspan font-weight=\"700\" fill=\"#b45309\">will pass</tspan>.</text>\n  <text x=\"436\" y=\"304\" fill=\"#0f172a\" font-size=\"13\">💻 If everyone <tspan font-weight=\"700\" fill=\"#b45309\">learns</tspan> online, jobs <tspan font-weight=\"700\" fill=\"#b45309\">might change</tspan>.</text>\n\n  <!-- Ask Yourself -->\n  <rect x=\"432\" y=\"320\" width=\"360\" height=\"42\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#fbbf24\"/>\n  <text x=\"612\" y=\"338\" text-anchor=\"middle\" fill=\"#78350f\" font-size=\"12\" font-weight=\"700\">🤔 Tự hỏi: Có thể xảy ra ở TƯƠNG LAI không?</text>\n  <text x=\"612\" y=\"354\" text-anchor=\"middle\" fill=\"#b45309\" font-size=\"12\" font-weight=\"800\">✅ Có (Không dùng will sau If!) → Dùng LOẠI 1</text>\n\n  <!-- Bottom UNLESS Banner -->\n  <rect x=\"14\" y=\"384\" width=\"792\" height=\"40\" rx=\"10\" fill=\"#fff1f2\" stroke=\"#e11d48\" stroke-width=\"1.5\"/>\n  <text x=\"410\" y=\"409\" text-anchor=\"middle\" fill=\"#9f1239\" font-size=\"13.5\" font-weight=\"700\">⚡ UNLESS = IF ... NOT   |   If you don't hurry = Unless you hurry   (Động từ sau Unless luôn khẳng định)</text>\n</svg>",
+    "cond_2_wish": "<svg viewBox=\"0 0 820 390\" xmlns=\"http://www.w3.org/2000/svg\" style=\"width:100%;max-width:820px;height:auto;font-family:system-ui,-apple-system,sans-serif;\">\n  <rect x=\"0\" y=\"0\" width=\"820\" height=\"390\" rx=\"16\" fill=\"#ffffff\"/>\n  <!-- Title Banner -->\n  <text x=\"410\" y=\"30\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"800\" fill=\"#0f172a\">\n    <tspan fill=\"#7c3aed\">SECOND CONDITIONAL</tspan>  <tspan fill=\"#475569\" font-size=\"15\">&amp;</tspan>  <tspan fill=\"#0284c7\">I WISH (HIỆN TẠI)</tspan>\n  </text>\n  <rect x=\"245\" y=\"39\" width=\"330\" height=\"22\" rx=\"11\" fill=\"#1e293b\"/>\n  <text x=\"410\" y=\"54\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"11.5\" font-weight=\"700\">CÙNG LÙI THÌ V2/ED · NÓI VỀ ĐIỀU TRÁI THỰC TẾ HIỆN TẠI</text>\n\n  <!-- LEFT COLUMN: SECOND CONDITIONAL -->\n  <rect x=\"14\" y=\"72\" width=\"388\" height=\"304\" rx=\"14\" fill=\"#faf5ff\" stroke=\"#7c3aed\" stroke-width=\"2\"/>\n  <path d=\"M14 86 a14 14 0 0 1 14 -14 h360 a14 14 0 0 1 14 14 v20 h-388 z\" fill=\"#7c3aed\"/>\n  <text x=\"208\" y=\"95\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"800\">SECOND CONDITIONAL (LOẠI 2)</text>\n  <text x=\"208\" y=\"126\" text-anchor=\"middle\" fill=\"#5b21b6\" font-size=\"13\" font-weight=\"700\">Giả định trái thực tế hiện tại / Khó xảy ra</text>\n\n  <!-- Uses icons row -->\n  <text x=\"80\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">💭</text>\n  <text x=\"80\" y=\"165\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"10.5\" font-weight=\"700\">TƯỞNG TƯỢNG</text>\n  <text x=\"208\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">🎲</text>\n  <text x=\"208\" y=\"165\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"10.5\" font-weight=\"700\">KHÓ XẢY RA</text>\n  <text x=\"336\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">💡</text>\n  <text x=\"336\" y=\"165\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"10.5\" font-weight=\"700\">LỜI KHUYÊN</text>\n\n  <!-- Formula Box -->\n  <rect x=\"28\" y=\"176\" width=\"360\" height=\"60\" rx=\"10\" fill=\"#ffffff\" stroke=\"#c4b5fd\" stroke-width=\"1.5\"/>\n  <rect x=\"148\" y=\"167\" width=\"120\" height=\"18\" rx=\"9\" fill=\"#6d28d9\"/>\n  <text x=\"208\" y=\"180\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10.5\" font-weight=\"700\">CÔNG THỨC</text>\n  <text x=\"208\" y=\"203\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14.5\" font-weight=\"800\">If + S + V2/ed (were),</text>\n  <text x=\"208\" y=\"225\" text-anchor=\"middle\" fill=\"#6d28d9\" font-size=\"15\" font-weight=\"800\">S + would / could / might + V</text>\n\n  <!-- Examples -->\n  <text x=\"32\" y=\"258\" fill=\"#0f172a\" font-size=\"13\">🥾 If I <tspan font-weight=\"700\" fill=\"#6d28d9\">had</tspan> more time, I<tspan font-weight=\"700\" fill=\"#6d28d9\">'d go</tspan> hiking.</text>\n  <text x=\"32\" y=\"281\" fill=\"#0f172a\" font-size=\"13\">🏡 If I <tspan font-weight=\"700\" fill=\"#6d28d9\">won</tspan> the lottery, I <tspan font-weight=\"700\" fill=\"#6d28d9\">could buy</tspan> a house.</text>\n  <text x=\"32\" y=\"304\" fill=\"#0f172a\" font-size=\"13\">💬 If I <tspan font-weight=\"700\" fill=\"#6d28d9\">were</tspan> you, I<tspan font-weight=\"700\" fill=\"#6d28d9\">'d stay</tspan> at a guesthouse.</text>\n\n  <!-- Ask Yourself -->\n  <rect x=\"28\" y=\"320\" width=\"360\" height=\"42\" rx=\"10\" fill=\"#f3e8ff\" stroke=\"#a78bfa\"/>\n  <text x=\"208\" y=\"338\" text-anchor=\"middle\" fill=\"#4c1d95\" font-size=\"12\" font-weight=\"700\">🤔 Tự hỏi: Có trái với thực tế HIỆN TẠI không?</text>\n  <text x=\"208\" y=\"354\" text-anchor=\"middle\" fill=\"#6d28d9\" font-size=\"12\" font-weight=\"800\">✅ Có (dùng were cho mọi chủ ngữ) → LOẠI 2</text>\n\n  <!-- RIGHT COLUMN: I WISH -->\n  <rect x=\"418\" y=\"72\" width=\"388\" height=\"304\" rx=\"14\" fill=\"#f0f9ff\" stroke=\"#0284c7\" stroke-width=\"2\"/>\n  <path d=\"M418 86 a14 14 0 0 1 14 -14 h360 a14 14 0 0 1 14 14 v20 h-388 z\" fill=\"#0284c7\"/>\n  <text x=\"612\" y=\"95\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"800\">CẤU TRÚC I WISH (HIỆN TẠI)</text>\n  <text x=\"612\" y=\"126\" text-anchor=\"middle\" fill=\"#0369a1\" font-size=\"13\" font-weight=\"700\">Ước hiện tại khác đi (Bản chất giống Loại 2)</text>\n\n  <!-- Uses icons row -->\n  <text x=\"490\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">🌟</text>\n  <text x=\"490\" y=\"165\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-size=\"10.5\" font-weight=\"700\">ƯỚC THAY ĐỔI</text>\n  <text x=\"612\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">🎯</text>\n  <text x=\"612\" y=\"165\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-size=\"10.5\" font-weight=\"700\">ƯỚC KHẢ NĂNG</text>\n  <text x=\"734\" y=\"150\" text-anchor=\"middle\" font-size=\"18\">😌</text>\n  <text x=\"734\" y=\"165\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-size=\"10.5\" font-weight=\"700\">TIẾC NUỐI</text>\n\n  <!-- Formula Box -->\n  <rect x=\"432\" y=\"176\" width=\"360\" height=\"60\" rx=\"10\" fill=\"#ffffff\" stroke=\"#7dd3fc\" stroke-width=\"1.5\"/>\n  <rect x=\"552\" y=\"167\" width=\"120\" height=\"18\" rx=\"9\" fill=\"#0369a1\"/>\n  <text x=\"612\" y=\"180\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"10.5\" font-weight=\"700\">CÔNG THỨC</text>\n  <text x=\"612\" y=\"203\" text-anchor=\"middle\" fill=\"#0f172a\" font-size=\"14.5\" font-weight=\"800\">S + wish(es) + S + V2/ed (were)</text>\n  <text x=\"612\" y=\"225\" text-anchor=\"middle\" fill=\"#0369a1\" font-size=\"14.5\" font-weight=\"800\">S + wish(es) + S + could + V</text>\n\n  <!-- Examples -->\n  <text x=\"436\" y=\"258\" fill=\"#0f172a\" font-size=\"13\">🏖️ I wish I <tspan font-weight=\"700\" fill=\"#0369a1\">lived</tspan> near the beach.</text>\n  <text x=\"436\" y=\"281\" fill=\"#0f172a\" font-size=\"13\">🛏️ I wish my bedroom <tspan font-weight=\"700\" fill=\"#0369a1\">weren't</tspan> so small.</text>\n  <text x=\"436\" y=\"304\" fill=\"#0f172a\" font-size=\"13\">🗣️ I wish I <tspan font-weight=\"700\" fill=\"#0369a1\">could speak</tspan> English fluently.</text>\n\n  <!-- Ask Yourself -->\n  <rect x=\"432\" y=\"320\" width=\"360\" height=\"42\" rx=\"10\" fill=\"#e0f2fe\" stroke=\"#38bdf8\"/>\n  <text x=\"612\" y=\"338\" text-anchor=\"middle\" fill=\"#0c4a6e\" font-size=\"12\" font-weight=\"700\">⚠️ Lưu ý: Dùng V2/ed nhưng nói về HIỆN TẠI!</text>\n  <text x=\"612\" y=\"354\" text-anchor=\"middle\" fill=\"#0369a1\" font-size=\"12\" font-weight=\"800\">❌ Không dùng 'I wish I can / have / am'</text>\n</svg>"
   },
   "slides": [
     {
@@ -51,30 +51,39 @@
       "direction": "Nắm chắc sơ đồ công thức Loại 0, Loại 1 và quy tắc đổi Unless. Lưu ý: không dùng will ngay trong vế If / Unless / When!",
       "imageSvg": "cond_0_1",
       "imagePos": "top",
-      "imageMaxH": 260,
-      "formulaHtml": "<div style='display:grid;gap:8px;'><div><span style='background:#0284c7;color:#fff;padding:2px 8px;border-radius:6px;font-size:12px;margin-right:6px;'>LOẠI 0</span> <b>If / When + S + V<sub>(hiện tại đơn)</sub></b> , <b>S + V<sub>(hiện tại đơn)</sub></b></div><div><span style='background:#d97706;color:#fff;padding:2px 8px;border-radius:6px;font-size:12px;margin-right:6px;'>LOẠI 1</span> <b>If + S + V<sub>(hiện tại đơn)</sub></b> , <b>S + will / won't / can / may / might + V<sub>(nguyên mẫu)</sub></b></div></div>",
+      "imageMaxH": 480,
       "tables": [
         {
-          "caption": "Nhắc nhanh: Thì tương lai đơn (will / won't) & Modal verbs (can / may / might)",
+          "caption": "Nhắc nhanh: Thì tương lai đơn (Simple Future: will / won't) & Modal verbs (can / may / might)",
           "headers": [
-            "Động từ vế chính",
-            "Ý nghĩa",
+            "Dạng câu / Động từ",
+            "Cấu trúc",
             "Ví dụ thực tế"
           ],
           "rows": [
             [
-              "will / won't + V",
-              "Chắc chắn sẽ / không xảy ra",
+              "Khẳng định (+)",
+              "S + will ('ll) + V",
               "If you study hard, you'll pass the exam."
             ],
             [
-              "can + V",
-              "Có thể (khả năng / cơ hội)",
+              "Phủ định (-)",
+              "S + won't (will not) + V",
+              "If it rains, we won't go cycling."
+            ],
+            [
+              "Câu hỏi (?)",
+              "Will + S + V?",
+              "What will you do if you finish early?"
+            ],
+            [
+              "can + V (có thể)",
+              "S + can + V",
               "If we stay with a host family, we can practise English."
             ],
             [
-              "may / might + V",
-              "Có lẽ sẽ xảy ra (chưa chắc 100%)",
+              "may / might + V (có lẽ)",
+              "S + may / might + V",
               "If everyone learns online, teachers might disappear."
             ]
           ]
@@ -175,7 +184,7 @@
       "type": "blank_list",
       "badge": "Practice · Loại 0, 1 & Unless",
       "title": "Quick Check 1: Chia động từ (House, Hobbies & Travel)",
-      "direction": "Chia dạng đúng của động từ trong ngoặc (tự phân biệt Loại 0 hay Loại 1). Bấm vào từng chỗ trống để hiện đáp án.",
+      "direction": "Chia dạng đúng của động từ trong ngoặc (Loại 0 hoặc Loại 1).",
       "items": [
         {
           "pre": "If you put water in the freezer, it ",
@@ -226,8 +235,7 @@
       "direction": "Cả Loại 2 và I wish đều dùng Quá khứ đơn (V2/ed) để nói về điều trái ngược với thực tế ở HIỆN TẠI (không phải quá khứ!).",
       "imageSvg": "cond_2_wish",
       "imagePos": "top",
-      "imageMaxH": 250,
-      "formulaHtml": "<div style='display:grid;gap:8px;'><div><span style='background:#7c3aed;color:#fff;padding:2px 8px;border-radius:6px;font-size:12px;margin-right:6px;'>LOẠI 2</span> <b>If + S + V2/ed (were)</b> , <b>S + would / could / might + V<sub>(nguyên mẫu)</sub></b></div><div><span style='background:#16a34a;color:#fff;padding:2px 8px;border-radius:6px;font-size:12px;margin-right:6px;'>I WISH</span> <b>S + wish(es) + S + V2/ed (were) / could + V<sub>(nguyên mẫu)</sub></b></div></div>",
+      "imageMaxH": 440,
       "tables": [
         {
           "caption": "Second Conditional – Câu điều kiện loại 2",
@@ -766,7 +774,7 @@
       "shortLabel": "HW 1",
       "optional": false,
       "type": "listening_gap",
-      "title": "HW 1 - Listening: Interview with Carl Ryder (Recording 23) [Bắt buộc]",
+      "title": "Homework 1 – Listening: Interview with Carl Ryder (Recording 23)",
       "direction": "Nghe bài phỏng vấn nhạc sĩ Carl Ryder (Recording 23) và điền NO MORE THAN TWO WORDS vào mỗi chỗ trống. Chú ý chia đúng thì của câu điều kiện Loại 2 và I wish như trong băng nhé!",
       "audio": "audio/09-conditionals/hw1.mp3",
       "linkedTrackId": "track-rec23",
@@ -799,7 +807,7 @@
       ],
       "items": [
         {
-          "pre": "1. Carl says: 'I wish I ",
+          "pre": "Carl says: 'I wish I ",
           "post": " more free time.'",
           "ans": [
             "had"
@@ -807,7 +815,7 @@
           "exp": "Trong băng Carl nói: 'For example, I wish I had more free time.' (Ước muốn trái thực tế hiện tại → dùng V2 'had')."
         },
         {
-          "pre": "2. If Carl had time, he'd go to more ",
+          "pre": "If Carl had time, he'd go to more ",
           "post": " to hear new bands.",
           "ans": [
             "concerts"
@@ -815,7 +823,7 @@
           "exp": "Trong băng Carl nói: 'Well, if I had time, I'd go to more concerts.' (chú ý 'concerts' có 's' vì đứng sau 'more')."
         },
         {
-          "pre": "3. Carl says: 'I wish I ",
+          "pre": "Carl says: 'I wish I ",
           "post": " so busy.'",
           "ans": [
             "wasn't",
@@ -825,7 +833,7 @@
           "exp": "Trong băng Carl nói tự nhiên: 'I wish I wasn't so busy.' (Trong văn viết IELTS có thể dùng 'weren't')."
         },
         {
-          "pre": "4. 'If I ",
+          "pre": "'If I ",
           "post": " away now, I'd choose somewhere warm and sunny, but quiet.'",
           "ans": [
             "went"
@@ -833,7 +841,7 @@
           "exp": "Trong băng Carl nói: 'If I went away now, I'd choose somewhere warm and sunny...' (Loại 2 → V2 của 'go' là 'went')."
         },
         {
-          "pre": "5. 'I wouldn't want to talk to people if I ",
+          "pre": "'I wouldn't want to talk to people if I ",
           "post": " songs to write.'",
           "ans": [
             "had"
@@ -841,7 +849,7 @@
           "exp": "Trong băng Carl nói: 'I wouldn't want to talk to people if I had songs to write.' (Loại 2 → 'had')."
         },
         {
-          "pre": "6. If Carl weren't a songwriter, his job would be a ",
+          "pre": "If Carl weren't a songwriter, his job would be a ",
           "post": ".",
           "ans": [
             "fashion designer"
@@ -855,11 +863,11 @@
       "shortLabel": "HW 2",
       "optional": false,
       "type": "inline_choice",
-      "title": "HW 2 - Choose the Correct Form (Zero, 1st, 2nd & Unless) [Bắt buộc]",
+      "title": "Homework 2 – Choose the Correct Form (Zero, 1st, 2nd & Unless)",
       "direction": "Chọn đáp án đúng cho mỗi câu điều kiện sau. Chú ý xác định rõ câu là Loại 0 (sự thật), Loại 1 (có thể xảy ra), hay Loại 2 (giả định hiện tại).",
       "items": [
         {
-          "pre": "1. If you drop ice in water, it ",
+          "pre": "If you drop ice in water, it ",
           "opts": [
             "floats",
             "will float",
@@ -872,7 +880,7 @@
           "exp": "Sự thật khoa học 100% (Loại 0) → cả 2 vế chia Hiện tại đơn ('floats')."
         },
         {
-          "pre": "2. Unless you ",
+          "pre": "Unless you ",
           "opts": [
             "hurry",
             "will hurry",
@@ -885,7 +893,7 @@
           "exp": "Sau 'Unless' (= If... not) luôn dùng Hiện tại đơn ở dạng khẳng định ('hurry'), không dùng 'will' hay 'don't'."
         },
         {
-          "pre": "3. If we don't protect wild animals, many species ",
+          "pre": "If we don't protect wild animals, many species ",
           "opts": [
             "become",
             "will become",
@@ -898,7 +906,7 @@
           "exp": "Vế If chia Hiện tại đơn ('don't protect') → Câu điều kiện Loại 1 → vế chính dùng 'will + V' ('will become')."
         },
         {
-          "pre": "4. You'll pay less for accommodation if you ",
+          "pre": "You'll pay less for accommodation if you ",
           "opts": [
             "stay",
             "will stay",
@@ -911,7 +919,7 @@
           "exp": "Vế chính có 'will pay' (Loại 1) → vế If chia Hiện tại đơn ('stay'), tuyệt đối không dùng 'will' sau If."
         },
         {
-          "pre": "5. If I ",
+          "pre": "If I ",
           "opts": [
             "am",
             "were",
@@ -924,7 +932,7 @@
           "exp": "Cấu trúc đưa lời khuyên Loại 2: 'If I were you, I would + V'."
         },
         {
-          "pre": "6. I ",
+          "pre": "I ",
           "opts": [
             "will go",
             "would go",
@@ -937,7 +945,7 @@
           "exp": "Vế If chia Quá khứ đơn ('weren't') → Câu điều kiện Loại 2 → vế chính dùng 'would + V' ('would go')."
         },
         {
-          "pre": "7. They would join our badminton club if they ",
+          "pre": "They would join our badminton club if they ",
           "opts": [
             "have",
             "had",
@@ -950,7 +958,7 @@
           "exp": "Vế chính có 'would join' (Loại 2) → vế If chia Quá khứ đơn ('had')."
         },
         {
-          "pre": "8. If I could fix the dishwasher on my own, I ",
+          "pre": "If I could fix the dishwasher on my own, I ",
           "opts": [
             "don't ask",
             "won't ask",
@@ -969,7 +977,7 @@
       "shortLabel": "HW 3",
       "optional": false,
       "type": "cloze",
-      "title": "HW 3 - First Conditional & Unless in Context (After the Exams) [Bắt buộc]",
+      "title": "Homework 3 – First Conditional & Unless in Context (After the Exams)",
       "direction": "Chọn động từ thích hợp trong khung và chia đúng thì (Hiện tại đơn hoặc will / won't + V) để hoàn thành đoạn hội thoại về kế hoạch sau kỳ thi. Mỗi động từ chỉ dùng 1 lần.",
       "words": [
         "enjoy",
@@ -1114,12 +1122,12 @@
       "shortLabel": "HW 4",
       "optional": false,
       "type": "text",
-      "title": "HW 4 - Second Conditional: IELTS Topics (House, Hobbies & Travel) [Bắt buộc]",
-      "direction": "Đọc tình huống thực tế ở câu đầu, sau đó chia dạng đúng của động từ trong ngoặc để hoàn thành câu điều kiện Loại 2.",
+      "title": "Homework 4 – Second Conditional: IELTS Topics (House, Hobbies & Travel)",
+      "direction": "Đọc tình huống thực tế ở câu đầu, sau đó chia dạng đúng của động từ trong ngoặc để hoàn thành CÂU ĐIỀU KIỆN LOẠI 2 (If + S + V2/ed, S + would / could + V).",
       "compactInput": true,
       "items": [
         {
-          "pre": "1. I don't live near the city centre, so I spend a lot of time on the bus. → If I ",
+          "pre": "(I don't live near the city centre.) → If I ",
           "post": " (live) near the city centre, I wouldn't spend so much time on the bus.",
           "ans": [
             "lived"
@@ -1127,7 +1135,7 @@
           "exp": "Vế If của Loại 2 chia Quá khứ đơn → 'lived' (trái thực tế: hiện tại không sống gần trung tâm)."
         },
         {
-          "pre": "2. The beach resort is very expensive, so we can't afford it. → If the beach resort ",
+          "pre": "(The beach resort is too expensive.) → If it ",
           "post": " (not be) so expensive, we would stay there.",
           "ans": [
             "weren't",
@@ -1137,7 +1145,7 @@
           "exp": "Vế If của Loại 2 dạng phủ định với động từ 'to be' → 'weren't' (hoặc 'wasn't' trong văn nói)."
         },
         {
-          "pre": "3. Minh works long hours, so he doesn't have time to go swimming. → Minh ",
+          "pre": "(Minh works long hours.) → Minh ",
           "post": " (go) swimming more often if he didn't work long hours.",
           "ans": [
             "would go",
@@ -1147,7 +1155,7 @@
           "exp": "Vế chính của Loại 2 → 'would + V nguyên mẫu' ('would go')."
         },
         {
-          "pre": "4. You never exercise, so you don't feel fit and energetic. → You ",
+          "pre": "(You never exercise.) → You ",
           "post": " (feel) much fitter if you exercised regularly.",
           "ans": [
             "would feel",
@@ -1157,7 +1165,7 @@
           "exp": "Vế chính của Loại 2 → 'would feel' (vế If đã có 'exercised' ở Quá khứ đơn)."
         },
         {
-          "pre": "5. My sister doesn't speak English well, so she is shy when talking to tourists. → If my sister ",
+          "pre": "(My sister doesn't speak English well.) → If she ",
           "post": " (speak) English well, she wouldn't be shy with tourists.",
           "ans": [
             "spoke"
@@ -1165,7 +1173,7 @@
           "exp": "Vế If của Loại 2 → Quá khứ đơn của động từ bất quy tắc 'speak' là 'spoke'."
         },
         {
-          "pre": "6. Our flat is too crowded, so we can't invite friends for dinner. → If we had a bigger dining room, we ",
+          "pre": "(Our flat is too small.) → If we had a bigger dining room, we ",
           "post": " (invite) our friends for dinner.",
           "ans": [
             "would invite",
@@ -1182,12 +1190,12 @@
       "shortLabel": "HW 5",
       "optional": false,
       "type": "text",
-      "title": "HW 5 - I wish in Daily Life [Bắt buộc]",
-      "direction": "Đọc tình huống thực tế ở hiện tại, sau đó chia dạng đúng của động từ trong ngoặc với cấu trúc wish + S + V2/ed hoặc could + V.",
+      "title": "Homework 5 – I wish in Daily Life",
+      "direction": "Đọc tình huống thực tế ở hiện tại, sau đó chia dạng đúng của động từ trong ngoặc với cấu trúc: WISH + S + V2/ED hoặc COULD + V.",
       "compactInput": true,
       "items": [
         {
-          "pre": "1. My flat is small and doesn't have a garden. → I wish my flat ",
+          "pre": "(My flat doesn't have a garden.) → I wish my flat ",
           "post": " (have) a small garden.",
           "ans": [
             "had"
@@ -1195,7 +1203,7 @@
           "exp": "Ước cho hiện tại: 'wish + S + V2/ed' → quá khứ đơn của 'have' là 'had'."
         },
         {
-          "pre": "2. I can't play badminton well because I rarely practise. → I wish I ",
+          "pre": "(I can't play badminton well.) → I wish I ",
           "post": " (can / play) badminton better.",
           "ans": [
             "could play"
@@ -1203,7 +1211,7 @@
           "exp": "Ước có khả năng làm gì ở hiện tại: 'wish + S + could + V' → 'could play'."
         },
         {
-          "pre": "3. The city streets are always so noisy and crowded. → I wish the city ",
+          "pre": "(The city streets are always noisy.) → I wish the city ",
           "post": " (be) more peaceful.",
           "ans": [
             "were",
@@ -1213,7 +1221,7 @@
           "exp": "Sau 'wish' với động từ 'to be' ưu tiên dùng 'were' cho mọi chủ ngữ (văn nói chấp nhận 'was')."
         },
         {
-          "pre": "4. Nam has to share a small bedroom with his younger brother. → Nam wishes he ",
+          "pre": "(Nam has to share his bedroom.) → Nam wishes he ",
           "post": " (not / have to) share his bedroom.",
           "ans": [
             "didn't have to"
@@ -1221,7 +1229,7 @@
           "exp": "Phủ định Quá khứ đơn của động từ thường 'have to' → 'didn't have to'."
         },
         {
-          "pre": "5. I don't know how to cook traditional Vietnamese dishes. → I wish I ",
+          "pre": "(I don't know how to cook.) → I wish I ",
           "post": " (know) how to cook traditional food.",
           "ans": [
             "knew"
@@ -1229,7 +1237,7 @@
           "exp": "Quá khứ đơn của động từ bất quy tắc 'know' là 'knew'."
         },
         {
-          "pre": "6. We can't go on a beach holiday this month because we have final exams. → We wish we ",
+          "pre": "(We can't go on a beach holiday.) → We wish we ",
           "post": " (can / go) on a beach holiday this month.",
           "ans": [
             "could go"
@@ -1240,14 +1248,15 @@
     },
     {
       "id": "hw6",
-      "shortLabel": "Bonus 1",
+      "shortLabel": "HW 6",
       "optional": true,
       "type": "choice_matrix",
-      "title": "Bonus 1 - IELTS Reading: The Adventure Race (True / False) [Điểm cộng ⭐]",
-      "direction": "Đọc bài viết về cuộc đua thể thao ngoài trời The Adventure Race (chứa rất nhiều cấu trúc If / Unless / When) và chọn True (Đúng) hoặc False (Sai) cho mỗi câu sau.",
+      "title": "Homework 6 ★ – Reading: The Adventure Race (True / False / Not Given)",
+      "direction": "Đọc bài viết về cuộc đua thể thao ngoài trời The Adventure Race và chọn TRUE (Đúng), FALSE (Sai) hoặc NOT GIVEN (Không có thông tin trong bài) cho mỗi câu sau.",
       "choices": [
         "True",
-        "False"
+        "False",
+        "Not Given"
       ],
       "leftPct": 54,
       "passageHtml": "<h4>The Adventure Race</h4><p>The Adventure Race takes place in a different part of the world every year. This year, the race is in Canada and covers 300 miles. If you take part, you'll see some of the most beautiful scenery in the world. The race begins on 14 July. Part of the race is by horse, part by mountain bike and part by boat. You also walk and run, so you need to have a wide range of outdoor skills.</p><p>Everyone must pass a skills test before they're allowed to start the race. You'll receive an equipment list when you apply for the race. This changes from year to year and you need to remember that everything on that list is essential. You supply your own food and drink, so make sure you bring enough. If you don't bring plenty of food, you'll be hungry! Each team consists of four members, men and women, and you must all come from one country. You need to be very fit, but you also need to be able to work as part of a team.</p><p>The starting and finishing points of the race remain secret to all those taking part until approximately 24 hours before the start. Teams can then choose their route as long as they pass certain checkpoints. The race takes between six and twelve days to complete. You won't be allowed to continue if you fail to reach each checkpoint by a certain time. If one person is injured or decides not to carry on, the rest of the team won't be allowed to either.</p><p>The first team to cross the finishing line are the winners. You can't win as an individual, only as one member of the team you start with. All four members receive a plane ticket worth £500 to the place of their choice anywhere in the world. The second team to cross the line receive climbing equipment.</p>",
@@ -1295,73 +1304,73 @@
       ],
       "items": [
         {
-          "text": "1. The Adventure Race takes place in different countries at the same time.",
+          "text": "The Adventure Race takes place in different countries at the same time.",
           "ans": [
             "False"
           ],
-          "exp": "Sai. Đoạn 1 nói: 'takes place in a different part of the world every year. This year, the race is in Canada'."
+          "exp": "False. Đoạn 1 nói: 'takes place in a different part of the world every year. This year, the race is in Canada' (mỗi năm tổ chức ở 1 nơi, không phải nhiều nước cùng lúc)."
         },
         {
-          "text": "2. Unless you pass a special skills test, you won't be able to do the race.",
+          "text": "Unless you pass a special skills test, you won't be able to do the race.",
           "ans": [
             "True"
           ],
-          "exp": "Đúng. Đoạn 2: 'Everyone must pass a skills test before they're allowed to start the race.'"
+          "exp": "True. Đoạn 2: 'Everyone must pass a skills test before they're allowed to start the race.'"
         },
         {
-          "text": "3. You should bring all the equipment on the list you receive.",
+          "text": "You should bring all the equipment on the list you receive.",
           "ans": [
             "True"
           ],
-          "exp": "Đúng. Đoạn 2: 'everything on that list is essential'."
+          "exp": "True. Đoạn 2: 'everything on that list is essential' (mọi thứ trong danh sách đều bắt buộc)."
         },
         {
-          "text": "4. Everyone in your team must come from the same country.",
+          "text": "Most teams who join the race come from Canada.",
           "ans": [
-            "True"
+            "Not Given"
           ],
-          "exp": "Đúng. Đoạn 2: 'Each team consists of four members... and you must all come from one country.'"
+          "exp": "Not Given. Bài chỉ nói năm nay cuộc đua diễn ra ở Canada và mỗi đội gồm 4 người cùng quốc tịch, không hề nói đa số các đội đến từ Canada."
         },
         {
-          "text": "5. Teams know the starting point at least one week before the race begins.",
+          "text": "Teams know the starting point at least one week before the race begins.",
           "ans": [
             "False"
           ],
-          "exp": "Sai. Đoạn 3: 'remain secret ... until approximately 24 hours before the start' (24 tiếng, không phải 1 tuần)."
+          "exp": "False. Đoạn 3: 'remain secret ... until approximately 24 hours before the start' (chỉ biết trước khoảng 24 tiếng, không phải 1 tuần)."
         },
         {
-          "text": "6. It won't matter if you miss one checkpoint.",
+          "text": "The Adventure Race is more expensive to enter than other outdoor races.",
           "ans": [
-            "False"
+            "Not Given"
           ],
-          "exp": "Sai. Đoạn 3: 'You won't be allowed to continue if you fail to reach each checkpoint by a certain time'."
+          "exp": "Not Given. Bài đọc không hề đề cập đến lệ phí đăng ký hay so sánh chi phí với các cuộc đua khác."
         },
         {
-          "text": "7. If one person in your team stops, the rest of the team will have to stop too.",
+          "text": "If one person in your team stops, the rest of the team will have to stop too.",
           "ans": [
             "True"
           ],
-          "exp": "Đúng. Đoạn 3: 'If one person is injured or decides not to carry on, the rest of the team won't be allowed to either.'"
+          "exp": "True. Đoạn 3: 'If one person is injured or decides not to carry on, the rest of the team won't be allowed to either.'"
         },
         {
-          "text": "8. If your team wins, each member receives £500 in cash to spend on anything.",
+          "text": "If your team wins, each member receives £500 in cash to spend on anything.",
           "ans": [
             "False"
           ],
-          "exp": "Sai. Đoạn 4: 'All four members receive a plane ticket worth £500' (vé máy bay trị giá £500, không phải tiền mặt)."
+          "exp": "False. Đoạn 4: 'All four members receive a plane ticket worth £500' (nhận vé máy bay trị giá £500, không phải tiền mặt)."
         }
       ]
     },
     {
       "id": "hw7",
-      "shortLabel": "Bonus 2",
+      "shortLabel": "HW 7",
       "optional": true,
       "type": "writing",
-      "title": "Bonus 2 - Mini-Writing: Conditionals & Wishes about You [Điểm cộng ⭐]",
+      "title": "Homework 7 ★ – Mini-Writing: Conditionals & Wishes about You",
       "direction": "Viết 4 câu hoàn chỉnh về bản thân (mỗi câu ít nhất 8 từ), kết hợp đúng công thức câu điều kiện và từ vựng đã học (House, Hobbies, Travel).",
       "items": [
         {
-          "prompt": "1. Viết 1 câu Điều kiện loại 1 về kế hoạch cuối tuần của bạn nếu trời đẹp / trời mưa (dùng If ..., ... will/'ll ...).",
+          "prompt": "Viết 1 câu Điều kiện loại 1 về kế hoạch cuối tuần của bạn nếu trời đẹp / trời mưa (dùng If ..., ... will/'ll ...).",
           "sample": "If the weather is sunny this weekend, I will go cycling in the park with my friends.",
           "exp": "Nhớ chia vế If ở Hiện tại đơn và vế chính dùng 'will / 'll + V'.",
           "rules": {
@@ -1385,7 +1394,7 @@
           }
         },
         {
-          "prompt": "2. Viết 1 câu dùng Unless về việc học tiếng Anh hoặc đi du lịch (vd: Unless I study hard / Unless we book early...).",
+          "prompt": "Viết 1 câu dùng Unless về việc học tiếng Anh hoặc đi du lịch (vd: Unless I study hard / Unless we book early...).",
           "sample": "Unless I practise listening every day, I won't improve my IELTS score.",
           "exp": "Lưu ý: Động từ ngay sau 'Unless' luôn ở dạng khẳng định (không dùng don't / doesn't).",
           "rules": {
@@ -1409,7 +1418,7 @@
           }
         },
         {
-          "prompt": "3. Viết 1 câu Điều kiện loại 2 về một chuyến du lịch hoặc sở thích mơ ước của bạn (dùng If ... V2/ed, ... would / could ...).",
+          "prompt": "Viết 1 câu Điều kiện loại 2 về một chuyến du lịch hoặc sở thích mơ ước của bạn (dùng If ... V2/ed, ... would / could ...).",
           "sample": "If I had enough money, I would stay at a peaceful beach resort in Phu Quoc.",
           "exp": "Loại 2 dùng Quá khứ đơn ở vế If và 'would / could + V' ở vế chính.",
           "rules": {
@@ -1427,7 +1436,7 @@
           }
         },
         {
-          "prompt": "4. Viết 1 câu dùng I wish để nói 1 điều bạn ước thay đổi ở hiện tại (nhà cửa, thời gian rảnh, hoặc tiếng Anh).",
+          "prompt": "Viết 1 câu dùng I wish để nói 1 điều bạn ước thay đổi ở hiện tại (nhà cửa, thời gian rảnh, hoặc tiếng Anh).",
           "sample": "I wish my bedroom had a bigger window and a nice view of the garden.",
           "exp": "Sau 'I wish' chia động từ ở Quá khứ đơn (had, lived, were, could...).",
           "rules": {
