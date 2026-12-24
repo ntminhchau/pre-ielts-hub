@@ -1,0 +1,544 @@
+{
+  "lessonKey": "demo-new-types",
+  "title": "Engine V2.1 Showcase — Tất cả dạng bài mới (Reading, Listening Map, Grammar, Vocab)",
+  "shortTitle": "Engine V2.1 Showcase",
+  "brandTitle": "🧩 Engine V2.1 — Demo đầy đủ 9 dạng bài mới",
+  "theme": "reading",
+  "hasHomework": true,
+  "partATitle": "Part A — Slide mẫu (Grammar Table, Flow Chart, Inline Choice)",
+  "svgs": {
+    "park_map": "<svg viewBox=\"0 0 460 300\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"460\" height=\"300\" rx=\"12\" fill=\"#f1f8e9\" stroke=\"#81c784\" stroke-width=\"2\"/>\n  <rect x=\"0\" y=\"252\" width=\"460\" height=\"36\" fill=\"#cfd8dc\"/>\n  <text x=\"230\" y=\"275\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#37474f\" text-anchor=\"middle\">HIGH STREET (Main Entrance ↓)</text>\n  <rect x=\"200\" y=\"242\" width=\"60\" height=\"14\" rx=\"3\" fill=\"#1565c0\"/>\n  <text x=\"230\" y=\"253\" font-family=\"Arial\" font-size=\"9.5\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\">ENTRANCE</text>\n  <path d=\"M230,242 L230,150 M230,150 L95,150 L95,70 M230,150 L365,150 L365,70\" stroke=\"#ffe0b2\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <ellipse cx=\"230\" cy=\"78\" rx=\"68\" ry=\"34\" fill=\"#64b5f6\" stroke=\"#1e88e5\" stroke-width=\"2\"/>\n  <text x=\"230\" y=\"82\" font-family=\"Arial\" font-size=\"13\" font-weight=\"bold\" fill=\"#0d47a1\" text-anchor=\"middle\">LAKE</text>\n  <rect x=\"28\" y=\"34\" width=\"76\" height=\"44\" rx=\"8\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <text x=\"66\" y=\"61\" font-family=\"Arial\" font-size=\"18\" font-weight=\"bold\" fill=\"#1565c0\" text-anchor=\"middle\">A</text>\n  <rect x=\"28\" y=\"176\" width=\"84\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <text x=\"70\" y=\"204\" font-family=\"Arial\" font-size=\"18\" font-weight=\"bold\" fill=\"#1565c0\" text-anchor=\"middle\">B</text>\n  <rect x=\"352\" y=\"34\" width=\"76\" height=\"44\" rx=\"8\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <text x=\"390\" y=\"61\" font-family=\"Arial\" font-size=\"18\" font-weight=\"bold\" fill=\"#1565c0\" text-anchor=\"middle\">C</text>\n  <rect x=\"348\" y=\"176\" width=\"84\" height=\"46\" rx=\"8\" fill=\"#fff\" stroke=\"#1565c0\" stroke-width=\"2\"/>\n  <text x=\"390\" y=\"204\" font-family=\"Arial\" font-size=\"18\" font-weight=\"bold\" fill=\"#1565c0\" text-anchor=\"middle\">D</text>\n  <circle cx=\"424\" cy=\"24\" r=\"14\" fill=\"#fff\" stroke=\"#546e7a\" stroke-width=\"1.5\"/>\n  <text x=\"424\" y=\"28\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#0d47a1\" text-anchor=\"middle\">N ↑</text>\n</svg>",
+    "taproot_diag": "<svg viewBox=\"0 0 360 220\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"360\" height=\"220\" rx=\"10\" fill=\"#fafafa\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"65\" y=\"72\" width=\"140\" height=\"132\" fill=\"#efebe9\" stroke=\"#8d6e63\" stroke-width=\"1.5\"/>\n  <path d=\"M135,72 C125,40 100,25 85,35 C105,45 120,58 135,72 Z\" fill=\"#43a047\"/>\n  <path d=\"M135,72 C145,38 172,24 185,36 C165,46 150,58 135,72 Z\" fill=\"#2e7d32\"/>\n  <path d=\"M128,72 L142,72 L139,192 L135,198 L131,192 Z\" fill=\"#fff\" stroke=\"#5d4037\" stroke-width=\"2\"/>\n  <path d=\"M139,108 Q166,112 184,122 M131,118 Q106,125 90,136 M139,144 Q168,150 186,164\" stroke=\"#5d4037\" stroke-width=\"2.5\" fill=\"none\"/>\n  <path d=\"M168,154 L182,146 M174,158 L190,174\" stroke=\"#795548\" stroke-width=\"1.3\" fill=\"none\"/>\n  <line x1=\"145\" y1=\"88\" x2=\"215\" y2=\"56\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n  <text x=\"220\" y=\"54\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#0d47a1\">1. main taproot: a ___ organ</text>\n  <line x1=\"168\" y1=\"114\" x2=\"215\" y2=\"114\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n  <text x=\"220\" y=\"118\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#0d47a1\">2. ___ roots grow out</text>\n  <line x1=\"184\" y1=\"162\" x2=\"215\" y2=\"174\" stroke=\"#1565c0\" stroke-width=\"1.8\"/>\n  <text x=\"220\" y=\"178\" font-family=\"Arial\" font-size=\"11\" font-weight=\"bold\" fill=\"#0d47a1\">3. small ___ appear</text>\n</svg>"
+  },
+  "slides": [
+    {
+      "id": "s0",
+      "navTitle": "1. Grammar Table — Conditionals",
+      "type": "grammar_table",
+      "title": "Grammar Reference — Câu điều kiện (Zero, 1st & 2nd)",
+      "formulaHtml": "Zero: If + S + V(HTĐ), S + V(HTĐ) &nbsp;|&nbsp; 1st: If + S + V(HTĐ), S + will/won't + V &nbsp;|&nbsp; 2nd: If + S + V(QKĐ), S + would + V",
+      "tables": [
+        {
+          "caption": "So sánh nhanh 3 loại câu điều kiện",
+          "headers": [
+            "Loại",
+            "Cách dùng",
+            "Ví dụ"
+          ],
+          "rows": [
+            [
+              "<b>Zero Conditional</b>",
+              "Sự thật hiển nhiên / khoa học",
+              "If you heat water to 100°C, it <b>boils</b>."
+            ],
+            [
+              "<b>1st Conditional</b>",
+              "Có thể xảy ra ở hiện tại / tương lai",
+              "If it <b>rains</b>, I <b>will stay</b> at home."
+            ],
+            [
+              "<b>2nd Conditional</b>",
+              "Giả định trái với thực tế hiện tại",
+              "If I <b>had</b> money, I <b>would spend</b> it."
+            ]
+          ]
+        }
+      ],
+      "tipHtml": "<strong>Lưu ý:</strong> <b>Unless</b> = If... not (vd: <i>Unless you study now, you will fail.</i>)"
+    },
+    {
+      "id": "s1",
+      "navTitle": "2. Flow Chart Slide — Stellinga College",
+      "type": "flowchart_slide",
+      "title": "Reading Flow Chart — Applying to Stellinga College",
+      "leftPct": 48,
+      "passageHtml": "<h4>Applying to Stellinga College</h4><p>If your application is successful, you will be invited for <span class='ev-span' data-ev='fc-1'>an interview</span>. This will be conducted in English <span class='ev-span' data-ev='fc-2'>via Skype, over the phone or on site</span>. There are some possible outcomes: you may not have been successful; you may be offered a place at the college or you may be offered a place on <span class='ev-span' data-ev='fc-3'>the waiting list</span>.</p>",
+      "stages": [
+        {
+          "title": "STAGE 1",
+          "text": "Getting documents together",
+          "side": "Document checklist"
+        },
+        {
+          "title": "STAGE 2",
+          "text": "Submitting the application online",
+          "branchLeft": "If unsuccessful, process ends."
+        },
+        {
+          "title": "STAGE 3",
+          "text": "{{1}}",
+          "side": "{{2}} or held by Skype or {{3}}"
+        },
+        {
+          "title": "STAGE 4",
+          "text": "Our decision",
+          "side": "Offer a place immediately or put you on a {{4}}"
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "label": "7",
+          "ans": "interview",
+          "ev": "fc-1"
+        },
+        {
+          "num": 2,
+          "label": "8",
+          "ans": "on site",
+          "ev": "fc-2"
+        },
+        {
+          "num": 3,
+          "label": "9",
+          "ans": "over the phone",
+          "ev": "fc-2"
+        },
+        {
+          "num": 4,
+          "label": "11",
+          "ans": "waiting list",
+          "ev": "fc-3"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "navTitle": "3. Inline Choice Slide — Should / Shouldn't",
+      "type": "inline_choice_slide",
+      "title": "Quick Check — Underline the correct word (Health)",
+      "direction": "Bấm chọn từ đúng trực tiếp trên slide.",
+      "items": [
+        {
+          "pre": "You",
+          "opts": [
+            "should",
+            "shouldn't"
+          ],
+          "post": "eat lots of fruits and vegetables.",
+          "ans": "should"
+        },
+        {
+          "pre": "We",
+          "opts": [
+            "should",
+            "shouldn't"
+          ],
+          "post": "sit all day without doing some type of exercise.",
+          "ans": "shouldn't"
+        }
+      ]
+    }
+  ],
+  "listeningLab": {
+    "title": "Listening Lab — Demo Map Transcript",
+    "subtitle": "Tab trên lớp mở sẵn • Tab Map HW mở sau khi nộp bài",
+    "unlockAllTranscripts": false,
+    "tracks": [
+      {
+        "id": "map_demo",
+        "title": "Map: City Park (HW)",
+        "scope": "hw",
+        "audio": "",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "As you walk through the Main Entrance on High Street, turn left and you'll find the Café on your left.",
+            "vi": "Khi đi qua Cổng Chính trên đường High Street, rẽ trái bạn sẽ thấy Quán Cà Phê nằm bên tay trái.",
+            "vocab": [
+              "Main Entrance: cổng chính",
+              "on your left: ở bên trái của bạn"
+            ]
+          },
+          {
+            "en": "If you continue past the Café north towards the lake, the Boat House is in the top-left corner.",
+            "vi": "Nếu đi tiếp qua Quán Cà Phê về hướng bắc tới hồ, Nhà Thuyền nằm ở góc trên bên trái.",
+            "vocab": [
+              "continue past: đi tiếp qua",
+              "top-left corner: góc trên bên trái"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "hw1",
+      "shortLabel": "Short Ans",
+      "optional": false,
+      "type": "short_answer",
+      "title": "1. Reading Short Answer (có bộ đếm giới hạn từ)",
+      "direction": "Answer the questions. Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b>.",
+      "maxWords": 3,
+      "leftPct": 52,
+      "passageHtml": "<h4>Bicycles in Cities</h4><p>However, the biggest problem with cars is that there is a lot of pollution in cities. In London, it costs £2.00 to rent a bicycle for 30 minutes. Hangzhou is the first city in China to build a set of bicycle stations.</p>",
+      "items": [
+        {
+          "q": "What is the main problem with having too many cars in cities?",
+          "ans": [
+            "pollution",
+            "a lot of pollution"
+          ],
+          "display": "pollution",
+          "exp": "biggest problem = main problem → pollution."
+        },
+        {
+          "q": "How much does it cost to rent a bicycle for half an hour in London?",
+          "ans": [
+            "£2.00",
+            "£2",
+            "2 pounds"
+          ],
+          "display": "£2.00",
+          "exp": "half an hour = 30 minutes → £2.00."
+        },
+        {
+          "q": "Which city in China was the first to have bicycle stations?",
+          "ans": [
+            "Hangzhou"
+          ],
+          "display": "Hangzhou",
+          "exp": "Hangzhou is the first city in China..."
+        }
+      ]
+    },
+    {
+      "id": "hw2",
+      "shortLabel": "Map (List)",
+      "optional": false,
+      "type": "diagram_map",
+      "title": "2. Listening Map Labeling (bấm vào bản đồ để phóng to)",
+      "direction": "Chọn chữ cái <b>A–D</b> trên bản đồ tương ứng với từng địa điểm (hỗ trợ gắn link Audio dính cố định ở trên).",
+      "imageSvg": "park_map",
+      "imageCaption": "Bấm vào bản đồ để phóng to toàn màn hình",
+      "linkedTrackId": "map_demo",
+      "choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "leftPct": 54,
+      "items": [
+        {
+          "numLabel": "1",
+          "label": "Café",
+          "ans": [
+            "B"
+          ],
+          "display": "B",
+          "exp": "Rẽ trái ngay sau Main Entrance → B."
+        },
+        {
+          "numLabel": "2",
+          "label": "Boat House",
+          "ans": [
+            "A"
+          ],
+          "display": "A",
+          "exp": "Đi về hướng bắc, góc trên bên trái hồ → A."
+        }
+      ]
+    },
+    {
+      "id": "hw3",
+      "shortLabel": "Diagram",
+      "optional": false,
+      "type": "diagram_map",
+      "title": "3. Reading Diagram Labeling (Taproot System)",
+      "direction": "Choose <b>ONE WORD ONLY</b> from the passage for each answer.",
+      "maxWords": 1,
+      "leftPct": 48,
+      "passageHtml": "<h4>How the Taproot System Works</h4><p>The main taproot extends vertically downwards from the stem of the plant into the earth and acts as a storage organ for all the nutrients in the soil. As this main root grows downwards, secondary roots extend out of it. Finally, tiny rootlets develop on the third set of roots.</p>",
+      "imageSvg": "taproot_diag",
+      "items": [
+        {
+          "numLabel": "8",
+          "pre": "The main taproot is a",
+          "post": "organ.",
+          "ans": [
+            "storage"
+          ],
+          "display": "storage",
+          "exp": "acts as a storage organ."
+        },
+        {
+          "numLabel": "9",
+          "pre": "",
+          "post": "roots grow from the main root.",
+          "ans": [
+            "secondary"
+          ],
+          "display": "secondary",
+          "exp": "secondary roots extend out of it."
+        },
+        {
+          "numLabel": "10",
+          "pre": "Small",
+          "post": "appear on the final set of roots.",
+          "ans": [
+            "rootlets"
+          ],
+          "display": "rootlets",
+          "exp": "tiny rootlets develop on the third set."
+        }
+      ]
+    },
+    {
+      "id": "hw4",
+      "shortLabel": "Flow Chart",
+      "optional": false,
+      "type": "flowchart",
+      "title": "4. Reading Flow Chart Completion (Stellinga College)",
+      "direction": "Complete the flow chart using <b>NO MORE THAN TWO WORDS</b> from the passage.",
+      "leftPct": 46,
+      "passageHtml": "<h4>Applying to Stellinga College</h4><p>If your application is successful, you will be invited for an interview. This will be conducted in English via Skype, over the phone or on site. You may be offered a place at the college or put on the waiting list.</p>",
+      "stages": [
+        {
+          "title": "STAGE 1",
+          "text": "Getting documents together",
+          "side": "Document checklist"
+        },
+        {
+          "title": "STAGE 2",
+          "text": "Submitting the application online",
+          "branchLeft": "If unsuccessful, process ends."
+        },
+        {
+          "title": "STAGE 3",
+          "text": "{{1}}",
+          "side": "{{2}} or held by Skype or {{3}}"
+        },
+        {
+          "title": "STAGE 4",
+          "text": "Our decision",
+          "side": "Offer a place or put you on a {{4}}"
+        }
+      ],
+      "items": [
+        {
+          "num": 1,
+          "label": "7",
+          "ans": [
+            "interview",
+            "an interview"
+          ],
+          "display": "interview",
+          "exp": "invited for an interview."
+        },
+        {
+          "num": 2,
+          "label": "8",
+          "ans": [
+            "on site",
+            "over the phone"
+          ],
+          "display": "on site",
+          "exp": "via Skype, over the phone or on site."
+        },
+        {
+          "num": 3,
+          "label": "9",
+          "ans": [
+            "over the phone",
+            "on site"
+          ],
+          "display": "over the phone",
+          "exp": "via Skype, over the phone or on site."
+        },
+        {
+          "num": 4,
+          "label": "11",
+          "ans": [
+            "waiting list"
+          ],
+          "display": "waiting list",
+          "exp": "offered a place on the waiting list."
+        }
+      ]
+    },
+    {
+      "id": "hw5",
+      "shortLabel": "Cloze",
+      "optional": false,
+      "type": "cloze",
+      "title": "5. Cloze Multi-blank (Conditionals — tự chấp nhận dạng viết tắt won't = will not)",
+      "direction": "Chia động từ trong ngoặc theo câu điều kiện loại 1.",
+      "blocks": [
+        "1. If they (not send) {{1}} me an invitation, I (not attend) {{2}} their party.",
+        "2. If we (not hurry) {{3}}, we (miss) {{4}} the train."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "ans": [
+            "don't send",
+            "do not send"
+          ],
+          "display": "don't send / do not send",
+          "exp": "Vế If chia hiện tại đơn phủ định."
+        },
+        {
+          "num": 2,
+          "ans": [
+            "won't attend",
+            "will not attend"
+          ],
+          "display": "won't attend / will not attend",
+          "exp": "Vế chính chia will/won't + V."
+        },
+        {
+          "num": 3,
+          "ans": [
+            "don't hurry",
+            "do not hurry"
+          ],
+          "display": "don't hurry",
+          "exp": "Vế If chia hiện tại đơn."
+        },
+        {
+          "num": 4,
+          "ans": [
+            "will miss",
+            "'ll miss"
+          ],
+          "display": "will miss",
+          "exp": "Vế chính chia will + V."
+        }
+      ]
+    },
+    {
+      "id": "hw6",
+      "shortLabel": "Inline",
+      "optional": false,
+      "type": "inline_choice",
+      "title": "6. Inline Choice (Gạch chân từ đúng — Food & Quantifiers)",
+      "direction": "Bấm chọn từ đúng trong mỗi khung.",
+      "items": [
+        {
+          "pre": "There isn't",
+          "opts": [
+            "any",
+            "many",
+            "some"
+          ],
+          "post": "milk in the fridge.",
+          "ans": [
+            "any"
+          ],
+          "exp": "Câu phủ định dùng any."
+        },
+        {
+          "pre": "How",
+          "opts": [
+            "a lot of",
+            "many",
+            "much"
+          ],
+          "post": "eggs do we need?",
+          "ans": [
+            "many"
+          ],
+          "exp": "eggs là danh từ đếm được số nhiều → How many."
+        }
+      ]
+    },
+    {
+      "id": "hw7",
+      "shortLabel": "TFNG",
+      "optional": true,
+      "type": "choice_matrix",
+      "title": "7 ★. True / False / Not Given (Health)",
+      "direction": "Đọc đoạn ngắn và chọn <b>True / False / Not Given</b>.",
+      "choices": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "leftPct": 48,
+      "passageHtml": "<p>Most teenagers today spend less time doing sports and activities outside than they did in the past. Fizzy drinks such as cola have become very popular.</p>",
+      "items": [
+        {
+          "text": "Most young people get more exercise today than they did in the past.",
+          "ans": [
+            "False"
+          ],
+          "exp": "Bài nói spend LESS time doing sports → False."
+        },
+        {
+          "text": "Cola is the most popular soft drink in the world.",
+          "ans": [
+            "Not Given"
+          ],
+          "exp": "Chỉ nói cola phổ biến, không so sánh nhất thế giới → Not Given."
+        }
+      ]
+    },
+    {
+      "id": "hw8",
+      "shortLabel": "MCQ (2 đáp án)",
+      "optional": true,
+      "type": "mcq",
+      "title": "8 ★. Multiple Choice (1 đáp án & chọn 2 chữ cái A–F)",
+      "items": [
+        {
+          "q": "Which TWO things will students learn on the Product Design course?",
+          "pickCount": 2,
+          "opts": [
+            "A. give presentations",
+            "B. create new ideas",
+            "C. sell products",
+            "D. social situations",
+            "E. work as a team",
+            "F. run a small business"
+          ],
+          "ans": [
+            "B",
+            "E"
+          ],
+          "exp": "Creative design practices (B) + working together in groups (E)."
+        }
+      ]
+    },
+    {
+      "id": "hw9",
+      "shortLabel": "Order & Class",
+      "optional": true,
+      "type": "classify",
+      "title": "9 ★. Word Classification (Food Vocabulary + IPA + 🔊)",
+      "categories": [
+        "Meat",
+        "Vegetables",
+        "Fish / Seafood",
+        "Carbohydrates"
+      ],
+      "items": [
+        {
+          "word": "cauliflower",
+          "ipa": "/ˈkɒlɪflaʊə(r)/",
+          "ans": [
+            "Vegetables"
+          ],
+          "exp": "cauliflower = súp lơ trắng."
+        },
+        {
+          "word": "salmon",
+          "ipa": "/ˈsæmən/",
+          "ans": [
+            "Fish / Seafood"
+          ],
+          "exp": "salmon = cá hồi."
+        },
+        {
+          "word": "pasta",
+          "ipa": "/ˈpæstə/",
+          "ans": [
+            "Carbohydrates"
+          ],
+          "exp": "pasta = mì Ý."
+        }
+      ]
+    }
+  ]
+}
