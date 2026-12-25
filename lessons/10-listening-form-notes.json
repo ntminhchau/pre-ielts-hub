@@ -1,0 +1,2199 @@
+{
+  "lessonKey": "10-listening-form-notes",
+  "title": "Lesson 10: Listening – Form & Note Completion | Pre-IELTS Corner",
+  "shortTitle": "Lesson 10: Form & Notes",
+  "brandTitle": "Lesson 10 – Listening: Form & Note Completion",
+  "theme": "listening",
+  "publicUrl": "https://sites.google.com/view/hwfeedback/homework/10-listening-form-notes",
+  "hasHomework": true,
+  "classroomTitle": "Lesson 10 – Listening: Form & Note Completion",
+  "classroomDesc": "Đăng nhập bằng đúng Gmail lớp Google Classroom để làm bài tập về nhà và mở khóa transcript trong Listening Lab.",
+  "partATitle": "Part A – Xem lại bài giảng trên lớp",
+  "vocabListTitle": "Vocab List – Tổng hợp từ vựng Lesson 10",
+  "vocabActiveBanner": "A. Active Vocab – Từ vựng cốt lõi Form & Note Completion",
+  "vocabPassiveBanner": "B. Passive Vocab – Từ vựng nghe hiểu & Paraphrase",
+  "svgs": {
+    "strategy_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 880 430\" width=\"100%\" style=\"max-width:880px;font-family:system-ui,-apple-system,sans-serif;\">\n  <defs>\n    <linearGradient id=\"hdrL\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#7c3aed\"/>\n      <stop offset=\"100%\" stop-color=\"#9333ea\"/>\n    </linearGradient>\n    <linearGradient id=\"hdrR\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#2563eb\"/>\n      <stop offset=\"100%\" stop-color=\"#0284c7\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"880\" height=\"430\" rx=\"18\" fill=\"#f8fafc\"/>\n  <!-- Column 1: Word Limit & 3 Classic Traps -->\n  <rect x=\"20\" y=\"20\" width=\"410\" height=\"390\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.5\"/>\n  <rect x=\"20\" y=\"20\" width=\"410\" height=\"52\" rx=\"14\" fill=\"url(#hdrL)\"/>\n  <rect x=\"20\" y=\"54\" width=\"410\" height=\"18\" fill=\"url(#hdrL)\"/>\n  <text x=\"225\" y=\"52\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"700\">1. WORD LIMIT &amp; 3 BẪY KINH ĐIỂN</text>\n\n  <rect x=\"38\" y=\"88\" width=\"374\" height=\"86\" rx=\"10\" fill=\"#f5f3ff\" stroke=\"#ddd6fe\"/>\n  <text x=\"52\" y=\"110\" fill=\"#5b21b6\" font-size=\"13.5\" font-weight=\"700\">Quy tắc Word Limit (Giới hạn từ)</text>\n  <text x=\"52\" y=\"131\" fill=\"#334155\" font-size=\"12.5\">• ONE WORD AND/OR A NUMBER:</text>\n  <text x=\"64\" y=\"150\" fill=\"#15803d\" font-size=\"12.5\" font-weight=\"600\">✓ 2 years / £550 / hotel</text>\n  <text x=\"230\" y=\"150\" fill=\"#dc2626\" font-size=\"12.5\" font-weight=\"600\">✗ a nice hotel (dư từ)</text>\n  <text x=\"52\" y=\"167\" fill=\"#64748b\" font-size=\"11.5\">Lưu ý: Từ gạch nối (king-sized) tính là 1 từ.</text>\n\n  <rect x=\"38\" y=\"186\" width=\"374\" height=\"64\" rx=\"10\" fill=\"#fff7ed\" stroke=\"#fed7aa\"/>\n  <text x=\"52\" y=\"208\" fill=\"#c2410c\" font-size=\"13\" font-weight=\"700\">Bẫy 1: Tự sửa thông tin (Self-correction)</text>\n  <text x=\"52\" y=\"228\" fill=\"#334155\" font-size=\"12\">\"At 6.15, right?\" → \"No, 6.50!\" (Nghe hết câu mới chốt)</text>\n  <text x=\"52\" y=\"243\" fill=\"#64748b\" font-size=\"11.5\">Dấu hiệu: No / Actually / Sorry / Oh, wait...</text>\n\n  <rect x=\"38\" y=\"260\" width=\"374\" height=\"64\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#fecaca\"/>\n  <text x=\"52\" y=\"282\" fill=\"#b91c1c\" font-size=\"13\" font-weight=\"700\">Bẫy 2: Đánh vần &amp; Số dễ nhầm</text>\n  <text x=\"52\" y=\"302\" fill=\"#334155\" font-size=\"12\">• Tên riêng: Frances ≠ Francis | Cyprus ≠ Cypress</text>\n  <text x=\"52\" y=\"317\" fill=\"#334155\" font-size=\"12\">• Số: 15 (fifteen) ≠ 50 (fifty) | 0 đọc là \"oh\"</text>\n\n  <rect x=\"38\" y=\"334\" width=\"374\" height=\"62\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#bbf7d0\"/>\n  <text x=\"52\" y=\"356\" fill=\"#15803d\" font-size=\"13\" font-weight=\"700\">Bẫy 3: Thông tin gây nhiễu (Distractors)</text>\n  <text x=\"52\" y=\"376\" fill=\"#334155\" font-size=\"12\">Nói 2–3 lựa chọn (giá cũ/mới, phòng trống/hết) rồi loại dần.</text>\n  <text x=\"52\" y=\"390\" fill=\"#64748b\" font-size=\"11.5\">Luôn bám sát từ khóa trước/sau chỗ trống.</text>\n\n  <!-- Column 2: 4-Step IELTS Strategy -->\n  <rect x=\"450\" y=\"20\" width=\"410\" height=\"390\" rx=\"14\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.5\"/>\n  <rect x=\"450\" y=\"20\" width=\"410\" height=\"52\" rx=\"14\" fill=\"url(#hdrR)\"/>\n  <rect x=\"450\" y=\"54\" width=\"410\" height=\"18\" fill=\"url(#hdrR)\"/>\n  <text x=\"655\" y=\"52\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"16\" font-weight=\"700\">2. QUY TRÌNH 4 BƯỚC THỰC CHIẾN</text>\n\n  <circle cx=\"486\" cy=\"116\" r=\"18\" fill=\"#2563eb\"/>\n  <text x=\"486\" y=\"122\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"700\">1</text>\n  <text x=\"516\" y=\"110\" fill=\"#1e3a8a\" font-size=\"14\" font-weight=\"700\">Đọc kỹ giới hạn từ (Word Limit)</text>\n  <text x=\"516\" y=\"129\" fill=\"#334155\" font-size=\"12.5\">Gạch chân ONE WORD hay TWO WORDS và có</text>\n  <text x=\"516\" y=\"145\" fill=\"#334155\" font-size=\"12.5\">được viết số (AND/OR A NUMBER) không.</text>\n\n  <line x1=\"486\" y1=\"138\" x2=\"486\" y2=\"178\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/>\n\n  <circle cx=\"486\" cy=\"200\" r=\"18\" fill=\"#0284c7\"/>\n  <text x=\"486\" y=\"206\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"700\">2</text>\n  <text x=\"516\" y=\"194\" fill=\"#0c4a6e\" font-size=\"14\" font-weight=\"700\">Dự đoán thông tin trước khi nghe</text>\n  <text x=\"516\" y=\"213\" fill=\"#334155\" font-size=\"12.5\">Xác định cần điền: Tên riêng, Ngày/Giờ, Giá tiền,</text>\n  <text x=\"516\" y=\"229\" fill=\"#334155\" font-size=\"12.5\">Số điện thoại, Danh từ số ít/nhiều hay Tính từ.</text>\n\n  <line x1=\"486\" y1=\"222\" x2=\"486\" y2=\"262\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/>\n\n  <circle cx=\"486\" cy=\"284\" r=\"18\" fill=\"#0d9488\"/>\n  <text x=\"486\" y=\"290\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"700\">3</text>\n  <text x=\"516\" y=\"278\" fill=\"#134e4a\" font-size=\"14\" font-weight=\"700\">Nghe bắt từ khóa &amp; ghi nháp nhanh</text>\n  <text x=\"516\" y=\"297\" fill=\"#334155\" font-size=\"12.5\">Nghe được gì ghi nhanh ngay; nếu người nói sửa lại,</text>\n  <text x=\"516\" y=\"313\" fill=\"#334155\" font-size=\"12.5\">gạch đáp án cũ và cập nhật thông tin cuối cùng.</text>\n\n  <line x1=\"486\" y1=\"306\" x2=\"486\" y2=\"346\" stroke=\"#cbd5e1\" stroke-width=\"2\" stroke-dasharray=\"4,3\"/>\n\n  <circle cx=\"486\" cy=\"368\" r=\"18\" fill=\"#7c3aed\"/>\n  <text x=\"486\" y=\"374\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"15\" font-weight=\"700\">4</text>\n  <text x=\"516\" y=\"362\" fill=\"#4c1d95\" font-size=\"14\" font-weight=\"700\">Kiểm tra lại trước khi nộp bài</text>\n  <text x=\"516\" y=\"381\" fill=\"#334155\" font-size=\"12.5\">Soát chính tả, đuôi số nhiều (-s/-es), không lặp</text>\n  <text x=\"516\" y=\"397\" fill=\"#334155\" font-size=\"12.5\">ký hiệu (£, %, a.m.) đã có sẵn bên ngoài ô trống.</text>\n</svg>"
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "navTitle": "1. Warm-up",
+      "title": "Warm-up: Predict the Info!",
+      "badge": "Warm-up",
+      "type": "paraphrase_match",
+      "direction": "Trước khi nghe dạng <b>Form &amp; Note Completion</b>, bạn cần đoán trước loại thông tin sẽ nghe. Hãy ghép mỗi nhãn ở <b>Cột A</b> với dạng dữ liệu tương ứng ở <b>Cột B</b>.",
+      "pairs": [
+        {
+          "id": "p1",
+          "a": "Postcode",
+          "bKey": "A",
+          "b": "Chữ cái + Số (VD: OX14 3HB)"
+        },
+        {
+          "id": "p2",
+          "a": "Contact number",
+          "bKey": "B",
+          "b": "Chuỗi chữ số (VD: 07789 612744)"
+        },
+        {
+          "id": "p3",
+          "a": "Arrival date",
+          "bKey": "C",
+          "b": "Ngày + Tháng (VD: 16th April)"
+        },
+        {
+          "id": "p4",
+          "a": "Monthly rent / Fee",
+          "bKey": "D",
+          "b": "Số tiền / Giá cả (VD: £550)"
+        },
+        {
+          "id": "p5",
+          "a": "Surname / Street name",
+          "bKey": "E",
+          "b": "Tên riêng được đánh vần (VD: F-R-A-N-C-I-S)"
+        },
+        {
+          "id": "p6",
+          "a": "Pick-up time",
+          "bKey": "F",
+          "b": "Giờ giấc (VD: 3.30 / 6.50 p.m.)"
+        }
+      ],
+      "bOrder": [
+        "D",
+        "A",
+        "F",
+        "B",
+        "C",
+        "E"
+      ]
+    },
+    {
+      "id": "s2",
+      "navTitle": "2. Strategy",
+      "title": "IELTS Form & Note Completion Strategy",
+      "badge": "IELTS Tips",
+      "type": "image_slide",
+      "direction": "Nắm vững <b>quy tắc giới hạn từ</b>, <b>3 bẫy kinh điển</b> và <b>quy trình 4 bước</b> trước khi bắt đầu luyện nghe. <i>(Nhấn vào hình để phóng to)</i>",
+      "imageSvg": "strategy_svg",
+      "tipHtml": "<b>Mẹo nhớ nhanh:</b> Trong IELTS Listening, đừng dừng lại ở đáp án đầu tiên nghe thấy — hãy đợi xem người nói có tự sửa (<i>No / Actually / Sorry</i>) hay loại trừ lựa chọn đó không!"
+    },
+    {
+      "id": "s3",
+      "navTitle": "3. Spot the Mistake",
+      "title": "Spot the Mistake – Bắt lỗi IELTS Part 1",
+      "badge": "Quick Check",
+      "type": "inline_choice_slide",
+      "direction": "Chọn đáp án <b>ĐÚNG CHUẨN IELTS</b> cho từng tình huống dưới đây để tránh mất điểm oan về giới hạn từ, số ít/nhiều, ký hiệu và bẫy tự sửa.",
+      "items": [
+        {
+          "pre": "Đề yêu cầu <b>ONE WORD AND/OR A NUMBER</b>. Audio: <i>\"We'll stay for three nights.\"</i> → Đáp án đúng:",
+          "opts": [
+            "3 nights",
+            "for three nights"
+          ],
+          "post": "",
+          "ans": "3 nights"
+        },
+        {
+          "pre": "Đề yêu cầu <b>ONE WORD ONLY</b>. Audio: <i>\"I'd like a double room.\"</i> → Room type:",
+          "opts": [
+            "double",
+            "a double room"
+          ],
+          "post": "room.",
+          "ans": "double"
+        },
+        {
+          "pre": "Audio: <i>\"Flight BA1325? — No, three oh two five.\"</i> → Flight number:",
+          "opts": [
+            "BA1325",
+            "BA3025"
+          ],
+          "post": "",
+          "ans": "BA3025"
+        },
+        {
+          "pre": "Đề có sẵn ký hiệu tiền: <i>Car park costs £ _____ per day.</i> Audio: <i>\"It's three pounds per day.\"</i> → Điền:",
+          "opts": [
+            "3",
+            "£3 pounds"
+          ],
+          "post": "",
+          "ans": "3"
+        },
+        {
+          "pre": "Audio: <i>\"Look out for bikes on the path.\"</i> → Walkers should be careful of",
+          "opts": [
+            "bike",
+            "bikes"
+          ],
+          "post": "along the route.",
+          "ans": "bikes"
+        },
+        {
+          "pre": "Audio: <i>\"Is that C-Y-P-R-U-S? — No, C-Y-P-R-E-S-S, like the tree.\"</i> → Address: 23",
+          "opts": [
+            "Cyprus",
+            "Cypress"
+          ],
+          "post": "Avenue.",
+          "ans": "Cypress"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "navTitle": "4. Practice 1",
+      "title": "Practice 1: Planning a Visit (Form)",
+      "badge": "Form Completion",
+      "type": "listening_slide",
+      "direction": "You will hear a conversation between two friends planning a visit. Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/10-listening-form-notes/s4.mp3",
+      "transcriptHtml": "<p><b>Ali:</b> Hello?<br><b>Sam:</b> Hello. Is that Ali?<br><b>Ali:</b> Yes. Who's calling?<br><b>Sam:</b> Hi Ali. It's me, Sam!<br><b>Ali:</b> Hey, Sam. How are you? When are you arriving?<br><b>Sam:</b> I'm fine. Really looking forward to seeing you. I've booked my flight for Wednesday morning, arriving at <b>6.50 in the evening</b>.<br><b>Ali:</b> Great! That's <b>Wednesday 6th July</b>. And what airline are you flying on?<br><b>Sam:</b> <b>British Airways</b>, flight number <b>BA3025</b>.<br><b>Ali:</b> BA1325?<br><b>Sam:</b> No. Three oh two five. 30-25.<br><b>Ali:</b> Ah... OK. And it gets in at 6.15, right?<br><b>Sam:</b> No. At <b>6.50</b>. Ten to seven.<br><b>Ali:</b> Right. Sorry, this line's not very good. So you'll be on flight <b>BA3025</b> on Wednesday 6th arriving at <b>6.50 p.m.</b><br><b>Sam:</b> That's right.<br><b>Ali:</b> Good. Well, don't worry. I'll be there to meet you at the airport. We're going to have a fantastic time.</p>",
+      "items": [
+        {
+          "pre": "Sam arrives at:",
+          "post": "",
+          "ans": "6.50 p.m."
+        },
+        {
+          "pre": "Arrival date: Wednesday",
+          "post": "",
+          "ans": "6th July"
+        },
+        {
+          "pre": "Airline:",
+          "post": "",
+          "ans": "British Airways"
+        },
+        {
+          "pre": "Flight number:",
+          "post": "",
+          "ans": "BA3025"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "navTitle": "5. Practice 2",
+      "title": "Practice 2: Booking a Taxi (Form)",
+      "badge": "Form Completion",
+      "type": "listening_slide",
+      "direction": "You will hear a telephone conversation in which Sam is booking a taxi to the airport. Complete the form below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/10-listening-form-notes/s5.mp3",
+      "transcriptHtml": "<p><b>Receptionist:</b> Good morning. Taxis 4U. How can I help you?<br><b>Sam:</b> Oh, good morning. I'd like to book a taxi to the airport, please.<br><b>Receptionist:</b> Right... and which airport is that?<br><b>Sam:</b> London Heathrow.<br><b>Receptionist:</b> That's fine. And when do you need the taxi for?<br><b>Sam:</b> My flight leaves from Terminal 5 at 7.20 on Wednesday 6th July. Next week.<br><b>Receptionist:</b> Wednesday 6th at 7.20 a.m. So you'll need the taxi at... <b>3.30</b>. OK. Can I have your name please?<br><b>Sam:</b> Sam Williams.<br><b>Receptionist:</b> And your address?<br><b>Sam:</b> <b>60</b>, Willowside Bank, <b>Abingdon</b>. That's A-B-I-N-G-D-O-N.<br><b>Receptionist:</b> Thank you. And the postcode is?<br><b>Sam:</b> <b>OX14 3HB</b>.<br><b>Receptionist:</b> OX14 3HB. And can I have a contact number for you?<br><b>Sam:</b> Yes, of course. My mobile is 07789 <b>612744</b>.<br><b>Receptionist:</b> Thank you. 07789 612744. Now... we'll be picking you up at 3.30. Is that OK?<br><b>Sam:</b> Yes, that's fine.</p>",
+      "items": [
+        {
+          "pre": "Pick-up time (Wednesday 6th July):",
+          "post": "a.m.",
+          "ans": "3.30"
+        },
+        {
+          "pre": "Pick-up street number:",
+          "post": "Willowside Bank",
+          "ans": "60"
+        },
+        {
+          "pre": "Town:",
+          "post": "",
+          "ans": "Abingdon"
+        },
+        {
+          "pre": "Postcode:",
+          "post": "",
+          "ans": "OX14 3HB"
+        },
+        {
+          "pre": "Mobile number: 07789",
+          "post": "",
+          "ans": "612744"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "navTitle": "6. Practice 3",
+      "title": "Practice 3: Hotel Reservation (Form)",
+      "badge": "Form Completion",
+      "type": "listening_slide",
+      "direction": "You will hear a telephone conversation between a hotel receptionist and a caller making a reservation. Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/10-listening-form-notes/s6.mp3",
+      "transcriptHtml": "<p><b>Receptionist:</b> Silver Tulip Hotel. Good afternoon. How can I help you?<br><b>Edward:</b> Ah, yes. Good afternoon. I'd like to book a room for next Friday.<br><b>Receptionist:</b> Certainly, sir. How many nights will you be staying?<br><b>Edward:</b> Just one, please.<br><b>Receptionist:</b> And would you like a single or double room?<br><b>Edward:</b> A double room, please.<br><b>Receptionist:</b> A double room. And would you like twin beds or a king-sized bed?<br><b>Edward:</b> A <b>king-sized bed</b>, please.<br><b>Receptionist:</b> Could I have your name, please?<br><b>Edward:</b> Yes, it's <b>Edward Francis</b>.<br><b>Receptionist:</b> Is that F-R-A-N-C-E-S?<br><b>Edward:</b> No. It's F-R-A-N-C-I-S.<br><b>Receptionist:</b> And your home address please, sir.<br><b>Edward:</b> Yes, it's <b>23 Cypress</b> Avenue, Cambridge.<br><b>Receptionist:</b> Is that C-Y-P-R-U-S?<br><b>Edward:</b> No. C-Y-P-R-E-S-S. Like the tree.<br><b>Receptionist:</b> Oh, I see. And your postcode is?<br><b>Edward:</b> <b>CB3 9NF</b>.<br><b>Receptionist:</b> We can reserve a parking space for you. Are you coming by car?<br><b>Edward:</b> Actually, I'll be taking a <b>taxi</b> from the station.<br><b>Receptionist:</b> And one last question: would you like dinner and breakfast?<br><b>Edward:</b> No dinner, thank you. But I'd like <b>breakfast</b>.<br><b>Receptionist:</b> Just breakfast. So, to confirm, you're arriving on <b>Friday 16th April</b> and leaving on Saturday 17th.<br><b>Edward:</b> That's right. Thank you very much.</p>",
+      "items": [
+        {
+          "pre": "Type of room (1 night): Double –",
+          "post": "",
+          "ans": "king-sized bed"
+        },
+        {
+          "pre": "Guest name:",
+          "post": "",
+          "ans": "Edward Francis"
+        },
+        {
+          "pre": "Home address:",
+          "post": "Avenue, Cambridge",
+          "ans": "23 Cypress"
+        },
+        {
+          "pre": "Postcode:",
+          "post": "",
+          "ans": "CB3 9NF"
+        },
+        {
+          "pre": "Transport from the station:",
+          "post": "",
+          "ans": "taxi"
+        },
+        {
+          "pre": "Meals included:",
+          "post": "",
+          "ans": "breakfast"
+        },
+        {
+          "pre": "Date of arrival:",
+          "post": "",
+          "ans": "Friday 16th April"
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "navTitle": "7. Practice 4",
+      "title": "Practice 4: Day Trip to Gulum (Notes)",
+      "badge": "Note Completion",
+      "type": "listening_slide",
+      "direction": "You will hear a tour guide talking about arrangements for a day trip to Gulum. Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/10-listening-form-notes/s7.mp3",
+      "transcriptHtml": "<p><b>Guide:</b> Good morning. You've all booked the trip to Gulum tomorrow, and I'd like to explain the arrangements for what will be a great day out. This is one of our most popular trips so you're sure to enjoy it.<br>We're meeting at eight o'clock in the morning as the bus will go at exactly <b>quarter past eight (8.15)</b>. This is instead of the usual departure time of eight thirty. To get on the bus, please meet at the <b>entrance</b> to the hotel rather than at the reception desk, which gets quite crowded in the mornings.<br>So to the trip itself. Our first stop will be at a magnificent ruin just outside Gulum. It used to be a <b>palace</b>. I'm sure the guide mentioned it during the tour of the ancient theatre, if you went on that yesterday. Afterwards we'll drive on to the <b>Wakizi</b> Restaurant on the Gulum River for lunch. That's spelt W-A-K-I-Z-I, by the way.<br>In the afternoon, we'll stop at Gulum beach where there's a choice of activities to do. One option is to go <b>diving</b>. For those people who like volleyball, we're organising a competition on the beach. Unfortunately, at this time of year, sailing isn't possible, due to the lack of wind.<br>We'll provide towels and beach chairs, but please don't forget the <b>sun-cream</b> as the temperatures are very high – you'll need it even on a cloudy day!</p>",
+      "items": [
+        {
+          "pre": "Bus leaves at:",
+          "post": "a.m.",
+          "ans": "8.15"
+        },
+        {
+          "pre": "Meet before the trip at: hotel",
+          "post": "",
+          "ans": "entrance"
+        },
+        {
+          "pre": "First stop: ruin of a",
+          "post": "",
+          "ans": "palace"
+        },
+        {
+          "pre": "Lunch at: The",
+          "post": "Restaurant",
+          "ans": "Wakizi"
+        },
+        {
+          "pre": "Afternoon activity:",
+          "post": "or beach volleyball",
+          "ans": "diving"
+        },
+        {
+          "pre": "What to bring:",
+          "post": "",
+          "ans": "sun-cream"
+        }
+      ]
+    }
+  ],
+  "vocabGroups": [
+    {
+      "id": "v1",
+      "band": "active",
+      "shortLabel": "Active 1",
+      "title": "1. Form & Booking Essentials (Từ vựng điền Form & Đặt chỗ)",
+      "isChipGroup": false,
+      "cols": [
+        "Từ / Cụm từ",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Ghi chú / Ví dụ"
+      ],
+      "items": [
+        {
+          "en": "reservation",
+          "pos": "n",
+          "vi": "sự đặt chỗ trước",
+          "note": "make a reservation"
+        },
+        {
+          "en": "postcode",
+          "pos": "n",
+          "vi": "mã bưu điện",
+          "note": "VD: OX14 3HB, CB3 9NF"
+        },
+        {
+          "en": "pick-up time",
+          "pos": "n.phr",
+          "vi": "giờ đón khách",
+          "note": "pick someone up"
+        },
+        {
+          "en": "check in / check out",
+          "pos": "phr v",
+          "vi": "nhận phòng / trả phòng",
+          "note": "check-in / check-out date"
+        },
+        {
+          "en": "king-sized bed",
+          "pos": "n.phr",
+          "vi": "giường cỡ lớn",
+          "note": "tính là 1 từ có gạch nối"
+        },
+        {
+          "en": "application form",
+          "pos": "n.phr",
+          "vi": "đơn đăng ký",
+          "note": "fill in an application form"
+        },
+        {
+          "en": "billing address",
+          "pos": "n.phr",
+          "vi": "địa chỉ thanh toán",
+          "note": "thường gặp khi đặt phòng"
+        },
+        {
+          "en": "monthly rent",
+          "pos": "n.phr",
+          "vi": "tiền thuê nhà hàng tháng",
+          "note": "maximum monthly rent"
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "band": "active",
+      "shortLabel": "Active 2",
+      "title": "2. Travel, Leisure & Housing (Từ vựng Du lịch, Giải trí & Nhà ở)",
+      "isChipGroup": false,
+      "cols": [
+        "Từ / Cụm từ",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Ghi chú / Ví dụ"
+      ],
+      "items": [
+        {
+          "en": "entrance",
+          "pos": "n",
+          "vi": "lối vào, cổng vào",
+          "note": "hotel entrance ≠ reception desk"
+        },
+        {
+          "en": "sun-cream",
+          "pos": "n",
+          "vi": "kem chống nắng",
+          "note": "còn viết sunscreen"
+        },
+        {
+          "en": "receptionist",
+          "pos": "n",
+          "vi": "nhân viên lễ tân",
+          "note": "ask the receptionist"
+        },
+        {
+          "en": "wildlife",
+          "pos": "n",
+          "vi": "động vật hoang dã",
+          "note": "không đếm được (no -s)"
+        },
+        {
+          "en": "central",
+          "pos": "adj",
+          "vi": "ở khu vực trung tâm",
+          "note": "central area ≠ suburbs"
+        },
+        {
+          "en": "separate",
+          "pos": "adj",
+          "vi": "tách biệt, riêng biệt",
+          "note": "separate kitchen"
+        },
+        {
+          "en": "study",
+          "pos": "n",
+          "vi": "phòng học / phòng làm việc",
+          "note": "nghĩa danh từ trong nhà ở"
+        },
+        {
+          "en": "noisy",
+          "pos": "adj",
+          "vi": "ồn ào",
+          "note": "paraphrase hay gặp: lively"
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "band": "passive",
+      "shortLabel": "Passive 1",
+      "title": "3. Listening Paraphrases & Traps (Từ vựng nghe hiểu & Paraphrase)",
+      "isChipGroup": false,
+      "cols": [
+        "Từ / Cụm từ",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Ghi chú / Ngữ cảnh"
+      ],
+      "items": [
+        {
+          "en": "departure time",
+          "pos": "n.phr",
+          "vi": "giờ khởi hành",
+          "note": "paraphrase của 'bus leaves at'"
+        },
+        {
+          "en": "ruin",
+          "pos": "n",
+          "vi": "di tích, phế tích cổ",
+          "note": "ruin of a palace"
+        },
+        {
+          "en": "previous experience",
+          "pos": "n.phr",
+          "vi": "kinh nghiệm trước đây",
+          "note": "none / some / extensive"
+        },
+        {
+          "en": "upper limit",
+          "pos": "n.phr",
+          "vi": "mức trần, giới hạn tối đa",
+          "note": "paraphrase của 'maximum'"
+        },
+        {
+          "en": "length of let",
+          "pos": "n.phr",
+          "vi": "thời hạn thuê nhà",
+          "note": "minimum let: 6 months"
+        },
+        {
+          "en": "cloakroom",
+          "pos": "n",
+          "vi": "phòng để áo khoác / nhà vệ sinh nhỏ",
+          "note": "từ vựng Anh-Anh về nhà ở"
+        },
+        {
+          "en": "full-length",
+          "pos": "adj",
+          "vi": "thời lượng đầy đủ (phim dài)",
+          "note": "full-length cartoon film"
+        },
+        {
+          "en": "be responsible for",
+          "pos": "phr",
+          "vi": "chịu trách nhiệm về",
+          "note": "paraphrase: work on / focus on"
+        }
+      ]
+    }
+  ],
+  "listeningLab": {
+    "title": "Listening Lab – Audio & Transcript",
+    "subtitle": "Bài trên lớp mở tự do | Bài về nhà tự mở khóa transcript sau khi nộp HW",
+    "unlockAllTranscripts": false,
+    "tracks": [
+      {
+        "id": "track-s4",
+        "title": "Class Practice 1: Planning a Visit",
+        "scope": "class",
+        "audio": "audio/10-listening-form-notes/s4.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Ali: Hello?",
+            "vi": "Ali: A lô?",
+            "vocab": []
+          },
+          {
+            "en": "Sam: Hello. Is that Ali?",
+            "vi": "Sam: Xin chào. Có phải Ali đó không?",
+            "vocab": []
+          },
+          {
+            "en": "Ali: Yes. Who's calling?",
+            "vi": "Ali: Đúng rồi. Ai đang gọi vậy?",
+            "vocab": []
+          },
+          {
+            "en": "Sam: Hi Ali. It's me, Sam!",
+            "vi": "Sam: Chào Ali. Mình đây, Sam!",
+            "vocab": []
+          },
+          {
+            "en": "Ali: Hey, Sam. How are you? When are you arriving?",
+            "vi": "Ali: Này Sam. Cậu khỏe không? Khi nào cậu tới?",
+            "vocab": [
+              "arrive: đến nơi"
+            ]
+          },
+          {
+            "en": "Sam: I'm fine. Really looking forward to seeing you. I've booked my flight for Wednesday morning, arriving at 6.50 in the evening.",
+            "vi": "Sam: Mình khỏe. Rất mong được gặp cậu. Mình đã đặt chuyến bay sáng thứ Tư, hạ cánh lúc 6:50 tối.",
+            "vocab": [
+              "look forward to: mong chờ",
+              "book a flight: đặt chuyến bay"
+            ]
+          },
+          {
+            "en": "Ali: Great! That's Wednesday 6th July. And what airline are you flying on?",
+            "vi": "Ali: Tuyệt quá! Là thứ Tư ngày 6 tháng 7. Cậu bay hãng hàng không nào vậy?",
+            "vocab": [
+              "airline: hãng hàng không"
+            ]
+          },
+          {
+            "en": "Sam: British Airways, flight number BA3025.",
+            "vi": "Sam: British Airways, số hiệu chuyến bay là BA3025.",
+            "vocab": [
+              "flight number: số hiệu chuyến bay"
+            ]
+          },
+          {
+            "en": "Ali: BA1325?",
+            "vi": "Ali: BA1325 hả?",
+            "vocab": []
+          },
+          {
+            "en": "Sam: No. Three oh two five. 30-25.",
+            "vi": "Sam: Không. Ba không hai năm. 30-25.",
+            "vocab": [
+              "oh: số 0 trong tiếng Anh"
+            ]
+          },
+          {
+            "en": "Ali: Ah... OK. And it gets in at 6.15, right?",
+            "vi": "Ali: À... được rồi. Và máy bay tới lúc 6:15 đúng không?",
+            "vocab": [
+              "get in: đến nơi (máy bay/tàu)"
+            ]
+          },
+          {
+            "en": "Sam: No. At 6.50. Ten to seven.",
+            "vi": "Sam: Không. Lúc 6:50. Bảy giờ kém mười.",
+            "vocab": [
+              "ten to seven: 6 giờ 50"
+            ]
+          },
+          {
+            "en": "Ali: Right. Sorry, this line's not very good. So you'll be on flight BA3025 on Wednesday 6th arriving at 6.50 p.m.",
+            "vi": "Ali: Rồi. Xin lỗi, đường truyền không rõ lắm. Vậy cậu đi chuyến BA3025 vào thứ Tư ngày 6, đến lúc 6:50 tối.",
+            "vocab": []
+          },
+          {
+            "en": "Sam: That's right.",
+            "vi": "Sam: Đúng rồi.",
+            "vocab": []
+          },
+          {
+            "en": "Ali: Good. Well, don't worry. I'll be there to meet you at the airport. We're going to have a fantastic time.",
+            "vi": "Ali: Tốt rồi. Đừng lo nhé. Mình sẽ ra sân bay đón cậu. Chúng ta sẽ có khoảng thời gian tuyệt vời đấy.",
+            "vocab": []
+          }
+        ]
+      },
+      {
+        "id": "track-s5",
+        "title": "Class Practice 2: Booking a Taxi",
+        "scope": "class",
+        "audio": "audio/10-listening-form-notes/s5.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Receptionist: Good morning. Taxis 4U. How can I help you?",
+            "vi": "Lễ tân: Chào buổi sáng. Hãng Taxis 4U nghe ạ. Tôi có thể giúp gì cho anh?",
+            "vocab": []
+          },
+          {
+            "en": "Sam: Oh, good morning. I'd like to book a taxi to the airport, please.",
+            "vi": "Sam: Chào buổi sáng. Tôi muốn đặt một chiếc taxi ra sân bay.",
+            "vocab": [
+              "book a taxi: đặt taxi"
+            ]
+          },
+          {
+            "en": "Receptionist: Right... and which airport is that?",
+            "vi": "Lễ tân: Vâng... sân bay nào vậy anh?",
+            "vocab": []
+          },
+          {
+            "en": "Sam: London Heathrow.",
+            "vi": "Sam: Sân bay London Heathrow.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: That's fine. And when do you need the taxi for?",
+            "vi": "Lễ tân: Được ạ. Anh cần taxi lúc nào?",
+            "vocab": []
+          },
+          {
+            "en": "Sam: My flight leaves from Terminal 5 at 7.20 on Wednesday 6th July. Next week.",
+            "vi": "Sam: Chuyến bay của tôi khởi hành từ Nhà ga số 5 lúc 7:20 sáng thứ Tư ngày 6 tháng 7, tuần sau.",
+            "vocab": [
+              "terminal: nhà ga sân bay"
+            ]
+          },
+          {
+            "en": "Receptionist: Wednesday 6th at 7.20 a.m. So you'll need the taxi at... 3.30. OK. Can I have your name please?",
+            "vi": "Lễ tân: Thứ Tư ngày 6 lúc 7:20 sáng. Vậy anh sẽ cần taxi lúc... 3:30. Cho tôi xin tên anh ạ?",
+            "vocab": []
+          },
+          {
+            "en": "Sam: Sam Williams.",
+            "vi": "Sam: Sam Williams.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: And your address?",
+            "vi": "Lễ tân: Còn địa chỉ của anh?",
+            "vocab": []
+          },
+          {
+            "en": "Sam: 60, Willowside Bank, Abingdon. That's A-B-I-N-G-D-O-N.",
+            "vi": "Sam: Số 60, đường Willowside Bank, thị trấn Abingdon. Đánh vần là A-B-I-N-G-D-O-N.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: Thank you. And the postcode is?",
+            "vi": "Lễ tân: Cảm ơn anh. Mã bưu điện là gì ạ?",
+            "vocab": [
+              "postcode: mã bưu điện"
+            ]
+          },
+          {
+            "en": "Sam: OX14 3HB.",
+            "vi": "Sam: OX14 3HB.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: OX14 3HB. And can I have a contact number for you?",
+            "vi": "Lễ tân: OX14 3HB. Anh cho tôi xin số điện thoại liên hệ ạ?",
+            "vocab": [
+              "contact number: số liên hệ"
+            ]
+          },
+          {
+            "en": "Sam: Yes, of course. My mobile is 07789 612744.",
+            "vi": "Sam: Vâng, tất nhiên. Số di động của tôi là 07789 612744.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: Thank you. 07789 612744. Now... we'll be picking you up at 3.30. Is that OK?",
+            "vi": "Lễ tân: Cảm ơn anh. 07789 612744. Chúng tôi sẽ đón anh lúc 3:30. Như vậy được không ạ?",
+            "vocab": [
+              "pick up: đón khách"
+            ]
+          },
+          {
+            "en": "Sam: Yes, that's fine.",
+            "vi": "Sam: Vâng, ổn ạ.",
+            "vocab": []
+          }
+        ]
+      },
+      {
+        "id": "track-s6",
+        "title": "Class Practice 3: Hotel Reservation",
+        "scope": "class",
+        "audio": "audio/10-listening-form-notes/s6.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Receptionist: Silver Tulip Hotel. Good afternoon. How can I help you?",
+            "vi": "Lễ tân: Khách sạn Silver Tulip xin nghe. Chào buổi chiều. Tôi có thể giúp gì ạ?",
+            "vocab": []
+          },
+          {
+            "en": "Edward: Ah, yes. Good afternoon. I'd like to book a room for next Friday.",
+            "vi": "Edward: Chào buổi chiều. Tôi muốn đặt một phòng cho thứ Sáu tuần sau.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: Certainly, sir. How many nights will you be staying?",
+            "vi": "Lễ tân: Dạ được thưa ông. Ông sẽ ở mấy đêm ạ?",
+            "vocab": []
+          },
+          {
+            "en": "Edward: Just one, please.",
+            "vi": "Edward: Chỉ một đêm thôi.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: And would you like a single or double room?",
+            "vi": "Lễ tân: Ông muốn phòng đơn hay phòng đôi ạ?",
+            "vocab": [
+              "single/double room: phòng đơn/đôi"
+            ]
+          },
+          {
+            "en": "Edward: A double room, please.",
+            "vi": "Edward: Phòng đôi nhé.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: A double room. And would you like twin beds or a king-sized bed?",
+            "vi": "Lễ tân: Phòng đôi. Ông muốn hai giường đơn hay một giường cỡ lớn ạ?",
+            "vocab": [
+              "twin beds: 2 giường đơn",
+              "king-sized bed: giường cỡ lớn"
+            ]
+          },
+          {
+            "en": "Edward: A king-sized bed, please.",
+            "vi": "Edward: Cho tôi giường cỡ lớn.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: Could I have your name, please?",
+            "vi": "Lễ tân: Cho tôi xin tên của ông ạ?",
+            "vocab": []
+          },
+          {
+            "en": "Edward: Yes, it's Edward Francis.",
+            "vi": "Edward: Vâng, là Edward Francis.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: Is that F-R-A-N-C-E-S?",
+            "vi": "Lễ tân: Có phải F-R-A-N-C-E-S không ạ?",
+            "vocab": []
+          },
+          {
+            "en": "Edward: No. It's F-R-A-N-C-I-S.",
+            "vi": "Edward: Không. Là F-R-A-N-C-I-S.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: And your home address please, sir.",
+            "vi": "Lễ tân: Và địa chỉ nhà của ông ạ.",
+            "vocab": []
+          },
+          {
+            "en": "Edward: Yes, it's 23, Cypress Avenue, Cambridge.",
+            "vi": "Edward: Là số 23, Đại lộ Cypress, Cambridge.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: Is that C-Y-P-R-U-S?",
+            "vi": "Lễ tân: Có phải C-Y-P-R-U-S không ạ?",
+            "vocab": []
+          },
+          {
+            "en": "Edward: No. C-Y-P-R-E-S-S. Like the tree.",
+            "vi": "Edward: Không. C-Y-P-R-E-S-S. Giống tên loài cây ấy.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: Oh, I see. And your postcode is?",
+            "vi": "Lễ tân: À, tôi hiểu rồi. Mã bưu điện của ông là gì ạ?",
+            "vocab": []
+          },
+          {
+            "en": "Edward: CB3 9NF.",
+            "vi": "Edward: CB3 9NF.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: We can reserve a parking space for you. Are you coming by car?",
+            "vi": "Lễ tân: Chúng tôi có thể giữ chỗ đậu xe cho ông. Ông có đi ô tô không ạ?",
+            "vocab": [
+              "parking space: chỗ đậu xe"
+            ]
+          },
+          {
+            "en": "Edward: Actually, I'll be taking a taxi from the station.",
+            "vi": "Edward: Thực ra tôi sẽ đi taxi từ nhà ga.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: That's fine. And one last question: would you like dinner and breakfast?",
+            "vi": "Lễ tân: Dạ được. Câu hỏi cuối: ông có đặt bữa tối và bữa sáng không ạ?",
+            "vocab": []
+          },
+          {
+            "en": "Edward: No dinner, thank you. But I'd like breakfast.",
+            "vi": "Edward: Không ăn tối, cảm ơn. Nhưng tôi đặt bữa sáng nhé.",
+            "vocab": []
+          },
+          {
+            "en": "Receptionist: Just breakfast. So, to confirm, you're arriving on Friday 16th April and leaving on Saturday 17th.",
+            "vi": "Lễ tân: Chỉ bữa sáng. Xin xác nhận lại: ông đến vào thứ Sáu ngày 16/4 và rời đi thứ Bảy ngày 17.",
+            "vocab": [
+              "confirm: xác nhận"
+            ]
+          },
+          {
+            "en": "Edward: That's right. Thank you very much.",
+            "vi": "Edward: Đúng rồi. Cảm ơn nhiều nhé.",
+            "vocab": []
+          }
+        ]
+      },
+      {
+        "id": "track-s7",
+        "title": "Class Practice 4: Day Trip to Gulum",
+        "scope": "class",
+        "audio": "audio/10-listening-form-notes/s7.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Guide: Good morning. You've all booked the trip to Gulum tomorrow, and I'd like to explain the arrangements for what will be a great day out.",
+            "vi": "Hướng dẫn viên: Chào buổi sáng. Mọi người đều đã đặt chuyến đi Gulum ngày mai, và tôi muốn phổ biến lịch trình cho một ngày tuyệt vời.",
+            "vocab": [
+              "arrangements: sự sắp xếp, lịch trình"
+            ]
+          },
+          {
+            "en": "Guide: We're meeting at eight o'clock in the morning as the bus will go at exactly quarter past eight. This is instead of the usual departure time of eight thirty.",
+            "vi": "Hướng dẫn viên: Chúng ta tập trung lúc 8 giờ sáng vì xe buýt sẽ chạy đúng 8:15, thay vì giờ khởi hành thường lệ là 8:30.",
+            "vocab": [
+              "quarter past eight: 8 giờ 15",
+              "departure time: giờ khởi hành"
+            ]
+          },
+          {
+            "en": "Guide: To get on the bus, please meet at the entrance to the hotel rather than at the reception desk, which gets quite crowded in the mornings.",
+            "vi": "Hướng dẫn viên: Để lên xe, vui lòng tập trung ở cổng khách sạn thay vì quầy lễ tân vốn khá đông vào buổi sáng.",
+            "vocab": [
+              "entrance: lối vào, cổng"
+            ]
+          },
+          {
+            "en": "Guide: Our first stop will be at a magnificent ruin just outside Gulum. It used to be a palace.",
+            "vi": "Hướng dẫn viên: Điểm dừng đầu tiên là một phế tích tráng lệ ngay ngoại ô Gulum. Nơi đây từng là một cung điện.",
+            "vocab": [
+              "ruin: phế tích",
+              "palace: cung điện"
+            ]
+          },
+          {
+            "en": "Guide: Afterwards we'll drive on to the Wakizi Restaurant on the Gulum River for lunch. That's spelt W-A-K-I-Z-I, by the way.",
+            "vi": "Hướng dẫn viên: Sau đó chúng ta sẽ đến Nhà hàng Wakizi bên sông Gulum ăn trưa. Đánh vần là W-A-K-I-Z-I nhé.",
+            "vocab": []
+          },
+          {
+            "en": "Guide: In the afternoon, we'll stop at Gulum beach where there's a choice of activities to do. One option is to go diving, or join a beach volleyball competition. Sailing isn't possible due to the lack of wind.",
+            "vi": "Hướng dẫn viên: Buổi chiều chúng ta dừng ở bãi biển Gulum với nhiều hoạt động: lặn biển hoặc thi bóng chuyền bãi biển. Không thể chèo thuyền buồm vì thiếu gió.",
+            "vocab": [
+              "diving: lặn biển",
+              "lack of wind: thiếu gió"
+            ]
+          },
+          {
+            "en": "Guide: We'll provide towels and beach chairs, but please don't forget the sun-cream as the temperatures are very high.",
+            "vi": "Hướng dẫn viên: Chúng tôi cung cấp khăn tắm và ghế bãi biển, nhưng đừng quên mang kem chống nắng vì nhiệt độ rất cao nhé.",
+            "vocab": [
+              "provide: cung cấp",
+              "sun-cream: kem chống nắng"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-hw1",
+        "title": "Homework 1: Hotel Reservation Form",
+        "scope": "hw",
+        "audio": "audio/10-listening-form-notes/hw1.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Travel agent: Now, if I can take some details, I can make the booking for you. Could I have your full name, please?",
+            "vi": "Nhân viên: Bây giờ nếu anh cho tôi vài thông tin, tôi có thể đặt phòng cho anh. Cho tôi xin họ tên đầy đủ ạ?",
+            "vocab": [
+              "make the booking: đặt chỗ"
+            ]
+          },
+          {
+            "en": "William: Yup... my name's William French.",
+            "vi": "William: Vâng... tên tôi là William French.",
+            "vocab": []
+          },
+          {
+            "en": "Travel agent: William French... and your address?",
+            "vi": "Nhân viên: William French... còn địa chỉ của anh?",
+            "vocab": []
+          },
+          {
+            "en": "William: Number 4 The Willows, Standmarch, Norfolk, NE1 4SP.",
+            "vi": "William: Số 4 The Willows, Standmarch, Norfolk, NE1 4SP.",
+            "vocab": []
+          },
+          {
+            "en": "Travel agent: The Willows. Sorry, how do you spell that?",
+            "vi": "Nhân viên: The Willows. Xin lỗi, anh đánh vần thế nào ạ?",
+            "vocab": []
+          },
+          {
+            "en": "William: W-I-L-L-O-W-S. The Willows.",
+            "vi": "William: W-I-L-L-O-W-S. The Willows.",
+            "vocab": []
+          },
+          {
+            "en": "Travel agent: Thank you. And can I have a contact number for you?",
+            "vi": "Nhân viên: Cảm ơn anh. Cho tôi xin số điện thoại liên hệ ạ?",
+            "vocab": []
+          },
+          {
+            "en": "William: Yes. My mobile's probably the best one. It's 07632 112254.",
+            "vi": "William: Vâng. Số di động tiện nhất đấy. Là 07632 112254.",
+            "vocab": []
+          },
+          {
+            "en": "Travel agent: 07632 112250.",
+            "vi": "Nhân viên: 07632 112250.",
+            "vocab": []
+          },
+          {
+            "en": "William: No. It's 07632 112254.",
+            "vi": "William: Không. Là 07632 112254.",
+            "vocab": []
+          },
+          {
+            "en": "Travel agent: Sorry, five four. And when would you like to go?",
+            "vi": "Nhân viên: Xin lỗi, năm bốn. Anh muốn đi khi nào ạ?",
+            "vocab": []
+          },
+          {
+            "en": "William: On the weekend of the 15th June.",
+            "vi": "William: Vào cuối tuần ngày 15 tháng 6.",
+            "vocab": []
+          },
+          {
+            "en": "Travel agent: Fine. Checking in on 15th June. And when would you like to check out?",
+            "vi": "Nhân viên: Được ạ. Nhận phòng ngày 15 tháng 6. Anh muốn trả phòng ngày nào?",
+            "vocab": [
+              "check in / check out: nhận / trả phòng"
+            ]
+          },
+          {
+            "en": "William: I'd like to stay until the night of Monday 18th June. So I'd be leaving on Tuesday 19th.",
+            "vi": "William: Tôi muốn ở hết đêm thứ Hai ngày 18/6. Vậy tôi sẽ rời đi vào thứ Ba ngày 19.",
+            "vocab": []
+          },
+          {
+            "en": "Travel agent: Right. Check out on Tuesday 19th June. And how will you be paying?",
+            "vi": "Nhân viên: Rồi. Trả phòng thứ Ba ngày 19/6. Anh sẽ thanh toán bằng cách nào ạ?",
+            "vocab": []
+          },
+          {
+            "en": "William: By credit card. How much will it be?",
+            "vi": "William: Bằng thẻ tín dụng. Tổng cộng bao nhiêu tiền?",
+            "vocab": [
+              "credit card: thẻ tín dụng"
+            ]
+          },
+          {
+            "en": "Travel agent: Let me see... four nights at ninety pounds per night is three hundred and sixty pounds. Is that OK?",
+            "vi": "Nhân viên: Để tôi xem... 4 đêm giá 90 bảng một đêm là 360 bảng. Được không ạ?",
+            "vocab": []
+          }
+        ]
+      },
+      {
+        "id": "track-hw2",
+        "title": "Homework 2: Climbing Club Application",
+        "scope": "hw",
+        "audio": "audio/10-listening-form-notes/hw2.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Administrator: Hi, can I help you? Are you interested in climbing, at all?",
+            "vi": "Quản lý CLB: Chào bạn, tôi giúp gì được không? Bạn có hứng thú với môn leo núi không?",
+            "vocab": [
+              "be interested in: hứng thú với"
+            ]
+          },
+          {
+            "en": "Andrew: Hi. Yeah. Actually, I've been thinking about joining a club for a while now. So what do I have to do?",
+            "vi": "Andrew: Chào bạn. Có chứ. Mình đã nghĩ đến việc tham gia CLB một thời gian rồi. Mình cần làm gì nhỉ?",
+            "vocab": [
+              "join a club: tham gia CLB"
+            ]
+          },
+          {
+            "en": "Administrator: It's easy really. I can fill in the form for you right now, online, and then you can come to our first meeting next month.",
+            "vi": "Quản lý CLB: Dễ lắm. Tôi có thể điền đơn trực tuyến giúp bạn ngay bây giờ, rồi tháng sau bạn đến buổi họp đầu tiên.",
+            "vocab": [
+              "fill in the form: điền đơn"
+            ]
+          },
+          {
+            "en": "Andrew: OK. Let's do that then.",
+            "vi": "Andrew: OK. Làm luôn đi.",
+            "vocab": []
+          },
+          {
+            "en": "Administrator: Right. First of all, what's your name?",
+            "vi": "Quản lý CLB: Đầu tiên, tên bạn là gì?",
+            "vocab": []
+          },
+          {
+            "en": "Andrew: Andrew... Metcalfe.",
+            "vi": "Andrew: Andrew... Metcalfe.",
+            "vocab": []
+          },
+          {
+            "en": "Administrator: How do you spell that?",
+            "vi": "Quản lý CLB: Bạn đánh vần thế nào?",
+            "vocab": []
+          },
+          {
+            "en": "Andrew: M-E-T-C-A-L-F-E, with an 'e'.",
+            "vi": "Andrew: M-E-T-C-A-L-F-E, có chữ 'e' ở cuối.",
+            "vocab": []
+          },
+          {
+            "en": "Administrator: Yes, that's right. And your age? Are you over 18?",
+            "vi": "Quản lý CLB: Rồi. Còn tuổi của bạn? Bạn trên 18 tuổi chưa?",
+            "vocab": []
+          },
+          {
+            "en": "Andrew: Yup. I'm 21.",
+            "vi": "Andrew: Rồi. Mình 21 tuổi.",
+            "vocab": []
+          },
+          {
+            "en": "Administrator: And where do you live?",
+            "vi": "Quản lý CLB: Bạn sống ở đâu?",
+            "vocab": []
+          },
+          {
+            "en": "Andrew: My address is 43A Highbury Square, London, W1.",
+            "vi": "Andrew: Địa chỉ mình là 43A Highbury Square, London, W1.",
+            "vocab": []
+          },
+          {
+            "en": "Administrator: Thanks... and do you have a number where I can contact you?",
+            "vi": "Quản lý CLB: Cảm ơn... bạn có số điện thoại liên hệ không?",
+            "vocab": []
+          },
+          {
+            "en": "Andrew: Yes, my mobile is 07209 571324.",
+            "vi": "Andrew: Có, số di động của mình là 07209 571324.",
+            "vocab": []
+          },
+          {
+            "en": "Administrator: Do you have any health problems?",
+            "vi": "Quản lý CLB: Bạn có vấn đề sức khỏe nào không?",
+            "vocab": [
+              "health problems: vấn đề sức khỏe"
+            ]
+          },
+          {
+            "en": "Andrew: No, no. Nothing.",
+            "vi": "Andrew: Không, hoàn toàn không.",
+            "vocab": []
+          },
+          {
+            "en": "Administrator: And a last question. Have you ever climbed before?",
+            "vi": "Quản lý CLB: Câu cuối nhé. Bạn đã từng leo núi bao giờ chưa?",
+            "vocab": []
+          },
+          {
+            "en": "Andrew: Yes. I have, a bit.",
+            "vi": "Andrew: Có, mình có leo một chút rồi.",
+            "vocab": [
+              "a bit: một chút (= some)"
+            ]
+          },
+          {
+            "en": "Administrator: Well, thanks very much.",
+            "vi": "Quản lý CLB: Cảm ơn bạn rất nhiều.",
+            "vocab": []
+          }
+        ]
+      },
+      {
+        "id": "track-hw3",
+        "title": "Homework 3: One-Week Singing Course",
+        "scope": "hw",
+        "audio": "audio/10-listening-form-notes/hw3.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Speaker: Hello, everyone. I'm delighted you've chosen to do this one-week singing course. Before we start, I'll give you some important information.",
+            "vi": "Người nói: Chào mọi người. Tôi rất vui vì các bạn đã chọn khóa học hát 1 tuần này. Trước khi bắt đầu, tôi sẽ phổ biến vài thông tin quan trọng.",
+            "vocab": [
+              "delighted: rất vui mừng"
+            ]
+          },
+          {
+            "en": "Speaker: First of all, your teachers. The jazz course will be taught by Robert Park. And Susan Brokley will teach you to sing songs from famous musicals. Her surname's spelt B-R-O-K-L-E-Y.",
+            "vi": "Người nói: Trước hết là giáo viên. Lớp nhạc jazz do Robert Park dạy. Còn Susan Brokley sẽ dạy hát các bài nhạc kịch nổi tiếng. Họ cô ấy đánh vần là B-R-O-K-L-E-Y.",
+            "vocab": [
+              "musicals: nhạc kịch",
+              "surname: họ"
+            ]
+          },
+          {
+            "en": "Speaker: The course highlight is the concert for family and friends on Friday. It'll begin at half past eight, but theatre doors open at eight o'clock.",
+            "vi": "Người nói: Điểm nhấn của khóa học là buổi hòa nhạc tối thứ Sáu. Buổi diễn bắt đầu lúc 8:30, nhưng cửa nhà hát mở từ 8:00.",
+            "vocab": [
+              "highlight: điểm nhấn",
+              "half past eight: 8 giờ 30"
+            ]
+          },
+          {
+            "en": "Speaker: On the night of the concert, T-shirts are fine – but we ask that they're blue so everyone looks similar. The traditional colour for concerts is black, but we think that's a bit dark.",
+            "vi": "Người nói: Đêm diễn mặc áo phông cũng được – nhưng hãy mặc màu xanh dương để mọi người đồng bộ. Màu truyền thống là đen nhưng hơi tối.",
+            "vocab": [
+              "similar: giống nhau, đồng bộ"
+            ]
+          },
+          {
+            "en": "Speaker: There's also a map showing where all the rooms are, which you can get from the receptionist.",
+            "vi": "Người nói: Cũng có bản đồ chỉ vị trí các phòng, các bạn có thể lấy từ nhân viên lễ tân.",
+            "vocab": [
+              "receptionist: nhân viên lễ tân"
+            ]
+          },
+          {
+            "en": "Speaker: The lunch break will be at 1pm! We don't have a café, and there's nowhere to sit in the kitchen. So, take your sandwiches to the hall – much nicer, with a view of the garden.",
+            "vi": "Người nói: Nghỉ trưa lúc 1 giờ chiều! Chúng tôi không có quán cà phê và bếp không có chỗ ngồi. Vì vậy hãy mang đồ ăn sang hội trường – đẹp hơn nhiều, nhìn ra vườn.",
+            "vocab": [
+              "hall: hội trường / sảnh lớn"
+            ]
+          },
+          {
+            "en": "Speaker: If anyone's using the public car park, a monthly pass costs £20. As you're only here for a week, it's cheaper to pay daily, which is £3, so that'll only cost you £15 in total.",
+            "vi": "Người nói: Nếu ai gửi xe ở bãi công cộng, vé tháng là £20. Vì các bạn chỉ học 1 tuần nên trả theo ngày sẽ rẻ hơn, £3 mỗi ngày, tổng cộng chỉ £15.",
+            "vocab": [
+              "pay daily: trả theo ngày"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-hw4",
+        "title": "Homework 4: Countryside Walk",
+        "scope": "hw",
+        "audio": "audio/10-listening-form-notes/hw4.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Guide: Welcome, everyone. I'm Mike, your guide on today's walk in the beautiful countryside here.",
+            "vi": "Hướng dẫn viên: Chào mừng mọi người. Tôi là Mike, hướng dẫn viên chuyến đi bộ vùng quê hôm nay.",
+            "vocab": [
+              "countryside: vùng nông thôn"
+            ]
+          },
+          {
+            "en": "Guide: There are two possible routes, one of which takes four hours, and the other five. We'll be taking the longer one, as it has fewer hills.",
+            "vi": "Hướng dẫn viên: Có hai tuyến đường, một tuyến mất 4 tiếng, tuyến kia 5 tiếng. Chúng ta đi tuyến dài hơn vì ít dốc hơn.",
+            "vocab": [
+              "route: tuyến đường"
+            ]
+          },
+          {
+            "en": "Guide: It's a fairly easy route, and there are good paths. Please look out for bikes, though. Cars aren't a problem, as our route avoids public roads.",
+            "vi": "Hướng dẫn viên: Đường khá dễ đi. Tuy nhiên hãy cẩn thận xe đạp nhé. Ô tô không phải vấn đề vì chúng ta tránh đường công cộng.",
+            "vocab": [
+              "look out for: cẩn thận, coi chừng"
+            ]
+          },
+          {
+            "en": "Guide: I hope you've all remembered to bring lunch, as the café at the visitor centre is closed for repairs. Instead, I've picked a great place to eat by the lake. We'll also have a shorter break at the waterfall.",
+            "vi": "Hướng dẫn viên: Hy vọng mọi người nhớ mang bữa trưa vì quán cà phê đang đóng cửa sửa chữa. Thay vào đó ta sẽ ăn bên hồ. Ta cũng nghỉ ngắn ở thác nước.",
+            "vocab": [
+              "closed for repairs: đóng cửa sửa chữa"
+            ]
+          },
+          {
+            "en": "Guide: For people interested in wildlife, there are lots of butterflies at this time of year. The forest is famous for its frogs, but they stay hidden away during the daytime.",
+            "vi": "Hướng dẫn viên: Ai thích động vật hoang dã sẽ thấy rất nhiều bướm mùa này. Rừng nổi tiếng có ếch nhưng ban ngày chúng trốn kỹ lắm.",
+            "vocab": [
+              "wildlife: động vật hoang dã",
+              "butterflies: những con bướm"
+            ]
+          },
+          {
+            "en": "Guide: At the end of our walk, you won't find a souvenir shop. There is a castle, though. It's not very big, but it is interesting, and a nice place to rest!",
+            "vi": "Hướng dẫn viên: Cuối hành trình không có cửa hàng lưu niệm đâu. Nhưng có một tòa lâu đài nhỏ khá thú vị để nghỉ chân!",
+            "vocab": [
+              "castle: lâu đài"
+            ]
+          },
+          {
+            "en": "Guide: Finally, to get back to where we started: there's no train anymore, and a taxi won't come this far out of town. There's a bus service, so that's really the only option.",
+            "vi": "Hướng dẫn viên: Cuối cùng, để quay về điểm xuất phát: tàu hỏa không còn chạy nữa, taxi cũng không ra xa thế này. Có tuyến xe buýt, đó là lựa chọn duy nhất.",
+            "vocab": [
+              "option: lựa chọn"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-hw5",
+        "title": "Homework 5 ★: Rented Properties",
+        "scope": "hw",
+        "audio": "audio/10-listening-form-notes/hw5.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Agent: Good morning. How can I help you?",
+            "vi": "Môi giới: Chào buổi sáng. Tôi giúp gì được cho anh?",
+            "vocab": []
+          },
+          {
+            "en": "Stephen: Hello. I'm interested in renting a house somewhere in the town.",
+            "vi": "Stephen: Chào anh. Tôi đang muốn thuê một căn nhà trong thị trấn.",
+            "vocab": [
+              "rent a house: thuê nhà"
+            ]
+          },
+          {
+            "en": "Agent: Right. Could I have your name please?",
+            "vi": "Môi giới: Vâng. Cho tôi xin tên anh ạ?",
+            "vocab": []
+          },
+          {
+            "en": "Stephen: Yes, it's Stephen Godfrey.",
+            "vi": "Stephen: Là Stephen Godfrey.",
+            "vocab": []
+          },
+          {
+            "en": "Agent: And tell me how many bedrooms you're looking for?",
+            "vi": "Môi giới: Anh cần nhà mấy phòng ngủ?",
+            "vocab": []
+          },
+          {
+            "en": "Stephen: Well, we'd need four because I'm going to share the house with three friends.",
+            "vi": "Stephen: Chúng tôi cần 4 phòng vì tôi sẽ ở ghép với 3 người bạn.",
+            "vocab": []
+          },
+          {
+            "en": "Agent: What about the location?",
+            "vi": "Môi giới: Còn vị trí thì sao ạ?",
+            "vocab": [
+              "location: vị trí"
+            ]
+          },
+          {
+            "en": "Stephen: It would be nice to be central.",
+            "vi": "Stephen: Ở khu trung tâm thì tốt quá.",
+            "vocab": [
+              "central: trung tâm"
+            ]
+          },
+          {
+            "en": "Agent: What's your upper limit for the rent?",
+            "vi": "Môi giới: Mức giá thuê tối đa anh chịu được là bao nhiêu?",
+            "vocab": [
+              "upper limit: mức tối đa"
+            ]
+          },
+          {
+            "en": "Stephen: We'd like something around 500 pounds a month, but we could go up to 600 pounds if we have to, but we can't go beyond that.",
+            "vi": "Stephen: Chúng tôi thích tầm 500 bảng/tháng, nhưng nếu cần có thể lên tối đa 600 bảng, không thể cao hơn.",
+            "vocab": [
+              "go up to: lên tới mức"
+            ]
+          },
+          {
+            "en": "Agent: Do you know how long you want to rent the house for? The minimum let is six months.",
+            "vi": "Môi giới: Anh muốn thuê bao lâu? Thời hạn tối thiểu là 6 tháng.",
+            "vocab": [
+              "minimum let: thời hạn thuê tối thiểu"
+            ]
+          },
+          {
+            "en": "Stephen: We're at college here for two years, and we don't want to have to move during that time.",
+            "vi": "Stephen: Chúng tôi học đại học ở đây 2 năm và không muốn phải chuyển nhà trong thời gian đó.",
+            "vocab": []
+          },
+          {
+            "en": "Agent: Right. And how soon do you want to move in?",
+            "vi": "Môi giới: Khi nào anh muốn dọn vào?",
+            "vocab": []
+          },
+          {
+            "en": "Stephen: As soon as possible. So that means September 1st.",
+            "vi": "Stephen: Càng sớm càng tốt. Tức là ngày 1 tháng 9.",
+            "vocab": []
+          },
+          {
+            "en": "Agent: There's this one in Oakington Avenue at £550 a month, combined living room and dining room with a separate kitchen. It doesn't have a garage, though you can park in the road.",
+            "vi": "Môi giới: Có căn ở Oakington Avenue giá £550/tháng, phòng khách liền phòng ăn và bếp riêng. Không có gara nhưng có thể đậu xe ngoài đường.",
+            "vocab": [
+              "separate kitchen: bếp riêng",
+              "garage: nhà để xe"
+            ]
+          },
+          {
+            "en": "Stephen: We'd prefer to have one if possible.",
+            "vi": "Stephen: Nếu được thì chúng tôi vẫn thích có gara hơn.",
+            "vocab": []
+          },
+          {
+            "en": "Agent: Then have a look at this house in Mead Street. Large living room and kitchen, bathroom, cloakroom. That one's £580. Oh, and there's a big garden.",
+            "vi": "Môi giới: Vậy xem căn ở Mead Street nhé. Phòng khách và bếp rộng, phòng tắm, phòng để áo khoác. Giá £580. À, có khu vườn rất lớn.",
+            "vocab": [
+              "cloakroom: phòng để đồ/WC nhỏ"
+            ]
+          },
+          {
+            "en": "Stephen: I don't think we could cope with that. We'll be too busy to look after it.",
+            "vi": "Stephen: Tôi không nghĩ chúng tôi kham nổi đâu. Bận quá không chăm vườn được.",
+            "vocab": [
+              "cope with: xoay xở nổi"
+            ]
+          },
+          {
+            "en": "Agent: Then there's this older house in Hamilton Road, living room, kitchen, diner, and it has a study, £550 a month, towards the Western End.",
+            "vi": "Môi giới: Còn căn nhà cũ hơn ở Hamilton Road, có phòng khách, bếp, phòng ăn và một phòng học, giá £550/tháng, gần phía Tây.",
+            "vocab": [
+              "study: phòng học/làm việc"
+            ]
+          },
+          {
+            "en": "Stephen: Oh, that'll be very noisy. I know the area.",
+            "vi": "Stephen: Ôi, khu đó ồn lắm. Tôi biết chỗ đó.",
+            "vocab": [
+              "noisy: ồn ào"
+            ]
+          },
+          {
+            "en": "Agent: Well, what about this house in Devon Close? It's got a living room, dining room, and small kitchen, and it's £595 a month.",
+            "vi": "Môi giới: Thế căn ở Devon Close thì sao? Có phòng khách, phòng ăn, bếp nhỏ, giá £595/tháng.",
+            "vocab": []
+          },
+          {
+            "en": "Stephen: It sounds fine.",
+            "vi": "Stephen: Nghe ổn đấy.",
+            "vocab": []
+          }
+        ]
+      },
+      {
+        "id": "track-hw6",
+        "title": "Homework 6 ★: The Maker of Cartoon Films",
+        "scope": "hw",
+        "audio": "audio/10-listening-form-notes/hw6.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Kelly: My name's Kelly Robinson and I make cartoons for a living. Although I now know almost as much about computing as I do about cartoon design, I actually studied art for my degree.",
+            "vi": "Kelly: Tên tôi là Kelly Robinson và tôi làm phim hoạt hình. Dù giờ tôi rành máy tính gần như thiết kế hoạt hình, thực ra ở đại học tôi học ngành mỹ thuật.",
+            "vocab": [
+              "for a living: để kiếm sống",
+              "degree: bằng đại học"
+            ]
+          },
+          {
+            "en": "Kelly: I got a job with a major film studio soon after leaving university. The software programmes are really good, but it's the people there that make it such a fantastic place to work.",
+            "vi": "Kelly: Tôi vào làm ở một hãng phim lớn ngay sau khi ra trường. Phần mềm rất tốt, nhưng chính con người ở đó mới làm nơi này tuyệt vời.",
+            "vocab": [
+              "film studio: hãng phim"
+            ]
+          },
+          {
+            "en": "Kelly: Each department has its own special job. For example, the one I'm in works on animals in the story, while others focus on the human characters or the buildings.",
+            "vi": "Kelly: Mỗi phòng ban có nhiệm vụ riêng. Bộ phận của tôi phụ trách tạo hình động vật trong chuyện, còn nơi khác lo nhân vật người hoặc tòa nhà.",
+            "vocab": [
+              "department: phòng ban"
+            ]
+          },
+          {
+            "en": "Kelly: I'm always learning new skills. I did a writing course last year, and I've just started doing acting classes, which are surprisingly useful for filmmaking.",
+            "vi": "Kelly: Tôi luôn học kỹ năng mới. Năm ngoái tôi học viết kịch bản, còn hiện tại tôi vừa bắt đầu học diễn xuất, rất hữu ích cho việc làm phim.",
+            "vocab": [
+              "acting classes: lớp diễn xuất"
+            ]
+          },
+          {
+            "en": "Kelly: Using old-fashioned drawings can take about two years to create a full-length film. Compare that to the eight months it takes my company using computers.",
+            "vi": "Kelly: Vẽ tay kiểu cũ mất khoảng 2 năm cho một phim dài. So với công ty tôi dùng máy tính thì chỉ mất 8 tháng.",
+            "vocab": [
+              "full-length film: phim chiếu rạp dài"
+            ]
+          },
+          {
+            "en": "Kelly: My next cartoon project will be the first thing I've done that isn't a film for children. It's actually something for a website.",
+            "vi": "Kelly: Dự án hoạt hình tiếp theo là lần đầu tôi không làm phim cho trẻ em. Thực ra đó là dự án cho một trang web.",
+            "vocab": [
+              "project: dự án"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "hw1",
+      "shortLabel": "HW 1",
+      "optional": false,
+      "type": "listening_gap",
+      "title": "Homework 1: Hotel Reservation Form",
+      "direction": "You will hear a customer booking a hotel over the phone. Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/10-listening-form-notes/hw1.mp3",
+      "linkedTrackId": "track-hw1",
+      "items": [
+        {
+          "pre": "Billing address (William French):",
+          "post": ", Standmarch, Norfolk, NE1 4SP",
+          "ans": [
+            "4 The Willows",
+            "Number 4 The Willows"
+          ],
+          "display": "4 The Willows",
+          "exp": "Khách đọc địa chỉ 'Number 4 The Willows' và đánh vần W-I-L-L-O-W-S."
+        },
+        {
+          "pre": "Mobile number:",
+          "post": "",
+          "ans": [
+            "07632 112254"
+          ],
+          "display": "07632 112254",
+          "exp": "Bẫy tự sửa: Nhân viên đọc nhầm đuôi '50', khách sửa lại thành '54' (07632 112254)."
+        },
+        {
+          "pre": "Check-out date (Check-in: 15th June):",
+          "post": "",
+          "ans": [
+            "19th June",
+            "Tuesday 19th June",
+            "Tuesday 19th"
+          ],
+          "display": "19th June",
+          "exp": "Khách ở hết đêm thứ Hai 18/6 nên ngày trả phòng (check out) là thứ Ba 19th June."
+        },
+        {
+          "pre": "Total amount (Credit card): £",
+          "post": "",
+          "ans": [
+            "360"
+          ],
+          "display": "360",
+          "exp": "Nhân viên tính: 4 đêm × £90 = £360 (đã có ký hiệu £ ngoài ô nên chỉ điền số 360)."
+        }
+      ]
+    },
+    {
+      "id": "hw2",
+      "shortLabel": "HW 2",
+      "optional": false,
+      "type": "listening_gap",
+      "title": "Homework 2: Climbing Club Application Form",
+      "direction": "You will hear a young man talking to the administrator of a climbing club. Complete his application form below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/10-listening-form-notes/hw2.mp3",
+      "linkedTrackId": "track-hw2",
+      "items": [
+        {
+          "pre": "Full name:",
+          "post": "",
+          "ans": [
+            "Andrew Metcalfe"
+          ],
+          "display": "Andrew Metcalfe",
+          "exp": "Andrew đánh vần họ là M-E-T-C-A-L-F-E (nhấn mạnh 'with an e' ở cuối)."
+        },
+        {
+          "pre": "Age:",
+          "post": "",
+          "ans": [
+            "21",
+            "twenty-one"
+          ],
+          "display": "21",
+          "exp": "Quản lý hỏi trên 18 tuổi chưa, Andrew trả lời 'Yup. I'm 21.'"
+        },
+        {
+          "pre": "Address:",
+          "post": "Highbury Square, London, W1",
+          "ans": [
+            "43A"
+          ],
+          "display": "43A",
+          "exp": "Andrew đọc địa chỉ: '43A Highbury Square, London, W1'."
+        },
+        {
+          "pre": "Telephone number: 07209",
+          "post": "",
+          "ans": [
+            "571324"
+          ],
+          "display": "571324",
+          "exp": "Số di động là 07209 571324 — đề đã cho sẵn 07209 nên chỉ điền 6 số sau."
+        },
+        {
+          "pre": "Previous experience (none / some / extensive):",
+          "post": "",
+          "ans": [
+            "some"
+          ],
+          "display": "some",
+          "exp": "Andrew nói 'Yes. I have, a bit' (có leo một chút) → tương ứng với mức 'some'."
+        }
+      ]
+    },
+    {
+      "id": "hw3",
+      "shortLabel": "HW 3",
+      "optional": false,
+      "type": "listening_gap",
+      "title": "Homework 3: One-Week Singing Course",
+      "direction": "You will hear a man giving information to people starting a one-week singing course. Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/10-listening-form-notes/hw3.mp3",
+      "linkedTrackId": "track-hw3",
+      "items": [
+        {
+          "pre": "Teacher for songs from musicals: Susan",
+          "post": "",
+          "ans": [
+            "Brokley"
+          ],
+          "display": "Brokley",
+          "exp": "Người nói đánh vần họ cô Susan: B-R-O-K-L-E-Y."
+        },
+        {
+          "pre": "Friday concert starts at:",
+          "post": "p.m.",
+          "ans": [
+            "8.30",
+            "8:30",
+            "half past eight"
+          ],
+          "display": "8.30",
+          "exp": "Buổi hòa nhạc bắt đầu lúc 'half past eight' (8.30). Bẫy: 8.00 chỉ là giờ mở cửa nhà hát."
+        },
+        {
+          "pre": "Colour of clothes to wear:",
+          "post": "",
+          "ans": [
+            "blue"
+          ],
+          "display": "blue",
+          "exp": "Yêu cầu mặc áo màu xanh dương ('blue'). Bẫy: 'black' là màu truyền thống nhưng ban tổ chức không chọn."
+        },
+        {
+          "pre": "Map of the building: available from the",
+          "post": "",
+          "ans": [
+            "receptionist"
+          ],
+          "display": "receptionist",
+          "exp": "Bản đồ các phòng lấy từ 'the receptionist' (nhân viên lễ tân)."
+        },
+        {
+          "pre": "Lunch: eat in the",
+          "post": "",
+          "ans": [
+            "hall"
+          ],
+          "display": "hall",
+          "exp": "Không có café và bếp không có chỗ ngồi → mang đồ ăn sang 'the hall' (hội trường)."
+        },
+        {
+          "pre": "Car park fee: £",
+          "post": "per day",
+          "ans": [
+            "3",
+            "three"
+          ],
+          "display": "3",
+          "exp": "Phí gửi xe theo ngày là £3 ('pay daily, which is £3'). Bẫy: £20 là vé tháng, £15 là tổng 5 ngày."
+        }
+      ]
+    },
+    {
+      "id": "hw4",
+      "shortLabel": "HW 4",
+      "optional": false,
+      "type": "listening_gap",
+      "title": "Homework 4: Countryside Walk",
+      "direction": "You will hear a guide giving information about a walk in the countryside. Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/10-listening-form-notes/hw4.mp3",
+      "linkedTrackId": "track-hw4",
+      "items": [
+        {
+          "pre": "The walk will take",
+          "post": "hours.",
+          "ans": [
+            "5",
+            "five"
+          ],
+          "display": "5",
+          "exp": "Có 2 tuyến (4 tiếng và 5 tiếng), đoàn chọn tuyến dài hơn ('the longer one') → 5 tiếng."
+        },
+        {
+          "pre": "Walkers should be careful of",
+          "post": "along the route.",
+          "ans": [
+            "bikes",
+            "bicycles"
+          ],
+          "display": "bikes",
+          "exp": "Hướng dẫn viên dặn 'look out for bikes' (cẩn thận xe đạp). Ô tô không đi vào đường này."
+        },
+        {
+          "pre": "Walkers will have lunch near the",
+          "post": "",
+          "ans": [
+            "lake"
+          ],
+          "display": "lake",
+          "exp": "Quán café đóng cửa sửa chữa nên đoàn ăn trưa bên hồ ('eat by the lake')."
+        },
+        {
+          "pre": "Wildlife walkers are likely to see:",
+          "post": "",
+          "ans": [
+            "butterflies"
+          ],
+          "display": "butterflies",
+          "exp": "Mùa này có rất nhiều bướm ('lots of butterflies'). Bẫy: ếch ('frogs') trốn vào ban ngày."
+        },
+        {
+          "pre": "At the end of the walk, people can visit a",
+          "post": "",
+          "ans": [
+            "castle"
+          ],
+          "display": "castle",
+          "exp": "Không có cửa hàng lưu niệm, nhưng có một tòa lâu đài ('a castle') để tham quan và nghỉ chân."
+        },
+        {
+          "pre": "Transport back to the start: take a",
+          "post": "",
+          "ans": [
+            "bus"
+          ],
+          "display": "bus",
+          "exp": "Tàu hỏa ngừng chạy và taxi không tới xa thế này → chỉ có thể đi 'bus'."
+        }
+      ]
+    },
+    {
+      "id": "hw5",
+      "shortLabel": "HW 5 ★",
+      "optional": true,
+      "type": "cloze",
+      "title": "Homework 5 ★: Rented Properties (Form & Table)",
+      "direction": "You will hear a student talking to an estate agent about renting a house. Complete the customer form and property notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/10-listening-form-notes/hw5.mp3",
+      "linkedTrackId": "track-hw5",
+      "blocks": [
+        "<b>Part 1 – Customer's Requirements</b><br>Name: Steven Godfrey &nbsp;|&nbsp; No. of bedrooms: 4 &nbsp;|&nbsp; Starting: September 1st<br>• Preferred location: in the {{1}} area of town<br>• Maximum monthly rent: £ {{2}}<br>• Length of let required: {{3}}",
+        "<b>Part 2 – Available Houses</b><br>• <b>Oakington Avenue</b> (Living/dining room, separate kitchen | £550/month) — Problem: No {{4}}<br>• <b>Mead Street</b> (Large living room &amp; kitchen, bathroom, cloakroom | £580/month) — Problem: The {{5}} is too large<br>• <b>Hamilton Road</b> (Living room, kitchen, diner and a {{6}} | £550/month) — Problem: Too {{7}}<br>• <b>Devon Close</b> (Living room, dining room, small kitchen | £ {{8}}/month) — Problem: None"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "ans": [
+            "central"
+          ],
+          "display": "central",
+          "exp": "Stephen nói: 'It would be nice to be central' (muốn ở khu vực trung tâm)."
+        },
+        {
+          "num": 2,
+          "ans": [
+            "600"
+          ],
+          "display": "600",
+          "exp": "Bẫy: Muốn tầm £500 nhưng mức trần tối đa ('upper limit / go up to') là £600."
+        },
+        {
+          "num": 3,
+          "ans": [
+            "2 years",
+            "two years"
+          ],
+          "display": "2 years",
+          "exp": "Học đại học 2 năm nên muốn thuê 2 years. Bẫy: 6 months là thời hạn tối thiểu của công ty."
+        },
+        {
+          "num": 4,
+          "ans": [
+            "garage"
+          ],
+          "display": "garage",
+          "exp": "Môi giới nói căn ở Oakington Avenue 'doesn't have a garage' (không có gara)."
+        },
+        {
+          "num": 5,
+          "ans": [
+            "garden"
+          ],
+          "display": "garden",
+          "exp": "Căn ở Mead Street có 'a big garden' và Stephen sợ quá bận không chăm nổi."
+        },
+        {
+          "num": 6,
+          "ans": [
+            "study"
+          ],
+          "display": "study",
+          "exp": "Căn ở Hamilton Road có phòng khách, bếp, phòng ăn và 'a study' (phòng học/làm việc)."
+        },
+        {
+          "num": 7,
+          "ans": [
+            "noisy"
+          ],
+          "display": "noisy",
+          "exp": "Nghe nhắc phía Tây đường Hamilton, Stephen nói ngay: 'Oh, that'll be very noisy'."
+        },
+        {
+          "num": 8,
+          "ans": [
+            "595"
+          ],
+          "display": "595",
+          "exp": "Môi giới báo giá căn ở Devon Close là '£595 a month'."
+        }
+      ]
+    },
+    {
+      "id": "hw6",
+      "shortLabel": "HW 6 ★",
+      "optional": true,
+      "type": "listening_gap",
+      "title": "Homework 6 ★: The Maker of Cartoon Films",
+      "direction": "You will hear a woman called Kelly Robinson talking about her work as a maker of cartoon films. Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/10-listening-form-notes/hw6.mp3",
+      "linkedTrackId": "track-hw6",
+      "items": [
+        {
+          "pre": "Kelly did a degree in",
+          "post": "at university.",
+          "ans": [
+            "art"
+          ],
+          "display": "art",
+          "exp": "Bẫy: Nhắc đến computing và cartoon design, nhưng bằng đại học thực sự của Kelly là 'art' ('actually studied art for my degree')."
+        },
+        {
+          "pre": "Kelly really enjoys going to work because of the",
+          "post": "at the company.",
+          "ans": [
+            "people"
+          ],
+          "display": "people",
+          "exp": "Phần mềm tốt, nhưng chính 'the people' (con người ở đó) làm nơi này tuyệt vời."
+        },
+        {
+          "pre": "Kelly's department is responsible for creating",
+          "post": "in cartoons.",
+          "ans": [
+            "animals"
+          ],
+          "display": "animals",
+          "exp": "Phòng của Kelly phụ trách 'animals' (động vật), các phòng khác mới lo nhân vật người hoặc tòa nhà."
+        },
+        {
+          "pre": "At the moment, Kelly is trying to develop her",
+          "post": "skills.",
+          "ans": [
+            "acting"
+          ],
+          "display": "acting",
+          "exp": "Bẫy thì: Năm ngoái cô học 'writing', còn hiện tại ('just started') là lớp 'acting'."
+        },
+        {
+          "pre": "It takes Kelly's company",
+          "post": "to make a full-length cartoon film.",
+          "ans": [
+            "8 months",
+            "eight months"
+          ],
+          "display": "8 months",
+          "exp": "Bẫy so sánh: Vẽ tay truyền thống mất 2 năm, còn công ty Kelly dùng máy tính chỉ mất 'eight months'."
+        },
+        {
+          "pre": "Kelly's next project will be some cartoons for a",
+          "post": "",
+          "ans": [
+            "website"
+          ],
+          "display": "website",
+          "exp": "Dự án tiếp theo không phải phim thiếu nhi mà dành cho 'a website'."
+        }
+      ]
+    }
+  ],
+  "quizBank": [
+    {
+      "type": "active",
+      "q": "I'd like to make a _______ for a double room next Friday.",
+      "opts": [
+        "reservation",
+        "postcode",
+        "direction",
+        "entrance"
+      ],
+      "a": 0,
+      "target": "I'd like to make a reservation for a double room next Friday.",
+      "pos": "n",
+      "vi": "sự đặt chỗ trước",
+      "exp": "Cụm cố định 'make a reservation' nghĩa là đặt phòng/đặt chỗ trước."
+    },
+    {
+      "type": "active",
+      "q": "Could you tell me your _______? Is it CB3 9NF?",
+      "opts": [
+        "airline",
+        "postcode",
+        "rent",
+        "ruin"
+      ],
+      "a": 1,
+      "target": "Could you tell me your postcode? Is it CB3 9NF?",
+      "pos": "n",
+      "vi": "mã bưu điện",
+      "exp": "Chuỗi chữ và số như CB3 9NF là 'postcode' (mã bưu điện)."
+    },
+    {
+      "type": "active",
+      "q": "Guests usually _______ of the hotel before 11 a.m.",
+      "opts": [
+        "pick up",
+        "check out",
+        "look out",
+        "fill in"
+      ],
+      "a": 1,
+      "target": "Guests usually check out of the hotel before 11 a.m.",
+      "pos": "phr v",
+      "vi": "trả phòng khách sạn",
+      "exp": "'Check out' là làm thủ tục trả phòng (trái nghĩa với 'check in')."
+    },
+    {
+      "type": "active",
+      "q": "Please meet the tour guide at the hotel _______ at 8 o'clock.",
+      "opts": [
+        "entrance",
+        "wildlife",
+        "salary",
+        "refund"
+      ],
+      "a": 0,
+      "target": "Please meet the tour guide at the hotel entrance at 8 o'clock.",
+      "pos": "n",
+      "vi": "lối vào, cổng vào",
+      "exp": "'Hotel entrance' là cổng/lối vào khách sạn."
+    },
+    {
+      "type": "active",
+      "q": "Don't forget to bring _______ because it is very sunny on the beach.",
+      "opts": [
+        "sun-cream",
+        "cloakroom",
+        "postcode",
+        "passport"
+      ],
+      "a": 0,
+      "target": "Don't forget to bring sun-cream because it is very sunny on the beach.",
+      "pos": "n",
+      "vi": "kem chống nắng",
+      "exp": "Đi biển trời nắng cần mang theo 'sun-cream' (kem chống nắng)."
+    },
+    {
+      "type": "active",
+      "q": "You can get a free map of the building from the _______.",
+      "opts": [
+        "receptionist",
+        "butterfly",
+        "terminal",
+        "garage"
+      ],
+      "a": 0,
+      "target": "You can get a free map of the building from the receptionist.",
+      "pos": "n",
+      "vi": "nhân viên lễ tân",
+      "exp": "'Receptionist' là nhân viên lễ tân trực ở quầy."
+    },
+    {
+      "type": "active",
+      "q": "We want to rent a house in a _______ area close to the shops.",
+      "opts": [
+        "central",
+        "extensive",
+        "full-length",
+        "noisy"
+      ],
+      "a": 0,
+      "target": "We want to rent a house in a central area close to the shops.",
+      "pos": "adj",
+      "vi": "ở khu trung tâm",
+      "exp": "'Central area' nghĩa là khu vực trung tâm thành phố/thị trấn."
+    },
+    {
+      "type": "active",
+      "q": "The house is very comfortable, and it even has a quiet _______ for doing homework.",
+      "opts": [
+        "study",
+        "flight",
+        "route",
+        "option"
+      ],
+      "a": 0,
+      "target": "The house is very comfortable, and it even has a quiet study for doing homework.",
+      "pos": "n",
+      "vi": "phòng học / phòng làm việc",
+      "exp": "Trong chủ đề nhà ở, danh từ 'a study' chỉ phòng đọc sách/học tập."
+    },
+    {
+      "type": "active",
+      "q": "I don't want to live near the main road because it is too _______.",
+      "opts": [
+        "noisy",
+        "separate",
+        "central",
+        "delighted"
+      ],
+      "a": 0,
+      "target": "I don't want to live near the main road because it is too noisy.",
+      "pos": "adj",
+      "vi": "ồn ào",
+      "exp": "Gần đường lớn thường rất 'noisy' (ồn ào)."
+    },
+    {
+      "type": "active",
+      "q": "Our maximum monthly _______ is £600, so we can't pay more than that.",
+      "opts": [
+        "rent",
+        "hall",
+        "ruin",
+        "course"
+      ],
+      "a": 0,
+      "target": "Our maximum monthly rent is £600, so we can't pay more than that.",
+      "pos": "n",
+      "vi": "tiền thuê nhà",
+      "exp": "'Monthly rent' là tiền thuê nhà hàng tháng."
+    },
+    {
+      "type": "active",
+      "q": "Please _______ this application form with your name, age, and address.",
+      "opts": [
+        "fill in",
+        "check out",
+        "look out",
+        "go up"
+      ],
+      "a": 0,
+      "target": "Please fill in this application form with your name, age, and address.",
+      "pos": "phr v",
+      "vi": "điền vào (đơn/biểu mẫu)",
+      "exp": "Cụm động từ 'fill in a form' nghĩa là điền thông tin vào đơn."
+    },
+    {
+      "type": "active",
+      "q": "During the countryside walk, we saw lots of beautiful _______ like butterflies and birds.",
+      "opts": [
+        "wildlife",
+        "billing",
+        "furniture",
+        "luggage"
+      ],
+      "a": 0,
+      "target": "During the countryside walk, we saw lots of beautiful wildlife like butterflies and birds.",
+      "pos": "n",
+      "vi": "động vật hoang dã",
+      "exp": "'Wildlife' là danh từ không đếm được chỉ động vật hoang dã."
+    },
+    {
+      "type": "passive",
+      "q": "The usual _______ time of the bus is 8.30 a.m., but tomorrow it leaves at 8.15.",
+      "opts": [
+        "departure",
+        "arrival",
+        "billing",
+        "parking"
+      ],
+      "a": 0,
+      "target": "The usual departure time of the bus is 8.30 a.m., but tomorrow it leaves at 8.15.",
+      "pos": "n",
+      "vi": "sự khởi hành",
+      "exp": "'Departure time' là giờ khởi hành (paraphrase của 'bus leaves at')."
+    },
+    {
+      "type": "passive",
+      "q": "Our first stop on the tour is the ancient _______ of a royal palace.",
+      "opts": [
+        "ruin",
+        "garage",
+        "cloakroom",
+        "studio"
+      ],
+      "a": 0,
+      "target": "Our first stop on the tour is the ancient ruin of a royal palace.",
+      "pos": "n",
+      "vi": "di tích, phế tích cổ",
+      "exp": "'Ruin of a palace' là phế tích của một cung điện cổ."
+    },
+    {
+      "type": "passive",
+      "q": "Kelly's department is _______ for creating all the animals in the cartoon.",
+      "opts": [
+        "responsible",
+        "interested",
+        "available",
+        "similar"
+      ],
+      "a": 0,
+      "target": "Kelly's department is responsible for creating all the animals in the cartoon.",
+      "pos": "adj",
+      "vi": "chịu trách nhiệm",
+      "exp": "Cấu trúc 'be responsible for + V-ing' nghĩa là chịu trách nhiệm làm gì."
+    },
+    {
+      "type": "passive",
+      "q": "Walkers should _______ for bikes because cyclists also use this path.",
+      "opts": [
+        "look out",
+        "check in",
+        "fill in",
+        "pick up"
+      ],
+      "a": 0,
+      "target": "Walkers should look out for bikes because cyclists also use this path.",
+      "pos": "phr v",
+      "vi": "cẩn thận, coi chừng",
+      "exp": "'Look out for' = 'be careful of' (cẩn thận, coi chừng)."
+    }
+  ],
+  "localDict": {
+    "reservation": [
+      "n",
+      "sự đặt chỗ trước"
+    ],
+    "postcode": [
+      "n",
+      "mã bưu điện"
+    ],
+    "pick-up time": [
+      "n.phr",
+      "giờ đón khách"
+    ],
+    "check in": [
+      "phr v",
+      "nhận phòng / làm thủ tục"
+    ],
+    "check out": [
+      "phr v",
+      "trả phòng khách sạn"
+    ],
+    "king-sized bed": [
+      "n.phr",
+      "giường cỡ lớn"
+    ],
+    "application form": [
+      "n.phr",
+      "đơn đăng ký"
+    ],
+    "billing address": [
+      "n.phr",
+      "địa chỉ thanh toán"
+    ],
+    "monthly rent": [
+      "n.phr",
+      "tiền thuê nhà hàng tháng"
+    ],
+    "entrance": [
+      "n",
+      "lối vào, cổng vào"
+    ],
+    "sun-cream": [
+      "n",
+      "kem chống nắng"
+    ],
+    "receptionist": [
+      "n",
+      "nhân viên lễ tân"
+    ],
+    "wildlife": [
+      "n",
+      "động vật hoang dã"
+    ],
+    "central": [
+      "adj",
+      "ở khu vực trung tâm"
+    ],
+    "separate": [
+      "adj",
+      "tách biệt, riêng biệt"
+    ],
+    "study": [
+      "n",
+      "phòng học / làm việc"
+    ],
+    "noisy": [
+      "adj",
+      "ồn ào"
+    ],
+    "departure time": [
+      "n.phr",
+      "giờ khởi hành"
+    ],
+    "ruin": [
+      "n",
+      "di tích, phế tích cổ"
+    ],
+    "palace": [
+      "n",
+      "cung điện"
+    ],
+    "previous experience": [
+      "n.phr",
+      "kinh nghiệm trước đây"
+    ],
+    "upper limit": [
+      "n.phr",
+      "mức trần tối đa"
+    ],
+    "length of let": [
+      "n.phr",
+      "thời hạn thuê nhà"
+    ],
+    "cloakroom": [
+      "n",
+      "phòng để áo khoác / WC nhỏ"
+    ],
+    "full-length": [
+      "adj",
+      "thời lượng đầy đủ"
+    ],
+    "responsible": [
+      "adj",
+      "chịu trách nhiệm"
+    ],
+    "look out for": [
+      "phr v",
+      "cẩn thận, coi chừng"
+    ],
+    "fill in": [
+      "phr v",
+      "điền vào đơn"
+    ],
+    "garage": [
+      "n",
+      "nhà để xe, gara"
+    ],
+    "hall": [
+      "n",
+      "hội trường, sảnh lớn"
+    ],
+    "castle": [
+      "n",
+      "lâu đài"
+    ],
+    "butterflies": [
+      "n",
+      "những con bướm"
+    ],
+    "diving": [
+      "n",
+      "môn lặn biển"
+    ]
+  }
+}
