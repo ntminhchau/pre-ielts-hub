@@ -96,7 +96,7 @@ function renderStructuredSlide(s, ctx) {
         <h3 class="ls-title">${esc(s.title)}</h3>
         ${s.badge ? `<span class="reveal-btn-sm">${esc(s.badge)}</span>` : ""}
       </div>
-      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       <div class="tot-grid">
         ${(s.pairs || []).map(p => `
           <div class="tot-card">
@@ -126,7 +126,7 @@ function renderStructuredSlide(s, ctx) {
           <button class="reveal-btn-sm amber" type="button" onclick="revealAllIllus('${gridId}', false)">Ẩn lại</button>
         </div>
       </div>
-      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       <div class="${splitCls}">
         <aside class="vocab-wb-col" id="${wbId}">
           <div class="vocab-wb-head">
@@ -160,7 +160,7 @@ function renderStructuredSlide(s, ctx) {
           <button class="reveal-btn-sm amber" type="button" onclick="revealAllBlanks('${scopeId}', false)">Ẩn lại</button>
         </div>
       </div>
-      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       <div class="pres-q-list" id="${scopeId}">
         ${(s.items || []).map((it, i) => `
           <div class="pres-q-item">
@@ -175,7 +175,7 @@ function renderStructuredSlide(s, ctx) {
   if (type === "two_col_ref") {
     return `
       <div class="ls-head"><h3 class="ls-title">${esc(s.title)}</h3></div>
-      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       <div class="two-col-ref">
         ${(s.columns || []).map(col => `
           <div class="ref-card">
@@ -199,7 +199,7 @@ function renderStructuredSlide(s, ctx) {
           <button class="reveal-btn-sm amber" type="button" onclick="revealAllBlanks('${scopeId}', false)">Ẩn lại</button>
         </div>
       </div>
-      ${s.direction ? `<p class="ls-dir" style="margin-bottom:8px;">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir" style="margin-bottom:8px;">${s.direction}</p>` : ""}
       <div class="ex2-split">
         <aside class="ex2-wb-col">
           <div class="vocab-wb-title">${esc(s.wbTitle || "Word Box")}</div>
@@ -243,7 +243,7 @@ function renderStructuredSlide(s, ctx) {
           <button class="reveal-btn-sm amber" type="button" onclick="resetPD('${prefix}')">Chơi lại</button>
         </div>
       </div>
-      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       <div class="pd-grid" id="${prefix}_pdGrid">
         <div class="pd-col">
           ${pairs.map(p => `<button class="pd-item col-a" type="button" data-side="A" data-key="${esc(p.bKey)}" data-id="${p.id}" onclick="clickPD(this, '${prefix}')">${esc(p.a)}</button>`).join("")}
@@ -338,7 +338,7 @@ function renderStructuredSlide(s, ctx) {
           ${(s.items && s.items.length) ? `<button class="reveal-btn-sm" type="button" onclick="revealAllBlanks('${scopeId}', true)">Hiện đáp án</button><button class="reveal-btn-sm amber" type="button" onclick="revealAllBlanks('${scopeId}', false)">Ẩn lại</button>` : ""}
         </div>
       </div>
-      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       ${s.audio ? `<div class="hw-audio-inline"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
       ${renderSlideMediaHtml(s)}
       ${(s.items && s.items.length) ? `<div class="pres-q-list" id="${scopeId}">${s.items.map((it, i) => `<div class="pres-q-item"><b>${i+1}.</b> ${esc(it.pre || "")} <span class="reveal-blank" data-ans="${esc(it.ans || "")}" onclick="toggleRevealBlank(this)">bấm xem</span> ${esc(it.post || "")}</div>`).join("")}</div>` : ""}
@@ -349,7 +349,7 @@ function renderStructuredSlide(s, ctx) {
   if (type === "grammar_table") {
     return `
       <div class="ls-head"><h3 class="ls-title">${esc(s.title)}</h3></div>
-      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       ${s.formulaHtml ? `<div class="gram-formula">${s.formulaHtml}</div>` : ""}
       ${renderSlideMediaHtml(s)}
       ${(s.tables || []).map(tb => `
@@ -375,7 +375,7 @@ function renderStructuredSlide(s, ctx) {
           <button class="reveal-btn-sm amber" type="button" onclick="revealAllInlineSlide('${scopeId}', false)">Ẩn lại</button>
         </div>
       </div>
-      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       <div class="pres-q-list" id="${scopeId}">
         ${(s.items || []).map((it, i) => `
           <div class="pres-q-item">
@@ -436,7 +436,7 @@ function renderStructuredSlide(s, ctx) {
           <button class="reveal-btn-sm amber" type="button" onclick="revealAllReading('${scopeId}', false)">Ẩn lại</button>
         </div>
       </div>
-      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       ${s.audio ? `<div class="hw-audio-inline"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
       ${s.passageHtml ? `<div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
         <div class="split-left"><div class="passage-box">${s.passageHtml}</div></div>
@@ -493,7 +493,7 @@ function renderStructuredSlide(s, ctx) {
           <button class="reveal-btn-sm amber" type="button" onclick="revealAllReading('${scopeId}', false)">Ẩn lại</button>
         </div>
       </div>
-      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       ${s.audio ? `<div class="hw-audio-inline"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
       <div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
         <div class="split-left">${s.passageHtml ? `<div class="passage-box">${s.passageHtml}</div>` : imgHtml}</div>
@@ -536,7 +536,7 @@ function renderStructuredSlide(s, ctx) {
         <h3 class="ls-title">${esc(s.title)}</h3>
         ${s.badge ? `<span class="reveal-btn-sm">${esc(s.badge)}</span>` : ""}
       </div>
-      ${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       ${renderSlideMediaHtml(s)}
       ${(s.promptsHtml && s.promptsHtml.length) ? `<div class="pres-q-list">${s.promptsHtml.map(p => `<div class="pres-q-item">${p}</div>`).join("")}</div>` : ""}
       ${s.tipHtml ? `<div class="tip-strip">${s.tipHtml}</div>` : ""}
@@ -544,7 +544,7 @@ function renderStructuredSlide(s, ctx) {
   }
 
   const mediaHtml = renderSlideMediaHtml(s);
-  return `<div class="ls-head"><h3 class="ls-title">${esc(s.title)}</h3></div>${s.direction ? `<p class="ls-dir">${esc(s.direction)}</p>` : ""}${s.imagePos === "bottom" ? (s.html || "") + mediaHtml : mediaHtml + (s.html || "")}`;
+  return `<div class="ls-head"><h3 class="ls-title">${esc(s.title)}</h3></div>${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}${s.imagePos === "bottom" ? (s.html || "") + mediaHtml : mediaHtml + (s.html || "")}`;
 }
 
 function buildSlidesMetaFromData(rawSlides) {
@@ -3427,8 +3427,15 @@ async function bootLesson() {
   document.getElementById("topBrandTitle").textContent = LESSON_DATA.brandTitle || LESSON_DATA.title || LESSON_KEY;
   document.getElementById("teacherModalTitle").textContent = `Chế độ giáo viên — ${LESSON_DATA.shortTitle || LESSON_KEY}`;
   document.getElementById("trackerKeyCode").textContent = LESSON_KEY;
-  document.getElementById("cwTitleInp").value = LESSON_DATA.classroomTitle || LESSON_DATA.shortTitle || LESSON_KEY;
-  document.getElementById("cwDescInp").value = LESSON_DATA.classroomDesc || "Các bạn vào link đính kèm, đăng nhập bằng đúng Gmail đã tham gia lớp Google Classroom để làm bài tập về nhà.";
+  const _nowVn = new Date();
+  const _mmdd = String(_nowVn.getMonth() + 1).padStart(2, "0") + String(_nowVn.getDate()).padStart(2, "0");
+  const _themeNameMap = { vocab: "Vocabulary", grammar: "Grammar", reading: "Reading", listening: "Listening", exercises: "Exercises" };
+  const _themeLabel = _themeNameMap[theme] || "Lesson";
+  const _rawNumMatch = String(LESSON_KEY).match(/^(\d+)/);
+  const _rawTitle = String(LESSON_DATA.shortTitle || LESSON_KEY).replace(/^Lesson\s*\d+\s*[:\-–—]\s*/i, "").trim();
+  const _innerName = _rawNumMatch ? `${_rawNumMatch[1]} - ${_themeLabel} - ${_rawTitle}` : (LESSON_DATA.shortTitle || LESSON_KEY);
+  document.getElementById("cwTitleInp").value = `${_mmdd} BTVN (${_innerName})`;
+  document.getElementById("cwDescInp").value = 'Các bạn vào link đính kèm, đăng nhập bằng đúng Gmail đã tham gia lớp Google Classroom để làm bài tập về nhà (có thể bấm "Bung ra xem" ở mục Part A để xem lại toàn bộ bài giảng trên lớp, làm Quiz ở phần Vocab List (và luyện nghe với Listening Lab - nếu có) ở đầu trang).';
 
   SVGS = LESSON_DATA.svgs || {};
   SLIDES = buildSlidesMetaFromData(LESSON_DATA.slides || []);
