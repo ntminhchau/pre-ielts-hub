@@ -379,9 +379,9 @@ function renderStructuredSlide(s, ctx) {
       <div class="pres-q-list" id="${scopeId}">
         ${(s.items || []).map((it, i) => `
           <div class="pres-q-item">
-            <b>${i+1}.</b> ${esc(it.pre || "")}
+            <b>${i+1}.</b> ${it.pre || ""}
             <span class="ic-group">${(it.opts || []).map(o => `<button class="ic-opt" type="button" data-ok="${norm(o) === norm(it.ans) ? "1" : "0"}" onclick="clickInlineSlideOpt(this)">${esc(o)}</button>`).join("")}</span>
-            ${esc(it.post || "")}
+            ${it.post || ""}
           </div>
         `).join("")}
       </div>
@@ -417,21 +417,23 @@ function renderStructuredSlide(s, ctx) {
 
   if (type === "cloze_slide") {
     const scopeId = `${prefix}_cls`;
+    const trId = `${prefix}_cls_tr`;
     const pct = s.leftPct || 52;
     const ansMap = {};
     (s.items || []).forEach((it, idx) => { ansMap[it.num || (idx + 1)] = it; });
     const blocksHtml = (s.blocks || []).map(b => {
-      const rendered = esc(b).replace(/\{\{(\d+)\}\}/g, (_, nStr) => {
+      const rendered = String(b || "").replace(/\{\{(\d+)\}\}/g, (_, nStr) => {
         const it = ansMap[Number(nStr)] || {};
         return `<span class="reveal-blank compact" data-ans="${esc(it.ans || "")}" data-ev="${esc(it.ev || "")}" onclick="revealReadingOne(this, '${scopeId}')">(${nStr})</span>`;
       });
-      return `<p class="cloze-block">${rendered}</p>`;
+      return /^\s*<(table|div|ul|ol|h[1-6])/i.test(rendered) ? rendered : `<p class="cloze-block">${rendered}</p>`;
     }).join("");
     const glossHtml = (s.glossary && s.glossary.length) ? `<div class="glossary-strip" style="margin-top:10px;"><strong class="gl-tag">GLOSSARY:</strong> ${renderGlossaryHtml(s.glossary)}</div>` : "";
     return `
       <div class="ls-head">
         <h3 class="ls-title">${esc(s.title)}</h3>
-        <div style="display:flex; gap:6px;">
+        <div style="display:flex; gap:6px; flex-wrap:wrap;">
+          ${s.transcriptHtml ? `<button class="reveal-btn-sm" type="button" onclick="toggleSlideTranscript(this, '${trId}')">📄 Hiện Transcript</button>` : ""}
           <button class="reveal-btn-sm" type="button" onclick="revealAllReading('${scopeId}', true)">Hiện tất cả</button>
           <button class="reveal-btn-sm amber" type="button" onclick="revealAllReading('${scopeId}', false)">Ẩn lại</button>
         </div>
@@ -443,6 +445,7 @@ function renderStructuredSlide(s, ctx) {
         <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
         <div class="split-right"><div class="cloze-body">${blocksHtml}</div>${glossHtml}</div>
       </div>` : `<div id="${scopeId}"><div class="cloze-body">${blocksHtml}</div>${glossHtml}</div>`}
+      ${s.transcriptHtml ? `<div id="${trId}" class="passage-box" style="display:none; margin-top:10px;">${s.transcriptHtml}</div>` : ""}
     `;
   }
 
@@ -645,9 +648,10 @@ function renderListeningLab(tIdx) {
   }
 
   const sents = track.sentences || [];
+  const fmtSpeaker = (txt) => esc(txt || "").replace(/^([A-Za-zÀ-ỹ0-9_ .-]{1,25}:)/, '<b class="ll-speaker">$1</b>');
   const passageContent = track.isNumbered
-    ? sents.map((s, i) => `<div class="ll-sent line-sent" id="ll-s-${i}" onclick="showLLSentence(${i})">${esc(s.en)}</div>`).join("")
-    : sents.map((s, i) => `<span class="ll-sent" id="ll-s-${i}" onclick="showLLSentence(${i})">${esc(s.en)}</span>`).join(" ");
+    ? sents.map((s, i) => `<div class="ll-sent line-sent" id="ll-s-${i}" onclick="showLLSentence(${i})">${fmtSpeaker(s.en)}</div>`).join("")
+    : sents.map((s, i) => `<span class="ll-sent" id="ll-s-${i}" onclick="showLLSentence(${i})">${fmtSpeaker(s.en)}</span>`).join(" ");
 
   bodyEl.innerHTML = `
     ${audioBarHtml}
@@ -2316,7 +2320,7 @@ function renderAllHomeworkSections() {
       const numToIdx = {};
       items.forEach((it, idx) => { numToIdx[it.num || (idx + 1)] = idx; });
       const blocksHtml = (sec.blocks || []).map(b => {
-        const htmlLine = esc(b).replace(/\{\{(\d+)\}\}/g, (_, nStr) => {
+        const htmlLine = String(b || "").replace(/\{\{(\d+)\}\}/g, (_, nStr) => {
           const idx = numToIdx[Number(nStr)];
           if (idx === undefined) return `(${nStr})`;
           const it = items[idx];
@@ -2327,7 +2331,7 @@ function renderAllHomeworkSections() {
           }
           return `<span class="cloze-num-tag">${esc(lblNum)}</span><input class="ans-inp cloze-inp" id="inp-${esc(sec.id)}-${idx}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${idx}" />`;
         });
-        return `<p class="cloze-block">${htmlLine}</p>`;
+        return /^\s*<(table|div|ul|ol|h[1-6])/i.test(htmlLine) ? htmlLine : `<p class="cloze-block">${htmlLine}</p>`;
       }).join("");
       const fbHtml = `<div class="cloze-fb-list">${items.map((it, i) => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>`).join("")}</div>`;
       bodyHtml = wrapSplitIfPassage(`${wordsBarHtml}<div class="cloze-body">${blocksHtml}</div>${fbHtml}`, 50);
