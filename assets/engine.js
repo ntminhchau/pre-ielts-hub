@@ -1640,7 +1640,7 @@ function exportLessonNotesPDF() {
     const printZoom = Math.min(1, +(1030 / w).toFixed(4));
     const strokeImg = renderStrokesToDataUrl(ann.strokes, w, h);
     const notesHtml = (ann.notes || []).map(n => `
-      <div style="position:absolute; left:${(n.x * 100).toFixed(3)}%; top:${(n.y * 100).toFixed(3)}%; padding:19px 6px 2px 6px; color:${esc(n.color || '#d32f2f')}; font-weight:700; font-size:${n.fontSize || 14.5}px; line-height:1.35; white-space:pre-wrap; max-width:320px; z-index:20; pointer-events:none;">${esc(n.text || "")}</div>
+      <div style="position:absolute; left:${Math.round(n.x * w)}px; top:${Math.round(n.y * h)}px; padding:19px 6px 2px 6px; color:${esc(n.color || '#d32f2f')}; font-weight:700; font-size:${n.fontSize || 14.5}px; line-height:1.35; white-space:pre-wrap; max-width:320px; z-index:20; pointer-events:none;">${esc(n.text || "")}</div>
     `).join("");
     const vocabHtml = (ann.vocab && ann.vocab.length) ? `
       <div class="slide-vocab-footer has-items">
@@ -1654,7 +1654,7 @@ function exportLessonNotesPDF() {
         <div class="pres-slide-card pdf-slide-exact" style="width:${w}px; max-width:none; margin:0 auto;">
           <div class="pdf-slide-content">${bodyHtml}</div>
           ${vocabHtml}
-          ${strokeImg ? `<img src="${strokeImg}" style="position:absolute; inset:0; width:100%; height:100%; object-fit:fill; pointer-events:none; z-index:15;" />` : ""}
+          ${strokeImg ? `<img src="${strokeImg}" style="position:absolute; top:0; left:0; width:${w}px; height:${h}px; pointer-events:none; z-index:15;" />` : ""}
           ${notesHtml}
         </div>
       </section>
