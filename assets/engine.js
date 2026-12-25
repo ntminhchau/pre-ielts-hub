@@ -2333,8 +2333,7 @@ function renderAllHomeworkSections() {
           const it = items[idx];
           const lblNum = it.label || nStr;
           if (it.opts && it.opts.length) {
-            const oHtml = `<option value="">-- (${lblNum}) --</option>` + it.opts.map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("");
-            return `<span class="cloze-num-tag">${esc(lblNum)}</span><select class="hw-sel cloze-sel" id="inp-${esc(sec.id)}-${idx}" onfocus="activeSlotMap['${esc(sec.id)}']=${idx}">${oHtml}</select>`;
+            return `<span class="cloze-num-tag">${esc(lblNum)}</span><input type="hidden" id="inp-${esc(sec.id)}-${idx}" value="" /><span class="ic-group" id="icgrp-${esc(sec.id)}-${idx}">${it.opts.map(o => `<button class="ic-opt" type="button" data-val="${esc(o)}" onclick="pickHwInlineOpt('${esc(sec.id)}', ${idx}, '${esc(o).replace(/'/g, "\\'")}')">${esc(o)}</button>`).join("")}</span>`;
           }
           return `<span class="cloze-num-tag">${esc(lblNum)}</span><input class="ans-inp cloze-inp" id="inp-${esc(sec.id)}-${idx}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${idx}" />`;
         });
@@ -2343,7 +2342,7 @@ function renderAllHomeworkSections() {
       const fbHtml = `<div class="cloze-fb-list">${items.map((it, i) => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>`).join("")}</div>`;
       bodyHtml = wrapSplitIfPassage(`${wordsBarHtml}<div class="cloze-body">${blocksHtml}</div>${fbHtml}`, 50);
 
-    } else if (sec.type === "inline_choice") {
+    } else if (sec.type === "inline_choice" || sec.type === "cloze") {
       const items = sec.items || [];
       const renderIcGrp = (it, i) => `
         <input type="hidden" id="inp-${esc(sec.id)}-${i}" value="" />
@@ -2987,10 +2986,18 @@ async function submitHomework(isTeacherReview = false) {
         } else {
           ok = matchAnswerKey(el.value, it.ans);
           el.classList.add(ok ? "ok" : "err");
+          const grp = document.getElementById(`icgrp-${sec.id}-${i}`);
+          if (grp) {
+            grp.querySelectorAll(".ic-opt").forEach(b => {
+              b.classList.remove("ok", "err", "key-hint");
+              const isKey = matchAnswerKey(b.dataset.val, it.ans);
+              if (b.dataset.val === el.value) b.classList.add(isKey ? "ok" : "err");
+              else if (isKey) b.classList.add("key-hint");
+            });
+          }
           const disp = it.display || (Array.isArray(it.ans) ? it.ans[0] : it.ans);
           showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, ok, numPrefix + disp, it.exp || "");
         }
-
         if (!sec.optional) { reqTotal++; if (ok) reqCorrect++; }
         else if (ok) bonusCorrect++;
       });
