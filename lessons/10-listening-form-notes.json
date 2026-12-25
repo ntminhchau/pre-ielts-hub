@@ -13,7 +13,7 @@
   "vocabActiveBanner": "A. Active Vocab – Từ vựng cốt lõi Form & Note Completion",
   "vocabPassiveBanner": "B. Passive Vocab – Từ vựng nghe hiểu & Paraphrase",
   "svgs": {
-    "strategy_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 900 560\" width=\"100%\" style=\"max-width:960px;font-family:system-ui,-apple-system,sans-serif;\">\n  <defs>\n    <linearGradient id=\"hdrL\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#6d28d9\"/>\n      <stop offset=\"100%\" stop-color=\"#9333ea\"/>\n    </linearGradient>\n    <linearGradient id=\"hdrR\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#1d4ed8\"/>\n      <stop offset=\"100%\" stop-color=\"#0284c7\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"900\" height=\"560\" rx=\"18\" fill=\"#f8fafc\"/>\n\n  <!-- COLUMN 1: WORD LIMIT & 3 TRAPS -->\n  <rect x=\"16\" y=\"16\" width=\"426\" height=\"528\" rx=\"14\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"16\" y=\"16\" width=\"426\" height=\"58\" rx=\"14\" fill=\"url(#hdrL)\"/>\n  <rect x=\"16\" y=\"54\" width=\"426\" height=\"20\" fill=\"url(#hdrL)\"/>\n  <text x=\"229\" y=\"52\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"19\" font-weight=\"800\">1. WORD LIMIT &amp; 3 BẪY KINH ĐIỂN</text>\n\n  <!-- Box 1: Word Limit -->\n  <rect x=\"30\" y=\"88\" width=\"398\" height=\"122\" rx=\"12\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"114\" fill=\"#5b21b6\" font-size=\"17\" font-weight=\"800\">Quy tắc Giới hạn từ (Word Limit)</text>\n  <text x=\"46\" y=\"140\" fill=\"#0f172a\" font-size=\"15.5\" font-weight=\"600\">ONE WORD AND/OR A NUMBER:</text>\n  <text x=\"46\" y=\"168\" fill=\"#15803d\" font-size=\"16\" font-weight=\"700\">✓ 2 weeks / £420</text>\n  <text x=\"218\" y=\"168\" fill=\"#dc2626\" font-size=\"16\" font-weight=\"700\">✗ a nice hotel</text>\n  <text x=\"46\" y=\"196\" fill=\"#475569\" font-size=\"14.5\">• Từ gạch nối (king-sized) = 1 từ.</text>\n\n  <!-- Box 2: Trap 1 -->\n  <rect x=\"30\" y=\"224\" width=\"398\" height=\"94\" rx=\"12\" fill=\"#fff7ed\" stroke=\"#fdba74\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"250\" fill=\"#c2410c\" font-size=\"16.5\" font-weight=\"800\">Bẫy 1: Tự sửa thông tin</text>\n  <text x=\"46\" y=\"276\" fill=\"#0f172a\" font-size=\"15\">\"At 4.15?\" → \"No, 4.50!\"</text>\n  <text x=\"46\" y=\"302\" fill=\"#475569\" font-size=\"14.5\">Dấu hiệu: No / Actually / Sorry / Oh, wait</text>\n\n  <!-- Box 3: Trap 2 -->\n  <rect x=\"30\" y=\"332\" width=\"398\" height=\"96\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"358\" fill=\"#b91c1c\" font-size=\"16.5\" font-weight=\"800\">Bẫy 2: Đánh vần &amp; Số dễ nhầm</text>\n  <text x=\"46\" y=\"384\" fill=\"#0f172a\" font-size=\"15\">• Tên riêng: Parker ≠ Barker</text>\n  <text x=\"46\" y=\"410\" fill=\"#0f172a\" font-size=\"15\">• Số: 13 ≠ 30 | Số 0 đọc là \"oh\"</text>\n\n  <!-- Box 4: Trap 3 -->\n  <rect x=\"30\" y=\"442\" width=\"398\" height=\"88\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"468\" fill=\"#15803d\" font-size=\"16.5\" font-weight=\"800\">Bẫy 3: Thông tin gây nhiễu</text>\n  <text x=\"46\" y=\"494\" fill=\"#0f172a\" font-size=\"15\">Nói 2–3 lựa chọn rồi mới loại dần.</text>\n  <text x=\"46\" y=\"518\" fill=\"#475569\" font-size=\"14.5\">→ Luôn bám sát từ khóa trước/sau ô trống.</text>\n\n  <!-- COLUMN 2: 4-STEP STRATEGY -->\n  <rect x=\"458\" y=\"16\" width=\"426\" height=\"528\" rx=\"14\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"458\" y=\"16\" width=\"426\" height=\"58\" rx=\"14\" fill=\"url(#hdrR)\"/>\n  <rect x=\"458\" y=\"54\" width=\"426\" height=\"20\" fill=\"url(#hdrR)\"/>\n  <text x=\"671\" y=\"52\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"19\" font-weight=\"800\">2. QUY TRÌNH 4 BƯỚC NGHE</text>\n\n  <!-- Step 1 -->\n  <circle cx=\"496\" cy=\"126\" r=\"22\" fill=\"#2563eb\"/>\n  <text x=\"496\" y=\"133\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"19\" font-weight=\"800\">1</text>\n  <text x=\"532\" y=\"116\" fill=\"#1e3a8a\" font-size=\"17\" font-weight=\"800\">Đọc kỹ giới hạn từ</text>\n  <text x=\"532\" y=\"141\" fill=\"#0f172a\" font-size=\"15\">Gạch chân ONE hay TWO WORDS và</text>\n  <text x=\"532\" y=\"163\" fill=\"#0f172a\" font-size=\"15\">xem có được viết số hay không.</text>\n\n  <line x1=\"496\" y1=\"152\" x2=\"496\" y2=\"204\" stroke=\"#94a3b8\" stroke-width=\"2.5\" stroke-dasharray=\"5,4\"/>\n\n  <!-- Step 2 -->\n  <circle cx=\"496\" cy=\"232\" r=\"22\" fill=\"#0284c7\"/>\n  <text x=\"496\" y=\"239\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"19\" font-weight=\"800\">2</text>\n  <text x=\"532\" y=\"222\" fill=\"#0c4a6e\" font-size=\"17\" font-weight=\"800\">Dự đoán trước khi nghe</text>\n  <text x=\"532\" y=\"247\" fill=\"#0f172a\" font-size=\"15\">Đoán cần điền: Tên riêng, Ngày/Giờ,</text>\n  <text x=\"532\" y=\"269\" fill=\"#0f172a\" font-size=\"15\">Giá tiền, SĐT, Danh từ hay Tính từ.</text>\n\n  <line x1=\"496\" y1=\"258\" x2=\"496\" y2=\"310\" stroke=\"#94a3b8\" stroke-width=\"2.5\" stroke-dasharray=\"5,4\"/>\n\n  <!-- Step 3 -->\n  <circle cx=\"496\" cy=\"338\" r=\"22\" fill=\"#0d9488\"/>\n  <text x=\"496\" y=\"345\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"19\" font-weight=\"800\">3</text>\n  <text x=\"532\" y=\"328\" fill=\"#134e4a\" font-size=\"17\" font-weight=\"800\">Nghe &amp; bắt bẫy sửa lỗi</text>\n  <text x=\"532\" y=\"353\" fill=\"#0f172a\" font-size=\"15\">Nghe được gì ghi nhanh ngay; nếu người</text>\n  <text x=\"532\" y=\"375\" fill=\"#0f172a\" font-size=\"15\">nói tự sửa, chốt thông tin cuối cùng.</text>\n\n  <line x1=\"496\" y1=\"364\" x2=\"496\" y2=\"416\" stroke=\"#94a3b8\" stroke-width=\"2.5\" stroke-dasharray=\"5,4\"/>\n\n  <!-- Step 4 -->\n  <circle cx=\"496\" cy=\"444\" r=\"22\" fill=\"#7c3aed\"/>\n  <text x=\"496\" y=\"451\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"19\" font-weight=\"800\">4</text>\n  <text x=\"532\" y=\"434\" fill=\"#4c1d95\" font-size=\"17\" font-weight=\"800\">Kiểm tra trước khi nộp</text>\n  <text x=\"532\" y=\"459\" fill=\"#0f172a\" font-size=\"15\">Soát chính tả, đuôi số nhiều (-s/-es),</text>\n  <text x=\"532\" y=\"481\" fill=\"#0f172a\" font-size=\"15\">không lặp lại ký hiệu (£, %, a.m.).</text>\n</svg>"
+    "strategy_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 940 660\" width=\"100%\" style=\"max-width:980px;font-family:system-ui,-apple-system,sans-serif;\">\n  <defs>\n    <linearGradient id=\"hdrL\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#6d28d9\"/>\n      <stop offset=\"100%\" stop-color=\"#9333ea\"/>\n    </linearGradient>\n    <linearGradient id=\"hdrR\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#1d4ed8\"/>\n      <stop offset=\"100%\" stop-color=\"#0284c7\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"940\" height=\"660\" rx=\"18\" fill=\"#f8fafc\"/>\n\n  <!-- COLUMN 1 -->\n  <rect x=\"16\" y=\"16\" width=\"446\" height=\"628\" rx=\"14\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"16\" y=\"16\" width=\"446\" height=\"62\" rx=\"14\" fill=\"url(#hdrL)\"/>\n  <rect x=\"16\" y=\"56\" width=\"446\" height=\"22\" fill=\"url(#hdrL)\"/>\n  <text x=\"239\" y=\"55\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"21\" font-weight=\"800\">1. WORD LIMIT &amp; 3 BẪY KINH ĐIỂN</text>\n\n  <rect x=\"30\" y=\"92\" width=\"418\" height=\"148\" rx=\"12\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"122\" fill=\"#5b21b6\" font-size=\"19\" font-weight=\"800\">Quy tắc Giới hạn từ (Word Limit)</text>\n  <text x=\"46\" y=\"152\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"700\">ONE WORD AND/OR A NUMBER:</text>\n  <text x=\"46\" y=\"186\" fill=\"#15803d\" font-size=\"18.5\" font-weight=\"800\">✓ 2 weeks / £420</text>\n  <text x=\"235\" y=\"186\" fill=\"#dc2626\" font-size=\"18.5\" font-weight=\"800\">✗ a nice hotel</text>\n  <text x=\"46\" y=\"220\" fill=\"#334155\" font-size=\"17\" font-weight=\"600\">• Từ gạch nối (king-sized) = 1 từ.</text>\n\n  <rect x=\"30\" y=\"254\" width=\"418\" height=\"116\" rx=\"12\" fill=\"#fff7ed\" stroke=\"#fdba74\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"284\" fill=\"#c2410c\" font-size=\"19\" font-weight=\"800\">Bẫy 1: Tự sửa thông tin</text>\n  <text x=\"46\" y=\"316\" fill=\"#0f172a\" font-size=\"18.5\" font-weight=\"700\">\"At 4.15?\" → \"No, 4.50!\"</text>\n  <text x=\"46\" y=\"348\" fill=\"#334155\" font-size=\"17\" font-weight=\"600\">Dấu hiệu: No / Actually / Sorry / Wait</text>\n\n  <rect x=\"30\" y=\"384\" width=\"418\" height=\"118\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"414\" fill=\"#b91c1c\" font-size=\"19\" font-weight=\"800\">Bẫy 2: Đánh vần &amp; Số dễ nhầm</text>\n  <text x=\"46\" y=\"446\" fill=\"#0f172a\" font-size=\"18\" font-weight=\"700\">• Tên riêng: Parker ≠ Barker</text>\n  <text x=\"46\" y=\"478\" fill=\"#0f172a\" font-size=\"18\" font-weight=\"700\">• Số: 13 ≠ 30  |  Số 0 đọc là \"oh\"</text>\n\n  <rect x=\"30\" y=\"516\" width=\"418\" height=\"112\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"546\" fill=\"#15803d\" font-size=\"19\" font-weight=\"800\">Bẫy 3: Thông tin gây nhiễu</text>\n  <text x=\"46\" y=\"578\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"600\">Nói 2–3 lựa chọn rồi mới loại dần.</text>\n  <text x=\"46\" y=\"608\" fill=\"#334155\" font-size=\"17\" font-weight=\"600\">→ Bám sát từ khóa trước/sau ô trống.</text>\n\n  <!-- COLUMN 2 -->\n  <rect x=\"478\" y=\"16\" width=\"446\" height=\"628\" rx=\"14\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"478\" y=\"16\" width=\"446\" height=\"62\" rx=\"14\" fill=\"url(#hdrR)\"/>\n  <rect x=\"478\" y=\"56\" width=\"446\" height=\"22\" fill=\"url(#hdrR)\"/>\n  <text x=\"701\" y=\"55\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"21\" font-weight=\"800\">2. QUY TRÌNH 4 BƯỚC NGHE</text>\n\n  <circle cx=\"518\" cy=\"140\" r=\"24\" fill=\"#2563eb\"/>\n  <text x=\"518\" y=\"148\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"21\" font-weight=\"800\">1</text>\n  <text x=\"556\" y=\"128\" fill=\"#1e3a8a\" font-size=\"19\" font-weight=\"800\">Đọc kỹ giới hạn từ</text>\n  <text x=\"556\" y=\"158\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"500\">Gạch chân ONE hay TWO WORDS</text>\n  <text x=\"556\" y=\"184\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"500\">và xem có được viết số không.</text>\n\n  <line x1=\"518\" y1=\"168\" x2=\"518\" y2=\"236\" stroke=\"#94a3b8\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\"/>\n\n  <circle cx=\"518\" cy=\"268\" r=\"24\" fill=\"#0284c7\"/>\n  <text x=\"518\" y=\"276\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"21\" font-weight=\"800\">2</text>\n  <text x=\"556\" y=\"256\" fill=\"#0c4a6e\" font-size=\"19\" font-weight=\"800\">Dự đoán trước khi nghe</text>\n  <text x=\"556\" y=\"286\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"500\">Đoán cần điền: Tên riêng, Ngày/Giờ,</text>\n  <text x=\"556\" y=\"312\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"500\">Giá tiền, SĐT, Danh từ hay Tính từ.</text>\n\n  <line x1=\"518\" y1=\"296\" x2=\"518\" y2=\"364\" stroke=\"#94a3b8\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\"/>\n\n  <circle cx=\"518\" cy=\"396\" r=\"24\" fill=\"#0d9488\"/>\n  <text x=\"518\" y=\"404\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"21\" font-weight=\"800\">3</text>\n  <text x=\"556\" y=\"384\" fill=\"#134e4a\" font-size=\"19\" font-weight=\"800\">Nghe &amp; bắt bẫy sửa lỗi</text>\n  <text x=\"556\" y=\"414\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"500\">Ghi nhanh ngay; nếu người nói tự</text>\n  <text x=\"556\" y=\"440\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"500\">sửa, chốt thông tin cuối cùng.</text>\n\n  <line x1=\"518\" y1=\"424\" x2=\"518\" y2=\"492\" stroke=\"#94a3b8\" stroke-width=\"2.5\" stroke-dasharray=\"6,4\"/>\n\n  <circle cx=\"518\" cy=\"524\" r=\"24\" fill=\"#7c3aed\"/>\n  <text x=\"518\" y=\"532\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"21\" font-weight=\"800\">4</text>\n  <text x=\"556\" y=\"512\" fill=\"#4c1d95\" font-size=\"19\" font-weight=\"800\">Kiểm tra trước khi nộp</text>\n  <text x=\"556\" y=\"542\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"500\">Soát chính tả, số nhiều (-s/-es),</text>\n  <text x=\"556\" y=\"568\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"500\">không lặp ký hiệu (£, %, a.m.).</text>\n</svg>"
   },
   "slides": [
     {
@@ -89,7 +89,7 @@
       "direction": "Chọn đáp án <b>ĐÚNG CHUẨN IELTS</b> cho từng tình huống dưới đây để tránh mất điểm oan về giới hạn từ, số ít/nhiều, ký hiệu và bẫy tự sửa.",
       "items": [
         {
-          "pre": "Đề yêu cầu [ONE WORD AND/OR A NUMBER]. Audio: \"We'll stay for two weeks.\" → Đáp án đúng:",
+          "pre": "Đề yêu cầu <b>ONE WORD AND/OR A NUMBER</b>. Audio: <i>\"We'll stay for two weeks.\"</i> → Đáp án đúng:",
           "opts": [
             "2 weeks",
             "for two weeks"
@@ -98,7 +98,7 @@
           "ans": "2 weeks"
         },
         {
-          "pre": "Đề yêu cầu [ONE WORD ONLY]. Audio: \"I'd like a single room.\" → Room type:",
+          "pre": "Đề yêu cầu <b>ONE WORD ONLY</b>. Audio: <i>\"I'd like a single room.\"</i> → Room type:",
           "opts": [
             "single",
             "a single room"
@@ -107,7 +107,7 @@
           "ans": "single"
         },
         {
-          "pre": "Audio: \"Flight QR412? — No, four two one.\" → Flight number:",
+          "pre": "Audio: <i>\"Flight QR412? — No, four two one.\"</i> → Flight number:",
           "opts": [
             "QR412",
             "QR421"
@@ -116,7 +116,7 @@
           "ans": "QR421"
         },
         {
-          "pre": "Đề có sẵn ký hiệu: Ticket price: £ _____ . Audio: \"It costs twelve pounds.\" → Điền:",
+          "pre": "Đề có sẵn ký hiệu: <i>Ticket price: £ _____ .</i> Audio: <i>\"It costs twelve pounds.\"</i> → Điền:",
           "opts": [
             "12",
             "£12 pounds"
@@ -125,7 +125,7 @@
           "ans": "12"
         },
         {
-          "pre": "Audio: \"Visitors often see wild foxes in the forest.\" → Wildlife:",
+          "pre": "Audio: <i>\"Visitors often see wild foxes in the forest.\"</i> → Wildlife:",
           "opts": [
             "fox",
             "foxes"
@@ -134,7 +134,7 @@
           "ans": "foxes"
         },
         {
-          "pre": "Audio: \"Is that P-A-R-K-E-R? — No, B-A-R-K-E-R, with a B.\" → Surname:",
+          "pre": "Audio: <i>\"Is that P-A-R-K-E-R? — No, B-A-R-K-E-R, with a B.\"</i> → Surname:",
           "opts": [
             "Parker",
             "Barker"
@@ -143,7 +143,7 @@
           "ans": "Barker"
         },
         {
-          "pre": "Audio: \"The class has thirty students? — No, thirteen, one-three.\" → Class size:",
+          "pre": "Audio: <i>\"The class has thirty students? — No, thirteen, one-three.\"</i> → Class size:",
           "opts": [
             "13",
             "30"
@@ -152,7 +152,7 @@
           "ans": "13"
         },
         {
-          "pre": "Đề có sẵn đơn vị: Train leaves at _____ a.m. Audio: \"At seven forty in the morning.\" → Điền:",
+          "pre": "Đề có sẵn đơn vị: <i>Train leaves at _____ a.m.</i> Audio: <i>\"At seven forty in the morning.\"</i> → Điền:",
           "opts": [
             "7.40",
             "7.40 a.m."
@@ -171,7 +171,7 @@
       "direction": "You will hear a conversation between two friends planning a visit. Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
       "audio": "audio/10-listening-form-notes/s4.mp3",
       "blocks": [
-        "VISIT PLAN – SAM'S FLIGHT",
+        "<b>VISIT PLAN – SAM'S FLIGHT</b>",
         "• Sam arrives at: {{1}}",
         "• On: Wednesday {{2}}",
         "• Airline: {{3}}",
@@ -194,7 +194,8 @@
           "num": 4,
           "ans": "BA3025"
         }
-      ]
+      ],
+      "transcriptHtml": "<p><b>Ali:</b> Hello?<br><b>Sam:</b> Hello. Is that Ali?<br><b>Ali:</b> Yes. Who's calling?<br><b>Sam:</b> Hi Ali. It's me, Sam!<br><b>Ali:</b> Hey, Sam. How are you? When are you arriving?<br><b>Sam:</b> I'm fine. Really looking forward to seeing you. I've booked my flight for Wednesday morning, arriving at <b>6.50 in the evening</b>.<br><b>Ali:</b> Great! That's <b>Wednesday 6th July</b>. And what airline are you flying on?<br><b>Sam:</b> <b>British Airways</b>, flight number <b>BA3025</b>.<br><b>Ali:</b> BA1325?<br><b>Sam:</b> No. Three oh two five. 30-25.<br><b>Ali:</b> Ah... OK. And it gets in at 6.15, right?<br><b>Sam:</b> No. At <b>6.50</b>. Ten to seven.<br><b>Ali:</b> Right. Sorry, this line's not very good. So you'll be on flight <b>BA3025</b> on Wednesday 6th arriving at <b>6.50 p.m.</b><br><b>Sam:</b> That's right.<br><b>Ali:</b> Good. Well, don't worry. I'll be there to meet you at the airport. We're going to have a fantastic time.</p>"
     },
     {
       "id": "s5",
@@ -205,14 +206,7 @@
       "direction": "You will hear a telephone conversation in which Sam is booking a taxi to the airport. Complete the form below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
       "audio": "audio/10-listening-form-notes/s5.mp3",
       "blocks": [
-        "TAXI BOOKING FORM",
-        "NAME OF PASSENGER:   SAM WILLIAMS",
-        "PICK-UP DATE AND TIME:   Wed 6th July   |   {{1}}",
-        "PICK-UP POINT — NO. & STREET:   {{2}} WILLOWSIDE BANK",
-        "PICK-UP POINT — TOWN:   {{3}}",
-        "PICK-UP POINT — POSTCODE:   {{4}}",
-        "MOBILE NUMBER:   07789 {{5}}",
-        "DESTINATION:   HEATHROW – TERMINAL 5"
+        "<table class=\"clean-tbl\">\n      <tbody>\n        <tr><td style=\"width:34%;\"><b>NAME OF PASSENGER:</b></td><td>SAM WILLIAMS</td></tr>\n        <tr><td><b>PICK-UP DATE AND TIME:</b></td><td>Wed 6th July<br>{{1}}</td></tr>\n        <tr><td><b>PICK-UP POINT</b><br>NO. &amp; STREET:<br>TOWN:<br>POSTCODE:</td><td><br>{{2}} WILLOWSIDE BANK<br>{{3}}<br>{{4}}</td></tr>\n        <tr><td><b>MOBILE NUMBER:</b></td><td>07789 {{5}}</td></tr>\n        <tr><td><b>DESTINATION:</b></td><td>HEATHROW – TERMINAL 5</td></tr>\n      </tbody>\n    </table>"
       ],
       "items": [
         {
@@ -235,7 +229,8 @@
           "num": 5,
           "ans": "612744"
         }
-      ]
+      ],
+      "transcriptHtml": "<p><b>Receptionist:</b> Good morning. Taxis 4U. How can I help you?<br><b>Sam:</b> Oh, good morning. I'd like to book a taxi to the airport, please.<br><b>Receptionist:</b> Right... and which airport is that?<br><b>Sam:</b> London Heathrow.<br><b>Receptionist:</b> That's fine. And when do you need the taxi for?<br><b>Sam:</b> My flight leaves from Terminal 5 at 7.20 on Wednesday 6th July. Next week.<br><b>Receptionist:</b> Wednesday 6th at 7.20 a.m. So you'll need the taxi at... <b>3.30</b>. OK. Can I have your name please?<br><b>Sam:</b> Sam Williams.<br><b>Receptionist:</b> And your address?<br><b>Sam:</b> <b>60</b>, Willowside Bank, <b>Abingdon</b>. That's A-B-I-N-G-D-O-N.<br><b>Receptionist:</b> Thank you. And the postcode is?<br><b>Sam:</b> <b>OX14 3HB</b>.<br><b>Receptionist:</b> OX14 3HB. And can I have a contact number for you?<br><b>Sam:</b> Yes, of course. My mobile is 07789 <b>612744</b>.<br><b>Receptionist:</b> Thank you. 07789 612744. Now... we'll be picking you up at 3.30. Is that OK?<br><b>Sam:</b> Yes, that's fine.</p>"
     },
     {
       "id": "s6",
@@ -246,15 +241,7 @@
       "direction": "You will hear a telephone conversation between a hotel receptionist and a caller making a reservation. Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
       "audio": "audio/10-listening-form-notes/s6.mp3",
       "blocks": [
-        "SILVER TULIP HOTEL",
-        "Number of nights:   01",
-        "Type of room (circle one):   Single / Double - twin beds / Double - king-sized bed   →   {{1}}",
-        "Name:   {{2}}",
-        "Home address:   {{3}} Avenue, Cambridge",
-        "Postcode:   {{4}}",
-        "Transport:   {{5}}",
-        "Meals:   {{6}}",
-        "Date of arrival:   {{7}}"
+        "<table class=\"clean-tbl\">\n      <thead><tr><th colspan=\"2\" style=\"text-align:center;\">SILVER TULIP HOTEL</th></tr></thead>\n      <tbody>\n        <tr><td style=\"width:34%;\"><b>Number of nights</b></td><td>01</td></tr>\n        <tr><td><b>Type of room:</b> <i>(circle one)</i></td><td>Single / Double - twin beds / Double - king-sized bed → {{1}}</td></tr>\n        <tr><td><b>Name</b></td><td>{{2}}</td></tr>\n        <tr><td><b>Home address</b></td><td>{{3}} Avenue, Cambridge</td></tr>\n        <tr><td><b>Postcode</b></td><td>{{4}}</td></tr>\n        <tr><td><b>Transport</b></td><td>{{5}}</td></tr>\n        <tr><td><b>Meals</b></td><td>{{6}}</td></tr>\n        <tr><td><b>Date of arrival</b></td><td>{{7}}</td></tr>\n      </tbody>\n    </table>"
       ],
       "items": [
         {
@@ -285,7 +272,8 @@
           "num": 7,
           "ans": "Friday 16th April"
         }
-      ]
+      ],
+      "transcriptHtml": "<p><b>Receptionist:</b> Silver Tulip Hotel. Good afternoon. How can I help you?<br><b>Edward:</b> Ah, yes. Good afternoon. I'd like to book a room for next Friday.<br><b>Receptionist:</b> Certainly, sir. How many nights will you be staying?<br><b>Edward:</b> Just one, please.<br><b>Receptionist:</b> And would you like a single or double room?<br><b>Edward:</b> A double room, please.<br><b>Receptionist:</b> A double room. And would you like twin beds or a king-sized bed?<br><b>Edward:</b> A <b>king-sized bed</b>, please.<br><b>Receptionist:</b> Could I have your name, please?<br><b>Edward:</b> Yes, it's <b>Edward Francis</b>.<br><b>Receptionist:</b> Is that F-R-A-N-C-E-S?<br><b>Edward:</b> No. It's F-R-A-N-C-I-S.<br><b>Receptionist:</b> And your home address please, sir.<br><b>Edward:</b> Yes, it's <b>23 Cypress</b> Avenue, Cambridge.<br><b>Receptionist:</b> Is that C-Y-P-R-U-S?<br><b>Edward:</b> No. C-Y-P-R-E-S-S. Like the tree.<br><b>Receptionist:</b> Oh, I see. And your postcode is?<br><b>Edward:</b> <b>CB3 9NF</b>.<br><b>Receptionist:</b> We can reserve a parking space for you. Are you coming by car?<br><b>Edward:</b> Actually, I'll be taking a <b>taxi</b> from the station.<br><b>Receptionist:</b> And one last question: would you like dinner and breakfast?<br><b>Edward:</b> No dinner, thank you. But I'd like <b>breakfast</b>.<br><b>Receptionist:</b> Just breakfast. So, to confirm, you're arriving on <b>Friday 16th April</b> and leaving on Saturday 17th.<br><b>Edward:</b> That's right. Thank you very much.</p>"
     },
     {
       "id": "s7",
@@ -296,7 +284,7 @@
       "direction": "You will hear a tour guide talking about arrangements for a day trip to Gulum. Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
       "audio": "audio/10-listening-form-notes/s7.mp3",
       "blocks": [
-        "DAY TRIP TO GULUM",
+        "<b>DAY TRIP TO GULUM</b>",
         "• Bus leaves at: {{1}} a.m.",
         "• Meet before trip at: hotel {{2}}",
         "• First stop: ruin of a {{3}}",
@@ -329,7 +317,8 @@
           "num": 6,
           "ans": "sun-cream / sun cream"
         }
-      ]
+      ],
+      "transcriptHtml": "<p><b>Guide:</b> Good morning. You've all booked the trip to Gulum tomorrow, and I'd like to explain the arrangements for what will be a great day out.<br>We're meeting at eight o'clock in the morning as the bus will go at exactly <b>quarter past eight (8.15)</b>. This is instead of the usual departure time of eight thirty. To get on the bus, please meet at the <b>entrance</b> to the hotel rather than at the reception desk, which gets quite crowded in the mornings.<br>Our first stop will be at a magnificent ruin just outside Gulum. It used to be a <b>palace</b>. Afterwards we'll drive on to the <b>Wakizi</b> Restaurant on the Gulum River for lunch. That's spelt W-A-K-I-Z-I.<br>In the afternoon, we'll stop at Gulum beach where there's a choice of activities to do. One option is to go <b>diving</b>, or join a beach volleyball competition. Sailing isn't possible due to the lack of wind.<br>We'll provide towels and beach chairs, but please don't forget the <b>sun-cream</b> as the temperatures are very high!</p>"
     }
   ],
   "vocabGroups": [
@@ -1458,15 +1447,17 @@
       "id": "hw1",
       "shortLabel": "HW 1",
       "optional": false,
-      "type": "listening_gap",
+      "type": "cloze",
       "title": "Homework 1: Hotel Reservation Form",
       "direction": "You will hear a customer booking a hotel over the phone. Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
       "audio": "audio/10-listening-form-notes/hw1.mp3",
       "linkedTrackId": "track-hw1",
+      "blocks": [
+        "<table class=\"clean-tbl\">\n          <thead><tr><th colspan=\"2\" style=\"text-align:center;\">Hotel Reservation Form</th></tr></thead>\n          <tbody>\n            <tr><td style=\"width:30%;\"><b>Name:</b></td><td>William French</td></tr>\n            <tr><td><b>Billing Address:</b></td><td>{{1}}, Standmarch, Norfolk, NE1 4SP</td></tr>\n            <tr><td><b>Mobile Number:</b></td><td>{{2}}</td></tr>\n            <tr><td><b>Check-in Date:</b></td><td>15th June</td></tr>\n            <tr><td><b>Check-out Date:</b></td><td>{{3}}</td></tr>\n            <tr><td><b>Payment Type:</b></td><td>Credit card</td></tr>\n            <tr><td><b>Amount:</b></td><td>£ {{4}}</td></tr>\n          </tbody>\n        </table>"
+      ],
       "items": [
         {
-          "pre": "Billing address (William French):",
-          "post": ", Standmarch, Norfolk, NE1 4SP",
+          "num": 1,
           "ans": [
             "4 The Willows",
             "Number 4 The Willows"
@@ -1475,8 +1466,7 @@
           "exp": "Khách đọc địa chỉ 'Number 4 The Willows' và đánh vần W-I-L-L-O-W-S."
         },
         {
-          "pre": "Mobile number:",
-          "post": "",
+          "num": 2,
           "ans": [
             "07632 112254"
           ],
@@ -1484,8 +1474,7 @@
           "exp": "Bẫy tự sửa: Nhân viên đọc nhầm đuôi '50', khách sửa lại thành '54' (07632 112254)."
         },
         {
-          "pre": "Check-out date (Check-in: 15th June):",
-          "post": "",
+          "num": 3,
           "ans": [
             "19th June",
             "Tuesday 19th June",
@@ -1495,8 +1484,7 @@
           "exp": "Khách ở hết đêm thứ Hai 18/6 nên ngày trả phòng (check out) là thứ Ba 19th June."
         },
         {
-          "pre": "Total amount (Credit card): £",
-          "post": "",
+          "num": 4,
           "ans": [
             "360"
           ],
@@ -1719,16 +1707,14 @@
       "audio": "audio/10-listening-form-notes/hw5.mp3",
       "linkedTrackId": "track-hw5",
       "blocks": [
-        "PART 1 – CUSTOMER'S REQUIREMENTS",
-        "Name: Steven Godfrey  |  No. of bedrooms: 4  |  Starting: September 1st",
-        "• Preferred location: in the {{1}} area of town",
-        "• Maximum monthly rent: £ {{2}}",
-        "• Length of let required: {{3}}",
-        "PART 2 – AVAILABLE HOUSES",
-        "• Oakington Avenue (Living/dining room, separate kitchen | £550/month) — Problem: No {{4}}",
-        "• Mead Street (Large living room & kitchen, bathroom, cloakroom | £580/month) — Problem: The {{5}} is too large",
-        "• Hamilton Road (Living room, kitchen, diner and a {{6}} | £550/month) — Problem: Too {{7}}",
-        "• Devon Close (Living room, dining room, small kitchen | £ {{8}}/month) — Problem: None"
+        "<b>Part 1: Rented Properties Customer's Requirements</b>",
+        "<b>Name:</b> Steven Godfrey &nbsp;&nbsp;|&nbsp;&nbsp; <b>No. of bedrooms:</b> 4",
+        "<b>Preferred location:</b> in the {{1}} area of town",
+        "<b>Maximum monthly rent:</b> £ {{2}}",
+        "<b>Length of let required:</b> {{3}}",
+        "<b>Starting:</b> September 1st",
+        "<div style='margin-top:14px; font-weight:800; color:var(--primary-dark);'>Part 2: Questions 4–8 — Complete the table below. Write ONE WORD AND/OR A NUMBER.</div>",
+        "<table class=\"clean-tbl opt-tbl\" style=\"margin-top:6px;\">\n      <thead>\n        <tr>\n          <th style=\"width:18%;\">Address</th>\n          <th style=\"width:40%;\">Rooms</th>\n          <th style=\"width:18%;\">Monthly Rent</th>\n          <th style=\"width:24%;\">Problem</th>\n        </tr>\n      </thead>\n      <tbody>\n        <tr>\n          <td><b>Oakington Avenue</b></td>\n          <td>Living/dining room, separate kitchen</td>\n          <td>£ 550</td>\n          <td>No {{4}}</td>\n        </tr>\n        <tr>\n          <td><b>Mead Street</b></td>\n          <td>Large living room and kitchen, bathroom and a cloakroom</td>\n          <td>£ 580</td>\n          <td>The {{5}} is too large</td>\n        </tr>\n        <tr>\n          <td><b>Hamilton Road</b></td>\n          <td>Living room, kitchen, diner and a {{6}}</td>\n          <td>£ 550</td>\n          <td>Too {{7}}</td>\n        </tr>\n        <tr>\n          <td><b>Devon Close</b></td>\n          <td>Living room, dining room, small kitchen</td>\n          <td>£ {{8}}</td>\n          <td>None</td>\n        </tr>\n      </tbody>\n    </table>"
       ],
       "items": [
         {
