@@ -339,7 +339,7 @@ function renderStructuredSlide(s, ctx) {
         </div>
       </div>
       ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
-      ${s.audio ? `<div class="hw-audio-inline"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
       ${renderSlideMediaHtml(s)}
       ${(s.items && s.items.length) ? `<div class="pres-q-list" id="${scopeId}">${s.items.map((it, i) => `<div class="pres-q-item"><b>${i+1}.</b> ${esc(it.pre || "")} <span class="reveal-blank" data-ans="${esc(it.ans || "")}" onclick="toggleRevealBlank(this)">bấm xem</span> ${esc(it.post || "")}</div>`).join("")}</div>` : ""}
       ${s.transcriptHtml ? `<div id="${trId}" class="passage-box" style="display:none; margin-top:10px;">${s.transcriptHtml}</div>` : ""}
@@ -424,6 +424,9 @@ function renderStructuredSlide(s, ctx) {
     const blocksHtml = (s.blocks || []).map(b => {
       const rendered = String(b || "").replace(/\{\{(\d+)\}\}/g, (_, nStr) => {
         const it = ansMap[Number(nStr)] || {};
+        if (Array.isArray(it.opts) && it.opts.length) {
+          return `<span class="ic-group" style="margin:0 2px;">${it.opts.map(o => `<button class="ic-opt" type="button" data-ok="${norm(o) === norm(it.ans) ? "1" : "0"}" onclick="clickInlineSlideOpt(this)">${esc(o)}</button>`).join("")}</span>`;
+        }
         return `<span class="reveal-blank compact" data-ans="${esc(it.ans || "")}" data-ev="${esc(it.ev || "")}" onclick="revealReadingOne(this, '${scopeId}')">(${nStr})</span>`;
       });
       return /^\s*<(table|div|ul|ol|h[1-6])/i.test(rendered) ? rendered : `<p class="cloze-block">${rendered}</p>`;
@@ -439,7 +442,7 @@ function renderStructuredSlide(s, ctx) {
         </div>
       </div>
       ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
-      ${s.audio ? `<div class="hw-audio-inline"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
       ${s.passageHtml ? `<div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
         <div class="split-left"><div class="passage-box">${s.passageHtml}</div></div>
         <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
@@ -466,7 +469,7 @@ function renderStructuredSlide(s, ctx) {
           <button class="reveal-btn-sm amber" type="button" onclick="revealAllReading('${scopeId}', false)">Ẩn lại</button>
         </div>
       </div>
-      ${s.audio ? `<div class="hw-audio-inline"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
       ${s.passageHtml ? `<div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
         <div class="split-left"><div class="passage-box">${s.passageHtml}</div></div>
         <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
@@ -497,7 +500,7 @@ function renderStructuredSlide(s, ctx) {
         </div>
       </div>
       ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
-      ${s.audio ? `<div class="hw-audio-inline"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
       <div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
         <div class="split-left">${s.passageHtml ? `<div class="passage-box">${s.passageHtml}</div>` : imgHtml}</div>
         <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
@@ -929,6 +932,10 @@ function revealAllReading(scopeId, show) {
     if (!el.dataset.orig) el.dataset.orig = el.textContent;
     el.classList.toggle("shown", show);
     el.textContent = show ? el.dataset.ans : el.dataset.orig;
+  });
+  scope.querySelectorAll(".ic-opt").forEach(b => {
+    b.classList.remove("ok", "err", "picked", "key-hint");
+    if (show && b.dataset.ok === "1") b.classList.add("ok");
   });
   scope.querySelectorAll(".ev-span").forEach(sp => sp.classList.toggle("lit", show));
   scope.querySelectorAll(".para-note").forEach(nt => nt.classList.toggle("show", show));
