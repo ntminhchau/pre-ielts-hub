@@ -206,7 +206,7 @@
       "direction": "You will hear a telephone conversation in which Sam is booking a taxi to the airport. Complete the form below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
       "audio": "audio/10-listening-form-notes/s5.mp3",
       "blocks": [
-        "<table class=\"clean-tbl\">\n      <tbody>\n        <tr><td style=\"width:34%;\"><b>NAME OF PASSENGER:</b></td><td>SAM WILLIAMS</td></tr>\n        <tr><td><b>PICK-UP DATE AND TIME:</b></td><td>Wed 6th July<br>{{1}}</td></tr>\n        <tr><td><b>PICK-UP POINT</b><br>NO. &amp; STREET:<br>TOWN:<br>POSTCODE:</td><td><br>{{2}} WILLOWSIDE BANK<br>{{3}}<br>{{4}}</td></tr>\n        <tr><td><b>MOBILE NUMBER:</b></td><td>07789 {{5}}</td></tr>\n        <tr><td><b>DESTINATION:</b></td><td>HEATHROW – TERMINAL 5</td></tr>\n      </tbody>\n    </table>"
+        "<table class=\"clean-tbl\" style=\"font-size:1.08em; line-height:1.42; max-width:780px;\">\n      <tbody>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>NAME OF PASSENGER:</b></td>\n          <td style=\"padding:6px 14px;\">SAM WILLIAMS</td>\n        </tr>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>PICK-UP DATE AND TIME:</b></td>\n          <td style=\"padding:6px 14px;\">Wed 6th July<br>{{1}}</td>\n        </tr>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px; vertical-align:top;\"><b>PICK-UP POINT</b><br>NO. &amp; STREET:<br>TOWN:<br>POSTCODE:</td>\n          <td style=\"padding:6px 14px; vertical-align:top;\"><br>{{2}} WILLOWSIDE BANK<br>{{3}}<br>{{4}}</td>\n        </tr>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>MOBILE NUMBER:</b></td>\n          <td style=\"padding:6px 14px;\">07789 {{5}}</td>\n        </tr>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>DESTINATION:</b></td>\n          <td style=\"padding:6px 14px;\">HEATHROW – TERMINAL 5</td>\n        </tr>\n      </tbody>\n    </table>"
       ],
       "items": [
         {
@@ -241,11 +241,16 @@
       "direction": "You will hear a telephone conversation between a hotel receptionist and a caller making a reservation. Complete the form below.<br>Write <b>NO MORE THAN THREE WORDS AND/OR A NUMBER</b> for each answer.",
       "audio": "audio/10-listening-form-notes/s6.mp3",
       "blocks": [
-        "<table class=\"clean-tbl\">\n      <thead><tr><th colspan=\"2\" style=\"text-align:center;\">SILVER TULIP HOTEL</th></tr></thead>\n      <tbody>\n        <tr><td style=\"width:34%;\"><b>Number of nights</b></td><td>01</td></tr>\n        <tr><td><b>Type of room:</b> <i>(circle one)</i></td><td>Single / Double - twin beds / Double - king-sized bed → {{1}}</td></tr>\n        <tr><td><b>Name</b></td><td>{{2}}</td></tr>\n        <tr><td><b>Home address</b></td><td>{{3}} Avenue, Cambridge</td></tr>\n        <tr><td><b>Postcode</b></td><td>{{4}}</td></tr>\n        <tr><td><b>Transport</b></td><td>{{5}}</td></tr>\n        <tr><td><b>Meals</b></td><td>{{6}}</td></tr>\n        <tr><td><b>Date of arrival</b></td><td>{{7}}</td></tr>\n      </tbody>\n    </table>"
+        "<table class=\"clean-tbl\" style=\"font-size:1.08em; line-height:1.42; max-width:820px;\">\n      <thead><tr><th colspan=\"2\" style=\"text-align:center; padding:8px 12px; font-size:1.05em;\">SILVER TULIP HOTEL</th></tr></thead>\n      <tbody>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>Number of nights</b></td>\n          <td style=\"padding:6px 14px;\">01</td>\n        </tr>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>Type of room:</b> <i>(click one)</i></td>\n          <td style=\"padding:6px 14px;\">{{1}}</td>\n        </tr>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>Name</b></td>\n          <td style=\"padding:6px 14px;\">{{2}}</td>\n        </tr>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>Home address</b></td>\n          <td style=\"padding:6px 14px;\">{{3}} Avenue, Cambridge</td>\n        </tr>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>Postcode</b></td>\n          <td style=\"padding:6px 14px;\">{{4}}</td>\n        </tr>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>Transport</b></td>\n          <td style=\"padding:6px 14px;\">{{5}}</td>\n        </tr>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>Meals</b></td>\n          <td style=\"padding:6px 14px;\">{{6}}</td>\n        </tr>\n        <tr>\n          <td style=\"width:1%; white-space:nowrap; padding:6px 20px 6px 12px;\"><b>Date of arrival</b></td>\n          <td style=\"padding:6px 14px;\">{{7}}</td>\n        </tr>\n      </tbody>\n    </table>"
       ],
       "items": [
         {
           "num": 1,
+          "opts": [
+            "Single",
+            "Double - twin beds",
+            "Double - king-sized bed"
+          ],
           "ans": "Double - king-sized bed"
         },
         {
@@ -1491,6 +1496,20 @@
           "display": "360",
           "exp": "Nhân viên tính: 4 đêm × £90 = £360 (đã có ký hiệu £ ngoài ô nên chỉ điền số 360)."
         }
+      ],
+      "glossary": [
+        [
+          "billing address (n.phr)",
+          "địa chỉ thanh toán / địa chỉ ghi trên hóa đơn"
+        ],
+        [
+          "check-in / check-out date (n.phr)",
+          "ngày nhận phòng / ngày trả phòng"
+        ],
+        [
+          "amount (n)",
+          "tổng số tiền cần thanh toán"
+        ]
       ]
     },
     {
@@ -1558,6 +1577,20 @@
           "display": "some",
           "exp": "Andrew nói 'Yes. I have, a bit' (có leo một chút) → chọn đáp án 'some'."
         }
+      ],
+      "glossary": [
+        [
+          "application form (n.phr)",
+          "đơn đăng ký thành viên"
+        ],
+        [
+          "previous experience (n.phr)",
+          "kinh nghiệm trước đây"
+        ],
+        [
+          "extensive (adj)",
+          "nhiều, sâu rộng (kinh nghiệm dày dặn)"
+        ]
       ]
     },
     {
@@ -1627,6 +1660,20 @@
           "display": "3",
           "exp": "Phí gửi xe theo ngày là £3 ('pay daily, which is £3'). Bẫy: £20 là vé tháng, £15 là tổng 5 ngày."
         }
+      ],
+      "glossary": [
+        [
+          "musicals (n)",
+          "nhạc kịch"
+        ],
+        [
+          "available (adj)",
+          "có sẵn (để lấy/sử dụng)"
+        ],
+        [
+          "car park fee (n.phr)",
+          "phí gửi xe ô tô"
+        ]
       ]
     },
     {
@@ -1695,6 +1742,20 @@
           "display": "bus",
           "exp": "Tàu hỏa ngừng chạy và taxi không tới xa thế này → chỉ có thể đi 'bus'."
         }
+      ],
+      "glossary": [
+        [
+          "route (n)",
+          "tuyến đường đi bộ"
+        ],
+        [
+          "wildlife (n)",
+          "động vật hoang dã (không thêm -s)"
+        ],
+        [
+          "be likely to (phr)",
+          "có khả năng sẽ (gặp/thấy gì)"
+        ]
       ]
     },
     {
@@ -1782,6 +1843,32 @@
           "display": "595",
           "exp": "Môi giới báo giá căn ở Devon Close là '£595 a month'."
         }
+      ],
+      "glossary": [
+        [
+          "requirements (n)",
+          "các yêu cầu của khách hàng"
+        ],
+        [
+          "preferred location (n.phr)",
+          "vị trí mong muốn"
+        ],
+        [
+          "length of let (n.phr)",
+          "thời hạn thuê nhà"
+        ],
+        [
+          "separate kitchen (n.phr)",
+          "nhà bếp riêng biệt"
+        ],
+        [
+          "cloakroom (n)",
+          "phòng để áo khoác / nhà vệ sinh nhỏ"
+        ],
+        [
+          "diner (n)",
+          "khu vực ăn uống (trong nhà)"
+        ]
       ]
     },
     {
@@ -1849,6 +1936,32 @@
           "display": "website",
           "exp": "Dự án tiếp theo không phải phim thiếu nhi mà dành cho 'a website'."
         }
+      ],
+      "glossary": [
+        [
+          "do a degree (phr)",
+          "học lấy bằng đại học (không phải 'độ' nhiệt độ!)"
+        ],
+        [
+          "department (n)",
+          "phòng ban, bộ phận trong công ty"
+        ],
+        [
+          "be responsible for (phr)",
+          "chịu trách nhiệm về việc gì"
+        ],
+        [
+          "develop skills (v.phr)",
+          "phát triển, rèn luyện kỹ năng"
+        ],
+        [
+          "full-length (adj)",
+          "thời lượng đầy đủ (phim chiếu rạp dài)"
+        ],
+        [
+          "project (n)",
+          "dự án"
+        ]
       ]
     }
   ],
