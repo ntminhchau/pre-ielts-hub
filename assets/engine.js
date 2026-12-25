@@ -3149,7 +3149,7 @@ function exportSubmittedPDF() {
     <div><b>Học sinh:</b> ${esc(stuName)} &nbsp;|&nbsp; <b>Gmail:</b> ${esc(stuEmail)}</div>
   </div>
   ${contentClone.outerHTML}
-  ${hwPinnedVocab.length ? `<section class="ex-card" style="margin-top:14px;"><h3 class="ex-title" style="color:#b45309;">📖 Sổ từ vựng đã tra (${hwPinnedVocab.length} từ)</h3><table class="clean-tbl"><thead><tr><th style="width:40px; text-align:center;">STT</th><th>Từ vựng</th><th style="width:68px; text-align:center;">Từ loại</th><th>Nghĩa tiếng Việt</th><th style="width:82px; text-align:center;">Phần bài</th></tr></thead><tbody>${hwPinnedVocab.map((v, i) => `<tr><td style="text-align:center;">${i+1}</td><td><b>${esc(v.word)}</b></td><td style="text-align:center; font-style:italic;">${esc(v.pos || "—")}</td><td>${esc(v.vi)}</td><td style="text-align:center;">${esc(getHwCardLabel(v.cardId || "general"))}</td></tr>`).join("")}</tbody></table></section>` : ""}
+  ${(() => { const curLessonVocab = hwPinnedVocab.filter(v => (v.lessonKey || LESSON_KEY) === LESSON_KEY); return curLessonVocab.length ? `<section class="ex-card" style="margin-top:14px;"><h3 class="ex-title" style="color:#b45309;">📖 Sổ từ vựng đã tra (${curLessonVocab.length} từ)</h3><table class="clean-tbl"><thead><tr><th style="width:40px; text-align:center;">STT</th><th>Từ vựng</th><th style="width:68px; text-align:center;">Từ loại</th><th>Nghĩa tiếng Việt</th><th style="width:82px; text-align:center;">Phần bài</th></tr></thead><tbody>${curLessonVocab.map((v, i) => `<tr><td style="text-align:center;">${i+1}</td><td><b>${esc(v.word)}</b></td><td style="text-align:center; font-style:italic;">${esc(v.pos || "—")}</td><td>${esc(v.vi)}</td><td style="text-align:center;">${esc(getHwCardLabel(v.cardId || "general"))}</td></tr>`).join("")}</tbody></table></section>` : ""; })()}
 </body>
 </html>`;
 
@@ -3589,16 +3589,113 @@ function speakEnglish(text, audioUrl) {
   }
 }
 
-function loadHwVocab() {
-  try {
-    const raw = localStorage.getItem(`hw_vocab_${LESSON_KEY}`);
-    if (raw) hwPinnedVocab = JSON.parse(raw) || [];
-  } catch (_) {}
+const GLOBAL_VOCAB_STORAGE_KEY = "preielts_global_vocab_v1";
+let vnFilterLesson = "ALL"; // "ALL" or a specific lessonKey
+
+function getCurrentLessonLabel() {
+  return (LESSON_DATA && (LESSON_DATA.shortTitle || LESSON_DATA.title)) || LESSON_KEY || "Lesson";
+}
+
+function formatLessonKeyLabel(lk) {
+  if (!lk || lk === LESSON_KEY) return getCurrentLessonLabel();
+  const pretty = String(lk).replace(/[-_]+/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+  return pretty;
+}
+
+function getVocabLessonLabel(v) {
+  const lk = (v && v.lessonKey) || LESSON_KEY;
+  if (lk === LESSON_KEY) return getCurrentLessonLabel();
+  return (v && v.lessonTitle) ? v.lessonTitle : formatLessonKeyLabel(lk);
+}
+
+function setVocabLessonFilter(val) {
+  vnFilterLesson = val || "ALL";
   renderHwVocab();
 }
-function saveHwVocab() {
-  try { localStorage.setItem(`hw_vocab_${LESSON_KEY}`, JSON.stringify(hwPinnedVocab)); } catch (_) {}
+
+function getVocabLessonFilterOptions() {
+  const map = new Map();
+  hwPinnedVocab.forEach(v => {
+    const lk = v.lessonKey || LESSON_KEY;
+    const lbl = getVocabLessonLabel(v);
+    if (!map.has(lk)) map.set(lk, { key: lk, label: lbl, count: 0 });
+    map.get(lk).count++;
+  });
+  return Array.from(map.values()).sort((a, b) => a.key.localeCompare(b.key));
 }
+
+function loadHwVocab() {
+  let merged = [];
+  let migrated = false;
+  try {
+    const rawGlobal = localStorage.getItem(GLOBAL_VOCAB_STORAGE_KEY);
+    if (rawGlobal) {
+      const parsed = JSON.parse(rawGlobal);
+      if (Array.isArray(parsed)) merged = parsed;
+    }
+  } catch (_) {}
+
+  // Auto-migrate legacy per-lesson keys (hw_vocab_<lessonKey>) into global notebook
+  try {
+    const legacyKeys = [];
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith("hw_vocab_")) legacyKeys.push(k);
+    }
+    legacyKeys.forEach(k => {
+      const lk = k.slice("hw_vocab_".length) || LESSON_KEY;
+      try {
+        const arr = JSON.parse(localStorage.getItem(k) || "[]");
+        if (Array.isArray(arr)) {
+          arr.forEach(item => {
+            if (!item || !item.word) return;
+            const cid = item.cardId || "general";
+            const dup = merged.find(m =>
+              norm(m.word) === norm(item.word) &&
+              (m.cardId || "general") === cid &&
+              (m.lessonKey || LESSON_KEY) === lk
+            );
+            if (!dup) {
+              merged.push({
+                word: item.word,
+                pos: item.pos || "",
+                vi: item.vi || "",
+                audio: item.audio || "",
+                cardId: cid,
+                lessonKey: lk,
+                lessonTitle: lk === LESSON_KEY ? getCurrentLessonLabel() : (item.lessonTitle || formatLessonKeyLabel(lk))
+              });
+            }
+          });
+        }
+        localStorage.removeItem(k);
+        migrated = true;
+      } catch (_) {}
+    });
+  } catch (_) {}
+
+  // Ensure every entry has lessonKey & refresh current lesson's nice title
+  const curLabel = getCurrentLessonLabel();
+  merged.forEach(v => {
+    if (!v.lessonKey) { v.lessonKey = LESSON_KEY; migrated = true; }
+    if (v.lessonKey === LESSON_KEY && v.lessonTitle !== curLabel) {
+      v.lessonTitle = curLabel;
+      migrated = true;
+    } else if (!v.lessonTitle) {
+      v.lessonTitle = formatLessonKeyLabel(v.lessonKey);
+      migrated = true;
+    }
+  });
+
+  hwPinnedVocab = merged;
+  if (migrated) saveHwVocab();
+  renderHwVocab();
+}
+
+function saveHwVocab() {
+  try { localStorage.setItem(GLOBAL_VOCAB_STORAGE_KEY, JSON.stringify(hwPinnedVocab)); } catch (_) {}
+}
+
 function renderVocabChipHtml(v, idx, removeFnName) {
   return `
     <span class="svf-chip">
@@ -3608,14 +3705,33 @@ function renderVocabChipHtml(v, idx, removeFnName) {
     </span>
   `;
 }
+
+function renderLessonTagHtml(v) {
+  const lbl = getVocabLessonLabel(v);
+  return `<span style="display:inline-block;font-size:10.5px;font-weight:700;color:#0d47a1;background:#e3f2fd;border:1px solid #bbdefb;border-radius:4px;padding:0 5px;margin-left:4px;vertical-align:1px;">${esc(lbl)}</span>`;
+}
+
+function buildVocabFilterBarHtml(opts, filteredCount, totalCount) {
+  if (!totalCount) return "";
+  return `
+    <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px;padding:6px 8px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;font-size:12px;">
+      <label style="font-weight:700;color:#475569;white-space:nowrap;">📚 Lọc theo bài:</label>
+      <select onchange="setVocabLessonFilter(this.value)" style="flex:1;min-width:140px;font-family:inherit;font-size:12.2px;font-weight:700;color:#0d47a1;padding:3px 7px;border:1.5px solid #90caf9;border-radius:6px;background:#fff;cursor:pointer;">
+        <option value="ALL" ${vnFilterLesson === "ALL" ? "selected" : ""}>Tất cả các bài (${totalCount} từ)</option>
+        ${opts.map(o => `<option value="${esc(o.key)}" ${vnFilterLesson === o.key ? "selected" : ""}>${esc(o.label)} (${o.count} từ)${o.key === LESSON_KEY ? " ★" : ""}</option>`).join("")}
+      </select>
+    </div>
+  `;
+}
+
 function renderHwVocab() {
-  // 1. Render per-exercise vocab footers inside card-hw1..8
+  // 1. Render per-exercise vocab footers inside card-hw1..8 (CURRENT LESSON ONLY)
   (HW_SECTIONS || []).map(s => `card-${s.id}`).forEach(cid => {
     const box = document.getElementById(`hwVocabFooter-${cid}`);
     if (!box) return;
     const subItems = hwPinnedVocab
       .map((v, globalIdx) => ({ v, globalIdx }))
-      .filter(item => item.v.cardId === cid);
+      .filter(item => (item.v.lessonKey || LESSON_KEY) === LESSON_KEY && item.v.cardId === cid);
     box.classList.toggle("has-items", subItems.length > 0);
     if (!subItems.length) { box.innerHTML = ""; return; }
     box.innerHTML = `
@@ -3632,12 +3748,12 @@ function renderHwVocab() {
     `;
   });
 
-  // 1b. Render Part A footer inside #lessonAccBody
+  // 1b. Render Part A footer inside #lessonAccBody (CURRENT LESSON ONLY)
   const paBox = document.getElementById("partAVocabFooter");
   if (paBox) {
     const paItems = hwPinnedVocab
       .map((v, globalIdx) => ({ v, globalIdx }))
-      .filter(item => item.v.cardId === "part-a");
+      .filter(item => (item.v.lessonKey || LESSON_KEY) === LESSON_KEY && item.v.cardId === "part-a");
     paBox.classList.toggle("has-items", paItems.length > 0);
     if (!paItems.length) { paBox.innerHTML = ""; }
     else {
@@ -3656,43 +3772,56 @@ function renderHwVocab() {
     }
   }
 
-  // 2. Render consolidated summary card (OUTSIDE lock zone)
+  // Validate filter value if selected lesson no longer has words
+  const lessonOpts = getVocabLessonFilterOptions();
+  if (vnFilterLesson !== "ALL" && !lessonOpts.some(o => o.key === vnFilterLesson)) {
+    vnFilterLesson = "ALL";
+  }
+
   const totalCount = hwPinnedVocab.length;
+  const filteredEntries = hwPinnedVocab
+    .map((v, globalIdx) => ({ v, globalIdx }))
+    .filter(item => vnFilterLesson === "ALL" || (item.v.lessonKey || LESSON_KEY) === vnFilterLesson);
+  const filterBarHtml = buildVocabFilterBarHtml(lessonOpts, filteredEntries.length, totalCount);
+
+  // 2. Render consolidated summary card (OUTSIDE lock zone) — GLOBAL NOTEBOOK WITH FILTER
   const card = document.getElementById("hwVocabCard");
   const list = document.getElementById("hwVocabList");
   const cnt = document.getElementById("hwVocabCount");
   if (card && list) {
     card.classList.toggle("has-items", totalCount > 0);
-    if (cnt) cnt.textContent = String(totalCount);
-    list.innerHTML = hwPinnedVocab.map((v, i) => `
+    if (cnt) cnt.textContent = vnFilterLesson === "ALL" ? String(totalCount) : `${filteredEntries.length}/${totalCount}`;
+    list.innerHTML = (totalCount ? `<div style="width:100%;">${filterBarHtml}</div>` : "") + filteredEntries.map(({ v, globalIdx }) => `
       <span class="svf-chip">
         <button class="svf-spk" type="button" onclick="speakEnglish('${esc(v.word).replace(/'/g, "\\'")}', '${esc(v.audio || "").replace(/'/g, "\\'")}')" title="Nghe phát âm">🔊</button>
         <b>${esc(v.word)}</b>${v.pos ? ` <span class="svf-pos">(${esc(v.pos)})</span>` : ""}: ${esc(v.vi)}
+        ${renderLessonTagHtml(v)}
         <span class="vnd-sec-tag">${esc(getHwCardLabel(v.cardId || "general"))}</span>
-        <button class="svf-del" type="button" onclick="removeHwVocab(${i})" title="Xóa">×</button>
+        <button class="svf-del" type="button" onclick="removeHwVocab(${globalIdx})" title="Xóa">×</button>
       </span>
     `).join("");
   }
 
-  // 3. Sync Floating Sổ từ vựng button count & drawer list
+  // 3. Sync Floating Sổ từ vựng button count & drawer list — GLOBAL NOTEBOOK WITH FILTER
   const fabCnt = document.getElementById("vnFabCount");
   const headCnt = document.getElementById("vndHeadCount");
   if (fabCnt) fabCnt.textContent = String(totalCount);
-  if (headCnt) headCnt.textContent = String(totalCount);
+  if (headCnt) headCnt.textContent = vnFilterLesson === "ALL" ? String(totalCount) : `${filteredEntries.length}/${totalCount}`;
 
   const dList = document.getElementById("vndSavedList");
   if (dList) {
     if (!totalCount) {
       dList.innerHTML = `<div class="vnd-empty">Chưa có từ nào trong sổ.<br/>Hãy gõ từ vào ô trên hoặc bôi đen chữ trên trang để lưu nhé!</div>`;
     } else {
-      dList.innerHTML = hwPinnedVocab.map((v, i) => `
+      dList.innerHTML = filterBarHtml + filteredEntries.map(({ v, globalIdx }) => `
         <div class="vnd-item">
           <button class="svf-spk" type="button" onclick="speakEnglish('${esc(v.word).replace(/'/g, "\\'")}', '${esc(v.audio || "").replace(/'/g, "\\'")}')" title="Nghe phát âm">🔊</button>
           <div class="vnd-item-body">
             <b>${esc(v.word)}</b>${v.pos ? ` <span class="svf-pos">(${esc(v.pos)})</span>` : ""}: ${esc(v.vi)}
+            ${renderLessonTagHtml(v)}
             <span class="vnd-sec-tag">${esc(getHwCardLabel(v.cardId || "general"))}</span>
           </div>
-          <button class="svf-del" type="button" onclick="removeHwVocab(${i})" title="Xóa">×</button>
+          <button class="svf-del" type="button" onclick="removeHwVocab(${globalIdx})" title="Xóa">×</button>
         </div>
       `).join("");
     }
@@ -3724,18 +3853,33 @@ function addWordToNotebook(word, pos, vi, cardId, audio) {
   const cleanVi = String(vi || "").trim();
   if (!cleanW || !cleanVi) return false;
   const cid = cardId || "general";
-  const existing = hwPinnedVocab.find(v => norm(v.word) === norm(cleanW) && (v.cardId || "general") === cid);
+  const curKey = LESSON_KEY;
+  const curTitle = getCurrentLessonLabel();
+  const existing = hwPinnedVocab.find(v =>
+    norm(v.word) === norm(cleanW) &&
+    (v.cardId || "general") === cid &&
+    (v.lessonKey || LESSON_KEY) === curKey
+  );
   if (existing) {
     existing.vi = cleanVi;
     if (pos) existing.pos = pos;
     if (audio) existing.audio = audio;
+    existing.lessonTitle = curTitle;
   } else {
-    hwPinnedVocab.push({ word: cleanW, pos: pos || "", vi: cleanVi, audio: audio || "", cardId: cid });
+    hwPinnedVocab.push({
+      word: cleanW,
+      pos: pos || "",
+      vi: cleanVi,
+      audio: audio || "",
+      cardId: cid,
+      lessonKey: curKey,
+      lessonTitle: curTitle
+    });
   }
   saveHwVocab();
   renderHwVocab();
   const lbl = getHwCardLabel(cid);
-  flashVocabNotebookFab(`✓ Đã lưu "${cleanW}" vào Sổ từ vựng (${lbl})`);
+  flashVocabNotebookFab(`✓ Đã lưu "${cleanW}" vào Sổ từ vựng (${curTitle} • ${lbl})`);
   return true;
 }
 
@@ -3751,7 +3895,7 @@ function clearHwVocab(btnEl) {
   if (btnEl && clearVocabArmedBtn !== btnEl) {
     clearVocabArmedBtn = btnEl;
     if (!btnEl.dataset.origTxt) btnEl.dataset.origTxt = btnEl.textContent;
-    btnEl.textContent = "Bấm lại xóa";
+    btnEl.textContent = vnFilterLesson === "ALL" ? "Bấm lại xóa hết" : "Xóa bài đang lọc";
     btnEl.style.background = "#c5221f";
     btnEl.style.color = "#fff";
     if (clearVocabTimer) clearTimeout(clearVocabTimer);
@@ -3769,10 +3913,17 @@ function clearHwVocab(btnEl) {
     clearVocabArmedBtn.style.color = "";
     clearVocabArmedBtn = null;
   }
-  hwPinnedVocab = [];
+  if (vnFilterLesson === "ALL") {
+    hwPinnedVocab = [];
+    flashVocabNotebookFab("Đã xóa sạch toàn bộ Sổ từ vựng.");
+  } else {
+    const lbl = formatLessonKeyLabel(vnFilterLesson);
+    hwPinnedVocab = hwPinnedVocab.filter(v => (v.lessonKey || LESSON_KEY) !== vnFilterLesson);
+    vnFilterLesson = "ALL";
+    flashVocabNotebookFab(`Đã xóa từ vựng của ${lbl}.`);
+  }
   saveHwVocab();
   renderHwVocab();
-  flashVocabNotebookFab("Đã xóa sạch Sổ từ vựng.");
 }
 
 function renderSlideVocabFooter() {
@@ -4242,53 +4393,77 @@ document.addEventListener("mousedown", (e) => {
 /* ============================================================================
    VOCABULARY TABLE EXPORT (PDF & GENUINE EXCEL .XLSX)
    ============================================================================ */
-function collectVocabRowsForExport(source, filterCardId) {
+function collectVocabRowsForExport(source, filterCardId, filterLessonKey) {
   const rows = [];
   if (source === "slides") {
     SLIDES.forEach((s, idx) => {
       const ann = slideAnnotations[idx];
       if (!ann || !ann.vocab || !ann.vocab.length) return;
       ann.vocab.forEach(v => {
-        rows.push({ word: v.word, pos: v.pos || "", vi: v.vi || "", section: `Slide ${idx + 1}` });
+        rows.push({ word: v.word, pos: v.pos || "", vi: v.vi || "", lesson: getCurrentLessonLabel(), section: `Slide ${idx + 1}` });
       });
     });
   } else if (source === "list") {
     UNIT_VOCAB_GROUPS.forEach(grp => {
       grp.items.forEach(it => {
-        rows.push({ word: it.en, pos: it.pos, vi: it.vi + (it.note ? ` (${it.note})` : ""), section: grp.shortLabel || grp.title });
+        rows.push({ word: it.en, pos: it.pos, vi: it.vi + (it.note ? ` (${it.note})` : ""), lesson: getCurrentLessonLabel(), section: grp.shortLabel || grp.title });
       });
     });
   } else {
+    const targetLesson = filterCardId ? LESSON_KEY : (filterLessonKey !== undefined ? filterLessonKey : vnFilterLesson);
     hwPinnedVocab.forEach(v => {
       const cid = v.cardId || "general";
-      if (filterCardId && cid !== filterCardId) return;
-      rows.push({ word: v.word, pos: v.pos || "", vi: v.vi || "", section: getHwCardLabel(cid) });
+      const lk = v.lessonKey || LESSON_KEY;
+      if (filterCardId && (lk !== LESSON_KEY || cid !== filterCardId)) return;
+      if (!filterCardId && targetLesson && targetLesson !== "ALL" && lk !== targetLesson) return;
+      rows.push({
+        word: v.word,
+        pos: v.pos || "",
+        vi: v.vi || "",
+        lesson: getVocabLessonLabel(v),
+        section: getHwCardLabel(cid)
+      });
     });
   }
   return rows;
 }
 
-function exportVocabTablePDF(source, filterCardId) {
-  const rows = collectVocabRowsForExport(source, filterCardId);
+function getExportLessonMeta(source, filterCardId, filterLessonKey) {
+  if (source === "slides" || source === "list" || filterCardId) {
+    return { key: LESSON_KEY, label: getCurrentLessonLabel(), isAll: false };
+  }
+  const target = filterLessonKey !== undefined ? filterLessonKey : vnFilterLesson;
+  if (!target || target === "ALL") {
+    return { key: "PreIELTS_TatCa", label: "Tất cả các bài", isAll: true };
+  }
+  const hit = hwPinnedVocab.find(v => (v.lessonKey || LESSON_KEY) === target);
+  return { key: target, label: hit ? getVocabLessonLabel(hit) : formatLessonKeyLabel(target), isAll: false };
+}
+
+function exportVocabTablePDF(source, filterCardId, filterLessonKey) {
+  const rows = collectVocabRowsForExport(source, filterCardId, filterLessonKey);
   if (!rows.length) {
     setToast("⚠️ Chưa có từ vựng nào được ghim để xuất!", "#c5221f");
     return;
   }
+  const meta = getExportLessonMeta(source, filterCardId, filterLessonKey);
+  const showLessonCol = (source !== "slides" && source !== "list" && !filterCardId);
   const titleSub = source === "slides"
-    ? `Từ vựng ghi chú trên lớp — ${(LESSON_DATA && LESSON_DATA.shortTitle) || LESSON_KEY}`
+    ? `Từ vựng ghi chú trên lớp — ${meta.label}`
     : (source === "list"
-      ? `Vocab List chính thức — ${(LESSON_DATA && LESSON_DATA.shortTitle) || LESSON_KEY}`
-      : (filterCardId ? `Sổ từ vựng (${getHwCardLabel(filterCardId)}) — ${(LESSON_DATA && LESSON_DATA.shortTitle) || LESSON_KEY}` : `Sổ từ vựng đã lưu — ${(LESSON_DATA && LESSON_DATA.shortTitle) || LESSON_KEY}`));
+      ? `Vocab List chính thức — ${meta.label}`
+      : (filterCardId ? `Sổ từ vựng (${getHwCardLabel(filterCardId)}) — ${meta.label}` : `Sổ từ vựng tổng hợp — ${meta.label}`));
   const stuName = (verifiedStudent && verifiedStudent.name) || document.getElementById("stuNameInp").value.trim() || "";
   const dateStr = new Date().toLocaleDateString("vi-VN");
 
   const tableRowsHtml = rows.map((r, i) => `
     <tr>
-      <td style="text-align:center; width:44px; font-weight:700; color:#546e7a;">${i + 1}</td>
+      <td style="text-align:center; width:40px; font-weight:700; color:#546e7a;">${i + 1}</td>
       <td style="font-weight:800; color:#0d47a1;">${esc(r.word)}</td>
-      <td style="text-align:center; font-style:italic; color:#546e7a; width:74px;">${esc(r.pos || "—")}</td>
+      <td style="text-align:center; font-style:italic; color:#546e7a; width:68px;">${esc(r.pos || "—")}</td>
       <td>${esc(r.vi)}</td>
-      <td style="text-align:center; color:#475569; width:82px;">${esc(r.section)}</td>
+      ${showLessonCol ? `<td style="color:#0d47a1; font-weight:600; width:135px;">${esc(r.lesson)}</td>` : ""}
+      <td style="text-align:center; color:#475569; width:78px;">${esc(r.section)}</td>
     </tr>
   `).join("");
 
@@ -4296,7 +4471,7 @@ function exportVocabTablePDF(source, filterCardId) {
 <html lang="vi">
 <head>
 <meta charset="UTF-8" />
-<title>${esc(LESSON_KEY)}_Bang_Tu_Vung</title>
+<title>${esc(meta.key)}_Bang_Tu_Vung</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -4326,7 +4501,7 @@ function exportVocabTablePDF(source, filterCardId) {
   </div>
   <table>
     <thead>
-      <tr><th>STT</th><th>Từ vựng (Word)</th><th>Từ loại</th><th>Nghĩa tiếng Việt</th><th>Phần bài</th></tr>
+      <tr><th>STT</th><th>Từ vựng (Word)</th><th>Từ loại</th><th>Nghĩa tiếng Việt</th>${showLessonCol ? "<th>Bài học</th>" : ""}<th>Phần bài</th></tr>
     </thead>
     <tbody>${tableRowsHtml}</tbody>
   </table>
@@ -4341,7 +4516,7 @@ function exportVocabTablePDF(source, filterCardId) {
     const blob = new Blob([docHtml], { type: "text/html;charset=utf-8" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
-    a.href = url; a.download = `${LESSON_KEY}_Bang_Tu_Vung.html`;
+    a.href = url; a.download = `${meta.key}_Bang_Tu_Vung.html`;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 3000);
   }
@@ -4421,12 +4596,14 @@ function buildStoreZipBytes(fileEntries) {
   return out;
 }
 
-function exportVocabTableExcel(source, filterCardId) {
-  const rows = collectVocabRowsForExport(source, filterCardId);
+function exportVocabTableExcel(source, filterCardId, filterLessonKey) {
+  const rows = collectVocabRowsForExport(source, filterCardId, filterLessonKey);
   if (!rows.length) {
     setToast("⚠️ Chưa có từ vựng nào được ghim để xuất!", "#c5221f");
     return;
   }
+  const meta = getExportLessonMeta(source, filterCardId, filterLessonKey);
+  const showLessonCol = (source !== "slides" && source !== "list" && !filterCardId);
 
   const contentTypes = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">
@@ -4485,39 +4662,72 @@ function exportVocabTableExcel(source, filterCardId) {
   </cellXfs>
 </styleSheet>`;
 
-  const sheetRows = [
-    `<row r="1" ht="24" customHeight="1">` +
-      `<c r="A1" t="inlineStr" s="1"><is><t>STT</t></is></c>` +
-      `<c r="B1" t="inlineStr" s="1"><is><t>Từ vựng (Word)</t></is></c>` +
-      `<c r="C1" t="inlineStr" s="1"><is><t>Từ loại</t></is></c>` +
-      `<c r="D1" t="inlineStr" s="1"><is><t>Nghĩa tiếng Việt</t></is></c>` +
-      `<c r="E1" t="inlineStr" s="1"><is><t>Phần bài</t></is></c>` +
-    `</row>`
-  ];
+  const headerRowXml = showLessonCol
+    ? `<row r="1" ht="24" customHeight="1">` +
+        `<c r="A1" t="inlineStr" s="1"><is><t>STT</t></is></c>` +
+        `<c r="B1" t="inlineStr" s="1"><is><t>Từ vựng (Word)</t></is></c>` +
+        `<c r="C1" t="inlineStr" s="1"><is><t>Từ loại</t></is></c>` +
+        `<c r="D1" t="inlineStr" s="1"><is><t>Nghĩa tiếng Việt</t></is></c>` +
+        `<c r="E1" t="inlineStr" s="1"><is><t>Bài học</t></is></c>` +
+        `<c r="F1" t="inlineStr" s="1"><is><t>Phần bài</t></is></c>` +
+      `</row>`
+    : `<row r="1" ht="24" customHeight="1">` +
+        `<c r="A1" t="inlineStr" s="1"><is><t>STT</t></is></c>` +
+        `<c r="B1" t="inlineStr" s="1"><is><t>Từ vựng (Word)</t></is></c>` +
+        `<c r="C1" t="inlineStr" s="1"><is><t>Từ loại</t></is></c>` +
+        `<c r="D1" t="inlineStr" s="1"><is><t>Nghĩa tiếng Việt</t></is></c>` +
+        `<c r="E1" t="inlineStr" s="1"><is><t>Phần bài</t></is></c>` +
+      `</row>`;
+
+  const sheetRows = [headerRowXml];
 
   rows.forEach((r, i) => {
     const rn = i + 2;
     const baseS = (i % 2 === 1) ? 4 : 2;
-    sheetRows.push(
-      `<row r="${rn}" ht="21" customHeight="1">` +
-        `<c r="A${rn}" s="${baseS}"><v>${i + 1}</v></c>` +
-        `<c r="B${rn}" t="inlineStr" s="3"><is><t>${xmlEsc(r.word)}</t></is></c>` +
-        `<c r="C${rn}" t="inlineStr" s="${baseS}"><is><t>${xmlEsc(r.pos || "")}</t></is></c>` +
-        `<c r="D${rn}" t="inlineStr" s="${baseS}"><is><t>${xmlEsc(r.vi)}</t></is></c>` +
-        `<c r="E${rn}" t="inlineStr" s="${baseS}"><is><t>${xmlEsc(r.section)}</t></is></c>` +
-      `</row>`
-    );
+    if (showLessonCol) {
+      sheetRows.push(
+        `<row r="${rn}" ht="21" customHeight="1">` +
+          `<c r="A${rn}" s="${baseS}"><v>${i + 1}</v></c>` +
+          `<c r="B${rn}" t="inlineStr" s="3"><is><t>${xmlEsc(r.word)}</t></is></c>` +
+          `<c r="C${rn}" t="inlineStr" s="${baseS}"><is><t>${xmlEsc(r.pos || "")}</t></is></c>` +
+          `<c r="D${rn}" t="inlineStr" s="${baseS}"><is><t>${xmlEsc(r.vi)}</t></is></c>` +
+          `<c r="E${rn}" t="inlineStr" s="${baseS}"><is><t>${xmlEsc(r.lesson || "")}</t></is></c>` +
+          `<c r="F${rn}" t="inlineStr" s="${baseS}"><is><t>${xmlEsc(r.section)}</t></is></c>` +
+        `</row>`
+      );
+    } else {
+      sheetRows.push(
+        `<row r="${rn}" ht="21" customHeight="1">` +
+          `<c r="A${rn}" s="${baseS}"><v>${i + 1}</v></c>` +
+          `<c r="B${rn}" t="inlineStr" s="3"><is><t>${xmlEsc(r.word)}</t></is></c>` +
+          `<c r="C${rn}" t="inlineStr" s="${baseS}"><is><t>${xmlEsc(r.pos || "")}</t></is></c>` +
+          `<c r="D${rn}" t="inlineStr" s="${baseS}"><is><t>${xmlEsc(r.vi)}</t></is></c>` +
+          `<c r="E${rn}" t="inlineStr" s="${baseS}"><is><t>${xmlEsc(r.section)}</t></is></c>` +
+        `</row>`
+      );
+    }
   });
 
-  const sheet1 = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">
-  <cols>
+  const colsXml = showLessonCol
+    ? `<cols>
+    <col min="1" max="1" width="7" customWidth="1"/>
+    <col min="2" max="2" width="24" customWidth="1"/>
+    <col min="3" max="3" width="11" customWidth="1"/>
+    <col min="4" max="4" width="38" customWidth="1"/>
+    <col min="5" max="5" width="26" customWidth="1"/>
+    <col min="6" max="6" width="14" customWidth="1"/>
+  </cols>`
+    : `<cols>
     <col min="1" max="1" width="7" customWidth="1"/>
     <col min="2" max="2" width="24" customWidth="1"/>
     <col min="3" max="3" width="11" customWidth="1"/>
     <col min="4" max="4" width="40" customWidth="1"/>
     <col min="5" max="5" width="14" customWidth="1"/>
-  </cols>
+  </cols>`;
+
+  const sheet1 = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">
+  ${colsXml}
   <sheetData>${sheetRows.join("")}</sheetData>
 </worksheet>`;
 
@@ -4535,16 +4745,13 @@ function exportVocabTableExcel(source, filterCardId) {
   const suffix = source === "slides" ? "Slides" : (source === "list" ? "VocabList" : (filterCardId ? getHwCardLabel(filterCardId).replace(/\s+/g, "") : "SoTuVung"));
   const a = document.createElement("a");
   a.href = url;
-  a.download = `${LESSON_KEY}_TuVung_${suffix}.xlsx`;
+  a.download = `${meta.key}_TuVung_${suffix}.xlsx`;
   document.body.appendChild(a);
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 3000);
   setToast(`✓ Đã tải file Excel (${rows.length} từ vựng)!`, "#137333");
 }
-
-
-
 
 let vocabListRenderedOnce = false;
 function toggleVocabListAccordion() {
