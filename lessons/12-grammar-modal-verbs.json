@@ -1,0 +1,1943 @@
+{
+  "lessonKey": "12-grammar-modal-verbs",
+  "title": "Lesson 12: Grammar - Modal Verbs | Pre-IELTS Corner",
+  "shortTitle": "Lesson 12: Modal Verbs",
+  "brandTitle": "🚦 Lesson 12 - Grammar: Modal Verbs",
+  "theme": "grammar",
+  "publicUrl": "https://sites.google.com/view/hwfeedback/homework/12-grammar-modal-verbs",
+  "hasHomework": true,
+  "classroomTitle": "Lesson 12 - Grammar: Modal Verbs",
+  "classroomDesc": "Đăng nhập bằng đúng Gmail lớp Google Classroom để làm bài tập về nhà và mở khóa transcript trong Listening Lab.",
+  "partATitle": "Part A – Xem lại bài giảng trên lớp",
+  "vocabListTitle": "Vocab List – Tổng hợp từ vựng Lesson 12",
+  "vocabActiveBanner": "A. Active Vocab – Từ vựng Quy định, Lời khuyên & Paraphrase",
+  "vocabPassiveBanner": "B. Passive Vocab – Từ vựng Đọc hiểu & Nghe hiểu",
+  "svgs": {
+    "svg_g1": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 940 660\" width=\"100%\" style=\"max-width:980px;font-family:system-ui,-apple-system,sans-serif;\">\n  <defs>\n    <linearGradient id=\"g1L\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#991b1b\"/>\n      <stop offset=\"100%\" stop-color=\"#dc2626\"/>\n    </linearGradient>\n    <linearGradient id=\"g1R\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#1d4ed8\"/>\n      <stop offset=\"100%\" stop-color=\"#0284c7\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"940\" height=\"660\" rx=\"18\" fill=\"#f8fafc\"/>\n\n  <!-- COLUMN 1: 3 GOLDEN RULES -->\n  <rect x=\"16\" y=\"16\" width=\"446\" height=\"628\" rx=\"14\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"16\" y=\"16\" width=\"446\" height=\"62\" rx=\"14\" fill=\"url(#g1L)\"/>\n  <rect x=\"16\" y=\"56\" width=\"446\" height=\"22\" fill=\"url(#g1L)\"/>\n  <text x=\"239\" y=\"55\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"21\" font-weight=\"800\">1. 3 QUY TẮC VÀNG CỦA MODAL</text>\n\n  <rect x=\"30\" y=\"92\" width=\"418\" height=\"122\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"122\" fill=\"#991b1b\" font-size=\"19\" font-weight=\"800\">① Luôn + V nguyên mẫu (không \"to\")</text>\n  <text x=\"46\" y=\"156\" fill=\"#15803d\" font-size=\"18.5\" font-weight=\"800\">✓ She can swim. / You must go.</text>\n  <text x=\"46\" y=\"190\" fill=\"#dc2626\" font-size=\"17.5\" font-weight=\"700\">✗ She can to swim.  ✗ You must going.</text>\n\n  <rect x=\"30\" y=\"228\" width=\"418\" height=\"132\" rx=\"12\" fill=\"#fff7ed\" stroke=\"#fdba74\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"258\" fill=\"#c2410c\" font-size=\"19\" font-weight=\"800\">② Không bao giờ thêm -s/-es!</text>\n  <text x=\"46\" y=\"290\" fill=\"#15803d\" font-size=\"18.5\" font-weight=\"800\">✓ He must study. (✗ He musts)</text>\n  <text x=\"46\" y=\"322\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"700\">⚠ Riêng \"have to\" vẫn chia S-V:</text>\n  <text x=\"46\" y=\"348\" fill=\"#1d4ed8\" font-size=\"17.5\" font-weight=\"800\">→ He has to / She doesn't have to</text>\n\n  <rect x=\"30\" y=\"374\" width=\"418\" height=\"122\" rx=\"12\" fill=\"#f0fdf4\" stroke=\"#86efac\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"404\" fill=\"#15803d\" font-size=\"19\" font-weight=\"800\">③ Phủ định &amp; Hỏi: không mượn do/does</text>\n  <text x=\"46\" y=\"438\" fill=\"#0f172a\" font-size=\"18\" font-weight=\"700\">(-) S + Modal + not + V (can't / shouldn't)</text>\n  <text x=\"46\" y=\"470\" fill=\"#0f172a\" font-size=\"18\" font-weight=\"700\">(?) Modal + S + V? (Can you swim?)</text>\n\n  <rect x=\"30\" y=\"510\" width=\"418\" height=\"118\" rx=\"12\" fill=\"#f5f3ff\" stroke=\"#c4b5fd\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"540\" fill=\"#5b21b6\" font-size=\"19\" font-weight=\"800\">④ Không ghép 2 Modal cạnh nhau</text>\n  <text x=\"46\" y=\"574\" fill=\"#dc2626\" font-size=\"18\" font-weight=\"700\">✗ I will must / will can go.</text>\n  <text x=\"46\" y=\"606\" fill=\"#15803d\" font-size=\"18\" font-weight=\"800\">✓ I will have to / will be able to go.</text>\n\n  <!-- COLUMN 2: ABILITY, PERMISSION & POSSIBILITY -->\n  <rect x=\"478\" y=\"16\" width=\"446\" height=\"628\" rx=\"14\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"478\" y=\"16\" width=\"446\" height=\"62\" rx=\"14\" fill=\"url(#g1R)\"/>\n  <rect x=\"478\" y=\"56\" width=\"446\" height=\"22\" fill=\"url(#g1R)\"/>\n  <text x=\"701\" y=\"55\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"21\" font-weight=\"800\">2. NĂNG LỰC, XIN PHÉP &amp; KHẢ NĂNG</text>\n\n  <rect x=\"492\" y=\"92\" width=\"418\" height=\"172\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#93c5fd\" stroke-width=\"1.5\"/>\n  <text x=\"508\" y=\"122\" fill=\"#1e40af\" font-size=\"19.5\" font-weight=\"800\">Năng lực (Ability): CAN / COULD</text>\n  <text x=\"508\" y=\"156\" fill=\"#0f172a\" font-size=\"18\" font-weight=\"700\">• Hiện tại: can / can't (= know how to)</text>\n  <text x=\"520\" y=\"184\" fill=\"#334155\" font-size=\"17\" font-weight=\"600\">\"She can play the piano well.\"</text>\n  <text x=\"508\" y=\"218\" fill=\"#0f172a\" font-size=\"18\" font-weight=\"700\">• Quá khứ: could / couldn't</text>\n  <text x=\"520\" y=\"246\" fill=\"#334155\" font-size=\"17\" font-weight=\"600\">\"I couldn't swim when I was ten.\"</text>\n\n  <rect x=\"492\" y=\"280\" width=\"418\" height=\"162\" rx=\"12\" fill=\"#f0fdfa\" stroke=\"#5eead4\" stroke-width=\"1.5\"/>\n  <text x=\"508\" y=\"310\" fill=\"#0f766e\" font-size=\"18.2\" font-weight=\"800\">Xin phép &amp; Nhờ vả: CAN / COULD / MAY</text>\n  <text x=\"508\" y=\"344\" fill=\"#0f172a\" font-size=\"18\" font-weight=\"700\">• Thân mật: Can I / Can you ...?</text>\n  <text x=\"508\" y=\"376\" fill=\"#0f172a\" font-size=\"18\" font-weight=\"700\">• Lịch sự: Could I / May I ...?</text>\n  <text x=\"508\" y=\"408\" fill=\"#dc2626\" font-size=\"17.5\" font-weight=\"700\">⚠ KHÔNG dùng \"May you...?\" để nhờ!</text>\n  <text x=\"520\" y=\"432\" fill=\"#15803d\" font-size=\"17\" font-weight=\"700\">✓ Could you open the window, please?</text>\n\n  <rect x=\"492\" y=\"458\" width=\"418\" height=\"170\" rx=\"12\" fill=\"#fefce8\" stroke=\"#fde047\" stroke-width=\"1.5\"/>\n  <text x=\"508\" y=\"488\" fill=\"#854d0e\" font-size=\"19.5\" font-weight=\"800\">Khả năng xảy ra: MAY / MIGHT</text>\n  <text x=\"508\" y=\"520\" fill=\"#0f172a\" font-size=\"18\" font-weight=\"700\">• Paraphrase cho: Perhaps / Maybe</text>\n  <text x=\"508\" y=\"552\" fill=\"#334155\" font-size=\"17.5\" font-weight=\"600\">\"It might rain later.\" (Có thể sẽ mưa)</text>\n  <text x=\"508\" y=\"582\" fill=\"#334155\" font-size=\"17.5\" font-weight=\"600\">\"He may not come today.\" (Có thể không)</text>\n  <text x=\"508\" y=\"612\" fill=\"#b45309\" font-size=\"17\" font-weight=\"700\">→ Rất hay dùng để nói giảm trong IELTS!</text>\n</svg>",
+    "svg_g2": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 940 660\" width=\"100%\" style=\"max-width:980px;font-family:system-ui,-apple-system,sans-serif;\">\n  <defs>\n    <linearGradient id=\"g2L\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#b45309\"/>\n      <stop offset=\"100%\" stop-color=\"#d97706\"/>\n    </linearGradient>\n    <linearGradient id=\"g2R\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\">\n      <stop offset=\"0%\" stop-color=\"#0f766e\"/>\n      <stop offset=\"100%\" stop-color=\"#059669\"/>\n    </linearGradient>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"940\" height=\"660\" rx=\"18\" fill=\"#f8fafc\"/>\n\n  <!-- COLUMN 1: OBLIGATION & PROHIBITION -->\n  <rect x=\"16\" y=\"16\" width=\"446\" height=\"628\" rx=\"14\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"16\" y=\"16\" width=\"446\" height=\"62\" rx=\"14\" fill=\"url(#g2L)\"/>\n  <rect x=\"16\" y=\"56\" width=\"446\" height=\"22\" fill=\"url(#g2L)\"/>\n  <text x=\"239\" y=\"55\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"21\" font-weight=\"800\">1. BẮT BUỘC, CẤM &amp; KHÔNG CẦN</text>\n\n  <rect x=\"30\" y=\"92\" width=\"418\" height=\"156\" rx=\"12\" fill=\"#fffbeb\" stroke=\"#fcd34d\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"122\" fill=\"#92400e\" font-size=\"19.5\" font-weight=\"800\">MUST / HAVE TO = Bắt buộc (100%)</text>\n  <text x=\"46\" y=\"154\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"700\">• Paraphrase: necessary / required</text>\n  <text x=\"46\" y=\"186\" fill=\"#334155\" font-size=\"17.5\" font-weight=\"600\">\"You must show your passport.\"</text>\n  <text x=\"46\" y=\"216\" fill=\"#334155\" font-size=\"17.5\" font-weight=\"600\">\"She has to wear a uniform at work.\"</text>\n\n  <rect x=\"30\" y=\"262\" width=\"418\" height=\"168\" rx=\"12\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"292\" fill=\"#b91c1c\" font-size=\"19.5\" font-weight=\"800\">MUSTN'T = CẤM tuyệt đối! 🚫</text>\n  <text x=\"46\" y=\"324\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"700\">• Paraphrase: not allowed / forbidden</text>\n  <text x=\"46\" y=\"356\" fill=\"#334155\" font-size=\"17.5\" font-weight=\"600\">\"You mustn't smoke in the hospital.\"</text>\n  <text x=\"46\" y=\"388\" fill=\"#334155\" font-size=\"17.5\" font-weight=\"600\">\"Candidates mustn't talk in the test.\"</text>\n  <text x=\"46\" y=\"418\" fill=\"#b91c1c\" font-size=\"17\" font-weight=\"800\">→ Làm là PHẠM LUẬT!</text>\n\n  <rect x=\"30\" y=\"444\" width=\"418\" height=\"184\" rx=\"12\" fill=\"#eff6ff\" stroke=\"#93c5fd\" stroke-width=\"1.5\"/>\n  <text x=\"46\" y=\"474\" fill=\"#1d4ed8\" font-size=\"19.5\" font-weight=\"800\">DON'T HAVE TO = KHÔNG CẦN THIẾT</text>\n  <text x=\"46\" y=\"506\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"700\">• Paraphrase: optional / needn't</text>\n  <text x=\"46\" y=\"538\" fill=\"#334155\" font-size=\"17.5\" font-weight=\"600\">\"You don't have to pay — it's free!\"</text>\n  <text x=\"46\" y=\"570\" fill=\"#334155\" font-size=\"17.5\" font-weight=\"600\">\"He doesn't have to come if he's busy.\"</text>\n  <text x=\"46\" y=\"608\" fill=\"#1d4ed8\" font-size=\"17.5\" font-weight=\"800\">★ BẪY #1: mustn't ≠ don't have to!</text>\n\n  <!-- COLUMN 2: ADVICE & IELTS COMPARISON -->\n  <rect x=\"478\" y=\"16\" width=\"446\" height=\"628\" rx=\"14\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <rect x=\"478\" y=\"16\" width=\"446\" height=\"62\" rx=\"14\" fill=\"url(#g2R)\"/>\n  <rect x=\"478\" y=\"56\" width=\"446\" height=\"22\" fill=\"url(#g2R)\"/>\n  <text x=\"701\" y=\"55\" text-anchor=\"middle\" fill=\"#ffffff\" font-size=\"21\" font-weight=\"800\">2. LỜI KHUYÊN (ADVICE) &amp; PHÂN BIỆT</text>\n\n  <rect x=\"492\" y=\"92\" width=\"418\" height=\"216\" rx=\"12\" fill=\"#ecfdf5\" stroke=\"#6ee7b7\" stroke-width=\"1.5\"/>\n  <text x=\"508\" y=\"122\" fill=\"#065f46\" font-size=\"18\" font-weight=\"800\">SHOULD / SHOULDN'T = Nên / Không nên</text>\n  <text x=\"508\" y=\"156\" fill=\"#0f172a\" font-size=\"17.5\" font-weight=\"700\">• Paraphrase: a good idea / advise</text>\n  <text x=\"508\" y=\"190\" fill=\"#15803d\" font-size=\"17.5\" font-weight=\"700\">✓ You should book your flight early.</text>\n  <text x=\"508\" y=\"222\" fill=\"#15803d\" font-size=\"17.5\" font-weight=\"700\">✓ People should exercise regularly.</text>\n  <text x=\"508\" y=\"256\" fill=\"#b91c1c\" font-size=\"17.5\" font-weight=\"700\">✗ You shouldn't stay up too late.</text>\n  <text x=\"508\" y=\"290\" fill=\"#475569\" font-size=\"17\" font-weight=\"600\">→ Khuyên nhẹ nhàng, không ép buộc.</text>\n\n  <rect x=\"492\" y=\"324\" width=\"418\" height=\"304\" rx=\"12\" fill=\"#f8fafc\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <text x=\"508\" y=\"356\" fill=\"#1e293b\" font-size=\"19.5\" font-weight=\"800\">SO SÁNH NHANH TRONG IELTS</text>\n\n  <rect x=\"508\" y=\"374\" width=\"386\" height=\"70\" rx=\"10\" fill=\"#fffbeb\" stroke=\"#fcd34d\"/>\n  <text x=\"522\" y=\"402\" fill=\"#92400e\" font-size=\"18\" font-weight=\"800\">MUST vs. SHOULD</text>\n  <text x=\"522\" y=\"430\" fill=\"#0f172a\" font-size=\"17\" font-weight=\"600\">Luật bắt buộc (must) ≠ Góp ý (should)</text>\n\n  <rect x=\"508\" y=\"458\" width=\"386\" height=\"72\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#fca5a5\"/>\n  <text x=\"522\" y=\"486\" fill=\"#b91c1c\" font-size=\"18\" font-weight=\"800\">MUSTN'T vs. DON'T HAVE TO</text>\n  <text x=\"522\" y=\"514\" fill=\"#0f172a\" font-size=\"15.8\" font-weight=\"600\">Cấm làm (mustn't) ≠ Tùy chọn (don't have to)</text>\n\n  <rect x=\"508\" y=\"544\" width=\"386\" height=\"70\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#93c5fd\"/>\n  <text x=\"522\" y=\"572\" fill=\"#1d4ed8\" font-size=\"18\" font-weight=\"800\">BẪY READING TFNG</text>\n  <text x=\"522\" y=\"600\" fill=\"#0f172a\" font-size=\"17\" font-weight=\"600\">\"must buy\" (Bài) vs. \"optional\" (Đề) → FALSE!</text>\n</svg>"
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "navTitle": "1. Warm-up",
+      "title": "Warm-up: What's the Rule?",
+      "badge": "Warm-up",
+      "type": "inline_choice_slide",
+      "direction": "Đọc nhanh 4 tình huống đời sống quen thuộc dưới đây và bấm chọn <b>ý nghĩa đúng nhất</b> của từng quy định.",
+      "items": [
+        {
+          "pre": "<b>At a swimming pool:</b> <i>\"No diving in the shallow water!\"</i> → Quy định này có nghĩa là:",
+          "opts": [
+            "Bị cấm (mustn't)",
+            "Không cần thiết (don't have to)"
+          ],
+          "post": "",
+          "ans": "Bị cấm (mustn't)"
+        },
+        {
+          "pre": "<b>At a hotel buffet:</b> <i>\"Breakfast is free for all guests — you can eat if you want.\"</i> → Ý nghĩa:",
+          "opts": [
+            "Bắt buộc (must)",
+            "Không bắt buộc / Tùy chọn (don't have to)"
+          ],
+          "post": "",
+          "ans": "Không bắt buộc / Tùy chọn (don't have to)"
+        },
+        {
+          "pre": "<b>Before a flight:</b> <i>\"All passengers are required to fasten their seat belts.\"</i> → Ý nghĩa:",
+          "opts": [
+            "Bắt buộc (must / have to)",
+            "Lời khuyên nhẹ (should)"
+          ],
+          "post": "",
+          "ans": "Bắt buộc (must / have to)"
+        },
+        {
+          "pre": "<b>Before a trip:</b> <i>\"The weather looks cloudy — take an umbrella just in case.\"</i> → Ý nghĩa:",
+          "opts": [
+            "Bị cấm (mustn't)",
+            "Lời khuyên tốt (should)"
+          ],
+          "post": "",
+          "ans": "Lời khuyên tốt (should)"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "navTitle": "2. Grammar 1",
+      "title": "Grammar 1: 3 Quy tắc vàng, Ability & Possibility",
+      "badge": "Grammar 1",
+      "type": "image_slide",
+      "direction": "Nắm chắc <b>3 quy tắc vàng của Modal Verbs</b> (đặc biệt lưu ý sự khác nhau với <code>have to</code>) cùng nhóm <b>Năng lực – Xin phép – Khả năng xảy ra</b>.",
+      "imageSvg": "svg_g1",
+      "tipHtml": "<b>Kết nối bài cũ (S-V Agreement):</b> Modal verbs (<i>can, could, may, might, must, should</i>) <b>không bao giờ thêm -s</b>, nhưng riêng <b>have to</b> là động từ thường nên phải chia <b>He/She has to</b> và <b>doesn't have to</b>!"
+    },
+    {
+      "id": "s3",
+      "navTitle": "3. Grammar 2",
+      "title": "Grammar 2: Obligation, Prohibition & Advice",
+      "badge": "Grammar 2",
+      "type": "image_slide",
+      "direction": "Phân biệt thật rõ <b>must / have to</b> (bắt buộc), <b>mustn't</b> (cấm tuyệt đối), <b>don't have to</b> (không cần thiết) và <b>should / shouldn't</b> (lời khuyên).",
+      "imageSvg": "svg_g2",
+      "tipHtml": "<b>Mẹo tránh bẫy IELTS:</b> Nhớ câu thần chú <i>\"Mustn't = CẤM (làm là bị phạt), còn Don't have to = KHÔNG CẦN (làm cũng được, không làm cũng chẳng sao!)\"</i>."
+    },
+    {
+      "id": "s4",
+      "navTitle": "4. Spot Mistakes",
+      "title": "Exercise 1: Spot the Mistake! (Bắt lỗi kinh điển)",
+      "badge": "Quick Check",
+      "type": "inline_choice_slide",
+      "direction": "Bấm chọn đáp án <b>ĐÚNG NGỮ PHÁP</b> để tránh 4 lỗi học viên Pre-IELTS hay mắc nhất khi dùng Modal Verbs.",
+      "items": [
+        {
+          "pre": "My cousin",
+          "opts": [
+            "can",
+            "cans"
+          ],
+          "post": "speak three languages fluently.",
+          "ans": "can"
+        },
+        {
+          "pre": "Governments",
+          "opts": [
+            "must",
+            "must to"
+          ],
+          "post": "encourage people to use public transport.",
+          "ans": "must"
+        },
+        {
+          "pre": "We should",
+          "opts": [
+            "try",
+            "trying"
+          ],
+          "post": "to cycle or walk to school when the weather is nice.",
+          "ans": "try"
+        },
+        {
+          "pre": "",
+          "opts": [
+            "Do you can",
+            "Can you"
+          ],
+          "post": "play table tennis or badminton?",
+          "ans": "Can you"
+        },
+        {
+          "pre": "Next year, I",
+          "opts": [
+            "will must",
+            "will have to"
+          ],
+          "post": "find a part-time job to save money.",
+          "ans": "will have to"
+        },
+        {
+          "pre": "Tomorrow is Sunday, so I",
+          "opts": [
+            "mustn't",
+            "don't have to"
+          ],
+          "post": "wake up at 6 a.m.",
+          "ans": "don't have to"
+        },
+        {
+          "pre": "Every new member",
+          "opts": [
+            "have to",
+            "has to"
+          ],
+          "post": "fill in an application form at the front desk.",
+          "ans": "has to"
+        },
+        {
+          "pre": "Tom",
+          "opts": [
+            "doesn't have to",
+            "hasn't to"
+          ],
+          "post": "pay for the sports club because his company pays for it.",
+          "ans": "doesn't have to"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "navTitle": "5. Class Listening",
+      "title": "Exercise 2: Class Listening – Life in the Castle",
+      "badge": "Listening",
+      "type": "cloze_slide",
+      "direction": "Rosie is telling her mother about a reality TV programme called <i>Life in the Castle</i>. Listen and choose the correct rule for each activity: <b>have to</b> (bắt buộc), <b>mustn't</b> (bị cấm), or <b>don't have to</b> (không cần thiết).<br><i>(Lưu ý: Trong băng có dùng <b>needn't</b> — nghĩa giống hệt <b>don't have to</b>!)</i>",
+      "audio": "audio/12-grammar-modal-verbs/s5.mp3",
+      "blocks": [
+        "<table class=\"clean-tbl\" style=\"font-size:1.06em; line-height:1.4; max-width:840px;\">\n                  <thead>\n                    <tr>\n                      <th style=\"width:48%;\">Activity in the Castle</th>\n                      <th>Rule (Click one)</th>\n                    </tr>\n                  </thead>\n                  <tbody>\n                    <tr><td><b>1.</b> Look after the animals</td><td>{{1}}</td></tr>\n                    <tr><td><b>2.</b> Be good at acting</td><td>{{2}}</td></tr>\n                    <tr><td><b>3.</b> Use mobile phones</td><td>{{3}}</td></tr>\n                    <tr><td><b>4.</b> Take modern equipment (like CD players)</td><td>{{4}}</td></tr>\n                    <tr><td><b>5.</b> Wear a microphone all the time</td><td>{{5}}</td></tr>\n                    <tr><td><b>6.</b> Take their own clothes</td><td>{{6}}</td></tr>\n                    <tr><td><b>7.</b> Cook the meals</td><td>{{7}}</td></tr>\n                    <tr><td><b>8.</b> Stay there if they don't like it</td><td>{{8}}</td></tr>\n                  </tbody>\n                </table>"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "opts": [
+            "have to",
+            "mustn't",
+            "don't have to"
+          ],
+          "ans": "have to"
+        },
+        {
+          "num": 2,
+          "opts": [
+            "have to",
+            "mustn't",
+            "don't have to"
+          ],
+          "ans": "don't have to"
+        },
+        {
+          "num": 3,
+          "opts": [
+            "have to",
+            "mustn't",
+            "don't have to"
+          ],
+          "ans": "mustn't"
+        },
+        {
+          "num": 4,
+          "opts": [
+            "have to",
+            "mustn't",
+            "don't have to"
+          ],
+          "ans": "mustn't"
+        },
+        {
+          "num": 5,
+          "opts": [
+            "have to",
+            "mustn't",
+            "don't have to"
+          ],
+          "ans": "have to"
+        },
+        {
+          "num": 6,
+          "opts": [
+            "have to",
+            "mustn't",
+            "don't have to"
+          ],
+          "ans": "don't have to"
+        },
+        {
+          "num": 7,
+          "opts": [
+            "have to",
+            "mustn't",
+            "don't have to"
+          ],
+          "ans": "have to"
+        },
+        {
+          "num": 8,
+          "opts": [
+            "have to",
+            "mustn't",
+            "don't have to"
+          ],
+          "ans": "don't have to"
+        }
+      ],
+      "glossary": [
+        [
+          "reality TV programme (n.phr)",
+          "chương trình truyền hình thực tế"
+        ],
+        [
+          "ordinary (adj)",
+          "bình thường (không phải diễn viên chuyên nghiệp)"
+        ],
+        [
+          "equipment (n)",
+          "thiết bị (danh từ không đếm được, không thêm -s!)"
+        ],
+        [
+          "needn't (modal)",
+          "không cần thiết (= don't have to)"
+        ]
+      ],
+      "transcriptHtml": "<p><b>Rosie:</b> Mum... Mum... You'll never guess. I'm going to be on TV!<br><b>Mum:</b> Really?<br><b>Rosie:</b> Yes. A few weeks ago the local TV station had a big advert outside for people to appear on a programme called 'Life in the Castle'. We live together in a castle in Scotland for a week and pretend it's hundreds of years ago. We <b>have to look after the animals</b> and things like that.<br><b>Mum:</b> Well, I'm not sure about this. Who are the other people?<br><b>Rosie:</b> Oh, we're all ordinary people. We <b>don't have to be good at acting</b> or anything like that.<br><b>Mum:</b> Are you allowed to phone me?<br><b>Rosie:</b> No, we <b>mustn't use mobile phones</b>. And we <b>mustn't take modern equipment</b> with us like CD players. There's no electricity anyway. But we <b>have to wear a microphone</b> all the time for the TV programme.<br><b>Mum:</b> You ought to take a diary so you can write down what happens. Or you could take some books.<br><b>Rosie:</b> No diary, no books — that's not allowed either. And we <b>don't have to take our own clothes</b> because they give us those.<br><b>Mum:</b> Do you need to take any food with you?<br><b>Rosie:</b> They give us food, but we <b>have to cook the meals</b>.<br><b>Mum:</b> Well, you must read the letter carefully and check the details. And if you don't like it there?<br><b>Rosie:</b> We <b>needn't stay there</b> if we don't like it. But I will like it!</p>"
+    },
+    {
+      "id": "s6",
+      "navTitle": "6. Paraphrase Match",
+      "title": "Exercise 3: IELTS Paraphrase Match",
+      "badge": "IELTS Skill",
+      "type": "paraphrase_match",
+      "direction": "Trong IELTS Reading &amp; Listening, đề rất hay đổi qua lại giữa <b>cụm từ diễn giải</b> và <b>Modal Verbs</b>. Ghép mỗi cụm ở <b>Cột A</b> với Modal tương ứng ở <b>Cột B</b>.",
+      "pairs": [
+        {
+          "id": "p1",
+          "a": "It is necessary / required to...",
+          "bKey": "A",
+          "b": "must / have to"
+        },
+        {
+          "id": "p2",
+          "a": "It is not allowed / forbidden to...",
+          "bKey": "B",
+          "b": "mustn't / can't"
+        },
+        {
+          "id": "p3",
+          "a": "It is optional / not necessary to...",
+          "bKey": "C",
+          "b": "don't have to / needn't"
+        },
+        {
+          "id": "p4",
+          "a": "Perhaps / Maybe / It is possible that...",
+          "bKey": "D",
+          "b": "may / might"
+        },
+        {
+          "id": "p5",
+          "a": "It is a good idea to...",
+          "bKey": "E",
+          "b": "should"
+        },
+        {
+          "id": "p6",
+          "a": "Know how to / Be able to...",
+          "bKey": "F",
+          "b": "can / could"
+        }
+      ],
+      "bOrder": [
+        "E",
+        "A",
+        "D",
+        "B",
+        "F",
+        "C"
+      ]
+    },
+    {
+      "id": "s7",
+      "navTitle": "7. Speaking Part 1",
+      "title": "Exercise 4: Speaking Part 1 – Rules, Skills & Advice",
+      "badge": "Speaking Part 1",
+      "type": "speaking",
+      "tipHtml": "<b>Mẹo IELTS Speaking Part 1:</b> Trả lời dài <b>2–3 câu</b> bằng công thức: <i>Trả lời thẳng (dùng đúng Modal Verb) + Lý do / Ví dụ cụ thể (because / for example)</i>.",
+      "promptsHtml": [
+        "<b>1. House Rules (must / don't have to):</b> Are there any rules you have to follow in your home or apartment building?",
+        "<b>2. Healthy Daily Life (should / shouldn't):</b> What should people do to stay healthy and reduce stress?",
+        "<b>3. Travel Advice (should / mustn't):</b> What advice would you give to tourists visiting your city?",
+        "<b>4. Skills &amp; Hobbies (can / couldn't):</b> Is there a sport or skill you can do well now, or couldn't do when you were a child?"
+      ],
+      "frameTitle": "Khung trả lời nhanh cho Pre-IELTS (A2 Speaking Frames)",
+      "framesHtml": [
+        "• <b>Câu 1:</b> In my [house / apartment], we <b>have to</b> [keep quiet after 10 p.m. / keep the kitchen clean], and we <b>mustn't</b> [make too much noise]. However, I <b>don't have to</b> [cook every day].",
+        "• <b>Câu 2:</b> To stay healthy, I think people <b>should</b> [do exercise regularly / eat more vegetables] and they <b>shouldn't</b> [stay up too late / spend too much time on their phones].",
+        "• <b>Câu 3:</b> Tourists visiting my city <b>should</b> [try the local street food / book hotels early], because it is [delicious / very busy]. They <b>mustn't</b> [forget sun-cream / cross the road carelessly].",
+        "• <b>Câu 4:</b> When I was a child, I <b>couldn't</b> [swim / ride a bicycle / cook], but now I <b>can</b> do it quite well. In the future, I <b>might</b> learn to [play the guitar / speak French]."
+      ]
+    }
+  ],
+  "vocabGroups": [
+    {
+      "id": "v1",
+      "band": "active",
+      "shortLabel": "Active 1",
+      "title": "1. Rules, Permission & IELTS Paraphrases (Từ vựng Quy định & Paraphrase)",
+      "isChipGroup": false,
+      "cols": [
+        "Từ / Cụm từ",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Ghi chú / Ví dụ"
+      ],
+      "items": [
+        {
+          "en": "necessary",
+          "pos": "adj",
+          "vi": "cần thiết",
+          "note": "it is necessary = must / have to"
+        },
+        {
+          "en": "be required to",
+          "pos": "phr",
+          "vi": "được yêu cầu, bắt buộc phải",
+          "note": "= must / have to"
+        },
+        {
+          "en": "be allowed to",
+          "pos": "phr",
+          "vi": "được phép làm gì",
+          "note": "not allowed = mustn't / can't"
+        },
+        {
+          "en": "forbidden",
+          "pos": "adj",
+          "vi": "bị cấm",
+          "note": "= mustn't"
+        },
+        {
+          "en": "optional",
+          "pos": "adj",
+          "vi": "tùy chọn, không bắt buộc",
+          "note": "= don't have to"
+        },
+        {
+          "en": "regulations",
+          "pos": "n",
+          "vi": "các quy định, nội quy",
+          "note": "exam regulations"
+        },
+        {
+          "en": "against the rules",
+          "pos": "phr",
+          "vi": "vi phạm nội quy",
+          "note": "Eating here is against the rules."
+        },
+        {
+          "en": "suitable",
+          "pos": "adj",
+          "vi": "phù hợp, thích hợp",
+          "note": "suitable for beginners"
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "band": "active",
+      "shortLabel": "Active 2",
+      "title": "2. Travel, Exam & Daily Life (Từ vựng Du lịch, Phòng thi & Đời sống)",
+      "isChipGroup": false,
+      "cols": [
+        "Từ / Cụm từ",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Ghi chú / Ví dụ"
+      ],
+      "items": [
+        {
+          "en": "valid",
+          "pos": "adj",
+          "vi": "còn hiệu lực, hợp lệ",
+          "note": "a valid passport / registration"
+        },
+        {
+          "en": "valuable",
+          "pos": "adj",
+          "vi": "có giá trị, đắt tiền",
+          "note": "valuable things (đồ có giá trị)"
+        },
+        {
+          "en": "candidate",
+          "pos": "n",
+          "vi": "thí sinh dự thi",
+          "note": "IELTS candidates"
+        },
+        {
+          "en": "supervisor",
+          "pos": "n",
+          "vi": "giám thị coi thi / người giám sát",
+          "note": "ask the supervisor"
+        },
+        {
+          "en": "answer sheet",
+          "pos": "n.phr",
+          "vi": "phiếu trả lời",
+          "note": "transfer answers to the answer sheet"
+        },
+        {
+          "en": "deadline",
+          "pos": "n",
+          "vi": "hạn chót",
+          "note": "meet a deadline"
+        },
+        {
+          "en": "certificate",
+          "pos": "n",
+          "vi": "chứng chỉ, bằng cấp",
+          "note": "final certificate"
+        },
+        {
+          "en": "tap water",
+          "pos": "n.phr",
+          "vi": "nước máy (từ vòi)",
+          "note": "trái nghĩa: bottled water"
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "band": "passive",
+      "shortLabel": "Passive 1",
+      "title": "3. Reading & Listening Context (Từ vựng Đọc hiểu & Nghe hiểu)",
+      "isChipGroup": false,
+      "cols": [
+        "Từ / Cụm từ",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Ghi chú / Ngữ cảnh"
+      ],
+      "items": [
+        {
+          "en": "equipment",
+          "pos": "n",
+          "vi": "thiết bị, dụng cụ",
+          "note": "không đếm được (no -s)"
+        },
+        {
+          "en": "ordinary",
+          "pos": "adj",
+          "vi": "bình thường",
+          "note": "ordinary people"
+        },
+        {
+          "en": "refreshments",
+          "pos": "n",
+          "vi": "đồ ăn nhẹ và thức uống",
+          "note": "serve refreshments"
+        },
+        {
+          "en": "interval",
+          "pos": "n",
+          "vi": "giờ giải lao giữa buổi diễn",
+          "note": "đừng nhầm với interview!"
+        },
+        {
+          "en": "campus",
+          "pos": "n",
+          "vi": "khuôn viên trường đại học",
+          "note": "classes on campus"
+        },
+        {
+          "en": "module",
+          "pos": "n",
+          "vi": "học phần, chương học",
+          "note": "finish a module"
+        },
+        {
+          "en": "delivery fee",
+          "pos": "n.phr",
+          "vi": "phí giao hàng / vận chuyển",
+          "note": "a $30 delivery fee"
+        },
+        {
+          "en": "prove",
+          "pos": "v",
+          "vi": "chứng minh",
+          "note": "prove who you are"
+        }
+      ]
+    }
+  ],
+  "listeningLab": {
+    "title": "Listening Lab – Audio & Transcript",
+    "subtitle": "Bài trên lớp mở tự do | Bài về nhà tự mở khóa transcript sau khi nộp HW",
+    "unlockAllTranscripts": false,
+    "tracks": [
+      {
+        "id": "track-s5",
+        "title": "Class Listening: Life in the Castle",
+        "scope": "class",
+        "audio": "audio/12-grammar-modal-verbs/s5.mp3",
+        "isNumbered": true,
+        "sentences": [
+          {
+            "en": "Rosie: Mum... Mum... You'll never guess. I'm going to be on TV.",
+            "vi": "Rosie: Mẹ ơi... mẹ sẽ không đoán nổi đâu. Con sắp được lên TV rồi!",
+            "vocab": [
+              "You'll never guess: Mẹ sẽ không đoán nổi đâu"
+            ]
+          },
+          {
+            "en": "Mum: Really?",
+            "vi": "Mẹ: Thật á?",
+            "vocab": []
+          },
+          {
+            "en": "Rosie: Yes. A few weeks ago the local TV station had a big advert outside for people to appear on a programme called 'Life in the Castle'.",
+            "vi": "Rosie: Thật ạ. Vài tuần trước đài truyền hình địa phương đăng quảng cáo lớn tuyển người tham gia chương trình 'Cuộc sống trong lâu đài'.",
+            "vocab": [
+              "advert: quảng cáo",
+              "appear on: xuất hiện trên"
+            ]
+          },
+          {
+            "en": "Mum: What castle?",
+            "vi": "Mẹ: Lâu đài nào cơ?",
+            "vocab": []
+          },
+          {
+            "en": "Rosie: Oh, it's in Scotland somewhere. The idea is that a group of people go and live together there for a week and they're filmed.",
+            "vi": "Rosie: Ở đâu đó tại Scotland ạ. Ý tưởng là một nhóm người đến sống chung trong lâu đài 1 tuần và được quay phim lại.",
+            "vocab": [
+              "be filmed: được quay hình"
+            ]
+          },
+          {
+            "en": "Mum: You mean it's one of these reality TV programmes?",
+            "vi": "Mẹ: Ý con là chương trình truyền hình thực tế ấy hả?",
+            "vocab": [
+              "reality TV programme: truyền hình thực tế"
+            ]
+          },
+          {
+            "en": "Rosie: Yes. That's right. We live together in the castle and pretend it's hundreds of years ago. We have to look after the animals and things like that.",
+            "vi": "Rosie: Đúng rồi ạ. Bọn con sống chung và giả như đang ở hàng trăm năm trước. Bọn con phải chăm sóc động vật và mấy việc tương tự.",
+            "vocab": [
+              "pretend: giả vờ",
+              "look after: chăm sóc"
+            ]
+          },
+          {
+            "en": "Mum: Well, I'm not sure about this. Who are the other people?",
+            "vi": "Mẹ: Mẹ hơi lo đấy. Những người khác là ai?",
+            "vocab": []
+          },
+          {
+            "en": "Rosie: Oh, we're all ordinary people. We don't have to be good at acting or anything like that.",
+            "vi": "Rosie: Toàn người bình thường thôi mẹ. Bọn con không cần phải giỏi diễn xuất gì đâu.",
+            "vocab": [
+              "ordinary people: người bình thường",
+              "good at acting: giỏi diễn xuất"
+            ]
+          },
+          {
+            "en": "Mum: So you're going to live in the castle for a week. Are you allowed to phone me?",
+            "vi": "Mẹ: Vậy con sẽ ở lâu đài 1 tuần. Con có được phép gọi điện cho mẹ không?",
+            "vocab": [
+              "be allowed to: được phép"
+            ]
+          },
+          {
+            "en": "Rosie: No, we mustn't use mobile phones. And we mustn't take modern equipment with us like CD players. There's no electricity anyway. But we have to wear a microphone all the time for the TV programme.",
+            "vi": "Rosie: Không ạ, bọn con bị cấm dùng điện thoại di động. Và cũng không được mang thiết bị hiện đại như máy nghe đĩa CD. Đằng nào cũng chẳng có điện. Nhưng bọn con phải đeo micro suốt để quay chương trình.",
+            "vocab": [
+              "modern equipment: thiết bị hiện đại",
+              "electricity: điện"
+            ]
+          },
+          {
+            "en": "Mum: So, no mobile you said. You ought to take a diary so you can write down what happens. Or you could take some books.",
+            "vi": "Mẹ: Không điện thoại à. Con nên mang nhật ký để ghi chép lại, hoặc mang ít sách đi đọc.",
+            "vocab": [
+              "ought to: nên (= should)"
+            ]
+          },
+          {
+            "en": "Rosie: That's not allowed either. No books. And we don't have to take our own clothes because they give us those. I expect they'll be horrible.",
+            "vi": "Rosie: Mấy thứ đó cũng bị cấm luôn mẹ. Không sách vở. Nhưng bọn con không cần mang quần áo riêng vì họ phát sẵn. Con đoán chắc xấu lắm.",
+            "vocab": [
+              "own clothes: quần áo riêng"
+            ]
+          },
+          {
+            "en": "Mum: Do you need to take any food with you?",
+            "vi": "Mẹ: Con có cần mang thức ăn theo không?",
+            "vocab": []
+          },
+          {
+            "en": "Rosie: They give us food because we can't grow it all like they did hundreds of years ago, but we have to cook the meals.",
+            "vi": "Rosie: Họ phát đồ ăn vì bọn con không thể tự trồng hết như ngày xưa, nhưng bọn con phải tự nấu ăn.",
+            "vocab": [
+              "cook the meals: nấu các bữa ăn"
+            ]
+          },
+          {
+            "en": "Mum: Well, you must read the letter carefully and check the details. You shouldn't sign anything until you've done that. And if you don't like it there?",
+            "vi": "Mẹ: Con phải đọc kỹ thư và kiểm tra chi tiết đấy. Đừng ký gì trước khi đọc kỹ. Thế nếu đến đó con không thích thì sao?",
+            "vocab": [
+              "check the details: kiểm tra chi tiết"
+            ]
+          },
+          {
+            "en": "Rosie: We needn't stay there if we don't like it. But I will like it! You really needn't worry. I must phone my friends and tell them.",
+            "vi": "Rosie: Bọn con không bắt buộc phải ở lại nếu không thích. Nhưng con sẽ thích mà! Mẹ đừng lo nhé. Con phải gọi khoe bạn bè đây.",
+            "vocab": [
+              "needn't: không cần thiết (= don't have to)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-hw7",
+        "title": "Homework 7 ★: IELTS Test Day Rules",
+        "scope": "hw",
+        "audio": "audio/12-grammar-modal-verbs/hw7.mp3",
+        "isNumbered": true,
+        "sentences": [
+          {
+            "en": "Tutor: OK, now quite a few of you have asked me about what to do on the day of the test, what to take, what you can do and what you mustn't do.",
+            "vi": "Giảng viên: Được rồi, khá nhiều bạn hỏi thầy về việc cần làm vào ngày thi, mang theo gì, được làm gì và cấm làm gì.",
+            "vocab": [
+              "quite a few: khá nhiều"
+            ]
+          },
+          {
+            "en": "Tutor: So, I'll explain some of the rules and regulations you have been asking about. You must read all of them for yourself later on the official IELTS website.",
+            "vi": "Giảng viên: Thầy sẽ giải thích vài nội quy chính. Sau này các bạn phải tự đọc hết trên trang web chính thức của IELTS nhé.",
+            "vocab": [
+              "rules and regulations: nội quy, quy định"
+            ]
+          },
+          {
+            "en": "Tutor: First of all, before the test you are required to prove who you are, so take your passport or another form of identity.",
+            "vi": "Giảng viên: Trước hết, trước giờ thi các bạn bắt buộc phải chứng minh danh tính, nên hãy mang hộ chiếu hoặc giấy tờ tùy thân khác.",
+            "vocab": [
+              "be required to: bắt buộc phải",
+              "prove: chứng minh"
+            ]
+          },
+          {
+            "en": "Tutor: Remember, you have to leave your bags and coats outside the test room, so don't take anything valuable with you.",
+            "vi": "Giảng viên: Nhớ là các bạn phải để túi xách và áo khoác ngoài phòng thi, nên đừng mang đồ gì có giá trị theo nhé.",
+            "vocab": [
+              "valuable: có giá trị, đắt tiền"
+            ]
+          },
+          {
+            "en": "Tutor: A lot of people have asked me if they can use a dictionary in the test – I'm afraid not, dictionaries are not allowed.",
+            "vi": "Giảng viên: Nhiều bạn hỏi có được dùng từ điển trong phòng thi không – rất tiếc là không, từ điển bị cấm.",
+            "vocab": [
+              "not allowed: không được phép"
+            ]
+          },
+          {
+            "en": "Tutor: And you must remember to switch off your mobile phone – in fact, it's better not to take it to the test at all because you can't take it into the exam room.",
+            "vi": "Giảng viên: Và phải nhớ tắt điện thoại di động – thực ra tốt nhất đừng mang đi thi luôn vì không được mang vào phòng thi đâu.",
+            "vocab": [
+              "switch off: tắt nguồn"
+            ]
+          },
+          {
+            "en": "Tutor: You must not talk to any other candidates once the test has started.",
+            "vi": "Giảng viên: Các bạn tuyệt đối không được nói chuyện với bất kỳ thí sinh nào khác khi bài thi đã bắt đầu.",
+            "vocab": [
+              "candidate: thí sinh"
+            ]
+          },
+          {
+            "en": "Tutor: What happens if you're late? You need to speak to the supervisor – he or she may not let you in.",
+            "vi": "Giảng viên: Nếu đến muộn thì sao? Bạn cần báo với giám thị – họ có thể sẽ không cho bạn vào phòng thi.",
+            "vocab": [
+              "supervisor: giám thị",
+              "let someone in: cho ai vào"
+            ]
+          },
+          {
+            "en": "Tutor: During the test you may not ask about any of the questions. If you need to leave the room for any reason, you must ask the supervisor.",
+            "vi": "Giảng viên: Trong giờ thi bạn không được hỏi về nội dung câu hỏi. Nếu cần ra khỏi phòng vì bất kỳ lý do gì, bạn phải xin phép giám thị.",
+            "vocab": []
+          },
+          {
+            "en": "Tutor: Before the end of the test, remember you have to transfer your answers to the answer sheet – you are not to remove any part of the test from the room or copy any part of the test.",
+            "vi": "Giảng viên: Trước khi hết giờ, nhớ chép đáp án sang phiếu trả lời – cấm mang bất kỳ phần nào của đề thi ra ngoài hoặc sao chép đề.",
+            "vocab": [
+              "transfer: chuyển, chép sang",
+              "answer sheet: phiếu trả lời"
+            ]
+          },
+          {
+            "en": "Tutor: After the test, you have to wait for around two weeks for the results, which you can get from the test centre.",
+            "vi": "Giảng viên: Sau khi thi, bạn phải chờ khoảng 2 tuần để nhận kết quả tại trung tâm khảo thí.",
+            "vocab": [
+              "results: kết quả thi"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "homework": [
+    {
+      "id": "hw1",
+      "shortLabel": "HW 1",
+      "optional": false,
+      "type": "inline_choice",
+      "title": "Homework 1: Ability & Permission (can / could)",
+      "direction": "Chọn đúng dạng <b>can / can't / could / couldn't</b> cho mỗi câu về năng lực và xin phép lịch sự dưới đây.",
+      "items": [
+        {
+          "pre": "I'm sorry I",
+          "opts": [
+            "can",
+            "can't"
+          ],
+          "post": "come to your dinner party on Saturday because I have to work.",
+          "ans": [
+            "can't"
+          ],
+          "exp": "Bận đi làm nên không thể đến → dùng phủ định hiện tại 'can't'."
+        },
+        {
+          "pre": "We didn't speak Japanese, so we",
+          "opts": [
+            "couldn't",
+            "can't"
+          ],
+          "post": "understand what the receptionist said.",
+          "ans": [
+            "couldn't"
+          ],
+          "exp": "Ngữ cảnh quá khứ ('didn't speak', 'said') → dùng quá khứ 'couldn't'."
+        },
+        {
+          "pre": "I'm afraid of going on a boat trip because I",
+          "opts": [
+            "can't",
+            "couldn't"
+          ],
+          "post": "swim.",
+          "ans": [
+            "can't"
+          ],
+          "exp": "Sự thật ở hiện tại ('I'm afraid') → dùng 'can't'."
+        },
+        {
+          "pre": "When my grandfather was young, he",
+          "opts": [
+            "can",
+            "could"
+          ],
+          "post": "run ten kilometres every morning.",
+          "ans": [
+            "could"
+          ],
+          "exp": "Khả năng trong quá khứ ('When my grandfather was young') → dùng 'could'."
+        },
+        {
+          "pre": "",
+          "opts": [
+            "Could I",
+            "Must I"
+          ],
+          "post": "borrow your dictionary for a minute, please?",
+          "ans": [
+            "Could I"
+          ],
+          "exp": "Xin phép mượn đồ một cách lịch sự → dùng 'Could I...?'."
+        },
+        {
+          "pre": "Excuse me,",
+          "opts": [
+            "can you",
+            "may you"
+          ],
+          "post": "tell me the way to the nearest bus station?",
+          "ans": [
+            "can you"
+          ],
+          "exp": "Nhờ ai đó giúp dùng 'Can you / Could you...?'. Không bao giờ dùng 'May you...?'!"
+        }
+      ]
+    },
+    {
+      "id": "hw2",
+      "shortLabel": "HW 2",
+      "optional": false,
+      "type": "inline_choice",
+      "title": "Homework 2: Must, Have to, Mustn't & Don't have to",
+      "direction": "Chọn đáp án đúng theo ngữ cảnh. Chú ý phân biệt <b>mustn't</b> (bị cấm) với <b>don't/doesn't have to</b> (không cần thiết) và <b>chia S-V với have to</b>!",
+      "items": [
+        {
+          "pre": "Tell John he",
+          "opts": [
+            "mustn't",
+            "doesn't have to"
+          ],
+          "post": "drive me to the station because Martha can take me.",
+          "ans": [
+            "doesn't have to"
+          ],
+          "exp": "Martha đã chở rồi nên John 'không cần thiết phải chở' → dùng 'doesn't have to' (không phải bị cấm)."
+        },
+        {
+          "pre": "Students",
+          "opts": [
+            "mustn't",
+            "don't have to"
+          ],
+          "post": "eat or drink in the university library — it's against the rules.",
+          "ans": [
+            "mustn't"
+          ],
+          "exp": "'against the rules' (vi phạm nội quy) → bị cấm tuyệt đối, dùng 'mustn't'."
+        },
+        {
+          "pre": "You",
+          "opts": [
+            "mustn't",
+            "don't have to"
+          ],
+          "post": "bring any badminton rackets because you can borrow mine.",
+          "ans": [
+            "don't have to"
+          ],
+          "exp": "Có thể mượn vợt nên 'không cần thiết phải mang' → dùng 'don't have to'."
+        },
+        {
+          "pre": "These pills",
+          "opts": [
+            "must not",
+            "don't have to"
+          ],
+          "post": "be taken by children under twelve years old — it's dangerous!",
+          "ans": [
+            "must not"
+          ],
+          "exp": "Nguy hiểm cho trẻ dưới 12 tuổi → cấm tuyệt đối, dùng 'must not'."
+        },
+        {
+          "pre": "My brother",
+          "opts": [
+            "have to",
+            "has to"
+          ],
+          "post": "wear a uniform at his hotel job every day.",
+          "ans": [
+            "has to"
+          ],
+          "exp": "'have to' là động từ thường, chủ ngữ số ít 'My brother' → phải chia 'has to'."
+        },
+        {
+          "pre": "We",
+          "opts": [
+            "mustn't",
+            "don't have to"
+          ],
+          "post": "clean the living room today because Mum already tidied it this morning.",
+          "ans": [
+            "don't have to"
+          ],
+          "exp": "Mẹ đã dọn sạch rồi nên 'không cần phải dọn' nữa → dùng 'don't have to'."
+        },
+        {
+          "pre": "You",
+          "opts": [
+            "mustn't",
+            "don't have to"
+          ],
+          "post": "smoke inside the restaurant, but you can smoke outside in the garden.",
+          "ans": [
+            "mustn't"
+          ],
+          "exp": "Không được phép hút thuốc bên trong nhà hàng → dùng 'mustn't'."
+        },
+        {
+          "pre": "Every passenger",
+          "opts": [
+            "must",
+            "musts"
+          ],
+          "post": "show a valid passport before getting on the plane.",
+          "ans": [
+            "must"
+          ],
+          "exp": "Quy tắc vàng: Modal Verb không bao giờ thêm -s dù chủ ngữ là 'Every passenger'."
+        }
+      ],
+      "glossary": [
+        [
+          "against the rules (phr)",
+          "vi phạm nội quy"
+        ],
+        [
+          "pills (n)",
+          "viên thuốc uống"
+        ],
+        [
+          "valid (adj)",
+          "còn hiệu lực, hợp lệ"
+        ]
+      ]
+    },
+    {
+      "id": "hw3",
+      "shortLabel": "HW 3",
+      "optional": false,
+      "type": "cloze",
+      "title": "Homework 3: Smart Traveller Tips (should / shouldn't)",
+      "direction": "Hoàn thành các mẹo du lịch dưới đây bằng <b>should</b> hoặc <b>shouldn't</b> + một động từ thích hợp trong khung. Mỗi động từ chỉ dùng <b>1 lần</b>.",
+      "blocks": [
+        "<b>Verbs:</b> book &nbsp;•&nbsp; carry &nbsp;•&nbsp; drink &nbsp;•&nbsp; forget &nbsp;•&nbsp; keep &nbsp;•&nbsp; try",
+        "• At the airport, you {{1}} your passport and baggage with you at all times.",
+        "• You {{2}} your hotel room early if you travel during the busy summer holidays.",
+        "• When you visit a sunny beach, you {{3}} to pack sun-cream and a hat.",
+        "• You {{4}} too much cash in your pocket in crowded tourist areas.",
+        "• In a new country, you {{5}} the local food at traditional markets.",
+        "• In some places, you {{6}} tap water — buy bottled water instead."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "ans": [
+            "should keep"
+          ],
+          "display": "should keep",
+          "exp": "Ở sân bay, bạn nên luôn giữ hộ chiếu và hành lý bên mình → 'should keep'."
+        },
+        {
+          "num": 2,
+          "ans": [
+            "should book"
+          ],
+          "display": "should book",
+          "exp": "Mùa hè đông khách nên đặt phòng sớm → 'should book'."
+        },
+        {
+          "num": 3,
+          "ans": [
+            "shouldn't forget",
+            "should not forget"
+          ],
+          "display": "shouldn't forget",
+          "exp": "Đi biển nắng không nên quên kem chống nắng và mũ → 'shouldn't forget'."
+        },
+        {
+          "num": 4,
+          "ans": [
+            "shouldn't carry",
+            "should not carry"
+          ],
+          "display": "shouldn't carry",
+          "exp": "Ở khu du lịch đông đúc không nên mang quá nhiều tiền mặt trong túi → 'shouldn't carry'."
+        },
+        {
+          "num": 5,
+          "ans": [
+            "should try"
+          ],
+          "display": "should try",
+          "exp": "Đến nước mới nên thử món ăn địa phương → 'should try'."
+        },
+        {
+          "num": 6,
+          "ans": [
+            "shouldn't drink",
+            "should not drink"
+          ],
+          "display": "shouldn't drink",
+          "exp": "Khuyên mua nước đóng chai thay thế → không nên uống nước máy ('shouldn't drink')."
+        }
+      ],
+      "glossary": [
+        [
+          "at all times (phr)",
+          "mọi lúc, luôn luôn"
+        ],
+        [
+          "pocket (n)",
+          "túi quần / túi áo"
+        ],
+        [
+          "tap water (n.phr)",
+          "nước máy từ vòi (trái nghĩa: bottled water – nước đóng chai)"
+        ]
+      ]
+    },
+    {
+      "id": "hw4",
+      "shortLabel": "HW 4",
+      "optional": false,
+      "type": "text",
+      "title": "Homework 4: IELTS Paraphrase Rewrite",
+      "direction": "Điền <b>Modal Verb + động từ nguyên mẫu</b> theo gợi ý trong ngoặc sao cho câu thứ hai <b>đồng nghĩa</b> với câu gốc.",
+      "items": [
+        {
+          "pre": "It is necessary for you to book a ticket online. → You",
+          "post": "a ticket online. (dùng must)",
+          "ans": [
+            "must book"
+          ],
+          "display": "must book",
+          "exp": "'It is necessary to...' = 'must + V' → 'must book'."
+        },
+        {
+          "pre": "Visitors are not allowed to take photos in the museum. → Visitors",
+          "post": "photos in the museum. (dùng mustn't)",
+          "ans": [
+            "mustn't take",
+            "must not take"
+          ],
+          "display": "mustn't take",
+          "exp": "'be not allowed to...' = 'mustn't + V' → 'mustn't take'."
+        },
+        {
+          "pre": "It is not necessary for us to wear formal clothes at the picnic. → We",
+          "post": "formal clothes at the picnic. (dùng don't have to)",
+          "ans": [
+            "don't have to wear",
+            "do not have to wear"
+          ],
+          "display": "don't have to wear",
+          "exp": "'It is not necessary to...' = 'don't have to + V' → 'don't have to wear'."
+        },
+        {
+          "pre": "Perhaps Anna will arrive late because of the heavy traffic. → Anna",
+          "post": "late because of the heavy traffic. (dùng might)",
+          "ans": [
+            "might arrive"
+          ],
+          "display": "might arrive",
+          "exp": "'Perhaps ... will ...' = 'might + V' (không ghép 'might will'!) → 'might arrive'."
+        },
+        {
+          "pre": "It is not a good idea for children to watch TV all night. → Children",
+          "post": "TV all night. (dùng shouldn't)",
+          "ans": [
+            "shouldn't watch",
+            "should not watch"
+          ],
+          "display": "shouldn't watch",
+          "exp": "'It is not a good idea to...' = 'shouldn't + V' → 'shouldn't watch'."
+        }
+      ]
+    },
+    {
+      "id": "hw5",
+      "shortLabel": "HW 5",
+      "optional": false,
+      "type": "mcq",
+      "title": "Homework 5: Real-Life Notices & Messages",
+      "direction": "Đọc từng bảng thông báo / tin nhắn thực tế dưới đây và chọn câu giải thích <b>đúng nghĩa nhất (A, B hoặc C)</b>.",
+      "items": [
+        {
+          "q": "Notice: \"We can't accept credit cards if you spend £5 or less. Please have enough cash.\"",
+          "opts": [
+            "A. It is possible to pay bills of more than £5 by credit card.",
+            "B. We can give you cash if you pay your bill by credit card.",
+            "C. We will charge you extra if you pay bills of under £5 by credit card."
+          ],
+          "ans": [
+            "A"
+          ],
+          "exp": "Từ £5 trở xuống không nhận thẻ tín dụng ('can't accept ... £5 or less') → trên £5 thì có thể trả bằng thẻ (A)."
+        },
+        {
+          "q": "Message: \"Ed — I've bought this book for Tom, but it might be too difficult for him. If you think it is, can you take it back and get another one? Thanks, Sarah.\"",
+          "opts": [
+            "A. Sarah is happy to go and get a different book if Ed wants her to.",
+            "B. Sarah is worried that the book isn't suitable for Tom.",
+            "C. Sarah wants Ed to give the book to Tom right away."
+          ],
+          "ans": [
+            "B"
+          ],
+          "exp": "'it might be too difficult for him' (có thể quá khó với Tom) → Sarah lo cuốn sách không phù hợp với Tom (B)."
+        },
+        {
+          "q": "Notice: \"One free concert ticket for students who can serve refreshments during the interval.\"",
+          "opts": [
+            "A. Refreshments are included in the price of concert tickets.",
+            "B. Students who help at the concert get free refreshments.",
+            "C. Students don't have to pay for concert tickets if they help with the refreshments."
+          ],
+          "ans": [
+            "C"
+          ],
+          "exp": "'One free concert ticket' = 'don't have to pay for concert tickets' nếu phục vụ đồ ăn nhẹ giờ giải lao (C)."
+        },
+        {
+          "q": "Hotel Pool Notice: \"Guests don't have to bring their own towels to the swimming pool, but children under 12 mustn't swim without an adult.\"",
+          "opts": [
+            "A. Guests are not allowed to bring their own towels to the pool.",
+            "B. Bringing towels is optional, and young children need an adult at the pool.",
+            "C. Children under 12 can swim alone if they bring their own towel."
+          ],
+          "ans": [
+            "B"
+          ],
+          "exp": "'don't have to bring' = optional (không bắt buộc), còn 'mustn't swim without an adult' = trẻ nhỏ cần người lớn đi cùng (B)."
+        }
+      ],
+      "glossary": [
+        [
+          "accept (v)",
+          "chấp nhận (thanh toán)"
+        ],
+        [
+          "charge extra (v.phr)",
+          "tính thêm phí"
+        ],
+        [
+          "suitable (adj)",
+          "phù hợp"
+        ],
+        [
+          "refreshments (n)",
+          "đồ ăn nhẹ và nước uống"
+        ],
+        [
+          "interval (n)",
+          "giờ giải lao giữa buổi diễn (đừng nhầm với 'interview' – phỏng vấn nha!)"
+        ]
+      ]
+    },
+    {
+      "id": "hw6",
+      "shortLabel": "HW 6 ★",
+      "optional": true,
+      "type": "choice_matrix",
+      "title": "Homework 6 ★: Reading – School of Independent Study (TFNG)",
+      "direction": "Đọc thông tin về khóa học trực tuyến dưới đây và chọn <b>True</b>, <b>False</b> hoặc <b>Not Given</b>. Hãy chú ý kỹ các <b>Modal Verbs</b> (<i>can, may, must, have to, cannot</i>) vì đây là chìa khóa bẫy của bài!",
+      "leftPct": 54,
+      "choices": [
+        "True",
+        "False",
+        "Not Given"
+      ],
+      "passageHtml": "<h4>School of Independent Study – Online Courses</h4><p>Our online courses give you the freedom to study without giving up your job or daily routine. The study materials are created by our university teachers, so the lessons are the same as our normal classes on campus. The only difference is that you can study and take tests whenever it is convenient for you!</p><p><b>Course Fees</b><br>Each online course costs $115, and students may take as many courses as they want. There is also a $30 delivery fee for each course. Every student must buy a Study Guide for $30. In addition, students have to pay a $15 Records Fee once each term (even if you take more than one course). This fee gives you free extra copies of your final certificate whenever you need them. Students from other cities pay the same fees as local students.</p><p><b>Time Limits</b><br>You can finish a module in a minimum of two weeks, and you must finish it in a maximum of four weeks. For example, if your course has three modules, you must spend between six and twelve weeks on it. If you have a deadline, you should plan carefully. Remember that you cannot always finish a module in two weeks — you need to check if your teacher is on holiday, as this could delay your exam results. Your course registration is valid for nine months.</p>",
+      "items": [
+        {
+          "text": "The lessons in the online courses are different from the normal classes at the university.",
+          "ans": [
+            "False"
+          ],
+          "exp": "Bài viết nói 'the lessons are the same as our normal classes on campus' (giống nhau, không phải khác nhau) → False."
+        },
+        {
+          "text": "Students will receive all their course materials by email.",
+          "ans": [
+            "Not Given"
+          ],
+          "exp": "Bài chỉ nhắc có '$30 delivery fee' chứ không nói tài liệu sẽ gửi hết qua email → Not Given."
+        },
+        {
+          "text": "Buying the Study Guide is optional for online students.",
+          "ans": [
+            "False"
+          ],
+          "exp": "Bẫy Modal Verb: Bài nói 'Every student must buy a Study Guide' (bắt buộc) ≠ 'optional' (tùy chọn) → False."
+        },
+        {
+          "text": "Students will have to pay for extra copies if they lose their final certificate.",
+          "ans": [
+            "False"
+          ],
+          "exp": "Bài nói 'gives you free extra copies of your final certificate' (miễn phí, không phải trả tiền) → False."
+        },
+        {
+          "text": "Students are able to finish one module in less than two weeks.",
+          "ans": [
+            "False"
+          ],
+          "exp": "Bài nói 'finish a module in a minimum of two weeks' (tối thiểu 2 tuần, không thể ít hơn 2 tuần) → False."
+        },
+        {
+          "text": "Students may take up to four weeks to finish a module if necessary.",
+          "ans": [
+            "True"
+          ],
+          "exp": "Bài nói 'must finish it in a maximum of four weeks' → được phép mất tối đa 4 tuần → True."
+        },
+        {
+          "text": "Some modules take longer than two weeks to complete.",
+          "ans": [
+            "True"
+          ],
+          "exp": "Bài nói 'you cannot always finish a module in two weeks' (không phải lúc nào cũng xong trong 2 tuần) → một số học phần mất lâu hơn 2 tuần → True."
+        }
+      ],
+      "glossary": [
+        [
+          "on campus (phr)",
+          "tại khuôn viên trường đại học"
+        ],
+        [
+          "delivery fee (n.phr)",
+          "phí vận chuyển / giao tài liệu"
+        ],
+        [
+          "certificate (n)",
+          "chứng chỉ, bằng tốt nghiệp"
+        ],
+        [
+          "module (n)",
+          "học phần, chương học"
+        ],
+        [
+          "deadline (n)",
+          "hạn chót nộp bài / hoàn thành"
+        ],
+        [
+          "delay (v)",
+          "làm chậm trễ"
+        ],
+        [
+          "optional (adj)",
+          "tùy chọn, không bắt buộc (trái nghĩa: must)"
+        ]
+      ]
+    },
+    {
+      "id": "hw7",
+      "shortLabel": "HW 7 ★",
+      "optional": true,
+      "type": "cloze",
+      "title": "Homework 7 ★: Listening – IELTS Test Day Rules",
+      "direction": "You will hear a tutor explaining IELTS exam day regulations.<br><b>Part 1 (Questions 1–6):</b> Choose the correct modal verb (<b>must / have to</b>, <b>mustn't / can't</b>, or <b>may not</b>).<br><b>Part 2 (Questions 7–10):</b> Complete the notes. Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/12-grammar-modal-verbs/hw7.mp3",
+      "linkedTrackId": "track-hw7",
+      "blocks": [
+        "<b>Part 1: Exam Room Rules (Choose the correct Modal Verb)</b>",
+        "• Leave your bags and coats outside the test room: You {{1}} do this.",
+        "• Use a dictionary during the test: You {{2}} do this.",
+        "• Take your mobile phone into the exam room: You {{3}} do this.",
+        "• Talk to other candidates once the test starts: You {{4}} do this.",
+        "• If you arrive late, the supervisor {{5}} let you into the room.",
+        "• Ask the supervisor if you need to leave the room: You {{6}} do this.",
+        "<div style='margin-top:12px;'><b>Part 2: Quick Notes (NO MORE THAN TWO WORDS AND/OR A NUMBER)</b></div>",
+        "• Before the test, take your {{7}} or another form of ID to prove who you are.",
+        "• Don't take anything {{8}} with you because bags stay outside.",
+        "• Before the end of the test, transfer your answers to the {{9}}.",
+        "• After the test, you have to wait around {{10}} for your results."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "opts": [
+            "must / have to",
+            "mustn't / can't",
+            "may not"
+          ],
+          "ans": [
+            "must / have to"
+          ],
+          "display": "must / have to",
+          "exp": "Giảng viên nói: 'Remember, you have to leave your bags and coats outside the test room'."
+        },
+        {
+          "num": 2,
+          "opts": [
+            "must / have to",
+            "mustn't / can't",
+            "may not"
+          ],
+          "ans": [
+            "mustn't / can't"
+          ],
+          "display": "mustn't / can't",
+          "exp": "'I'm afraid not, dictionaries are not allowed' → bị cấm ('mustn't / can't')."
+        },
+        {
+          "num": 3,
+          "opts": [
+            "must / have to",
+            "mustn't / can't",
+            "may not"
+          ],
+          "ans": [
+            "mustn't / can't"
+          ],
+          "display": "mustn't / can't",
+          "exp": "'you can't take it into the exam room' → không được mang điện thoại vào phòng thi."
+        },
+        {
+          "num": 4,
+          "opts": [
+            "must / have to",
+            "mustn't / can't",
+            "may not"
+          ],
+          "ans": [
+            "mustn't / can't"
+          ],
+          "display": "mustn't / can't",
+          "exp": "'You must not talk to any other candidates once the test has started'."
+        },
+        {
+          "num": 5,
+          "opts": [
+            "must / have to",
+            "mustn't / can't",
+            "may not"
+          ],
+          "ans": [
+            "may not"
+          ],
+          "display": "may not",
+          "exp": "'he or she may not let you in' (giám thị có thể sẽ không cho bạn vào nếu đi trễ)."
+        },
+        {
+          "num": 6,
+          "opts": [
+            "must / have to",
+            "mustn't / can't",
+            "may not"
+          ],
+          "ans": [
+            "must / have to"
+          ],
+          "display": "must / have to",
+          "exp": "'If you need to leave the room for any reason, you must ask the supervisor'."
+        },
+        {
+          "num": 7,
+          "ans": [
+            "passport"
+          ],
+          "display": "passport",
+          "exp": "'take your passport or another form of identity'."
+        },
+        {
+          "num": 8,
+          "ans": [
+            "valuable"
+          ],
+          "display": "valuable",
+          "exp": "'so don't take anything valuable with you' (đừng mang đồ đắt tiền/có giá trị)."
+        },
+        {
+          "num": 9,
+          "ans": [
+            "answer sheet"
+          ],
+          "display": "answer sheet",
+          "exp": "'remember you have to transfer your answers to the answer sheet'."
+        },
+        {
+          "num": 10,
+          "ans": [
+            "2 weeks",
+            "two weeks"
+          ],
+          "display": "2 weeks",
+          "exp": "'you have to wait for around two weeks for the results'."
+        }
+      ],
+      "glossary": [
+        [
+          "regulations (n)",
+          "nội quy, quy định"
+        ],
+        [
+          "prove (v)",
+          "chứng minh"
+        ],
+        [
+          "valuable (adj)",
+          "có giá trị, đắt tiền (đừng để mất nhé!)"
+        ],
+        [
+          "candidate (n)",
+          "thí sinh dự thi"
+        ],
+        [
+          "supervisor (n)",
+          "giám thị coi thi"
+        ],
+        [
+          "transfer (v)",
+          "chuyển, chép đáp án sang phiếu"
+        ]
+      ]
+    },
+    {
+      "id": "hw8",
+      "shortLabel": "HW 8 ★",
+      "optional": true,
+      "type": "writing",
+      "title": "Homework 8 ★: Mini-Writing – Modal Verbs in Your Life",
+      "direction": "Viết <b>4 câu hoàn chỉnh</b> về cuộc sống của bạn (mỗi câu tối thiểu <b>8 từ</b>), áp dụng đúng Modal Verbs và từ vựng đã học (<i>House, Daily life, Hobbies, Travel</i>).",
+      "items": [
+        {
+          "prompt": "1. Viết 1 câu về một quy định bắt buộc ở nhà, trường học hoặc nơi làm việc (dùng must hoặc have to / has to).",
+          "sample": "At my workplace, every employee has to arrive before 8.30 a.m.",
+          "exp": "Sau must / have to dùng động từ nguyên mẫu (V1).",
+          "rules": {
+            "minWords": 8,
+            "mustMatch": [
+              {
+                "pattern": "\\b(must|have to|has to)\\b"
+              }
+            ],
+            "forbid": [
+              {
+                "pattern": "\\bmust\\s+to\\b",
+                "reason": "Không thêm 'to' sau 'must' nhé!"
+              }
+            ],
+            "okReason": "Đạt yêu cầu sử dụng must / have to.",
+            "failReason": "Câu cần có 'must', 'have to' hoặc 'has to'."
+          }
+        },
+        {
+          "prompt": "2. Viết 1 câu về việc bị cấm (mustn't) HOẶC việc bạn không cần làm vào cuối tuần (don't have to / doesn't have to).",
+          "sample": "On Sundays, I don't have to wake up early so I can relax at home.",
+          "exp": "Phân biệt rõ: mustn't (bị cấm) vs. don't have to (không cần thiết).",
+          "rules": {
+            "minWords": 8,
+            "mustMatch": [
+              {
+                "pattern": "\\b(mustn't|must not|don't have to|do not have to|doesn't have to|does not have to)\\b"
+              }
+            ],
+            "forbid": [
+              {
+                "pattern": "\\bmustn't\\s+to\\b",
+                "reason": "Không thêm 'to' sau 'mustn't' nhé!"
+              }
+            ],
+            "okReason": "Đạt yêu cầu sử dụng mustn't / don't have to.",
+            "failReason": "Câu cần có 'mustn't' hoặc 'don't/doesn't have to'."
+          }
+        },
+        {
+          "prompt": "3. Viết 1 lời khuyên du lịch hoặc sống lành mạnh (dùng should hoặc shouldn't).",
+          "sample": "Tourists visiting Ho Chi Minh City should try traditional street food at night markets.",
+          "exp": "Sau should / shouldn't dùng động từ nguyên mẫu (không 'to', không V-ing).",
+          "rules": {
+            "minWords": 8,
+            "mustMatch": [
+              {
+                "pattern": "\\b(should|shouldn't|should not)\\b"
+              }
+            ],
+            "forbid": [
+              {
+                "pattern": "\\bshould(n't|\\s+not)?\\s+to\\b",
+                "reason": "Không thêm 'to' sau 'should' nhé!"
+              }
+            ],
+            "okReason": "Đạt yêu cầu lời khuyên với should / shouldn't.",
+            "failReason": "Câu cần có 'should' hoặc 'shouldn't'."
+          }
+        },
+        {
+          "prompt": "4. Viết 1 câu về kế hoạch có thể xảy ra cuối tuần này (may / might) HOẶC một kỹ năng bạn làm được (can / could).",
+          "sample": "If the weather is nice this weekend, I might go cycling in the park with my friends.",
+          "exp": "Sau may / might / can / could dùng động từ nguyên mẫu.",
+          "rules": {
+            "minWords": 8,
+            "mustMatch": [
+              {
+                "pattern": "\\b(may|might|can|can't|cannot|could|couldn't)\\b"
+              }
+            ],
+            "forbid": [
+              {
+                "pattern": "\\b(may|might|can|could)\\s+to\\b",
+                "reason": "Không thêm 'to' sau Modal Verb nhé!"
+              }
+            ],
+            "okReason": "Đạt yêu cầu sử dụng may / might / can / could.",
+            "failReason": "Câu cần có 'may', 'might', 'can' hoặc 'could'."
+          }
+        }
+      ]
+    }
+  ],
+  "quizBank": [
+    {
+      "type": "active",
+      "q": "You _______ bring your own towel to the hotel pool — they provide free ones.",
+      "opts": [
+        "don't have to",
+        "mustn't",
+        "can't",
+        "shouldn't"
+      ],
+      "a": 0,
+      "target": "You don't have to bring your own towel to the hotel pool — they provide free ones.",
+      "pos": "phr",
+      "vi": "không cần thiết phải",
+      "exp": "Khách sạn phát khăn miễn phí nên 'không cần thiết phải mang' → dùng 'don't have to'."
+    },
+    {
+      "type": "active",
+      "q": "Candidates _______ talk to each other once the IELTS test has started.",
+      "opts": [
+        "mustn't",
+        "don't have to",
+        "might",
+        "could"
+      ],
+      "a": 0,
+      "target": "Candidates mustn't talk to each other once the IELTS test has started.",
+      "pos": "modal",
+      "vi": "bị cấm, không được phép",
+      "exp": "Nói chuyện trong giờ thi là bị cấm tuyệt đối → dùng 'mustn't'."
+    },
+    {
+      "type": "active",
+      "q": "My sister _______ wear a uniform every day at her new job.",
+      "opts": [
+        "has to",
+        "have to",
+        "musts",
+        "must to"
+      ],
+      "a": 0,
+      "target": "My sister has to wear a uniform every day at her new job.",
+      "pos": "phr",
+      "vi": "phải (chia số ít)",
+      "exp": "'have to' phải chia theo chủ ngữ số ít 'My sister' → 'has to'."
+    },
+    {
+      "type": "active",
+      "q": "Buying the Study Guide is not _______ — every student must purchase one.",
+      "opts": [
+        "optional",
+        "valid",
+        "valuable",
+        "suitable"
+      ],
+      "a": 0,
+      "target": "Buying the Study Guide is not optional — every student must purchase one.",
+      "pos": "adj",
+      "vi": "tùy chọn, không bắt buộc",
+      "exp": "Mọi học viên đều phải mua → việc mua không phải là 'optional' (tùy chọn)."
+    },
+    {
+      "type": "active",
+      "q": "Smoking inside the hospital building is strictly _______.",
+      "opts": [
+        "forbidden",
+        "optional",
+        "ordinary",
+        "suitable"
+      ],
+      "a": 0,
+      "target": "Smoking inside the hospital building is strictly forbidden.",
+      "pos": "adj",
+      "vi": "bị cấm",
+      "exp": "'Forbidden' = 'not allowed / mustn't' (bị cấm)."
+    },
+    {
+      "type": "active",
+      "q": "All passengers are _______ to show a valid passport before boarding.",
+      "opts": [
+        "required",
+        "optional",
+        "forbidden",
+        "delayed"
+      ],
+      "a": 0,
+      "target": "All passengers are required to show a valid passport before boarding.",
+      "pos": "phr",
+      "vi": "bắt buộc phải",
+      "exp": "'be required to' = 'must / have to' (được yêu cầu, bắt buộc phải)."
+    },
+    {
+      "type": "active",
+      "q": "Please read all the exam _______ carefully before the test day.",
+      "opts": [
+        "regulations",
+        "refreshments",
+        "intervals",
+        "modules"
+      ],
+      "a": 0,
+      "target": "Please read all the exam regulations carefully before the test day.",
+      "pos": "n",
+      "vi": "các quy định, nội quy",
+      "exp": "'Exam regulations' là nội quy phòng thi."
+    },
+    {
+      "type": "active",
+      "q": "You shouldn't bring anything _______ to the test because bags must stay outside.",
+      "opts": [
+        "valuable",
+        "optional",
+        "ordinary",
+        "forbidden"
+      ],
+      "a": 0,
+      "target": "You shouldn't bring anything valuable to the test because bags must stay outside.",
+      "pos": "adj",
+      "vi": "có giá trị, đắt tiền",
+      "exp": "Túi phải để ngoài phòng thi nên không nên mang đồ 'valuable' (có giá trị)."
+    },
+    {
+      "type": "active",
+      "q": "Before the test ends, you have to transfer your answers to the _______.",
+      "opts": [
+        "answer sheet",
+        "delivery fee",
+        "tap water",
+        "study guide"
+      ],
+      "a": 0,
+      "target": "Before the test ends, you have to transfer your answers to the answer sheet.",
+      "pos": "n.phr",
+      "vi": "phiếu trả lời",
+      "exp": "'Transfer answers to the answer sheet' là chép đáp án sang phiếu trả lời."
+    },
+    {
+      "type": "active",
+      "q": "If you need to leave the exam room, you must ask the _______ first.",
+      "opts": [
+        "supervisor",
+        "candidate",
+        "campus",
+        "deadline"
+      ],
+      "a": 0,
+      "target": "If you need to leave the exam room, you must ask the supervisor first.",
+      "pos": "n",
+      "vi": "giám thị coi thi",
+      "exp": "'Supervisor' là giám thị coi thi / người giám sát."
+    },
+    {
+      "type": "active",
+      "q": "You should plan your study schedule carefully if you have a strict _______.",
+      "opts": [
+        "deadline",
+        "certificate",
+        "interval",
+        "passport"
+      ],
+      "a": 0,
+      "target": "You should plan your study schedule carefully if you have a strict deadline.",
+      "pos": "n",
+      "vi": "hạn chót",
+      "exp": "'Deadline' là hạn chót hoàn thành công việc/khóa học."
+    },
+    {
+      "type": "active",
+      "q": "In some tourist areas, you shouldn't drink _______ — buy bottled water instead.",
+      "opts": [
+        "tap water",
+        "refreshments",
+        "answer sheet",
+        "equipment"
+      ],
+      "a": 0,
+      "target": "In some tourist areas, you shouldn't drink tap water — buy bottled water instead.",
+      "pos": "n.phr",
+      "vi": "nước máy từ vòi",
+      "exp": "'Tap water' là nước máy từ vòi (đối lập với 'bottled water')."
+    },
+    {
+      "type": "passive",
+      "q": "We mustn't take any modern _______ like phones or CD players into the castle.",
+      "opts": [
+        "equipment",
+        "equipments",
+        "candidates",
+        "deadlines"
+      ],
+      "a": 0,
+      "target": "We mustn't take any modern equipment like phones or CD players into the castle.",
+      "pos": "n",
+      "vi": "thiết bị, dụng cụ",
+      "exp": "'Equipment' là danh từ không đếm được nên không bao giờ thêm '-s'."
+    },
+    {
+      "type": "passive",
+      "q": "Students who serve _______ during the concert break get a free ticket.",
+      "opts": [
+        "refreshments",
+        "regulations",
+        "certificates",
+        "supervisors"
+      ],
+      "a": 0,
+      "target": "Students who serve refreshments during the concert break get a free ticket.",
+      "pos": "n",
+      "vi": "đồ ăn nhẹ và thức uống",
+      "exp": "'Serve refreshments' là phục vụ đồ ăn nhẹ và nước uống."
+    },
+    {
+      "type": "passive",
+      "q": "The online lessons are the same as our normal classes on _______.",
+      "opts": [
+        "campus",
+        "interval",
+        "pocket",
+        "module"
+      ],
+      "a": 0,
+      "target": "The online lessons are the same as our normal classes on campus.",
+      "pos": "n",
+      "vi": "khuôn viên trường đại học",
+      "exp": "'On campus' là học trực tiếp tại khuôn viên trường đại học."
+    },
+    {
+      "type": "passive",
+      "q": "Before the exam starts, you must show your passport to _______ who you are.",
+      "opts": [
+        "prove",
+        "delay",
+        "charge",
+        "borrow"
+      ],
+      "a": 0,
+      "target": "Before the exam starts, you must show your passport to prove who you are.",
+      "pos": "v",
+      "vi": "chứng minh",
+      "exp": "'Prove who you are' nghĩa là chứng minh danh tính của bạn."
+    },
+    {
+      "type": "passive",
+      "q": "This book might be too difficult, so it may not be _______ for young children.",
+      "opts": [
+        "suitable",
+        "valid",
+        "valuable",
+        "ordinary"
+      ],
+      "a": 0,
+      "target": "This book might be too difficult, so it may not be suitable for young children.",
+      "pos": "adj",
+      "vi": "phù hợp, thích hợp",
+      "exp": "'Suitable for' nghĩa là phù hợp với ai."
+    },
+    {
+      "type": "passive",
+      "q": "You must finish each _______ in a maximum of four weeks.",
+      "opts": [
+        "module",
+        "interval",
+        "campus",
+        "supervisor"
+      ],
+      "a": 0,
+      "target": "You must finish each module in a maximum of four weeks.",
+      "pos": "n",
+      "vi": "học phần, chương học",
+      "exp": "'Module' là một học phần / chương học trong khóa học."
+    }
+  ],
+  "localDict": {
+    "necessary": [
+      "adj",
+      "cần thiết"
+    ],
+    "required": [
+      "adj",
+      "bắt buộc, được yêu cầu"
+    ],
+    "allowed": [
+      "adj",
+      "được phép"
+    ],
+    "forbidden": [
+      "adj",
+      "bị cấm"
+    ],
+    "optional": [
+      "adj",
+      "tùy chọn, không bắt buộc"
+    ],
+    "regulations": [
+      "n",
+      "nội quy, quy định"
+    ],
+    "against the rules": [
+      "phr",
+      "vi phạm nội quy"
+    ],
+    "suitable": [
+      "adj",
+      "phù hợp, thích hợp"
+    ],
+    "valid": [
+      "adj",
+      "còn hiệu lực, hợp lệ"
+    ],
+    "valuable": [
+      "adj",
+      "có giá trị, đắt tiền"
+    ],
+    "candidate": [
+      "n",
+      "thí sinh dự thi"
+    ],
+    "supervisor": [
+      "n",
+      "giám thị coi thi"
+    ],
+    "answer sheet": [
+      "n.phr",
+      "phiếu trả lời"
+    ],
+    "deadline": [
+      "n",
+      "hạn chót"
+    ],
+    "certificate": [
+      "n",
+      "chứng chỉ, bằng cấp"
+    ],
+    "tap water": [
+      "n.phr",
+      "nước máy từ vòi"
+    ],
+    "equipment": [
+      "n",
+      "thiết bị (không đếm được)"
+    ],
+    "ordinary": [
+      "adj",
+      "bình thường"
+    ],
+    "refreshments": [
+      "n",
+      "đồ ăn nhẹ và nước uống"
+    ],
+    "interval": [
+      "n",
+      "giờ giải lao giữa buổi diễn"
+    ],
+    "campus": [
+      "n",
+      "khuôn viên trường đại học"
+    ],
+    "module": [
+      "n",
+      "học phần, chương học"
+    ],
+    "delivery fee": [
+      "n.phr",
+      "phí vận chuyển"
+    ],
+    "prove": [
+      "v",
+      "chứng minh"
+    ],
+    "delay": [
+      "v",
+      "làm chậm trễ"
+    ],
+    "transfer": [
+      "v",
+      "chép / chuyển sang"
+    ],
+    "accept": [
+      "v",
+      "chấp nhận"
+    ],
+    "charge": [
+      "v",
+      "tính phí"
+    ],
+    "pills": [
+      "n",
+      "viên thuốc uống"
+    ],
+    "needn't": [
+      "modal",
+      "không cần thiết (= don't have to)"
+    ],
+    "reality tv": [
+      "n.phr",
+      "truyền hình thực tế"
+    ],
+    "pocket": [
+      "n",
+      "túi quần / áo"
+    ],
+    "towel": [
+      "n",
+      "khăn tắm"
+    ]
+  }
+}
