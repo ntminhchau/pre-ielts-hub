@@ -246,10 +246,10 @@ function renderStructuredSlide(s, ctx) {
       ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       <div class="pd-grid" id="${prefix}_pdGrid">
         <div class="pd-col">
-          ${pairs.map(p => `<button class="pd-item col-a" type="button" data-side="A" data-key="${esc(p.bKey)}" data-id="${p.id}" onclick="clickPD(this, '${prefix}')">${esc(p.a)}</button>`).join("")}
+          ${pairs.map(p => `<button class="pd-item col-a" style="user-select:text;" type="button" data-side="A" data-key="${esc(p.bKey)}" data-id="${p.id}" onclick="clickPD(this, '${prefix}')">${esc(p.a)}</button>`).join("")}
         </div>
         <div class="pd-col">
-          ${bSorted.map(p => `<button class="pd-item col-b" type="button" data-side="B" data-key="${esc(p.bKey)}" data-id="${p.id}" onclick="clickPD(this, '${prefix}')">${esc(p.b)}</button>`).join("")}
+          ${bSorted.map(p => `<button class="pd-item col-b" style="user-select:text;" type="button" data-side="B" data-key="${esc(p.bKey)}" data-id="${p.id}" onclick="clickPD(this, '${prefix}')">${esc(p.b)}</button>`).join("")}
         </div>
       </div>
       <div id="${prefix}_pdAns" style="font-size:0.9em; color:var(--green); font-weight:700; min-height:20px;"></div>
@@ -469,12 +469,13 @@ function renderStructuredSlide(s, ctx) {
           <button class="reveal-btn-sm amber" type="button" onclick="revealAllReading('${scopeId}', false)">Ẩn lại</button>
         </div>
       </div>
+      ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
       ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
       ${s.passageHtml ? `<div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
         <div class="split-left"><div class="passage-box">${s.passageHtml}</div></div>
         <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
-        <div class="split-right">${tblHtml}</div>
-      </div>` : `<div id="${scopeId}">${tblHtml}</div>`}
+        <div class="split-right">${tblHtml}${(s.glossary && s.glossary.length) ? `<div class="glossary-strip" style="margin-top:10px;"><strong class="gl-tag">GLOSSARY:</strong> ${renderGlossaryHtml(s.glossary)}</div>` : ""}</div>
+      </div>` : `<div id="${scopeId}">${tblHtml}${(s.glossary && s.glossary.length) ? `<div class="glossary-strip" style="margin-top:10px;"><strong class="gl-tag">GLOSSARY:</strong> ${renderGlossaryHtml(s.glossary)}</div>` : ""}</div>`}
     `;
   }
 
@@ -944,6 +945,7 @@ function revealAllReading(scopeId, show) {
 const pdPickState = {};
 const pdRegistry = {};
 function clickPD(btn, prefix) {
+  if (annotTool === "vocab") return;
   if (btn.classList.contains("matched")) return;
   const side = btn.dataset.side;
   if (!pdPickState[prefix]) pdPickState[prefix] = { A: null, B: null };
@@ -2135,7 +2137,7 @@ function pickHwMatrixOpt(secId, idx, val) {
 function syncAllInteractiveUiFromInputs() {
   HW_SECTIONS.forEach(sec => {
     const items = sec.items || [];
-    if (sec.type === "inline_choice") {
+    if (sec.type === "inline_choice" || sec.type === "cloze") {
       items.forEach((_, i) => {
         const inp = document.getElementById(`inp-${sec.id}-${i}`);
         const grp = document.getElementById(`icgrp-${sec.id}-${i}`);
@@ -2333,7 +2335,11 @@ function renderAllHomeworkSections() {
           const it = items[idx];
           const lblNum = it.label || nStr;
           if (it.opts && it.opts.length) {
-            return `<span class="cloze-num-tag">${esc(lblNum)}</span><input type="hidden" id="inp-${esc(sec.id)}-${idx}" value="" /><span class="ic-group" id="icgrp-${esc(sec.id)}-${idx}">${it.opts.map(o => `<button class="ic-opt" type="button" data-val="${esc(o)}" onclick="pickHwInlineOpt('${esc(sec.id)}', ${idx}, '${esc(o).replace(/'/g, "\\'")}')">${esc(o)}</button>`).join("")}</span>`;
+            if (it.opts.length <= 3) {
+              return `<span class="cloze-num-tag">${esc(lblNum)}</span><input type="hidden" id="inp-${esc(sec.id)}-${idx}" value="" /><span class="ic-group" id="icgrp-${esc(sec.id)}-${idx}">${it.opts.map(o => `<button class="ic-opt" type="button" data-val="${esc(o)}" onclick="pickHwInlineOpt('${esc(sec.id)}', ${idx}, '${esc(o).replace(/'/g, "\'")}')">${esc(o)}</button>`).join("")}</span>`;
+            }
+            const oHtml = `<option value="">-- (${lblNum}) --</option>` + it.opts.map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("");
+            return `<span class="cloze-num-tag">${esc(lblNum)}</span><select class="hw-sel cloze-sel" id="inp-${esc(sec.id)}-${idx}" onfocus="activeSlotMap['${esc(sec.id)}']=${idx}">${oHtml}</select>`;
           }
           return `<span class="cloze-num-tag">${esc(lblNum)}</span><input class="ans-inp cloze-inp" id="inp-${esc(sec.id)}-${idx}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${idx}" />`;
         });
@@ -2342,7 +2348,7 @@ function renderAllHomeworkSections() {
       const fbHtml = `<div class="cloze-fb-list">${items.map((it, i) => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>`).join("")}</div>`;
       bodyHtml = wrapSplitIfPassage(`${wordsBarHtml}<div class="cloze-body">${blocksHtml}</div>${fbHtml}`, 50);
 
-    } else if (sec.type === "inline_choice" || sec.type === "cloze") {
+    } else if (sec.type === "inline_choice") {
       const items = sec.items || [];
       const renderIcGrp = (it, i) => `
         <input type="hidden" id="inp-${esc(sec.id)}-${i}" value="" />
@@ -2382,6 +2388,7 @@ function renderAllHomeworkSections() {
             <span style="font-weight:700;">${esc(it.q || "")}</span>
             ${pickCnt > 1 ? `<span class="wc-pill">Chọn ${pickCnt} đáp án</span>` : ""}
           </div>
+          ${it.cardHtml ? `<div class="mcq-card-wrap" style="margin:7px 0 8px 32px;">${it.cardHtml}</div>` : ""}
           <div class="mcq-opts" id="mcqbox-${esc(sec.id)}-${i}">
             ${(it.opts || []).map((optText, oIdx) => {
               const mLet = String(optText).match(/^([A-H])[\.\)\s]+([\s\S]+)$/);
@@ -2998,6 +3005,7 @@ async function submitHomework(isTeacherReview = false) {
           const disp = it.display || (Array.isArray(it.ans) ? it.ans[0] : it.ans);
           showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, ok, numPrefix + disp, it.exp || "");
         }
+
         if (!sec.optional) { reqTotal++; if (ok) reqCorrect++; }
         else if (ok) bonusCorrect++;
       });
@@ -4395,7 +4403,7 @@ document.addEventListener("mouseup", (e) => {
 // Alt+Click single-word lookup anywhere (both Presenter & Homework!)
 document.addEventListener("click", (e) => {
   if (!e.altKey) return;
-  if (e.target && e.target.closest("input, textarea, select, button, #dictPopover, #vocabNotebookDrawer, #vocabQuizOverlay, .annot-toolbar, .pres-topbar, .top-bar")) return;
+  if (e.target && !e.target.closest(".pd-item, .ic-opt") && e.target.closest("input, textarea, select, button, #dictPopover, #vocabNotebookDrawer, #vocabQuizOverlay, .annot-toolbar, .pres-topbar, .top-bar")) return;
   const overlay = document.getElementById("presenterOverlay");
   const inPres = overlay && overlay.classList.contains("open");
   if (inPres && annotTool !== "cursor" && annotTool !== "vocab") return;
