@@ -26,48 +26,48 @@
       "pairs": [
         {
           "id": "p1",
-          "a": "Postcode",
-          "bKey": "A",
-          "b": "Chữ cái + Số (VD: SW1A 2AA)"
+          "a": "1. Postcode",
+          "bKey": "B",
+          "b": "B. Chữ cái + Số (VD: SW1A 2AA)"
         },
         {
           "id": "p2",
-          "a": "Contact number",
-          "bKey": "B",
-          "b": "Chuỗi chữ số (VD: 07911 482305)"
+          "a": "2. Contact number",
+          "bKey": "D",
+          "b": "D. Chuỗi chữ số (VD: 07911 482305)"
         },
         {
           "id": "p3",
-          "a": "Arrival date",
-          "bKey": "C",
-          "b": "Ngày + Tháng (VD: 12th March)"
+          "a": "3. Arrival date",
+          "bKey": "E",
+          "b": "E. Ngày + Tháng (VD: 12th March)"
         },
         {
           "id": "p4",
-          "a": "Monthly rent / Fee",
-          "bKey": "D",
-          "b": "Số tiền / Giá cả (VD: £420)"
+          "a": "4. Monthly rent / Fee",
+          "bKey": "A",
+          "b": "A. Số tiền / Giá cả (VD: £420)"
         },
         {
           "id": "p5",
-          "a": "Surname / Street name",
-          "bKey": "E",
-          "b": "Tên riêng được đánh vần (VD: B-A-R-K-E-R)"
+          "a": "5. Surname / Street name",
+          "bKey": "F",
+          "b": "F. Tên riêng được đánh vần (VD: B-A-R-K-E-R)"
         },
         {
           "id": "p6",
-          "a": "Pick-up time",
-          "bKey": "F",
-          "b": "Giờ giấc (VD: 9.15 a.m.)"
+          "a": "6. Pick-up time",
+          "bKey": "C",
+          "b": "C. Giờ giấc (VD: 9.15 a.m.)"
         }
       ],
       "bOrder": [
-        "D",
         "A",
-        "F",
         "B",
         "C",
-        "E"
+        "D",
+        "E",
+        "F"
       ]
     },
     {
@@ -279,51 +279,6 @@
         }
       ],
       "transcriptHtml": "<p><b>Receptionist:</b> Silver Tulip Hotel. Good afternoon. How can I help you?<br><b>Edward:</b> Ah, yes. Good afternoon. I'd like to book a room for next Friday.<br><b>Receptionist:</b> Certainly, sir. How many nights will you be staying?<br><b>Edward:</b> Just one, please.<br><b>Receptionist:</b> And would you like a single or double room?<br><b>Edward:</b> A double room, please.<br><b>Receptionist:</b> A double room. And would you like twin beds or a king-sized bed?<br><b>Edward:</b> A <b>king-sized bed</b>, please.<br><b>Receptionist:</b> Could I have your name, please?<br><b>Edward:</b> Yes, it's <b>Edward Francis</b>.<br><b>Receptionist:</b> Is that F-R-A-N-C-E-S?<br><b>Edward:</b> No. It's F-R-A-N-C-I-S.<br><b>Receptionist:</b> And your home address please, sir.<br><b>Edward:</b> Yes, it's <b>23 Cypress</b> Avenue, Cambridge.<br><b>Receptionist:</b> Is that C-Y-P-R-U-S?<br><b>Edward:</b> No. C-Y-P-R-E-S-S. Like the tree.<br><b>Receptionist:</b> Oh, I see. And your postcode is?<br><b>Edward:</b> <b>CB3 9NF</b>.<br><b>Receptionist:</b> We can reserve a parking space for you. Are you coming by car?<br><b>Edward:</b> Actually, I'll be taking a <b>taxi</b> from the station.<br><b>Receptionist:</b> And one last question: would you like dinner and breakfast?<br><b>Edward:</b> No dinner, thank you. But I'd like <b>breakfast</b>.<br><b>Receptionist:</b> Just breakfast. So, to confirm, you're arriving on <b>Friday 16th April</b> and leaving on Saturday 17th.<br><b>Edward:</b> That's right. Thank you very much.</p>"
-    },
-    {
-      "id": "s7",
-      "navTitle": "7. Practice 4",
-      "title": "Practice 4: Day Trip to Gulum (Notes)",
-      "badge": "Note Completion",
-      "type": "cloze_slide",
-      "direction": "You will hear a tour guide talking about arrangements for a day trip to Gulum. Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
-      "audio": "audio/10-listening-form-notes/s7.mp3",
-      "blocks": [
-        "<b>DAY TRIP TO GULUM</b>",
-        "• Bus leaves at: {{1}} a.m.",
-        "• Meet before trip at: hotel {{2}}",
-        "• First stop: ruin of a {{3}}",
-        "• Lunch at: The {{4}} Restaurant",
-        "• Afternoon activity: {{5}} or beach volleyball",
-        "• Bring: {{6}}"
-      ],
-      "items": [
-        {
-          "num": 1,
-          "ans": "8.15"
-        },
-        {
-          "num": 2,
-          "ans": "entrance"
-        },
-        {
-          "num": 3,
-          "ans": "palace"
-        },
-        {
-          "num": 4,
-          "ans": "Wakizi"
-        },
-        {
-          "num": 5,
-          "ans": "diving"
-        },
-        {
-          "num": 6,
-          "ans": "sun-cream / sun cream"
-        }
-      ],
-      "transcriptHtml": "<p><b>Guide:</b> Good morning. You've all booked the trip to Gulum tomorrow, and I'd like to explain the arrangements for what will be a great day out.<br>We're meeting at eight o'clock in the morning as the bus will go at exactly <b>quarter past eight (8.15)</b>. This is instead of the usual departure time of eight thirty. To get on the bus, please meet at the <b>entrance</b> to the hotel rather than at the reception desk, which gets quite crowded in the mornings.<br>Our first stop will be at a magnificent ruin just outside Gulum. It used to be a <b>palace</b>. Afterwards we'll drive on to the <b>Wakizi</b> Restaurant on the Gulum River for lunch. That's spelt W-A-K-I-Z-I.<br>In the afternoon, we'll stop at Gulum beach where there's a choice of activities to do. One option is to go <b>diving</b>, or join a beach volleyball competition. Sailing isn't possible due to the lack of wind.<br>We'll provide towels and beach chairs, but please don't forget the <b>sun-cream</b> as the temperatures are very high!</p>"
     }
   ],
   "vocabGroups": [
@@ -859,66 +814,6 @@
         ]
       },
       {
-        "id": "track-s7",
-        "title": "Class Practice 4: Day Trip to Gulum",
-        "scope": "class",
-        "audio": "audio/10-listening-form-notes/s7.mp3",
-        "isNumbered": true,
-        "sentences": [
-          {
-            "en": "Guide: Good morning. You've all booked the trip to Gulum tomorrow, and I'd like to explain the arrangements for what will be a great day out.",
-            "vi": "Hướng dẫn viên: Chào buổi sáng. Mọi người đều đã đặt chuyến đi Gulum ngày mai, và tôi muốn phổ biến lịch trình cho một ngày tuyệt vời.",
-            "vocab": [
-              "arrangements: sự sắp xếp, lịch trình"
-            ]
-          },
-          {
-            "en": "Guide: We're meeting at eight o'clock in the morning as the bus will go at exactly quarter past eight. This is instead of the usual departure time of eight thirty.",
-            "vi": "Hướng dẫn viên: Chúng ta tập trung lúc 8 giờ sáng vì xe buýt sẽ chạy đúng 8:15, thay vì giờ khởi hành thường lệ là 8:30.",
-            "vocab": [
-              "quarter past eight: 8 giờ 15",
-              "departure time: giờ khởi hành"
-            ]
-          },
-          {
-            "en": "Guide: To get on the bus, please meet at the entrance to the hotel rather than at the reception desk, which gets quite crowded in the mornings.",
-            "vi": "Hướng dẫn viên: Để lên xe, vui lòng tập trung ở cổng khách sạn thay vì quầy lễ tân vốn khá đông vào buổi sáng.",
-            "vocab": [
-              "entrance: lối vào, cổng"
-            ]
-          },
-          {
-            "en": "Guide: Our first stop will be at a magnificent ruin just outside Gulum. It used to be a palace.",
-            "vi": "Hướng dẫn viên: Điểm dừng đầu tiên là một phế tích tráng lệ ngay ngoại ô Gulum. Nơi đây từng là một cung điện.",
-            "vocab": [
-              "ruin: phế tích",
-              "palace: cung điện"
-            ]
-          },
-          {
-            "en": "Guide: Afterwards we'll drive on to the Wakizi Restaurant on the Gulum River for lunch. That's spelt W-A-K-I-Z-I, by the way.",
-            "vi": "Hướng dẫn viên: Sau đó chúng ta sẽ đến Nhà hàng Wakizi bên sông Gulum ăn trưa. Đánh vần là W-A-K-I-Z-I nhé.",
-            "vocab": []
-          },
-          {
-            "en": "Guide: In the afternoon, we'll stop at Gulum beach where there's a choice of activities to do. One option is to go diving, or join a beach volleyball competition. Sailing isn't possible due to the lack of wind.",
-            "vi": "Hướng dẫn viên: Buổi chiều chúng ta dừng ở bãi biển Gulum với nhiều hoạt động: lặn biển hoặc thi bóng chuyền bãi biển. Không thể chèo thuyền buồm vì thiếu gió.",
-            "vocab": [
-              "diving: lặn biển",
-              "lack of wind: thiếu gió"
-            ]
-          },
-          {
-            "en": "Guide: We'll provide towels and beach chairs, but please don't forget the sun-cream as the temperatures are very high.",
-            "vi": "Hướng dẫn viên: Chúng tôi cung cấp khăn tắm và ghế bãi biển, nhưng đừng quên mang kem chống nắng vì nhiệt độ rất cao nhé.",
-            "vocab": [
-              "provide: cung cấp",
-              "sun-cream: kem chống nắng"
-            ]
-          }
-        ]
-      },
-      {
         "id": "track-hw1",
         "title": "Homework 1: Hotel Reservation Form",
         "scope": "hw",
@@ -1253,7 +1148,67 @@
       },
       {
         "id": "track-hw5",
-        "title": "Homework 5 ★: Rented Properties",
+        "title": "Homework 5: Day Trip to Gulum",
+        "scope": "hw",
+        "audio": "audio/10-listening-form-notes/s7.mp3",
+        "isNumbered": true,
+        "sentences": [
+          {
+            "en": "Guide: Good morning. You've all booked the trip to Gulum tomorrow, and I'd like to explain the arrangements for what will be a great day out.",
+            "vi": "Hướng dẫn viên: Chào buổi sáng. Mọi người đều đã đặt chuyến đi Gulum ngày mai, và tôi muốn phổ biến lịch trình cho một ngày tuyệt vời.",
+            "vocab": [
+              "arrangements: sự sắp xếp, lịch trình"
+            ]
+          },
+          {
+            "en": "Guide: We're meeting at eight o'clock in the morning as the bus will go at exactly quarter past eight. This is instead of the usual departure time of eight thirty.",
+            "vi": "Hướng dẫn viên: Chúng ta tập trung lúc 8 giờ sáng vì xe buýt sẽ chạy đúng 8:15, thay vì giờ khởi hành thường lệ là 8:30.",
+            "vocab": [
+              "quarter past eight: 8 giờ 15",
+              "departure time: giờ khởi hành"
+            ]
+          },
+          {
+            "en": "Guide: To get on the bus, please meet at the entrance to the hotel rather than at the reception desk, which gets quite crowded in the mornings.",
+            "vi": "Hướng dẫn viên: Để lên xe, vui lòng tập trung ở cổng khách sạn thay vì quầy lễ tân vốn khá đông vào buổi sáng.",
+            "vocab": [
+              "entrance: lối vào, cổng"
+            ]
+          },
+          {
+            "en": "Guide: Our first stop will be at a magnificent ruin just outside Gulum. It used to be a palace.",
+            "vi": "Hướng dẫn viên: Điểm dừng đầu tiên là một phế tích tráng lệ ngay ngoại ô Gulum. Nơi đây từng là một cung điện.",
+            "vocab": [
+              "ruin: phế tích",
+              "palace: cung điện"
+            ]
+          },
+          {
+            "en": "Guide: Afterwards we'll drive on to the Wakizi Restaurant on the Gulum River for lunch. That's spelt W-A-K-I-Z-I, by the way.",
+            "vi": "Hướng dẫn viên: Sau đó chúng ta sẽ đến Nhà hàng Wakizi bên sông Gulum ăn trưa. Đánh vần là W-A-K-I-Z-I nhé.",
+            "vocab": []
+          },
+          {
+            "en": "Guide: In the afternoon, we'll stop at Gulum beach where there's a choice of activities to do. One option is to go diving, or join a beach volleyball competition. Sailing isn't possible due to the lack of wind.",
+            "vi": "Hướng dẫn viên: Buổi chiều chúng ta dừng ở bãi biển Gulum với nhiều hoạt động: lặn biển hoặc thi bóng chuyền bãi biển. Không thể chèo thuyền buồm vì thiếu gió.",
+            "vocab": [
+              "diving: lặn biển",
+              "lack of wind: thiếu gió"
+            ]
+          },
+          {
+            "en": "Guide: We'll provide towels and beach chairs, but please don't forget the sun-cream as the temperatures are very high.",
+            "vi": "Hướng dẫn viên: Chúng tôi cung cấp khăn tắm và ghế bãi biển, nhưng đừng quên mang kem chống nắng vì nhiệt độ rất cao nhé.",
+            "vocab": [
+              "provide: cung cấp",
+              "sun-cream: kem chống nắng"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-hw6",
+        "title": "Homework 6 ★: Rented Properties",
         "scope": "hw",
         "audio": "audio/10-listening-form-notes/hw5.mp3",
         "isNumbered": true,
@@ -1394,8 +1349,8 @@
         ]
       },
       {
-        "id": "track-hw6",
-        "title": "Homework 6 ★: The Maker of Cartoon Films",
+        "id": "track-hw7",
+        "title": "Homework 7 ★: The Maker of Cartoon Films",
         "scope": "hw",
         "audio": "audio/10-listening-form-notes/hw6.mp3",
         "isNumbered": true,
@@ -1760,13 +1715,99 @@
     },
     {
       "id": "hw5",
-      "shortLabel": "HW 5 ★",
+      "shortLabel": "HW 5",
+      "optional": false,
+      "type": "cloze",
+      "title": "Homework 5: Day Trip to Gulum (Notes)",
+      "direction": "You will hear a tour guide talking about arrangements for a day trip to Gulum. Complete the notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
+      "audio": "audio/10-listening-form-notes/s7.mp3",
+      "linkedTrackId": "track-hw5",
+      "blocks": [
+        "<b>DAY TRIP TO GULUM</b>",
+        "• Bus leaves at: {{1}} a.m.",
+        "• Meet before trip at: hotel {{2}}",
+        "• First stop: ruin of a {{3}}",
+        "• Lunch at: The {{4}} Restaurant",
+        "• Afternoon activity: {{5}} or beach volleyball",
+        "• Bring: {{6}}"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "ans": [
+            "8.15",
+            "8:15"
+          ],
+          "display": "8.15",
+          "exp": "Xe buýt chạy đúng 'quarter past eight' (8.15). Bẫy: 8.00 là giờ tập trung, 8.30 là giờ khởi hành thường lệ."
+        },
+        {
+          "num": 2,
+          "ans": [
+            "entrance"
+          ],
+          "display": "entrance",
+          "exp": "Hướng dẫn viên dặn tập trung ở cổng khách sạn ('entrance to the hotel') thay vì quầy lễ tân ('reception desk')."
+        },
+        {
+          "num": 3,
+          "ans": [
+            "palace"
+          ],
+          "display": "palace",
+          "exp": "Điểm dừng đầu tiên là phế tích từng là một cung điện ('It used to be a palace')."
+        },
+        {
+          "num": 4,
+          "ans": [
+            "Wakizi"
+          ],
+          "display": "Wakizi",
+          "exp": "Hướng dẫn viên đánh vần tên nhà hàng ăn trưa: W-A-K-I-Z-I."
+        },
+        {
+          "num": 5,
+          "ans": [
+            "diving"
+          ],
+          "display": "diving",
+          "exp": "Hoạt động buổi chiều là 'diving' (lặn biển) hoặc bóng chuyền bãi biển. Bẫy: 'sailing' không chơi được do thiếu gió."
+        },
+        {
+          "num": 6,
+          "ans": [
+            "sun-cream",
+            "sun cream",
+            "suncream"
+          ],
+          "display": "sun-cream",
+          "exp": "Hướng dẫn viên dặn đừng quên mang kem chống nắng ('sun-cream'). Bẫy: khăn tắm và ghế bãi biển đã được cung cấp sẵn."
+        }
+      ],
+      "glossary": [
+        [
+          "arrangements (n)",
+          "sự sắp xếp, lịch trình chuyến đi"
+        ],
+        [
+          "ruin (n)",
+          "phế tích, tàn tích cổ"
+        ],
+        [
+          "beach volleyball (n.phr)",
+          "bóng chuyền bãi biển"
+        ]
+      ]
+    },
+    {
+      "id": "hw6",
+      "shortLabel": "HW 6 ★",
       "optional": true,
       "type": "cloze",
-      "title": "Homework 5 ★: Rented Properties (Form & Table)",
+      "title": "Homework 6 ★: Rented Properties (Form & Table)",
       "direction": "You will hear a student talking to an estate agent about renting a house. Complete the customer form and property notes below.<br>Write <b>ONE WORD AND/OR A NUMBER</b> for each answer.",
       "audio": "audio/10-listening-form-notes/hw5.mp3",
-      "linkedTrackId": "track-hw5",
+      "linkedTrackId": "track-hw6",
       "blocks": [
         "<b>Part 1: Rented Properties Customer's Requirements</b>",
         "<b>Name:</b> Steven Godfrey &nbsp;&nbsp;|&nbsp;&nbsp; <b>No. of bedrooms:</b> 4",
@@ -1872,14 +1913,14 @@
       ]
     },
     {
-      "id": "hw6",
-      "shortLabel": "HW 6 ★",
+      "id": "hw7",
+      "shortLabel": "HW 7 ★",
       "optional": true,
       "type": "listening_gap",
-      "title": "Homework 6 ★: The Maker of Cartoon Films",
+      "title": "Homework 7 ★: The Maker of Cartoon Films",
       "direction": "You will hear a woman called Kelly Robinson talking about her work as a maker of cartoon films. Complete the notes below.<br>Write <b>NO MORE THAN TWO WORDS AND/OR A NUMBER</b> for each answer.",
       "audio": "audio/10-listening-form-notes/hw6.mp3",
-      "linkedTrackId": "track-hw6",
+      "linkedTrackId": "track-hw7",
       "items": [
         {
           "pre": "Kelly did a degree in",
