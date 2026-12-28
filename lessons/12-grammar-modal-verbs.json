@@ -332,7 +332,7 @@
           "không cần thiết (= don't have to)"
         ]
       ],
-      "transcriptHtml": "<p><b>Rosie:</b> Mum... Mum... You'll never guess. I'm going to be on TV!<br><b>Mum:</b> Really?<br><b>Rosie:</b> Yes. A few weeks ago the local TV station had a big advert outside for people to appear on a programme called 'Life in the Castle'. We live together in a castle in Scotland for a week and pretend it's hundreds of years ago. We <b>have to look after the animals</b> and things like that.<br><b>Mum:</b> Well, I'm not sure about this. Who are the other people?<br><b>Rosie:</b> Oh, we're all ordinary people. We <b>don't have to be good at acting</b> or anything like that.<br><b>Mum:</b> Are you allowed to phone me?<br><b>Rosie:</b> No, we <b>mustn't use mobile phones</b>. And we <b>mustn't take modern equipment</b> with us like CD players. There's no electricity anyway. But we <b>have to wear a microphone</b> all the time for the TV programme.<br><b>Mum:</b> You ought to take a diary so you can write down what happens. Or you could take some books.<br><b>Rosie:</b> No diary, no books — that's not allowed either. And we <b>don't have to take our own clothes</b> because they give us those.<br><b>Mum:</b> Do you need to take any food with you?<br><b>Rosie:</b> They give us food, but we <b>have to cook the meals</b>.<br><b>Mum:</b> Well, you must read the letter carefully and check the details. And if you don't like it there?<br><b>Rosie:</b> We <b>needn't stay there</b> if we don't like it. But I will like it!</p>"
+      "transcriptHtml": "<p><b>Rosie:</b> Mum ... Mum ... You'll never guess. I'm going to be on TV.<br><b>Mum:</b> Really?<br><b>Rosie:</b> Yes. A few weeks ago the local TV station had a big advert outside for people to appear on a programme called 'Life in The Castle'.<br><b>Mum:</b> What castle?<br><b>Rosie:</b> Oh, it's in Scotland somewhere. The idea is that a group of people go and live together there for a week and they're filmed. You know ...<br><b>Mum:</b> You mean it's one of these reality TV programmes?<br><b>Rosie:</b> Yes. That's right. We live together in the castle and pretend it's hundreds of years ago. We <b>have to look after the animals</b> and things like that.<br><b>Mum:</b> Well, I'm not sure about this. Who are the other people?<br><b>Rosie:</b> Oh, we're all ordinary people. We <b>don't have to be good at acting</b> or anything like that.<br><b>Mum:</b> I see, but how were you chosen?<br><b>Rosie:</b> Well, when I saw the advert I went in and talked to them and then I forgot about it. But I've just had a letter.<br><b>Mum:</b> So you're going to live in the castle ...<br><b>Rosie:</b> ... for a week. Oh, I'm so excited. But there are lots of rules about what we must and mustn't do.<br><b>Mum:</b> Are you allowed to phone me?<br><b>Rosie:</b> No we <b>mustn't use mobile phones</b>.<br><b>Mum:</b> That'll be difficult for you.<br><b>Rosie:</b> I know. And we <b>mustn't take modern equipment</b> with us like CD players. There's no electricity anyway. But we <b>have to wear a microphone</b> all the time for the TV programme.<br><b>Mum:</b> So, no mobile you said. You ought to take a diary so you can write down what happens.<br><b>Rosie:</b> That's not allowed either.<br><b>Mum:</b> Well, it'll be boring. You could take some books.<br><b>Rosie:</b> No books. And we <b>don't have to take our own clothes</b> because they give us those. I expect they'll be horrible.<br><b>Mum:</b> Do you need to take any food with you?<br><b>Rosie:</b> They give us food because we can't grow it all like they did hundreds of years ago but we <b>have to cook the meals</b>.<br><b>Mum:</b> Why don't you cook me a meal tonight as practice?<br><b>Rosie:</b> OK. I should learn to cook I suppose.<br><b>Mum:</b> Well, you must read the letter carefully and check the details. You shouldn't sign anything until you've done that.<br><b>Rosie:</b> I have read it Mum.<br><b>Mum:</b> And if you don't like it there?<br><b>Rosie:</b> We <b>needn't stay there</b> if we don't like it. But I will like it!<br><b>Mum:</b> And I suppose ... I shouldn't worry so much.<br><b>Rosie:</b> No, I'll be fine. You really needn't worry. I must phone my friends and tell them.<br><b>Mum:</b> Just a minute.</p>"
     },
     {
       "id": "s7",
@@ -340,7 +340,7 @@
       "title": "Practice 4: IELTS Paraphrase Match",
       "badge": "IELTS Skill",
       "type": "paraphrase_match",
-      "direction": "Trong IELTS Reading &amp; Listening, đề rất hay đổi qua lại giữa <b>cụm từ diễn giải</b> và <b>Modal Verbs</b>. Ghép mỗi cụm ở <b>Cột A</b> với Modal tương ứng ở <b>Cột B</b>. <i>(Bấm <b>Alt+Click</b> hoặc bôi đen từ bên dưới để tra &amp; lưu vào Sổ từ vựng)</i>",
+      "direction": "Trong IELTS Reading &amp; Listening, đề rất hay đổi qua lại giữa <b>cụm từ diễn giải</b> và <b>Modal Verbs</b>. Ghép mỗi cụm ở <b>Cột A</b> với Modal tương ứng ở <b>Cột B</b>.",
       "pairs": [
         {
           "id": "p1",
@@ -387,7 +387,7 @@
         "F",
         "C"
       ],
-      "extraLabel": "Từ khóa cần nhớ (bôi đen tra từ):",
+      "extraLabel": "Từ khóa cần nhớ:",
       "extraWords": [
         "necessary (cần thiết)",
         "required (bắt buộc)",
@@ -405,7 +405,7 @@
       "type": "tfng_slide",
       "leftPct": 54,
       "direction": "Đọc đoạn bài mẫu <b>IELTS Writing Task 2</b> bên trái (chú ý cách tác giả dùng <i>should, shouldn't have to, can, could</i> để nêu quan điểm &amp; lời khuyên), sau đó xác định 5 câu sau là <b>TRUE</b>, <b>FALSE</b> hay <b>NOT GIVEN</b>.",
-      "passageHtml": "<div style='background:#fdf0ed; border-left:4px solid #a61c00; padding:8px 11px; border-radius:6px; margin-bottom:10px; font-size:0.95em;'><b>Writing Task 2 Question:</b> <i>Should governments pay for childcare, or should it be the responsibility of the family?</i></div><p>In my opinion, <span class='ev-span' data-ev='e3'>the government <b>should</b> provide free childcare for everyone who needs it. Families <b>shouldn't have to</b> spend their money on nurseries</span> so parents <b>can</b> go to work. Working people pay a lot of tax in this country, so <span class='ev-span' data-ev='e2'>the government <b>should</b> use it to fund nurseries and encourage more people to go to work.</span></p><p>Governments <b>should</b> stop complaining about unemployment and start helping parents keep their jobs after they have children. <span class='ev-span' data-ev='e4'>Schools <b>should</b> train young people to look after children as part of their education</span>, and students <b>can</b> also do volunteer work in nurseries during the school holidays. <span class='ev-span' data-ev='e5'>Then they <b>could</b> use this work experience to help them find jobs when they leave school.</span></p>",
+      "passageHtml": "<div style='background:#fdf0ed; border-left:4px solid #a61c00; padding:8px 11px; border-radius:6px; margin-bottom:10px; font-size:0.95em;'><b>Writing Task 2 Question:</b> <i>Should governments pay for childcare, or should it be the responsibility of the family?</i></div><p>In my opinion, <span class='ev-span' data-ev='e2'>the government <b>should</b> provide free childcare for everyone who needs it. Families <b>shouldn't have to</b> spend their money on nurseries</span> so parents <b>can</b> go to work. Working people pay a lot of tax in this country, so <span class='ev-span' data-ev='e3'>the government <b>should</b> use it to fund nurseries and encourage more people to go to work.</span></p><p>Governments <b>should</b> stop complaining about unemployment and start helping parents keep their jobs after they have children. <span class='ev-span' data-ev='e4'>Schools <b>should</b> train young people to look after children as part of their education</span>, and students <b>can</b> also do volunteer work in nurseries during the school holidays. <span class='ev-span' data-ev='e5'>Then they <b>could</b> use this work experience to help them find jobs when they leave school.</span></p>",
       "items": [
         {
           "text": "In the writer's opinion, people should not have so many children.",
@@ -414,15 +414,15 @@
           "ev": ""
         },
         {
-          "text": "Government-funded nurseries would encourage more people to work.",
-          "ans": "TRUE",
-          "note": "Paraphrase: 'use it to fund nurseries and encourage more people to go to work'.",
-          "ev": "e2"
-        },
-        {
           "text": "Tax-payers should pay for their own childcare.",
           "ans": "FALSE",
           "note": "Ngược ý hoàn toàn! Bài viết nói 'Families shouldn't have to spend their money on nurseries' (không nên phải tự trả).",
+          "ev": "e2"
+        },
+        {
+          "text": "Government-funded nurseries would encourage more people to work.",
+          "ans": "TRUE",
+          "note": "Paraphrase: 'use it to fund nurseries and encourage more people to go to work'.",
           "ev": "e3"
         },
         {
@@ -691,8 +691,8 @@
         "isNumbered": true,
         "sentences": [
           {
-            "en": "Rosie: Mum... Mum... You'll never guess. I'm going to be on TV.",
-            "vi": "Rosie: Mẹ ơi... mẹ sẽ không đoán nổi đâu. Con sắp được lên TV rồi!",
+            "en": "Rosie: Mum ... Mum ... You'll never guess. I'm going to be on TV.",
+            "vi": "Rosie: Mẹ ơi... mẹ ơi... Mẹ sẽ không đoán nổi đâu. Con sắp được lên TV rồi!",
             "vocab": [
               "You'll never guess: Mẹ sẽ không đoán nổi đâu"
             ]
@@ -703,8 +703,8 @@
             "vocab": []
           },
           {
-            "en": "Rosie: Yes. A few weeks ago the local TV station had a big advert outside for people to appear on a programme called 'Life in the Castle'.",
-            "vi": "Rosie: Thật ạ. Vài tuần trước đài truyền hình địa phương đăng quảng cáo lớn tuyển người tham gia chương trình 'Cuộc sống trong lâu đài'.",
+            "en": "Rosie: Yes. A few weeks ago the local TV station had a big advert outside for people to appear on a programme called 'Life in The Castle'.",
+            "vi": "Rosie: Vâng. Vài tuần trước đài truyền hình địa phương đăng quảng cáo lớn bên ngoài tuyển người xuất hiện trong chương trình 'Life in The Castle'.",
             "vocab": [
               "advert: quảng cáo",
               "appear on: xuất hiện trên"
@@ -716,22 +716,22 @@
             "vocab": []
           },
           {
-            "en": "Rosie: Oh, it's in Scotland somewhere. The idea is that a group of people go and live together there for a week and they're filmed.",
-            "vi": "Rosie: Ở đâu đó tại Scotland ạ. Ý tưởng là một nhóm người đến sống chung trong lâu đài 1 tuần và được quay phim lại.",
+            "en": "Rosie: Oh, it's in Scotland somewhere. The idea is that a group of people go and live together there for a week and they're filmed. You know ...",
+            "vi": "Rosie: Ồ, ở đâu đó tại Scotland ạ. Ý tưởng là một nhóm người đến sống chung ở đó một tuần và được quay phim lại. Mẹ biết đấy...",
             "vocab": [
               "be filmed: được quay hình"
             ]
           },
           {
             "en": "Mum: You mean it's one of these reality TV programmes?",
-            "vi": "Mẹ: Ý con là chương trình truyền hình thực tế ấy hả?",
+            "vi": "Mẹ: Ý con là một trong mấy chương trình truyền hình thực tế ấy hả?",
             "vocab": [
-              "reality TV programme: truyền hình thực tế"
+              "reality TV programme: chương trình truyền hình thực tế"
             ]
           },
           {
             "en": "Rosie: Yes. That's right. We live together in the castle and pretend it's hundreds of years ago. We have to look after the animals and things like that.",
-            "vi": "Rosie: Đúng rồi ạ. Bọn con sống chung và giả như đang ở hàng trăm năm trước. Bọn con phải chăm sóc động vật và mấy việc tương tự.",
+            "vi": "Rosie: Vâng, đúng rồi ạ. Bọn con sống chung trong lâu đài và giả vờ như đang ở hàng trăm năm trước. Bọn con phải chăm sóc động vật và những việc tương tự.",
             "vocab": [
               "pretend: giả vờ",
               "look after: chăm sóc"
@@ -739,44 +739,90 @@
           },
           {
             "en": "Mum: Well, I'm not sure about this. Who are the other people?",
-            "vi": "Mẹ: Mẹ hơi lo đấy. Những người khác là ai?",
+            "vi": "Mẹ: Ừm, mẹ không chắc về chuyện này đâu. Những người khác là ai?",
             "vocab": []
           },
           {
             "en": "Rosie: Oh, we're all ordinary people. We don't have to be good at acting or anything like that.",
-            "vi": "Rosie: Toàn người bình thường thôi mẹ. Bọn con không cần phải giỏi diễn xuất gì đâu.",
+            "vi": "Rosie: Ồ, toàn người bình thường thôi mẹ. Bọn con không cần phải giỏi diễn xuất hay gì đâu.",
             "vocab": [
               "ordinary people: người bình thường",
               "good at acting: giỏi diễn xuất"
             ]
           },
           {
-            "en": "Mum: So you're going to live in the castle for a week. Are you allowed to phone me?",
-            "vi": "Mẹ: Vậy con sẽ ở lâu đài 1 tuần. Con có được phép gọi điện cho mẹ không?",
+            "en": "Mum: I see, but how were you chosen?",
+            "vi": "Mẹ: Mẹ hiểu rồi, nhưng sao con được chọn vậy?",
+            "vocab": [
+              "be chosen: được chọn"
+            ]
+          },
+          {
+            "en": "Rosie: Well, when I saw the advert I went in and talked to them and then I forgot about it. But I've just had a letter.",
+            "vi": "Rosie: À, lúc thấy quảng cáo con vào nói chuyện với họ rồi quên bẵng đi mất. Nhưng con vừa nhận được thư báo đấy.",
+            "vocab": []
+          },
+          {
+            "en": "Mum: So you're going to live in the castle ...",
+            "vi": "Mẹ: Vậy con sẽ sống trong lâu đài...",
+            "vocab": []
+          },
+          {
+            "en": "Rosie: ... for a week. Oh, I'm so excited. But there are lots of rules about what we must and mustn't do.",
+            "vi": "Rosie: ...trong một tuần ạ. Ôi, con hào hứng quá. Nhưng có rất nhiều quy định về những gì bọn con phải làm và bị cấm làm.",
+            "vocab": [
+              "rules: các quy định, nội quy"
+            ]
+          },
+          {
+            "en": "Mum: Are you allowed to phone me?",
+            "vi": "Mẹ: Con có được phép gọi điện cho mẹ không?",
             "vocab": [
               "be allowed to: được phép"
             ]
           },
           {
-            "en": "Rosie: No, we mustn't use mobile phones. And we mustn't take modern equipment with us like CD players. There's no electricity anyway. But we have to wear a microphone all the time for the TV programme.",
-            "vi": "Rosie: Không ạ, bọn con bị cấm dùng điện thoại di động. Và cũng không được mang thiết bị hiện đại như máy nghe đĩa CD. Đằng nào cũng chẳng có điện. Nhưng bọn con phải đeo micro suốt để quay chương trình.",
+            "en": "Rosie: No we mustn't use mobile phones.",
+            "vi": "Rosie: Không ạ, bọn con bị cấm dùng điện thoại di động.",
+            "vocab": []
+          },
+          {
+            "en": "Mum: That'll be difficult for you.",
+            "vi": "Mẹ: Chuyện đó sẽ khó cho con lắm đấy.",
+            "vocab": []
+          },
+          {
+            "en": "Rosie: I know. And we mustn't take modern equipment with us like CD players. There's no electricity anyway. But we have to wear a microphone all the time for the TV programme.",
+            "vi": "Rosie: Con biết mà. Và bọn con không được mang theo thiết bị hiện đại như máy nghe đĩa CD. Đằng nào cũng không có điện. Nhưng bọn con phải đeo micro suốt để quay chương trình TV.",
             "vocab": [
               "modern equipment: thiết bị hiện đại",
               "electricity: điện"
             ]
           },
           {
-            "en": "Mum: So, no mobile you said. You ought to take a diary so you can write down what happens. Or you could take some books.",
-            "vi": "Mẹ: Không điện thoại à. Con nên mang nhật ký để ghi chép lại, hoặc mang ít sách đi đọc.",
+            "en": "Mum: So, no mobile you said. You ought to take a diary so you can write down what happens.",
+            "vi": "Mẹ: Vậy con bảo không có điện thoại à. Con nên mang một cuốn nhật ký để ghi lại những gì diễn ra.",
             "vocab": [
-              "ought to: nên (= should)"
+              "ought to: nên (= should)",
+              "write down: ghi chép lại"
             ]
           },
           {
-            "en": "Rosie: That's not allowed either. No books. And we don't have to take our own clothes because they give us those. I expect they'll be horrible.",
-            "vi": "Rosie: Mấy thứ đó cũng bị cấm luôn mẹ. Không sách vở. Nhưng bọn con không cần mang quần áo riêng vì họ phát sẵn. Con đoán chắc xấu lắm.",
+            "en": "Rosie: That's not allowed either.",
+            "vi": "Rosie: Cái đó cũng không được phép luôn mẹ.",
+            "vocab": []
+          },
+          {
+            "en": "Mum: Well, it'll be boring. You could take some books.",
+            "vi": "Mẹ: Chà, thế thì chán lắm. Con có thể mang vài cuốn sách đi đọc.",
+            "vocab": []
+          },
+          {
+            "en": "Rosie: No books. And we don't have to take our own clothes because they give us those. I expect they'll be horrible.",
+            "vi": "Rosie: Không sách luôn ạ. Và bọn con không cần mang quần áo riêng vì họ phát sẵn. Con đoán chắc xấu kinh khủng.",
             "vocab": [
-              "own clothes: quần áo riêng"
+              "own clothes: quần áo riêng",
+              "horrible: khủng khiếp, xấu tệ"
             ]
           },
           {
@@ -785,25 +831,64 @@
             "vocab": []
           },
           {
-            "en": "Rosie: They give us food because we can't grow it all like they did hundreds of years ago, but we have to cook the meals.",
-            "vi": "Rosie: Họ phát đồ ăn vì bọn con không thể tự trồng hết như ngày xưa, nhưng bọn con phải tự nấu ăn.",
+            "en": "Rosie: They give us food because we can't grow it all like they did hundreds of years ago but we have to cook the meals.",
+            "vi": "Rosie: Họ phát đồ ăn vì bọn con không thể tự trồng hết như hàng trăm năm trước, nhưng bọn con phải tự nấu các bữa ăn.",
             "vocab": [
               "cook the meals: nấu các bữa ăn"
             ]
           },
           {
-            "en": "Mum: Well, you must read the letter carefully and check the details. You shouldn't sign anything until you've done that. And if you don't like it there?",
-            "vi": "Mẹ: Con phải đọc kỹ thư và kiểm tra chi tiết đấy. Đừng ký gì trước khi đọc kỹ. Thế nếu đến đó con không thích thì sao?",
+            "en": "Mum: Why don't you cook me a meal tonight as practice?",
+            "vi": "Mẹ: Sao tối nay con không nấu cho mẹ một bữa để tập trước đi?",
+            "vocab": [
+              "as practice: để thực hành trước"
+            ]
+          },
+          {
+            "en": "Rosie: OK. I should learn to cook I suppose.",
+            "vi": "Rosie: OK ạ. Con đoán con nên học nấu ăn thật.",
+            "vocab": [
+              "I suppose: con nghĩ / con cho là"
+            ]
+          },
+          {
+            "en": "Mum: Well, you must read the letter carefully and check the details. You shouldn't sign anything until you've done that.",
+            "vi": "Mẹ: Ừ, con phải đọc kỹ bức thư và kiểm tra chi tiết nhé. Đừng ký bất cứ thứ gì cho đến khi đọc kỹ xong.",
             "vocab": [
               "check the details: kiểm tra chi tiết"
             ]
           },
           {
-            "en": "Rosie: We needn't stay there if we don't like it. But I will like it! You really needn't worry. I must phone my friends and tell them.",
-            "vi": "Rosie: Bọn con không bắt buộc phải ở lại nếu không thích. Nhưng con sẽ thích mà! Mẹ đừng lo nhé. Con phải gọi khoe bạn bè đây.",
+            "en": "Rosie: I have read it Mum.",
+            "vi": "Rosie: Con đọc rồi mẹ ơi.",
+            "vocab": []
+          },
+          {
+            "en": "Mum: And if you don't like it there?",
+            "vi": "Mẹ: Thế nếu đến đó con không thích thì sao?",
+            "vocab": []
+          },
+          {
+            "en": "Rosie: We needn't stay there if we don't like it. But I will like it!",
+            "vi": "Rosie: Bọn con không cần phải ở lại nếu không thích. Nhưng con sẽ thích mà!",
             "vocab": [
               "needn't: không cần thiết (= don't have to)"
             ]
+          },
+          {
+            "en": "Mum: And I suppose ... I shouldn't worry so much.",
+            "vi": "Mẹ: Và mẹ đoán... mẹ không nên lo lắng quá nhiều nhỉ.",
+            "vocab": []
+          },
+          {
+            "en": "Rosie: No, I'll be fine. You really needn't worry. I must phone my friends and tell them.",
+            "vi": "Rosie: Không đâu, con sẽ ổn mà. Mẹ thật sự đừng lo. Con phải gọi báo cho bạn bè biết ngay đây.",
+            "vocab": []
+          },
+          {
+            "en": "Mum: Just a minute.",
+            "vi": "Mẹ: Khoan đã nào.",
+            "vocab": []
           }
         ]
       },
@@ -816,20 +901,27 @@
         "sentences": [
           {
             "en": "Tutor: OK, now quite a few of you have asked me about what to do on the day of the test, what to take, what you can do and what you mustn't do.",
-            "vi": "Giảng viên: Được rồi, khá nhiều bạn hỏi thầy về việc cần làm vào ngày thi, mang theo gì, được làm gì và cấm làm gì.",
+            "vi": "Giảng viên: Được rồi, khá nhiều bạn đã hỏi thầy về việc cần làm vào ngày thi, cần mang gì, được làm gì và cấm làm gì.",
             "vocab": [
               "quite a few: khá nhiều"
             ]
           },
           {
-            "en": "Tutor: So, I'll explain some of the rules and regulations you have been asking about. You must read all of them for yourself later on the official IELTS website.",
-            "vi": "Giảng viên: Thầy sẽ giải thích vài nội quy chính. Sau này các bạn phải tự đọc hết trên trang web chính thức của IELTS nhé.",
+            "en": "Tutor: So, I'll explain some of the rules and regulations you have been asking about.",
+            "vi": "Giảng viên: Vì vậy, thầy sẽ giải thích một số nội quy và quy định mà các bạn đã hỏi.",
             "vocab": [
               "rules and regulations: nội quy, quy định"
             ]
           },
           {
-            "en": "Tutor: First of all, before the test you are required to prove who you are, so take your passport or another form of identity.",
+            "en": "Tutor: Now, I'm going to talk about just some of these – you must read all of them for yourself later, and you can find these on the official IELTS website.",
+            "vi": "Giảng viên: Bây giờ thầy chỉ nói về một vài quy định trong số này thôi – các bạn phải tự đọc toàn bộ sau, và có thể tìm chúng trên trang web chính thức của IELTS.",
+            "vocab": [
+              "official: chính thức"
+            ]
+          },
+          {
+            "en": "Tutor: First of all, before the test you are required to prove who you are so take your passport or another form of identity.",
             "vi": "Giảng viên: Trước hết, trước giờ thi các bạn bắt buộc phải chứng minh danh tính, nên hãy mang hộ chiếu hoặc giấy tờ tùy thân khác.",
             "vocab": [
               "be required to: bắt buộc phải",
@@ -838,22 +930,16 @@
           },
           {
             "en": "Tutor: Remember, you have to leave your bags and coats outside the test room, so don't take anything valuable with you.",
-            "vi": "Giảng viên: Nhớ là các bạn phải để túi xách và áo khoác ngoài phòng thi, nên đừng mang đồ gì có giá trị theo nhé.",
+            "vi": "Giảng viên: Nhớ là các bạn phải để túi xách và áo khoác ngoài phòng thi, nên đừng mang theo đồ gì có giá trị nhé.",
             "vocab": [
               "valuable: có giá trị, đắt tiền"
             ]
           },
           {
-            "en": "Tutor: A lot of people have asked me if they can use a dictionary in the test – I'm afraid not, dictionaries are not allowed.",
-            "vi": "Giảng viên: Nhiều bạn hỏi có được dùng từ điển trong phòng thi không – rất tiếc là không, từ điển bị cấm.",
+            "en": "Tutor: A lot of people have asked me if they can use a dictionary in the test – I'm afraid not, dictionaries are not allowed, and you must remember to switch off your mobile phone – in fact, it's better not to take it to the test at all because you can't take it into the exam room.",
+            "vi": "Giảng viên: Nhiều bạn hỏi có được dùng từ điển trong bài thi không – rất tiếc là không, từ điển không được phép dùng, và các bạn phải nhớ tắt điện thoại di động – thực ra tốt nhất đừng mang đến phòng thi luôn vì bạn không được mang vào trong.",
             "vocab": [
-              "not allowed: không được phép"
-            ]
-          },
-          {
-            "en": "Tutor: And you must remember to switch off your mobile phone – in fact, it's better not to take it to the test at all because you can't take it into the exam room.",
-            "vi": "Giảng viên: Và phải nhớ tắt điện thoại di động – thực ra tốt nhất đừng mang đi thi luôn vì không được mang vào phòng thi đâu.",
-            "vocab": [
+              "not allowed: không được phép",
               "switch off: tắt nguồn"
             ]
           },
@@ -866,7 +952,7 @@
           },
           {
             "en": "Tutor: What happens if you're late? You need to speak to the supervisor – he or she may not let you in.",
-            "vi": "Giảng viên: Nếu đến muộn thì sao? Bạn cần báo với giám thị – họ có thể sẽ không cho bạn vào phòng thi.",
+            "vi": "Giảng viên: Điều gì xảy ra nếu bạn đến muộn? Bạn cần báo với giám thị – họ có thể sẽ không cho bạn vào phòng thi.",
             "vocab": [
               "supervisor: giám thị",
               "let someone in: cho ai vào"
@@ -874,20 +960,20 @@
           },
           {
             "en": "Tutor: During the test you may not ask about any of the questions. If you need to leave the room for any reason, you must ask the supervisor.",
-            "vi": "Giảng viên: Trong giờ thi bạn không được hỏi về nội dung câu hỏi. Nếu cần ra khỏi phòng vì bất kỳ lý do gì, bạn phải xin phép giám thị.",
+            "vi": "Giảng viên: Trong giờ thi bạn không được hỏi về bất kỳ câu hỏi nào. Nếu cần ra khỏi phòng vì bất kỳ lý do gì, bạn phải xin phép giám thị.",
             "vocab": []
           },
           {
             "en": "Tutor: Before the end of the test, remember you have to transfer your answers to the answer sheet – you are not to remove any part of the test from the room or copy any part of the test.",
-            "vi": "Giảng viên: Trước khi hết giờ, nhớ chép đáp án sang phiếu trả lời – cấm mang bất kỳ phần nào của đề thi ra ngoài hoặc sao chép đề.",
+            "vi": "Giảng viên: Trước khi hết giờ, nhớ là bạn phải chép đáp án sang phiếu trả lời – cấm mang bất kỳ phần nào của đề thi ra khỏi phòng hoặc sao chép đề.",
             "vocab": [
               "transfer: chuyển, chép sang",
               "answer sheet: phiếu trả lời"
             ]
           },
           {
-            "en": "Tutor: After the test, you have to wait for around two weeks for the results, which you can get from the test centre.",
-            "vi": "Giảng viên: Sau khi thi, bạn phải chờ khoảng 2 tuần để nhận kết quả tại trung tâm khảo thí.",
+            "en": "Tutor: After the test, you have to wait for around two weeks for the results, which you can get from the test centre. Now, are there any other questions?",
+            "vi": "Giảng viên: Sau khi thi, bạn phải chờ khoảng hai tuần để nhận kết quả tại trung tâm khảo thí. Nào, các bạn còn câu hỏi nào khác không?",
             "vocab": [
               "results: kết quả thi"
             ]
@@ -1376,7 +1462,7 @@
         "False",
         "Not Given"
       ],
-      "passageHtml": "<h4>School of Independent Study – Online Courses</h4><p>Our online courses give you the freedom to study without giving up your job or daily routine. The study materials are created by our university teachers, so the lessons are the same as our normal classes on campus. The only difference is that you can study and take tests whenever it is convenient for you!</p><p><b>Course Fees</b><br>Each online course costs $115, and students may take as many courses as they want. There is also a $30 delivery fee for each course. Every student must buy a Study Guide for $30. In addition, students have to pay a $15 Records Fee once each term (even if you take more than one course). This fee gives you free extra copies of your final certificate whenever you need them. Students from other cities pay the same fees as local students.</p><p><b>Time Limits</b><br>You can finish a module in a minimum of two weeks, and you must finish it in a maximum of four weeks. For example, if your course has three modules, you must spend between six and twelve weeks on it. If you have a deadline, you should plan carefully. Remember that you cannot always finish a module in two weeks — you need to check if your teacher is on holiday, as this could delay your exam results. Your course registration is valid for nine months.</p>",
+      "passageHtml": "<h4>School of Independent Study – Online Courses</h4><p>Our online courses give you the freedom to study without giving up your job or daily routine. The study materials are created by our university teachers, so <span class='ev-span' data-ev='e1'>the lessons are the same as our normal classes on campus</span>. The only difference is that you can study and take tests whenever it is convenient for you!</p><p><b>Course Fees</b><br>Each online course costs $115, and students may take as many courses as they want. There is also a $30 delivery fee for each course. <span class='ev-span' data-ev='e3'>Every student must buy a Study Guide for $30.</span> In addition, students have to pay a $15 Records Fee once each term (even if you take more than one course). <span class='ev-span' data-ev='e4'>This fee gives you free extra copies of your final certificate whenever you need them.</span> Students from other cities pay the same fees as local students.</p><p><b>Time Limits</b><br><span class='ev-span' data-ev='e5'>You can finish a module in a minimum of two weeks</span>, and <span class='ev-span' data-ev='e6'>you must finish it in a maximum of four weeks.</span> For example, if your course has three modules, you must spend between six and twelve weeks on it. If you have a deadline, you should plan carefully. <span class='ev-span' data-ev='e7'>Remember that you cannot always finish a module in two weeks</span> — you need to check if your teacher is on holiday, as this could delay your exam results. Your course registration is valid for nine months.</p>",
       "items": [
         {
           "text": "The lessons in the online courses are different from the normal classes at the university.",
