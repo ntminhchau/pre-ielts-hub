@@ -2328,24 +2328,34 @@ function renderAllHomeworkSections() {
       const items = sec.items || [];
       const numToIdx = {};
       items.forEach((it, idx) => { numToIdx[it.num || (idx + 1)] = idx; });
+      const placedExp = new Set();
       const blocksHtml = (sec.blocks || []).map(b => {
+        const blockIdxs = [];
         const htmlLine = String(b || "").replace(/\{\{(\d+)\}\}/g, (_, nStr) => {
           const idx = numToIdx[Number(nStr)];
           if (idx === undefined) return `(${nStr})`;
+          blockIdxs.push(idx);
           const it = items[idx];
           const lblNum = it.label || nStr;
           if (it.opts && it.opts.length) {
             if (it.opts.length <= 3) {
-              return `<span class="cloze-num-tag">${esc(lblNum)}</span><input type="hidden" id="inp-${esc(sec.id)}-${idx}" value="" /><span class="ic-group" id="icgrp-${esc(sec.id)}-${idx}">${it.opts.map(o => `<button class="ic-opt" type="button" data-val="${esc(o)}" onclick="pickHwInlineOpt('${esc(sec.id)}', ${idx}, '${esc(o).replace(/'/g, "\'")}')">${esc(o)}</button>`).join("")}</span>`;
+              return `<span class="cloze-num-tag">${esc(lblNum)}</span><input type="hidden" id="inp-${esc(sec.id)}-${idx}" value="" /><span class="ic-group" id="icgrp-${esc(sec.id)}-${idx}">${it.opts.map(o => `<button class="ic-opt" type="button" data-val="${esc(o)}" onclick="pickHwInlineOpt('${esc(sec.id)}', ${idx}, this.dataset.val)">${esc(o)}</button>`).join("")}</span>`;
             }
             const oHtml = `<option value="">-- (${lblNum}) --</option>` + it.opts.map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("");
             return `<span class="cloze-num-tag">${esc(lblNum)}</span><select class="hw-sel cloze-sel" id="inp-${esc(sec.id)}-${idx}" onfocus="activeSlotMap['${esc(sec.id)}']=${idx}">${oHtml}</select>`;
           }
           return `<span class="cloze-num-tag">${esc(lblNum)}</span><input class="ans-inp cloze-inp" id="inp-${esc(sec.id)}-${idx}" type="text" placeholder="" spellcheck="false" onfocus="activeSlotMap['${esc(sec.id)}']=${idx}" />`;
         });
-        return /^\s*<(table|div|ul|ol|h[1-6])/i.test(htmlLine) ? htmlLine : `<p class="cloze-block">${htmlLine}</p>`;
+        const isBlockTag = /^\s*<(table|div|ul|ol|h[1-6])/i.test(htmlLine);
+        if (!isBlockTag && blockIdxs.length) {
+          blockIdxs.forEach(i => placedExp.add(i));
+          const inlineFb = blockIdxs.map(i => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}" style="margin:4px 0 8px 18px;"></div>`).join("");
+          return `<div class="cloze-line-wrap" id="q-${esc(sec.id)}-${blockIdxs[0]}"><p class="cloze-block" style="margin-bottom:2px;">${htmlLine}</p>${inlineFb}</div>`;
+        }
+        return isBlockTag ? htmlLine : `<p class="cloze-block">${htmlLine}</p>`;
       }).join("");
-      const fbHtml = `<div class="cloze-fb-list">${items.map((it, i) => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>`).join("")}</div>`;
+      const remainingExp = items.map((_, i) => i).filter(i => !placedExp.has(i));
+      const fbHtml = remainingExp.length ? `<div class="cloze-fb-list">${remainingExp.map(i => `<div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>`).join("")}</div>` : "";
       bodyHtml = wrapSplitIfPassage(`${wordsBarHtml}<div class="cloze-body">${blocksHtml}</div>${fbHtml}`, 50);
 
     } else if (sec.type === "inline_choice") {
@@ -2353,7 +2363,7 @@ function renderAllHomeworkSections() {
       const renderIcGrp = (it, i) => `
         <input type="hidden" id="inp-${esc(sec.id)}-${i}" value="" />
         <span class="ic-group" id="icgrp-${esc(sec.id)}-${i}">
-          ${(it.opts || []).map(o => `<button class="ic-opt" type="button" data-val="${esc(o)}" onclick="pickHwInlineOpt('${esc(sec.id)}', ${i}, '${esc(o).replace(/'/g, "\\'")}')">${esc(o)}</button>`).join("")}
+          ${(it.opts || []).map(o => `<button class="ic-opt" type="button" data-val="${esc(o)}" onclick="pickHwInlineOpt('${esc(sec.id)}', ${i}, this.dataset.val)">${esc(o)}</button>`).join("")}
         </span>`;
       if (sec.blocks && sec.blocks.length) {
         const blocksHtml = sec.blocks.map(b => {
@@ -2419,7 +2429,7 @@ function renderAllHomeworkSections() {
                 </div>
                 <div class="exp-box" id="exp-${esc(sec.id)}-${i}"></div>
               </td>
-              ${choices.map(c => `<td class="mx-cell"><button class="mx-pill" type="button" data-val="${esc(c)}" onclick="pickHwMatrixOpt('${esc(sec.id)}', ${i}, '${esc(c).replace(/'/g, "\\'")}')">${esc(c)}</button></td>`).join("")}
+              ${choices.map(c => `<td class="mx-cell"><button class="mx-pill" type="button" data-val="${esc(c)}" onclick="pickHwMatrixOpt('${esc(sec.id)}', ${i}, this.dataset.val)">${esc(c)}</button></td>`).join("")}
             </tr>`).join("")}
           </tbody></table></div>`;
         bodyHtml = wrapSplitIfPassage(tblHtml, 52);
@@ -2702,9 +2712,13 @@ function togglePreviewAnswerKeys(show) {
         });
       }
     });
+    clearAllInlineInputFeedback();
+    document.querySelectorAll("#homeworkContentLock .ev-span").forEach(sp => sp.classList.add("lit"));
     syncAllInteractiveUiFromInputs();
     setToast("👁️ Đang hiện toàn bộ đáp án để GV kiểm tra.", "#137333");
   } else {
+    clearAllInlineInputFeedback();
+    document.querySelectorAll("#homeworkContentLock .ev-span").forEach(sp => sp.classList.remove("lit"));
     document.querySelectorAll("#homeworkContentLock input.ans-inp, #homeworkContentLock input[type='hidden']").forEach(i => { i.value = ""; i.classList.remove("ok", "err"); });
     document.querySelectorAll("#homeworkContentLock select.hw-sel").forEach(s => { s.value = ""; s.classList.remove("ok", "err"); });
     document.querySelectorAll("#homeworkContentLock .q-item, #homeworkContentLock tr, #homeworkContentLock .cls-word-row").forEach(q => q.classList.remove("is-ok", "is-err"));
@@ -2887,6 +2901,32 @@ async function connectStudentAccount() {
   }
 }
 
+function setInlineInputFeedback(inpEl, isOk, correctDisp) {
+  if (!inpEl || inpEl.tagName !== "INPUT" || inpEl.type !== "text") return;
+  const next = inpEl.nextElementSibling;
+  if (next && next.classList.contains("ans-inline-key")) next.remove();
+  inpEl.style.textDecoration = "";
+  inpEl.style.color = "";
+  if (isOk) return;
+  if (String(inpEl.value || "").trim()) {
+    inpEl.style.textDecoration = "line-through";
+    inpEl.style.color = "#b91c1c";
+  }
+  const badge = document.createElement("span");
+  badge.className = "ans-inline-key";
+  badge.style.cssText = "display:inline-block; background:#dcfce7; color:#15803d; border:1px solid #86efac; border-radius:6px; padding:1px 8px; margin-left:5px; font-weight:800; font-size:0.92em; vertical-align:middle;";
+  badge.textContent = "→ " + String(correctDisp || "");
+  inpEl.insertAdjacentElement("afterend", badge);
+}
+
+function clearAllInlineInputFeedback() {
+  document.querySelectorAll("#homeworkContentLock .ans-inline-key").forEach(el => el.remove());
+  document.querySelectorAll("#homeworkContentLock input.ans-inp").forEach(inp => {
+    inp.style.textDecoration = "";
+    inp.style.color = "";
+  });
+}
+
 function showFeedback(qId, expId, isOk, ansText, expText) {
   const qEl = document.getElementById(qId);
   const expEl = document.getElementById(expId);
@@ -2920,6 +2960,7 @@ async function submitHomework(isTeacherReview = false) {
         if (!sec.optional) { reqTotal++; if (ok) reqCorrect++; }
         else if (ok) bonusCorrect++;
         const disp = slot.display || (Array.isArray(slot.ans) ? slot.ans[0] : slot.ans);
+        setInlineInputFeedback(el, ok, disp);
         showFeedback(`q-${sec.id}-${idx}`, `exp-${sec.id}-${idx}`, ok, disp, slot.exp || "");
       });
     } else {
@@ -2970,6 +3011,7 @@ async function submitHomework(isTeacherReview = false) {
             });
           }
           const disp = it.display || (Array.isArray(it.ans) ? it.ans[0] : it.ans);
+          setInlineInputFeedback(el, ok, disp);
           showFeedback(`q-${sec.id}-${i}`, `exp-${sec.id}-${i}`, ok, numPrefix + disp, it.exp || "");
         } else if (sec.type === "choice_matrix") {
           ok = matchAnswerKey(el.value, it.ans);
@@ -3012,6 +3054,7 @@ async function submitHomework(isTeacherReview = false) {
     }
   });
 
+  document.querySelectorAll("#homeworkContentLock .ev-span").forEach(sp => sp.classList.add("lit"));
   const effectiveRight = reqCorrect + bonusCorrect;
   const score10 = reqTotal ? Math.min(10, +((effectiveRight / reqTotal) * 10).toFixed(1)) : 10;
 
@@ -3126,7 +3169,10 @@ function exportSubmittedPDF() {
     const val = inp.value || "";
     const span = document.createElement("strong");
     span.textContent = val || "—";
-    span.style.cssText = "padding:1px 6px; border-bottom:1px solid #0d47a1; color:#0f172a;";
+    const isStrike = inp.style && inp.style.textDecoration && inp.style.textDecoration.includes("line-through");
+    span.style.cssText = isStrike
+      ? "padding:1px 6px; border-bottom:1px solid #dc2626; color:#b91c1c; text-decoration:line-through;"
+      : "padding:1px 6px; border-bottom:1px solid #0d47a1; color:#0f172a;";
     inp.replaceWith(span);
   });
 
