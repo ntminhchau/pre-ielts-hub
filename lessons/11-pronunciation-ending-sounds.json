@@ -1,0 +1,2532 @@
+{
+  "lessonKey": "11-pronunciation-ending-sounds",
+  "title": "Lesson 11: Pronunciation - Ending Sounds & Consonant Clusters | Pre-IELTS Corner",
+  "shortTitle": "Lesson 11: Ending Sounds",
+  "brandTitle": "🗣️ Lesson 11 - Pronunciation: Ending Sounds",
+  "theme": "pronunciation",
+  "publicUrl": "https://sites.google.com/view/hwfeedback/pronunciation/11-pronunciation-ending-sounds",
+  "hasHomework": true,
+  "classroomTitle": "Homework 11 - Pronunciation: Ending Sounds",
+  "classroomDesc": "Đăng nhập bằng đúng Gmail lớp Google Classroom để làm bài tập về nhà.",
+  "partATitle": "Part A - Xem lại bài giảng trên lớp",
+  "vocabListTitle": "Vocab & Sound Bank - Tổng hợp từ luyện phát âm Lesson 11",
+  "vocabActiveBanner": "A. Active Sound Bank - Từ cốt lõi dễ sai âm cuối, -s/-es & -ed",
+  "vocabPassiveBanner": "B. Passive & Context Vocab - Từ vựng trong bài nghe & luyện đọc",
+  "svgs": {
+    "svg_ending_core": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1120 390\" width=\"1120\" height=\"390\">\n  <rect width=\"1120\" height=\"390\" rx=\"18\" fill=\"#fffbfc\" stroke=\"#fbcfe8\" stroke-width=\"2\"/>\n  <rect x=\"0\" y=\"0\" width=\"1120\" height=\"60\" rx=\"18\" fill=\"#be185d\"/>\n  <rect x=\"0\" y=\"40\" width=\"1120\" height=\"20\" fill=\"#be185d\"/>\n  <text x=\"560\" y=\"38\" text-anchor=\"middle\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#ffffff\">ENDING SOUNDS — 2 LỖI KINH ĐIỂN CỦA NGƯỜI VIỆT</text>\n\n  <rect x=\"24\" y=\"80\" width=\"524\" height=\"286\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f9a8d4\" stroke-width=\"2\"/>\n  <rect x=\"24\" y=\"80\" width=\"524\" height=\"46\" rx=\"14\" fill=\"#fdf2f8\"/>\n  <rect x=\"24\" y=\"108\" width=\"524\" height=\"18\" fill=\"#fdf2f8\"/>\n  <text x=\"48\" y=\"110\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#9d174d\">1. Bỏ âm cuối → Đổi hẳn nghĩa từ</text>\n\n  <text x=\"48\" y=\"158\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#0f172a\">Tiếng Việt giữ hơi, không bật phụ âm cuối:</text>\n  <text x=\"48\" y=\"188\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#be185d\">tốt ≠ hot /t/   •   các ≠ cake /k/   •   ích ≠ each /tʃ/</text>\n\n  <rect x=\"46\" y=\"210\" width=\"480\" height=\"82\" rx=\"10\" fill=\"#fff1f2\" stroke=\"#fda4af\" stroke-width=\"1.5\"/>\n  <text x=\"64\" y=\"242\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#0f172a\">I am fi<tspan fill=\"#be185d\">ne</tspan> /n/  ≠  I am fi<tspan fill=\"#be185d\">ve</tspan> /v/  ≠  I figh<tspan fill=\"#be185d\">t</tspan> /t/</text>\n  <text x=\"64\" y=\"274\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#334155\">Go! (0 âm cuối) → Goa<tspan font-weight=\"700\" fill=\"#be185d\">l</tspan>! (/l/) → Go<tspan font-weight=\"700\" fill=\"#be185d\">ld</tspan>! (/ld/)</text>\n\n  <text x=\"48\" y=\"332\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#047857\">✓ Nguyên tắc: Bật nhẹ, vừa đủ rõ — không nuốt.</text>\n\n  <rect x=\"572\" y=\"80\" width=\"524\" height=\"286\" rx=\"14\" fill=\"#ffffff\" stroke=\"#c4b5fd\" stroke-width=\"2\"/>\n  <rect x=\"572\" y=\"80\" width=\"524\" height=\"46\" rx=\"14\" fill=\"#f5f3ff\"/>\n  <rect x=\"572\" y=\"108\" width=\"524\" height=\"18\" fill=\"#f5f3ff\"/>\n  <text x=\"596\" y=\"110\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#6d28d9\">2. Thêm nguyên âm thừa → Thành từ khác</text>\n\n  <text x=\"596\" y=\"158\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#0f172a\">Đọc nhấn quá mạnh dễ dư âm /ə/ ở cuối:</text>\n\n  <rect x=\"594\" y=\"178\" width=\"480\" height=\"114\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n  <text x=\"614\" y=\"208\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\"><tspan font-weight=\"700\" fill=\"#be185d\">cook</tspan> /kʊk/ (1 âm)  ≠  <tspan font-weight=\"700\" fill=\"#6d28d9\">cooker</tspan> /ˈkʊk.ə/ (2 âm)</text>\n  <text x=\"614\" y=\"240\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\"><tspan font-weight=\"700\" fill=\"#be185d\">help</tspan> /help/ (1 âm)  ≠  <tspan font-weight=\"700\" fill=\"#6d28d9\">helper</tspan> /ˈhel.pə/ (2 âm)</text>\n  <text x=\"614\" y=\"272\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\"><tspan font-weight=\"700\" fill=\"#be185d\">past</tspan> /pɑːst/ (1 âm) ≠  <tspan font-weight=\"700\" fill=\"#6d28d9\">pasta</tspan> /ˈpæs.tə/ (2 âm)</text>\n\n  <text x=\"596\" y=\"332\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#b45309\">⚠ Mẹo: Chỉ bật hơi âm cuối, KHÔNG thêm \"ơ\"!</text>\n</svg>",
+    "svg_s_es": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1120 405\" width=\"1120\" height=\"405\">\n  <rect width=\"1120\" height=\"405\" rx=\"18\" fill=\"#fffbfc\" stroke=\"#fbcfe8\" stroke-width=\"2\"/>\n  <rect x=\"0\" y=\"0\" width=\"1120\" height=\"60\" rx=\"18\" fill=\"#be185d\"/>\n  <rect x=\"0\" y=\"40\" width=\"1120\" height=\"20\" fill=\"#be185d\"/>\n  <text x=\"560\" y=\"38\" text-anchor=\"middle\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#ffffff\">QUY TẮC ĐUÔI -S / -ES &amp; MẸO ĐẾM ÂM TIẾT</text>\n\n  <rect x=\"24\" y=\"80\" width=\"550\" height=\"300\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f9a8d4\" stroke-width=\"2\"/>\n  <rect x=\"24\" y=\"80\" width=\"550\" height=\"46\" rx=\"14\" fill=\"#fdf2f8\"/>\n  <rect x=\"24\" y=\"108\" width=\"550\" height=\"18\" fill=\"#fdf2f8\"/>\n  <text x=\"48\" y=\"110\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#9d174d\">3 cách đọc chuẩn IPA (Nhìn ÂM CUỐI)</text>\n\n  <rect x=\"44\" y=\"142\" width=\"68\" height=\"34\" rx=\"8\" fill=\"#be185d\"/>\n  <text x=\"78\" y=\"165\" text-anchor=\"middle\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#ffffff\">/s/</text>\n  <text x=\"126\" y=\"162\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#0f172a\">Sau /p, t, k, f, θ/ (âm hơi, cổ không rung)</text>\n  <text x=\"126\" y=\"188\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#334155\">books, maps, tents, months, giraffes</text>\n\n  <rect x=\"44\" y=\"216\" width=\"68\" height=\"34\" rx=\"8\" fill=\"#b45309\"/>\n  <text x=\"78\" y=\"239\" text-anchor=\"middle\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#ffffff\">/ɪz/</text>\n  <text x=\"126\" y=\"236\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#0f172a\">Sau âm gió /s, z, ʃ, ʒ, tʃ, dʒ/</text>\n  <text x=\"126\" y=\"262\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#334155\">boxes, watches, buses, prizes, garages</text>\n\n  <rect x=\"44\" y=\"290\" width=\"68\" height=\"34\" rx=\"8\" fill=\"#047857\"/>\n  <text x=\"78\" y=\"313\" text-anchor=\"middle\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#ffffff\">/z/</text>\n  <text x=\"126\" y=\"310\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#0f172a\">Các âm hữu thanh còn lại (cổ rung)</text>\n  <text x=\"126\" y=\"336\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#334155\">gloves, bags, dreams, managers /z/</text>\n\n  <rect x=\"598\" y=\"80\" width=\"498\" height=\"300\" rx=\"14\" fill=\"#ffffff\" stroke=\"#fde68a\" stroke-width=\"2\"/>\n  <rect x=\"598\" y=\"80\" width=\"498\" height=\"46\" rx=\"14\" fill=\"#fffbeb\"/>\n  <rect x=\"598\" y=\"108\" width=\"498\" height=\"18\" fill=\"#fffbeb\"/>\n  <text x=\"622\" y=\"110\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#b45309\">Mẹo Đếm Âm Tiết &amp; Bẫy IELTS</text>\n\n  <text x=\"622\" y=\"158\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#047857\">• /s/ &amp; /z/: KHÔNG tăng âm tiết</text>\n  <text x=\"638\" y=\"186\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#0f172a\">call (1) → calls (1)  •  bag (1) → bags (1)</text>\n\n  <text x=\"622\" y=\"228\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#b45309\">• CHỈ /ɪz/ mới TĂNG +1 âm tiết</text>\n  <text x=\"638\" y=\"256\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#0f172a\">box (1) → box.es (2) • watch → watch.es (2)</text>\n\n  <rect x=\"620\" y=\"282\" width=\"454\" height=\"76\" rx=\"10\" fill=\"#fdf2f8\" stroke=\"#f9a8d4\" stroke-width=\"1.5\"/>\n  <text x=\"638\" y=\"312\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#9d174d\">🎯 Ứng dụng IELTS Listening &amp; Speaking:</text>\n  <text x=\"638\" y=\"340\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#0f172a\">Sót -s = mất điểm số nhiều &amp; chia động từ!</text>\n</svg>",
+    "svg_ed": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1120 405\" width=\"1120\" height=\"405\">\n  <rect width=\"1120\" height=\"405\" rx=\"18\" fill=\"#fffbfc\" stroke=\"#fbcfe8\" stroke-width=\"2\"/>\n  <rect x=\"0\" y=\"0\" width=\"1120\" height=\"60\" rx=\"18\" fill=\"#be185d\"/>\n  <rect x=\"0\" y=\"40\" width=\"1120\" height=\"20\" fill=\"#be185d\"/>\n  <text x=\"560\" y=\"38\" text-anchor=\"middle\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#ffffff\">QUY TẮC ĐUÔI -ED &amp; CHỮA LỖI \"UỐC-KỊT\"</text>\n\n  <rect x=\"24\" y=\"80\" width=\"550\" height=\"300\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f9a8d4\" stroke-width=\"2\"/>\n  <rect x=\"24\" y=\"80\" width=\"550\" height=\"46\" rx=\"14\" fill=\"#fdf2f8\"/>\n  <rect x=\"24\" y=\"108\" width=\"550\" height=\"18\" fill=\"#fdf2f8\"/>\n  <text x=\"48\" y=\"110\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#9d174d\">3 cách đọc chuẩn IPA (Nhớ /ɪd/ trước!)</text>\n\n  <rect x=\"44\" y=\"142\" width=\"68\" height=\"34\" rx=\"8\" fill=\"#b45309\"/>\n  <text x=\"78\" y=\"165\" text-anchor=\"middle\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#ffffff\">/ɪd/</text>\n  <text x=\"126\" y=\"162\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#0f172a\">Sau âm /t/ hoặc /d/ (Tăng +1 âm tiết)</text>\n  <text x=\"126\" y=\"188\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#334155\">started, wanted, needed, decided, rented</text>\n\n  <rect x=\"44\" y=\"216\" width=\"68\" height=\"34\" rx=\"8\" fill=\"#be185d\"/>\n  <text x=\"78\" y=\"239\" text-anchor=\"middle\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#ffffff\">/t/</text>\n  <text x=\"126\" y=\"236\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#0f172a\">Sau âm vô thanh /p, k, f, s, ʃ, tʃ/</text>\n  <text x=\"126\" y=\"262\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#334155\">helped, walked, laughed, kissed, washed</text>\n\n  <rect x=\"44\" y=\"290\" width=\"68\" height=\"34\" rx=\"8\" fill=\"#047857\"/>\n  <text x=\"78\" y=\"313\" text-anchor=\"middle\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#ffffff\">/d/</text>\n  <text x=\"126\" y=\"310\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#0f172a\">Các âm hữu thanh còn lại (cổ rung)</text>\n  <text x=\"126\" y=\"336\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#334155\">played, learned, stayed, arrived, used</text>\n\n  <rect x=\"598\" y=\"80\" width=\"498\" height=\"300\" rx=\"14\" fill=\"#ffffff\" stroke=\"#a7f3d0\" stroke-width=\"2\"/>\n  <rect x=\"598\" y=\"80\" width=\"498\" height=\"46\" rx=\"14\" fill=\"#ecfdf5\"/>\n  <rect x=\"598\" y=\"108\" width=\"498\" height=\"18\" fill=\"#ecfdf5\"/>\n  <text x=\"622\" y=\"110\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#047857\">Chữ \"E\" Câm &amp; Mẹo Đọc Mượt</text>\n\n  <text x=\"622\" y=\"158\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#be185d\">✗ KHÔNG đọc walked thành \"uốc-kịt\"</text>\n  <text x=\"638\" y=\"186\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#0f172a\">walked /wɔːkt/ = 1 âm • played /pleɪd/ = 1 âm</text>\n\n  <text x=\"622\" y=\"228\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#047857\">✓ CHỈ /ɪd/ mới đọc thành 1 âm riêng</text>\n  <text x=\"638\" y=\"256\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#0f172a\">rent (1) → rent.ed (2) • vis.it → vis.it.ed (3)</text>\n\n  <rect x=\"620\" y=\"282\" width=\"454\" height=\"76\" rx=\"10\" fill=\"#fdf2f8\" stroke=\"#f9a8d4\" stroke-width=\"1.5\"/>\n  <text x=\"638\" y=\"312\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#9d174d\">💡 Mẹo Speaking: Nối -ed sang nguyên âm</text>\n  <text x=\"638\" y=\"340\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#0f172a\">walked on → \"walk-ton\" • cooked all → \"cook-tall\"</text>\n</svg>",
+    "svg_clusters_reduction": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1120 410\" width=\"1120\" height=\"410\">\n  <rect width=\"1120\" height=\"410\" rx=\"18\" fill=\"#fffbfc\" stroke=\"#fbcfe8\" stroke-width=\"2\"/>\n  <rect x=\"0\" y=\"0\" width=\"1120\" height=\"60\" rx=\"18\" fill=\"#be185d\"/>\n  <rect x=\"0\" y=\"40\" width=\"1120\" height=\"20\" fill=\"#be185d\"/>\n  <text x=\"560\" y=\"38\" text-anchor=\"middle\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"22\" font-weight=\"700\" fill=\"#ffffff\">CỤM PHỤ ÂM (CLUSTERS) &amp; MẸO NGHE IELTS</text>\n\n  <rect x=\"24\" y=\"80\" width=\"524\" height=\"306\" rx=\"14\" fill=\"#ffffff\" stroke=\"#f9a8d4\" stroke-width=\"2\"/>\n  <rect x=\"24\" y=\"80\" width=\"524\" height=\"46\" rx=\"14\" fill=\"#fdf2f8\"/>\n  <rect x=\"24\" y=\"108\" width=\"524\" height=\"18\" fill=\"#fdf2f8\"/>\n  <text x=\"48\" y=\"110\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#9d174d\">1. Cụm phụ âm cần bật đủ (Speaking)</text>\n\n  <text x=\"48\" y=\"156\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#be185d\">Đầu từ: KHÔNG chèn âm \"ơ\" ở giữa!</text>\n  <text x=\"48\" y=\"184\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#0f172a\"><tspan font-weight=\"700\">sport</tspan> ≠ support • <tspan font-weight=\"700\">plane</tspan> ≠ pain • <tspan font-weight=\"700\">smell</tspan> ≠ sell</text>\n  <text x=\"48\" y=\"210\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#334155\">small, sky, bread, green, play, strong, glass</text>\n\n  <line x1=\"48\" y1=\"232\" x2=\"524\" y2=\"232\" stroke=\"#f1f5f9\" stroke-width=\"2\"/>\n\n  <text x=\"48\" y=\"262\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#047857\">Cuối từ: Bật gọn 2–3 phụ âm liền nhau</text>\n  <text x=\"48\" y=\"292\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#0f172a\">-st: fir<tspan font-weight=\"700\" fill=\"#be185d\">st</tspan>, Augu<tspan font-weight=\"700\" fill=\"#be185d\">st</tspan>   •   -nd: frie<tspan font-weight=\"700\" fill=\"#be185d\">nd</tspan>, la<tspan font-weight=\"700\" fill=\"#be185d\">nd</tspan></text>\n  <text x=\"48\" y=\"320\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#0f172a\">-sk: a<tspan font-weight=\"700\" fill=\"#be185d\">sk</tspan>, de<tspan font-weight=\"700\" fill=\"#be185d\">sk</tspan>       •   -ks/-nt: boo<tspan font-weight=\"700\" fill=\"#be185d\">ks</tspan>, stude<tspan font-weight=\"700\" fill=\"#be185d\">nt</tspan></text>\n  <text x=\"48\" y=\"354\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"16\" fill=\"#475569\">Cluster = ≥ 2 phụ âm liền nhau (không xen nguyên âm).</text>\n\n  <rect x=\"572\" y=\"80\" width=\"524\" height=\"306\" rx=\"14\" fill=\"#ffffff\" stroke=\"#bfdbfe\" stroke-width=\"2\"/>\n  <rect x=\"572\" y=\"80\" width=\"524\" height=\"46\" rx=\"14\" fill=\"#eff6ff\"/>\n  <rect x=\"572\" y=\"108\" width=\"524\" height=\"18\" fill=\"#eff6ff\"/>\n  <text x=\"596\" y=\"110\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"19\" font-weight=\"700\" fill=\"#1d4ed8\">2. Mẹo Nghe Tây Nói Nhanh (Listening)</text>\n\n  <text x=\"596\" y=\"156\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#0f172a\">Nối &amp; giảm nhẹ giữa 2 từ:</text>\n  <text x=\"596\" y=\"184\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" fill=\"#334155\">las(t) week • sto(p) the game • an ol(d) castle</text>\n\n  <text x=\"596\" y=\"224\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" font-weight=\"700\" fill=\"#0f172a\">Giảm âm (Reduction) trong hội thoại:</text>\n  <text x=\"596\" y=\"252\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">going to → <tspan font-weight=\"700\" fill=\"#1d4ed8\">gonna</tspan>   •   want to → <tspan font-weight=\"700\" fill=\"#1d4ed8\">wanna</tspan></text>\n  <text x=\"596\" y=\"280\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"18\" fill=\"#0f172a\">hope to  → <tspan font-weight=\"700\" fill=\"#1d4ed8\">hopeta</tspan></text>\n\n  <rect x=\"594\" y=\"302\" width=\"480\" height=\"66\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#fca5a5\" stroke-width=\"1.5\"/>\n  <text x=\"612\" y=\"330\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#b91c1c\">⚠ LƯU Ý IELTS: Chỉ dùng để NGHE HIỂU!</text>\n  <text x=\"612\" y=\"354\" font-family=\"'DejaVu Sans', 'Segoe UI', Arial, sans-serif\" font-size=\"16\" fill=\"#7f1d1d\">Tuyệt đối KHÔNG viết gonna / wanna trong bài thi.</text>\n</svg>"
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "navTitle": "1. Warm-up: Mất âm cuối = Đổi nghĩa",
+      "title": "Warm-up: Vì sao âm cuối quyết định điểm IELTS?",
+      "badge": "Warm-up • 4 phút",
+      "type": "html",
+      "direction": "Bấm vào các thẻ bên dưới để nghe và đọc theo. Thử đoán xem <b>nếu rớt âm cuối</b> hoặc <b>đọc thừa nguyên âm cuối</b> thì câu sẽ biến thành nghĩa gì?",
+      "html": "\n<div class=\"pron-hero\">\n  <div class=\"pron-hero-q\">👀 Đọc to 3 câu sau — nếu bỏ mất âm cuối, người nghe có phân biệt được không?</div>\n  <div class=\"pron-chip-row\">\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('I am fine.')\">🔊 <b>I am fine.</b> <span class=\"pron-ipa\">/faɪn/</span><span class=\"pron-vi\">Tôi ổn</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('I am five.')\">🔊 <b>I am five.</b> <span class=\"pron-ipa\">/faɪv/</span><span class=\"pron-vi\">Tôi 5 tuổi</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('I fight.')\">🔊 <b>I fight.</b> <span class=\"pron-ipa\">/faɪt/</span><span class=\"pron-vi\">Tôi chiến đấu</span></button>\n  </div>\n</div>\n<div class=\"pron-two-cards\">\n  <div class=\"pron-card\">\n    <div class=\"pron-card-hd\">🎯 Chuỗi 1 âm tiết: Thêm phụ âm cuối vẫn là 1 âm!</div>\n    <div class=\"pron-chip-row\">\n      <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('Go!')\">🔊 <b>Go!</b> <span class=\"pron-ipa\">/ɡəʊ/</span><span class=\"pron-vi\">Đi!</span></button>\n      <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('Goal!')\">🔊 <b>Goal<span class=\"pron-end\">!</span></b> <span class=\"pron-ipa\">/ɡəʊl/</span><span class=\"pron-vi\">Vào (bàn thắng)!</span></button>\n      <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('Gold!')\">🔊 <b>Gol<span class=\"pron-end\">d!</span></b> <span class=\"pron-ipa\">/ɡəʊld/</span><span class=\"pron-vi\">Vàng!</span></button>\n    </div>\n    <p class=\"pron-note\">Trong <b>IELTS Speaking &amp; Listening</b>, rớt âm cuối không chỉ làm sai nghĩa từ mà còn bị mất điểm kép vì giám khảo nghe thành <b>lỗi ngữ pháp</b> (thiếu số nhiều <code>-s</code> hoặc thiếu quá khứ <code>-ed</code>).</p>\n  </div>\n  <div class=\"pron-card\">\n    <div class=\"pron-card-hd\">⚠️ Bẫy ngược lại: Đọc thừa nguyên âm \"ơ\" ở cuối!</div>\n    <div class=\"pron-chip-row\">\n      <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('cook')\">🔊 <b>coo<span class=\"pron-end\">k</span></b> <span class=\"pron-ipa\">/kʊk/</span><span class=\"pron-vi\">đầu bếp</span></button>\n      <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('cooker')\">🔊 <b>cook<span class=\"pron-end\">er</span></b> <span class=\"pron-ipa\">/ˈkʊk.ə/</span><span class=\"pron-vi\">cái bếp</span></button>\n      <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('past')\">🔊 <b>pa<span class=\"pron-end\">st</span></b> <span class=\"pron-ipa\">/pɑːst/</span><span class=\"pron-vi\">quá khứ</span></button>\n      <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('pasta')\">🔊 <b>pas<span class=\"pron-end\">ta</span></b> <span class=\"pron-ipa\">/ˈpæs.tə/</span><span class=\"pron-vi\">mì Ý</span></button>\n    </div>\n    <p class=\"pron-note\">Nhiều bạn cố đọc rõ âm cuối quá mạnh nên tự thêm âm <b>/ə/</b> đằng sau → biến 1 từ thành từ hoàn toàn khác!</p>\n  </div>\n</div>\n"
+    },
+    {
+      "id": "s2",
+      "navTitle": "2. Lý thuyết 1: Âm cuối gốc từ",
+      "title": "Ending Sounds: Phụ âm cuối của gốc từ",
+      "badge": "Lý thuyết 1",
+      "type": "html",
+      "direction": "Nắm vững 2 lỗi kinh điển ở khung trên, sau đó bấm nghe và đọc theo <b>4 hàng cặp tối thiểu (Minimal Pairs)</b> bên dưới.",
+      "imageSvg": "svg_ending_core",
+      "imagePos": "top",
+      "html": "\n<div class=\"pron-drill-wrap\">\n  <div class=\"pron-drill-title\">🎧 Bấm vào từng từ để nghe &amp; lặp lại — chú ý bật rõ phần âm cuối in hồng!</div>\n  <div class=\"pron-grid-4\">\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('why')\">🔊 <b>why</b> <span class=\"pron-ipa\">/waɪ/</span><span class=\"pron-vi\">tại sao</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('wipe')\">🔊 <b>wi<span class=\"pron-end\">pe</span></b> <span class=\"pron-ipa\">/waɪp/</span><span class=\"pron-vi\">lau chùi</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('while')\">🔊 <b>whi<span class=\"pron-end\">le</span></b> <span class=\"pron-ipa\">/waɪl/</span><span class=\"pron-vi\">trong khi</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('wise')\">🔊 <b>wi<span class=\"pron-end\">se</span></b> <span class=\"pron-ipa\">/waɪz/</span><span class=\"pron-vi\">khôn ngoan</span></button>\n\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('cat')\">🔊 <b>ca<span class=\"pron-end\">t</span></b> <span class=\"pron-ipa\">/kæt/</span><span class=\"pron-vi\">con mèo</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('cap')\">🔊 <b>ca<span class=\"pron-end\">p</span></b> <span class=\"pron-ipa\">/kæp/</span><span class=\"pron-vi\">mũ lưỡi trai</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('can')\">🔊 <b>ca<span class=\"pron-end\">n</span></b> <span class=\"pron-ipa\">/kæn/</span><span class=\"pron-vi\">lon / có thể</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('cab')\">🔊 <b>ca<span class=\"pron-end\">b</span></b> <span class=\"pron-ipa\">/kæb/</span><span class=\"pron-vi\">xe taxi</span></button>\n\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('ten')\">🔊 <b>te<span class=\"pron-end\">n</span></b> <span class=\"pron-ipa\">/ten/</span><span class=\"pron-vi\">số 10</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('tense')\">🔊 <b>te<span class=\"pron-end\">nse</span></b> <span class=\"pron-ipa\">/tens/</span><span class=\"pron-vi\">thì / căng thẳng</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('tent')\">🔊 <b>te<span class=\"pron-end\">nt</span></b> <span class=\"pron-ipa\">/tent/</span><span class=\"pron-vi\">cái lều</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('tend')\">🔊 <b>te<span class=\"pron-end\">nd</span></b> <span class=\"pron-ipa\">/tend/</span><span class=\"pron-vi\">có xu hướng</span></button>\n\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('sight')\">🔊 <b>si<span class=\"pron-end\">ght</span></b> <span class=\"pron-ipa\">/saɪt/</span><span class=\"pron-vi\">cảnh / tầm nhìn</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('side')\">🔊 <b>si<span class=\"pron-end\">de</span></b> <span class=\"pron-ipa\">/saɪd/</span><span class=\"pron-vi\">mặt / bên</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('sign')\">🔊 <b>si<span class=\"pron-end\">gn</span></b> <span class=\"pron-ipa\">/saɪn/</span><span class=\"pron-vi\">biển báo / ký tên</span></button>\n    <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('size')\">🔊 <b>si<span class=\"pron-end\">ze</span></b> <span class=\"pron-ipa\">/saɪz/</span><span class=\"pron-vi\">kích cỡ</span></button>\n  </div>\n</div>\n"
+    },
+    {
+      "id": "s3",
+      "navTitle": "3. Quick Check 1: Bắt âm cuối (Audio)",
+      "title": "Quick Check 1: Nghe và chọn đúng từ bạn nghe được",
+      "badge": "Quick Check • Listening",
+      "type": "cloze_slide",
+      "audio": "audio/11-pronunciation-ending-sounds/s3.mp3",
+      "direction": "Nghe từng câu và <b>bấm chọn đúng từ</b> bạn nghe thấy — chú ý xem có âm cuối hay nguyên âm thừa <i>(-er / -a)</i> không!",
+      "blocks": [
+        "1. They took their {{1}} with them.",
+        "2. She was a great {{2}}!",
+        "3. He {{3}} exercise.",
+        "4. They {{4}} quickly.",
+        "5. Is that your {{5}}?",
+        "6. They {{6}} the food.",
+        "7. It's all in the {{7}} now.",
+        "8. That {{8}} wasn't very good."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "opts": [
+            "cook",
+            "cooker"
+          ],
+          "ans": "cook"
+        },
+        {
+          "num": 2,
+          "opts": [
+            "help",
+            "helper"
+          ],
+          "ans": "helper"
+        },
+        {
+          "num": 3,
+          "opts": [
+            "did an",
+            "didn't"
+          ],
+          "ans": "didn't"
+        },
+        {
+          "num": 4,
+          "opts": [
+            "learn",
+            "learnt"
+          ],
+          "ans": "learnt"
+        },
+        {
+          "num": 5,
+          "opts": [
+            "guess",
+            "guest"
+          ],
+          "ans": "guess"
+        },
+        {
+          "num": 6,
+          "opts": [
+            "burn",
+            "burnt"
+          ],
+          "ans": "burnt"
+        },
+        {
+          "num": 7,
+          "opts": [
+            "past",
+            "pasta"
+          ],
+          "ans": "pasta"
+        },
+        {
+          "num": 8,
+          "opts": [
+            "mix",
+            "mixer"
+          ],
+          "ans": "mix"
+        }
+      ],
+      "glossary": [
+        [
+          "cook (n)",
+          "đầu bếp (1 âm tiết — khác cooker: cái bếp!)"
+        ],
+        [
+          "helper (n)",
+          "người giúp đỡ (2 âm tiết)"
+        ],
+        [
+          "learnt / burnt (v)",
+          "quá khứ của learn / burn (Anh-Anh)"
+        ],
+        [
+          "guess (n) ≠ guest (n)",
+          "sự phỏng đoán ≠ vị khách (nhớ bật /t/!)"
+        ],
+        [
+          "mix (n) ≠ mixer (n)",
+          "hỗn hợp ≠ máy trộn"
+        ]
+      ],
+      "transcriptHtml": "<p>1. They took their <b>cook</b> with them.<br>2. She was a great <b>helper</b>!<br>3. He <b>didn't</b> exercise.<br>4. They <b>learnt</b> quickly.<br>5. Is that your <b>guess</b>?<br>6. They <b>burnt</b> the food.<br>7. It's all in the <b>pasta</b> now.<br>8. That <b>mix</b> wasn't very good.</p>"
+    },
+    {
+      "id": "s4",
+      "navTitle": "4. Lý thuyết 2: Đuôi -s / -es",
+      "title": "Phụ âm đuôi -s / -es & Mẹo Đếm Âm Tiết",
+      "badge": "Lý thuyết 2",
+      "type": "html",
+      "direction": "Nhớ quy tắc vàng: <b>chỉ nhóm /ɪz/ mới tạo thêm 1 âm tiết</b>. Bấm nghe các từ ví dụ mẫu ở bên dưới để cảm nhận độ rung cổ họng.",
+      "imageSvg": "svg_s_es",
+      "imagePos": "top",
+      "html": "\n            <div class=\"pron-drill-wrap\">\n              <div class=\"pron-drill-title\">🔊 Nghe thử 3 nhóm đuôi -s / -es:</div>\n              <div class=\"pron-chip-row\">\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('books')\">🔊 <b>book<span class=\"pron-end\">s</span></b> <span class=\"pron-ipa\">/bʊks/</span><span class=\"pron-vi\">/s/ • 1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('maps')\">🔊 <b>map<span class=\"pron-end\">s</span></b> <span class=\"pron-ipa\">/mæps/</span><span class=\"pron-vi\">/s/ • 1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('months')\">🔊 <b>month<span class=\"pron-end\">s</span></b> <span class=\"pron-ipa\">/mʌnθs/</span><span class=\"pron-vi\">/s/ • 1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('bags')\">🔊 <b>bag<span class=\"pron-end\">s</span></b> <span class=\"pron-ipa\">/bæɡz/</span><span class=\"pron-vi\">/z/ • 1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('gloves')\">🔊 <b>glove<span class=\"pron-end\">s</span></b> <span class=\"pron-ipa\">/ɡlʌvz/</span><span class=\"pron-vi\">/z/ • 1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('managers')\">🔊 <b>manager<span class=\"pron-end\">s</span></b> <span class=\"pron-ipa\">/ˈmænɪdʒəz/</span><span class=\"pron-vi\">/z/ • 3 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('boxes')\">🔊 <b>box<span class=\"pron-end\">es</span></b> <span class=\"pron-ipa\">/ˈbɒksɪz/</span><span class=\"pron-vi\">/ɪz/ • +1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('watches')\">🔊 <b>watch<span class=\"pron-end\">es</span></b> <span class=\"pron-ipa\">/ˈwɒtʃɪz/</span><span class=\"pron-vi\">/ɪz/ • +1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('garages')\">🔊 <b>garag<span class=\"pron-end\">es</span></b> <span class=\"pron-ipa\">/ˈɡærɑːdʒɪz/</span><span class=\"pron-vi\">/ɪz/ • +1 âm</span></button>\n              </div>\n            </div>"
+    },
+    {
+      "id": "s5",
+      "navTitle": "5. Quick Check 2: Phản xạ -s / -es",
+      "title": "Quick Check 2: Đuôi -s / -es đọc là /s/, /z/ hay /ɪz/?",
+      "badge": "Quick Check",
+      "type": "inline_choice_slide",
+      "direction": "Nhìn <b>âm cuối ngay trước đuôi -s/-es</b> và chọn nhanh cách phát âm đúng (chú ý nhóm <b>/ɪz/</b> sẽ đọc thêm 1 âm tiết!).",
+      "items": [
+        {
+          "pre": "tickets (/t/ + s) → ",
+          "opts": [
+            "/s/",
+            "/z/",
+            "/ɪz/"
+          ],
+          "post": " (2 âm tiết)",
+          "ans": "/s/"
+        },
+        {
+          "pre": "watches (/tʃ/ + es) → ",
+          "opts": [
+            "/s/",
+            "/z/",
+            "/ɪz/"
+          ],
+          "post": " (2 âm tiết, +1 âm)",
+          "ans": "/ɪz/"
+        },
+        {
+          "pre": "trips (/p/ + s) → ",
+          "opts": [
+            "/s/",
+            "/z/",
+            "/ɪz/"
+          ],
+          "post": " (1 âm tiết)",
+          "ans": "/s/"
+        },
+        {
+          "pre": "friends (/d/ + s) → ",
+          "opts": [
+            "/s/",
+            "/z/",
+            "/ɪz/"
+          ],
+          "post": " (1 âm tiết)",
+          "ans": "/z/"
+        },
+        {
+          "pre": "buses (/s/ + es) → ",
+          "opts": [
+            "/s/",
+            "/z/",
+            "/ɪz/"
+          ],
+          "post": " (2 âm tiết, +1 âm)",
+          "ans": "/ɪz/"
+        },
+        {
+          "pre": "hotels (/l/ + s) → ",
+          "opts": [
+            "/s/",
+            "/z/",
+            "/ɪz/"
+          ],
+          "post": " (2 âm tiết)",
+          "ans": "/z/"
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "navTitle": "6. Practice 1: Hội thoại -s / -es",
+      "title": "Practice 1: Party Clothes (Nghe & Bật đuôi -s / -es)",
+      "badge": "Listening & Speaking",
+      "type": "cloze_slide",
+      "audio": "audio/11-pronunciation-ending-sounds/s6.mp3",
+      "direction": "Nghe đoạn hội thoại và điền từ còn thiếu — <b>CHÚ Ý NGHE KỸ ĐUÔI -S / -ES</b> của các từ chỉ trang phục! Sau đó đóng vai đọc lại theo cặp.",
+      "blocks": [
+        "<b>A:</b> What are you going to wear to the party?",
+        "<b>B:</b> I'm not sure, I might wear {{1}}.",
+        "<b>A:</b> Really? Ann and Liz are wearing dresses.",
+        "<b>B:</b> Oh. Well, maybe I'll wear a black skirt. So, what are you {{2}} to {{3}}?",
+        "<b>A:</b> Oh, probably nice {{4}} and a {{5}}.",
+        "<b>B:</b> But you don't have {{6}}, do you?",
+        "<b>A:</b> Oh, that's right. Maybe I can borrow one."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "ans": "jeans"
+        },
+        {
+          "num": 2,
+          "ans": "going"
+        },
+        {
+          "num": 3,
+          "ans": "wear"
+        },
+        {
+          "num": 4,
+          "ans": "pants"
+        },
+        {
+          "num": 5,
+          "ans": "tie"
+        },
+        {
+          "num": 6,
+          "ans": "any ties"
+        }
+      ],
+      "glossary": [
+        [
+          "jeans (n, pl)",
+          "quần bò (luôn có -s /z/)"
+        ],
+        [
+          "dresses (n, pl)",
+          "những chiếc váy liền (đuôi -es đọc /ɪz/ → 2 âm tiết)"
+        ],
+        [
+          "pants (n, pl)",
+          "quần dài (Anh-Mỹ, đuôi -s đọc /s/)"
+        ],
+        [
+          "tie / ties (n)",
+          "cà vạt (số ít không -s; số nhiều đọc /z/)"
+        ],
+        [
+          "borrow (v)",
+          "mượn (khác lend: cho mượn)"
+        ]
+      ],
+      "transcriptHtml": "<p><b>A:</b> What are you going to wear to the party?<br><b>B:</b> I'm not sure, I might wear <b>jeans</b>.<br><b>A:</b> Really? Ann and Liz are wearing dresses.<br><b>B:</b> Oh. Well, maybe I'll wear a black skirt. So, what are you <b>going</b> to <b>wear</b>?<br><b>A:</b> Oh, probably nice <b>pants</b> and a <b>tie</b>.<br><b>B:</b> But you don't have <b>any ties</b>, do you?<br><b>A:</b> Oh, that's right. Maybe I can borrow one.</p>"
+    },
+    {
+      "id": "s7",
+      "navTitle": "7. Lý thuyết 3: Đuôi -ed",
+      "title": "Phụ âm đuôi -ed & Chữa lỗi đọc \"uốc-kịt\"",
+      "badge": "Lý thuyết 3",
+      "type": "html",
+      "direction": "Nhớ nhóm <b>/ɪd/ (sau /t, d/)</b> trước tiên — chỉ nhóm này mới tăng thêm 1 âm tiết! Hai nhóm <b>/t/</b> và <b>/d/</b> có chữ <i>e</i> câm nên KHÔNG tăng âm tiết.",
+      "imageSvg": "svg_ed",
+      "imagePos": "top",
+      "html": "\n            <div class=\"pron-drill-wrap\">\n              <div class=\"pron-drill-title\">🔊 Bấm nghe để so sánh 1 âm tiết (/t/, /d/) với +1 âm tiết (/ɪd/):</div>\n              <div class=\"pron-chip-row\">\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('started')\">🔊 <b>start<span class=\"pron-end\">ed</span></b> <span class=\"pron-ipa\">/ˈstɑːtɪd/</span><span class=\"pron-vi\">/ɪd/ • 2 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('wanted')\">🔊 <b>want<span class=\"pron-end\">ed</span></b> <span class=\"pron-ipa\">/ˈwɒntɪd/</span><span class=\"pron-vi\">/ɪd/ • 2 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('decided')\">🔊 <b>decid<span class=\"pron-end\">ed</span></b> <span class=\"pron-ipa\">/dɪˈsaɪdɪd/</span><span class=\"pron-vi\">/ɪd/ • 3 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('walked')\">🔊 <b>walk<span class=\"pron-end\">ed</span></b> <span class=\"pron-ipa\">/wɔːkt/</span><span class=\"pron-vi\">/t/ • 1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('helped')\">🔊 <b>help<span class=\"pron-end\">ed</span></b> <span class=\"pron-ipa\">/helpt/</span><span class=\"pron-vi\">/t/ • 1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('laughed')\">🔊 <b>laugh<span class=\"pron-end\">ed</span></b> <span class=\"pron-ipa\">/lɑːft/</span><span class=\"pron-vi\">/t/ • 1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('played')\">🔊 <b>play<span class=\"pron-end\">ed</span></b> <span class=\"pron-ipa\">/pleɪd/</span><span class=\"pron-vi\">/d/ • 1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('learned')\">🔊 <b>learn<span class=\"pron-end\">ed</span></b> <span class=\"pron-ipa\">/lɜːnd/</span><span class=\"pron-vi\">/d/ • 1 âm</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('used')\">🔊 <b>use<span class=\"pron-end\">d</span></b> <span class=\"pron-ipa\">/juːzd/</span><span class=\"pron-vi\">/d/ • 1 âm</span></button>\n              </div>\n            </div>"
+    },
+    {
+      "id": "s8",
+      "navTitle": "8. Quick Check 3: Phản xạ -ed",
+      "title": "Quick Check 3: Đuôi -ed đọc là /t/, /d/ hay /ɪd/?",
+      "badge": "Quick Check",
+      "type": "inline_choice_slide",
+      "direction": "Kiểm tra nhanh 6 động từ quen thuộc — nhớ xét <b>âm cuối trước khi thêm -ed</b>!",
+      "items": [
+        {
+          "pre": "booked (/k/ + ed) → ",
+          "opts": [
+            "/t/",
+            "/d/",
+            "/ɪd/"
+          ],
+          "post": " (1 âm tiết)",
+          "ans": "/t/"
+        },
+        {
+          "pre": "stayed (/eɪ/ + ed) → ",
+          "opts": [
+            "/t/",
+            "/d/",
+            "/ɪd/"
+          ],
+          "post": " (1 âm tiết)",
+          "ans": "/d/"
+        },
+        {
+          "pre": "visited (/t/ + ed) → ",
+          "opts": [
+            "/t/",
+            "/d/",
+            "/ɪd/"
+          ],
+          "post": " (3 âm tiết, +1 âm)",
+          "ans": "/ɪd/"
+        },
+        {
+          "pre": "watched (/tʃ/ + ed) → ",
+          "opts": [
+            "/t/",
+            "/d/",
+            "/ɪd/"
+          ],
+          "post": " (1 âm tiết)",
+          "ans": "/t/"
+        },
+        {
+          "pre": "arrived (/v/ + d) → ",
+          "opts": [
+            "/t/",
+            "/d/",
+            "/ɪd/"
+          ],
+          "post": " (2 âm tiết)",
+          "ans": "/d/"
+        },
+        {
+          "pre": "needed (/d/ + ed) → ",
+          "opts": [
+            "/t/",
+            "/d/",
+            "/ɪd/"
+          ],
+          "post": " (2 âm tiết, +1 âm)",
+          "ans": "/ɪd/"
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "navTitle": "9. Practice 2: Hội thoại -ed",
+      "title": "Practice 2: Beach Vacation (Nghe & Bật đuôi -ed)",
+      "badge": "Listening & Speaking",
+      "type": "cloze_slide",
+      "audio": "audio/11-pronunciation-ending-sounds/s9.mp3",
+      "direction": "Nghe cuộc trò chuyện về kỳ nghỉ của Julia và điền từ còn thiếu — <b>CHÚ Ý ĐUÔI -ED</b>. Sau đó luyện đọc cặp, thử nối âm <i>walked on → walk-ton</i>!",
+      "blocks": [
+        "<b>A:</b> How was your vacation, Julia?",
+        "<b>B:</b> It was great! I {{1}} a {{2}} with some friends at the beach.",
+        "<b>A:</b> That sounds like fun!",
+        "<b>B:</b> It was. I {{3}} the beach every morning, and I learned to windsurf.",
+        "<b>A:</b> Nice. Did you stay at the beach the whole time?",
+        "<b>B:</b> No, we visited a cute town nearby. We {{4}} souvenirs and ate ice cream.",
+        "<b>A:</b> Sounds wonderful.",
+        "<b>B:</b> It was. In fact, I've {{5}} I {{6}} to live near the beach!"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "ans": "rented"
+        },
+        {
+          "num": 2,
+          "ans": "house"
+        },
+        {
+          "num": 3,
+          "ans": "walked on"
+        },
+        {
+          "num": 4,
+          "ans": "shopped for"
+        },
+        {
+          "num": 5,
+          "ans": "decided"
+        },
+        {
+          "num": 6,
+          "ans": "want"
+        }
+      ],
+      "glossary": [
+        [
+          "rented (v-ed)",
+          "đã thuê (/ˈrentɪd/ — đuôi /ɪd/)"
+        ],
+        [
+          "windsurf (v)",
+          "lướt ván buồm"
+        ],
+        [
+          "nearby (adv)",
+          "gần đó"
+        ],
+        [
+          "souvenirs (n, pl)",
+          "đồ lưu niệm (nhớ bật -s /z/)"
+        ],
+        [
+          "in fact (phr)",
+          "thực tế là, thật ra thì"
+        ]
+      ],
+      "transcriptHtml": "<p><b>A:</b> How was your vacation, Julia?<br><b>B:</b> It was great! I <b>rented</b> a <b>house</b> with some friends at the beach.<br><b>A:</b> That sounds like fun!<br><b>B:</b> It was. I <b>walked on</b> the beach every morning, and I learned to windsurf.<br><b>A:</b> Nice. Did you stay at the beach the whole time?<br><b>B:</b> No, we visited a cute town nearby. We <b>shopped for</b> souvenirs and ate ice cream.<br><b>A:</b> Sounds wonderful.<br><b>B:</b> It was. In fact, I've <b>decided</b> I <b>want</b> to live near the beach!</p>"
+    },
+    {
+      "id": "s10",
+      "navTitle": "10. Lý thuyết 4: Cụm phụ âm & Mẹo nghe",
+      "title": "Consonant Clusters (Đầu & Cuối từ) & Mẹo Nghe IELTS",
+      "badge": "Lý thuyết 4",
+      "type": "html",
+      "direction": "Phân biệt rõ 2 kỹ năng: <b>Khi Nói</b> phải bật đủ cụm phụ âm (không chèn âm <i>\"ơ\"</i> vào giữa); <b>Khi Nghe</b> cần nhận ra hiện tượng nối âm &amp; giảm âm <i>gonna / wanna</i>.",
+      "imageSvg": "svg_clusters_reduction",
+      "imagePos": "top",
+      "html": "\n            <div class=\"pron-drill-wrap\">\n              <div class=\"pron-drill-title\">🔊 Bấm nghe để so sánh Cụm phụ âm đầu từ vs. từ đơn (không chèn âm \"ơ\"):</div>\n              <div class=\"pron-chip-row\">\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('sport')\">🔊 <b>sport</b> <span class=\"pron-ipa\">/spɔːt/</span><span class=\"pron-vi\">thể thao (1 âm)</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('support')\">🔊 <b>support</b> <span class=\"pron-ipa\">/səˈpɔːt/</span><span class=\"pron-vi\">ủng hộ (2 âm)</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('plane')\">🔊 <b>plane</b> <span class=\"pron-ipa\">/pleɪn/</span><span class=\"pron-vi\">máy bay</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('pain')\">🔊 <b>pain</b> <span class=\"pron-ipa\">/peɪn/</span><span class=\"pron-vi\">cơn đau</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('smell')\">🔊 <b>smell</b> <span class=\"pron-ipa\">/smel/</span><span class=\"pron-vi\">ngửi thấy</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('sell')\">🔊 <b>sell</b> <span class=\"pron-ipa\">/sel/</span><span class=\"pron-vi\">bán</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('first')\">🔊 <b>fir<span class=\"pron-end\">st</span></b> <span class=\"pron-ipa\">/fɜːst/</span><span class=\"pron-vi\">đầu tiên</span></button>\n                <button type=\"button\" class=\"pron-chip\" onclick=\"speakEnglish('August')\">🔊 <b>Augu<span class=\"pron-end\">st</span></b> <span class=\"pron-ipa\">/ˈɔːɡəst/</span><span class=\"pron-vi\">tháng 8</span></button>\n              </div>\n            </div>"
+    },
+    {
+      "id": "s11",
+      "navTitle": "11. Quick Check 4: Cụm phụ âm đầu (Audio)",
+      "title": "Quick Check 4: Bắt Cụm Phụ Âm Đầu Từ",
+      "badge": "Quick Check • Listening",
+      "type": "cloze_slide",
+      "audio": "audio/11-pronunciation-ending-sounds/s11.mp3",
+      "direction": "Nghe 8 câu và <b>bấm chọn đúng từ</b> bạn nghe được — chú ý phụ âm thứ 2 <i>(/l/, /r/, /t/, /m/)</i> ở đầu từ!",
+      "blocks": [
+        "1. The {{1}} is green.",
+        "2. I don't want to {{2}}.",
+        "3. It was a terrible {{3}}!",
+        "4. The {{4}} is out!",
+        "5. The dirt came off in the {{5}}.",
+        "6. She didn't want to {{6}}.",
+        "7. The {{7}} went down.",
+        "8. I can't {{8}} anything."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "opts": [
+            "glass",
+            "gas"
+          ],
+          "ans": "glass"
+        },
+        {
+          "num": 2,
+          "opts": [
+            "play",
+            "pay"
+          ],
+          "ans": "play"
+        },
+        {
+          "num": 3,
+          "opts": [
+            "fight",
+            "fright"
+          ],
+          "ans": "fright"
+        },
+        {
+          "num": 4,
+          "opts": [
+            "tooth",
+            "truth"
+          ],
+          "ans": "tooth"
+        },
+        {
+          "num": 5,
+          "opts": [
+            "steam",
+            "stream"
+          ],
+          "ans": "stream"
+        },
+        {
+          "num": 6,
+          "opts": [
+            "stay",
+            "say"
+          ],
+          "ans": "stay"
+        },
+        {
+          "num": 7,
+          "opts": [
+            "pain",
+            "plane"
+          ],
+          "ans": "plane"
+        },
+        {
+          "num": 8,
+          "opts": [
+            "sell",
+            "smell"
+          ],
+          "ans": "smell"
+        }
+      ],
+      "glossary": [
+        [
+          "fright (n)",
+          "cơn hoảng sợ (khác fight: đánh nhau)"
+        ],
+        [
+          "truth (n)",
+          "sự thật (khác tooth: cái răng)"
+        ],
+        [
+          "dirt (n)",
+          "vết bẩn"
+        ],
+        [
+          "steam (n) ≠ stream (n)",
+          "hơi nước ≠ dòng suối"
+        ]
+      ],
+      "transcriptHtml": "<p>1. The <b>glass</b> is green.<br>2. I don't want to <b>play</b>.<br>3. It was a terrible <b>fright</b>!<br>4. The <b>tooth</b> is out!<br>5. The dirt came off in the <b>stream</b>.<br>6. She didn't want to <b>stay</b>.<br>7. The <b>plane</b> went down.<br>8. I can't <b>smell</b> anything.</p>"
+    },
+    {
+      "id": "s12",
+      "navTitle": "12. Practice 3: Future Plans (Reduction)",
+      "title": "Practice 3: Future Plans (Nghe Reduction: gonna / wanna)",
+      "badge": "Listening Practice",
+      "type": "cloze_slide",
+      "audio": "audio/11-pronunciation-ending-sounds/s12.mp3",
+      "direction": "Nghe cuộc trò chuyện về kế hoạch sau khi tốt nghiệp của Evan và điền cụm từ còn thiếu (có thể viết dạng đầy đủ <code>going to</code>).",
+      "blocks": [
+        "<b>A:</b> What are you {{1}} do after you graduate, Evan?",
+        "<b>B:</b> Well, I hope {{2}} around the world.",
+        "<b>A:</b> Really? Cool! Where do you want to go?",
+        "<b>B:</b> Let's see... first I'm {{3}} go to Singapore, then Australia.",
+        "<b>A:</b> That's so exciting. Are you going to travel alone?",
+        "<b>B:</b> Well, I'd {{4}} travel with a friend. Hey, do you want to come with me?",
+        "<b>A:</b> That would be great! But I'm going to start a new job in August.",
+        "<b>B:</b> Oh. Well, let me know if you {{5}} your mind."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "ans": "going to / gonna"
+        },
+        {
+          "num": 2,
+          "ans": "to travel"
+        },
+        {
+          "num": 3,
+          "ans": "gonna / going to"
+        },
+        {
+          "num": 4,
+          "ans": "like to"
+        },
+        {
+          "num": 5,
+          "ans": "change"
+        }
+      ],
+      "glossary": [
+        [
+          "graduate (v)",
+          "tốt nghiệp đại học"
+        ],
+        [
+          "travel alone (phr)",
+          "đi du lịch một mình"
+        ],
+        [
+          "change your mind (phr)",
+          "đổi ý (nhớ bật /dʒ/ ở cuối change!)"
+        ]
+      ],
+      "transcriptHtml": "<p><b>A:</b> What are you <b>going to</b> do after you graduate, Evan?<br><b>B:</b> Well, I hope <b>to travel</b> around the world.<br><b>A:</b> Really? Cool! Where do you want to go?<br><b>B:</b> Let's see... first I'm <b>gonna</b> go to Singapore, then Australia.<br><b>A:</b> That's so exciting. Are you going to travel alone?<br><b>B:</b> Well, I'd <b>like to</b> travel with a friend. Hey, do you want to come with me?<br><b>A:</b> That would be great! But I'm going to start a new job in August.<br><b>B:</b> Oh. Well, let me know if you <b>change</b> your mind.</p>"
+    },
+    {
+      "id": "s13",
+      "navTitle": "13. Speaking: Thử thách bật âm cuối",
+      "title": "Speaking Challenge: Đố vui Cụm Phụ Âm & IELTS Part 1",
+      "badge": "Speaking • 10 phút",
+      "type": "speaking",
+      "direction": "<b>Vòng 1 (2 phút):</b> Đọc to 4 câu đố kiến thức bên trái và bật rõ các cụm phụ âm cuối in đậm. <b>Vòng 2 (8 phút):</b> Hỏi đáp theo cặp 2 câu Speaking Part 1 bên phải!",
+      "tipHtml": "🎯 <b>Checklist tự chấm cặp đôi:</b> Bạn mình có bật rõ đuôi <b>-s/-es</b> (số nhiều) và <b>-ed</b> (quá khứ) mà KHÔNG thêm âm <i>\"ơ\"</i> hay <i>\"ịt\"</i> ở cuối không?",
+      "promptsHtml": [
+        "<b>Mini-Quiz Cụm Phụ Âm Cuối (Đọc to câu hỏi &amp; đáp án!):</b><br>1. What's the eigh<b>th</b> mon<b>th</b> in the year? → <i>Augu<b>st</b>!</i><br>2. What's the highe<b>st</b> mountain on Ear<b>th</b>? → <i>Mou<b>nt</b> Evere<b>st</b>!</i><br>3. Which city is furthe<b>st</b> ea<b>st</b> in Europe: Athen<b>s</b>, Brussel<b>s</b>, or Budape<b>st</b>? → <i>Athen<b>s</b>!</i><br>4. What's the bigge<b>st</b> la<b>nd</b> animal in the wor<b>ld</b>? → <i>The elepha<b>nt</b>!</i>",
+        "<b>IELTS Speaking Part 1 — Question 1 (Clothes • Luyện đuôi -s/-es):</b><br>What are you wearing today? What clothes do you usually wear at weekends?",
+        "<b>IELTS Speaking Part 1 — Question 2 (Holidays • Luyện đuôi -ed):</b><br>Talk about a memorable vacation you had. Where did you go and what did you do?"
+      ],
+      "frameTitle": "🗣️ Khung câu gợi ý (A2 Speaking Frames — Nhớ bật rõ phần in đậm!)",
+      "framesHtml": [
+        "<b>Clothes (-s/-es):</b> Today, I am wearing a <u>_______</u> and blue jean<b>s</b> / nice pant<b>s</b>. At weekend<b>s</b>, I usually wear comfortable clothe<b>s</b> like T-shirt<b>s</b>, short<b>s</b>, and trainer<b>s</b>.",
+        "<b>Vacation (-ed):</b> Last year, I visit<b>ed</b> <u>_______</u> with my friend<b>s</b> / family. We stay<b>ed</b> in a small hotel, walk<b>ed</b> around the town, and shopp<b>ed</b> for souvenir<b>s</b>. I really enjoy<b>ed</b> it!"
+      ]
+    }
+  ],
+  "homework": [
+    {
+      "id": "hw1",
+      "shortLabel": "HW 1",
+      "optional": false,
+      "type": "classify",
+      "title": "Homework 1: Phân loại phát âm đuôi -s / -es",
+      "direction": "Bấm nút loa nghe phát âm từng từ và xếp <b>9 từ vựng quen thuộc</b> vào đúng nhóm âm cuối <b>/s/</b>, <b>/z/</b>, hoặc <b>/ɪz/</b>.",
+      "categories": [
+        "/s/",
+        "/z/",
+        "/ɪz/"
+      ],
+      "items": [
+        {
+          "word": "tickets",
+          "ipa": "/ˈtɪkɪts/",
+          "ans": [
+            "/s/"
+          ],
+          "exp": "ticket tận cùng bằng âm vô thanh /t/ → thêm -s đọc là /s/."
+        },
+        {
+          "word": "maps",
+          "ipa": "/mæps/",
+          "ans": [
+            "/s/"
+          ],
+          "exp": "map tận cùng bằng âm vô thanh /p/ → thêm -s đọc là /s/."
+        },
+        {
+          "word": "stops",
+          "ipa": "/stɒps/",
+          "ans": [
+            "/s/"
+          ],
+          "exp": "stop tận cùng bằng âm vô thanh /p/ → thêm -s đọc là /s/."
+        },
+        {
+          "word": "bags",
+          "ipa": "/bæɡz/",
+          "ans": [
+            "/z/"
+          ],
+          "exp": "bag tận cùng bằng âm hữu thanh /ɡ/ → thêm -s đọc là /z/."
+        },
+        {
+          "word": "trains",
+          "ipa": "/treɪnz/",
+          "ans": [
+            "/z/"
+          ],
+          "exp": "train tận cùng bằng âm hữu thanh /n/ → thêm -s đọc là /z/."
+        },
+        {
+          "word": "hotels",
+          "ipa": "/həʊˈtelz/",
+          "ans": [
+            "/z/"
+          ],
+          "exp": "hotel tận cùng bằng âm hữu thanh /l/ → thêm -s đọc là /z/."
+        },
+        {
+          "word": "watches",
+          "ipa": "/ˈwɒtʃɪz/",
+          "ans": [
+            "/ɪz/"
+          ],
+          "exp": "watch tận cùng bằng âm gió /tʃ/ → thêm -es đọc là /ɪz/ (tăng thành 2 âm tiết)."
+        },
+        {
+          "word": "buses",
+          "ipa": "/ˈbʌsɪz/",
+          "ans": [
+            "/ɪz/"
+          ],
+          "exp": "bus tận cùng bằng âm gió /s/ → thêm -es đọc là /ɪz/ (tăng thành 2 âm tiết)."
+        },
+        {
+          "word": "dishes",
+          "ipa": "/ˈdɪʃɪz/",
+          "ans": [
+            "/ɪz/"
+          ],
+          "exp": "dish tận cùng bằng âm gió /ʃ/ → thêm -es đọc là /ɪz/ (tăng thành 2 âm tiết)."
+        }
+      ]
+    },
+    {
+      "id": "hw2",
+      "shortLabel": "HW 2",
+      "optional": false,
+      "type": "classify",
+      "title": "Homework 2: Phân loại phát âm đuôi -ed",
+      "direction": "Bấm nút loa nghe và xếp <b>9 động từ quá khứ</b> vào đúng nhóm âm cuối <b>/t/</b>, <b>/d/</b>, hoặc <b>/ɪd/</b>. Nhớ nhóm <b>/ɪd/</b> đứng sau /t, d/ trước tiên!",
+      "categories": [
+        "/t/",
+        "/d/",
+        "/ɪd/"
+      ],
+      "items": [
+        {
+          "word": "booked",
+          "ipa": "/bʊkt/",
+          "ans": [
+            "/t/"
+          ],
+          "exp": "book tận cùng bằng âm vô thanh /k/ → -ed đọc là /t/ (vẫn 1 âm tiết)."
+        },
+        {
+          "word": "washed",
+          "ipa": "/wɒʃt/",
+          "ans": [
+            "/t/"
+          ],
+          "exp": "wash tận cùng bằng âm vô thanh /ʃ/ → -ed đọc là /t/ (vẫn 1 âm tiết)."
+        },
+        {
+          "word": "helped",
+          "ipa": "/helpt/",
+          "ans": [
+            "/t/"
+          ],
+          "exp": "help tận cùng bằng âm vô thanh /p/ → -ed đọc là /t/ (vẫn 1 âm tiết)."
+        },
+        {
+          "word": "stayed",
+          "ipa": "/steɪd/",
+          "ans": [
+            "/d/"
+          ],
+          "exp": "stay tận cùng bằng nguyên âm /eɪ/ (hữu thanh) → -ed đọc là /d/ (vẫn 1 âm tiết)."
+        },
+        {
+          "word": "arrived",
+          "ipa": "/əˈraɪvd/",
+          "ans": [
+            "/d/"
+          ],
+          "exp": "arrive tận cùng bằng âm hữu thanh /v/ → -d đọc là /d/."
+        },
+        {
+          "word": "cleaned",
+          "ipa": "/kliːnd/",
+          "ans": [
+            "/d/"
+          ],
+          "exp": "clean tận cùng bằng âm hữu thanh /n/ → -ed đọc là /d/ (vẫn 1 âm tiết)."
+        },
+        {
+          "word": "visited",
+          "ipa": "/ˈvɪzɪtɪd/",
+          "ans": [
+            "/ɪd/"
+          ],
+          "exp": "visit tận cùng bằng âm /t/ → -ed đọc là /ɪd/ (tăng thêm 1 âm tiết)."
+        },
+        {
+          "word": "needed",
+          "ipa": "/ˈniːdɪd/",
+          "ans": [
+            "/ɪd/"
+          ],
+          "exp": "need tận cùng bằng âm /d/ → -ed đọc là /ɪd/ (tăng thêm 1 âm tiết)."
+        },
+        {
+          "word": "started",
+          "ipa": "/ˈstɑːtɪd/",
+          "ans": [
+            "/ɪd/"
+          ],
+          "exp": "start tận cùng bằng âm /t/ → -ed đọc là /ɪd/ (tăng thêm 1 âm tiết)."
+        }
+      ]
+    },
+    {
+      "id": "hw3",
+      "shortLabel": "HW 3",
+      "optional": false,
+      "type": "inline_choice",
+      "title": "Homework 3: Nghe phân biệt Số ít & Số nhiều (-s / -es)",
+      "audio": "audio/11-pronunciation-ending-sounds/hw3.mp3",
+      "linkedTrackId": "track-hw3",
+      "direction": "Nghe 10 câu và <b>bấm chọn đúng danh từ số ít hoặc số nhiều</b> bạn nghe thấy. Cẩn thận: đừng đoán mò — hãy nghe thật kỹ âm cuối /s/, /z/, /ɪz/!",
+      "glossary": [
+        [
+          "fly away (v.phr)",
+          "bay đi mất"
+        ],
+        [
+          "accident (n)",
+          "vụ tai nạn"
+        ],
+        [
+          "fell (v, quá khứ của fall)",
+          "đã rơi xuống"
+        ],
+        [
+          "big enough (phr)",
+          "đủ lớn"
+        ]
+      ],
+      "items": [
+        {
+          "pre": "I saw the ",
+          "opts": [
+            "bird",
+            "birds"
+          ],
+          "post": " fly away.",
+          "ans": [
+            "bird"
+          ],
+          "exp": "Audio đọc 'bird' /bɜːd/ (số ít, không có âm /z/ ở cuối)."
+        },
+        {
+          "pre": "What time did the ",
+          "opts": [
+            "guest",
+            "guests"
+          ],
+          "post": " leave?",
+          "ans": [
+            "guests"
+          ],
+          "exp": "Audio đọc 'guests' /ɡests/ (số nhiều, nghe rõ âm gió /s/ ở cuối)."
+        },
+        {
+          "pre": "He broke his ",
+          "opts": [
+            "arm",
+            "arms"
+          ],
+          "post": " in the accident.",
+          "ans": [
+            "arms"
+          ],
+          "exp": "Audio đọc 'arms' /ɑːmz/ (số nhiều, có âm /z/ nối sang 'in')."
+        },
+        {
+          "pre": "She sang the ",
+          "opts": [
+            "song",
+            "songs"
+          ],
+          "post": " her father wrote.",
+          "ans": [
+            "song"
+          ],
+          "exp": "Audio đọc 'song' /sɒŋ/ (số ít, không có đuôi /z/)."
+        },
+        {
+          "pre": "Where does she park her ",
+          "opts": [
+            "car",
+            "cars"
+          ],
+          "post": " at night?",
+          "ans": [
+            "car"
+          ],
+          "exp": "Audio đọc 'car' /kɑː/ (số ít, không có âm /z/ trước 'at')."
+        },
+        {
+          "pre": "I read the ",
+          "opts": [
+            "book",
+            "books"
+          ],
+          "post": " very quickly.",
+          "ans": [
+            "books"
+          ],
+          "exp": "Audio đọc 'books' /bʊks/ (số nhiều, bật rõ âm /s/)."
+        },
+        {
+          "pre": "The ",
+          "opts": [
+            "bag",
+            "bags"
+          ],
+          "post": " fell on the floor.",
+          "ans": [
+            "bag"
+          ],
+          "exp": "Audio đọc 'bag' /bæɡ/ (số ít, kết thúc ở âm /ɡ/)."
+        },
+        {
+          "pre": "The ",
+          "opts": [
+            "shop",
+            "shops"
+          ],
+          "post": " will be closed.",
+          "ans": [
+            "shop"
+          ],
+          "exp": "Audio đọc 'shop' /ʃɒp/ (số ít, không có âm /s/)."
+        },
+        {
+          "pre": "When will the ",
+          "opts": [
+            "class",
+            "classes"
+          ],
+          "post": " begin?",
+          "ans": [
+            "class"
+          ],
+          "exp": "Audio đọc 'class' (1 âm tiết — nếu là 'classes' sẽ thành 2 âm tiết /ˈklɑːsɪz/)."
+        },
+        {
+          "pre": "The ",
+          "opts": [
+            "box",
+            "boxes"
+          ],
+          "post": " won't be big enough.",
+          "ans": [
+            "boxes"
+          ],
+          "exp": "Audio đọc 'boxes' /ˈbɒksɪz/ (nghe rõ 2 âm tiết có đuôi /ɪz/)."
+        }
+      ]
+    },
+    {
+      "id": "hw4",
+      "shortLabel": "HW 4",
+      "optional": false,
+      "type": "inline_choice",
+      "title": "Homework 4: Nghe phân biệt Hiện tại & Quá khứ (-ed)",
+      "audio": "audio/11-pronunciation-ending-sounds/hw4.mp3",
+      "linkedTrackId": "track-hw4",
+      "direction": "Nghe 8 câu và <b>bấm chọn đúng động từ Hiện tại hay Quá khứ (-ed)</b> bạn nghe được. Chú ý nối âm khi từ sau bắt đầu bằng nguyên âm (vd: <i>walked away → walk-taway</i>)!",
+      "glossary": [
+        [
+          "walk away from (v.phr)",
+          "tránh xa, bỏ đi khỏi"
+        ],
+        [
+          "all night (phr)",
+          "suốt cả đêm"
+        ],
+        [
+          "paint the walls (v.phr)",
+          "sơn tường"
+        ],
+        [
+          "every few years (phr)",
+          "cứ vài năm một lần"
+        ]
+      ],
+      "items": [
+        {
+          "pre": "I always ",
+          "opts": [
+            "walk",
+            "walked"
+          ],
+          "post": " away from fights.",
+          "ans": [
+            "walked"
+          ],
+          "exp": "Audio đọc 'walked away' nghe rõ âm /t/ nối sang 'away' (/wɔːkt əˈweɪ/)."
+        },
+        {
+          "pre": "I think they ",
+          "opts": [
+            "want",
+            "wanted"
+          ],
+          "post": " to talk.",
+          "ans": [
+            "want"
+          ],
+          "exp": "Audio đọc 'want' (1 âm tiết — nếu là 'wanted' sẽ nghe 2 âm tiết /ˈwɒntɪd/)."
+        },
+        {
+          "pre": "Me and my friends ",
+          "opts": [
+            "laugh",
+            "laughed"
+          ],
+          "post": " a lot.",
+          "ans": [
+            "laugh"
+          ],
+          "exp": "Audio đọc 'laugh a lot' nối thẳng âm /f/ sang 'a', không có âm /t/."
+        },
+        {
+          "pre": "On Saturdays, we ",
+          "opts": [
+            "dance",
+            "danced"
+          ],
+          "post": " all night.",
+          "ans": [
+            "danced"
+          ],
+          "exp": "Audio đọc 'danced all' nghe rõ âm /t/ nối sang 'all' (/dɑːnst ɔːl/)."
+        },
+        {
+          "pre": "I always ",
+          "opts": [
+            "hate",
+            "hated"
+          ],
+          "post": " Sundays.",
+          "ans": [
+            "hated"
+          ],
+          "exp": "Audio đọc 'hated' /ˈheɪtɪd/ (nghe rõ 2 âm tiết với đuôi /ɪd/)."
+        },
+        {
+          "pre": "You never ",
+          "opts": [
+            "help",
+            "helped"
+          ],
+          "post": " Alice.",
+          "ans": [
+            "help"
+          ],
+          "exp": "Audio đọc 'help Alice' nối âm /p/ sang 'Alice', không có âm /t/."
+        },
+        {
+          "pre": "They ",
+          "opts": [
+            "need",
+            "needed"
+          ],
+          "post": " more time.",
+          "ans": [
+            "needed"
+          ],
+          "exp": "Audio đọc 'needed' /ˈniːdɪd/ (nghe rõ 2 âm tiết với đuôi /ɪd/)."
+        },
+        {
+          "pre": "They ",
+          "opts": [
+            "paint",
+            "painted"
+          ],
+          "post": " the walls every few years.",
+          "ans": [
+            "paint"
+          ],
+          "exp": "Audio đọc 'paint' (1 âm tiết — nếu là 'painted' sẽ nghe rõ 2 âm tiết /ˈpeɪntɪd/)."
+        }
+      ]
+    },
+    {
+      "id": "hw5",
+      "shortLabel": "HW 5",
+      "optional": false,
+      "type": "cloze",
+      "title": "Homework 5: IELTS Note Completion — Extreme Bootcamp",
+      "audio": "audio/11-pronunciation-ending-sounds/hw5.mp3",
+      "linkedTrackId": "track-hw5",
+      "direction": "Nghe bài giới thiệu về lớp tập thể dục <b>Extreme Bootcamp</b> và hoàn thành bảng ghi chú. <b style=\"color:#be185d\">VIẾT KHÔNG QUÁ HAI TỪ VÀ/HOẶC MỘT CON SỐ (NO MORE THAN TWO WORDS AND/OR A NUMBER)</b>. <br>⚠️ <i>Cảnh giác bẫy âm cuối: trong 8 câu có cả từ CÓ đuôi -s/-es và từ KHÔNG có -s — nghe thật kỹ trước khi điền!</i>",
+      "glossary": [
+        [
+          "soldier (n)",
+          "người lính"
+        ],
+        [
+          "take place (v.phr)",
+          "diễn ra"
+        ],
+        [
+          "warm up (v.phr)",
+          "khởi động"
+        ],
+        [
+          "tracksuit (n)",
+          "bộ đồ thể thao dài"
+        ],
+        [
+          "registration day (n)",
+          "ngày đăng ký (cẩn thận bẫy distractor!)"
+        ]
+      ],
+      "blocks": [
+        "<table class=\"clean-tbl\" style=\"font-size:1.08em\"><tr><th colspan=\"2\" style=\"text-align:center;background:#fdf2f8;color:#9d174d\">EXTREME BOOTCAMP — CLASS NOTES</th></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Name origin:</b></td><td>The {{1}} uses the name 'bootcamp' for training new soldiers.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Location:</b></td><td>Takes place on a {{2}} over a river.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Schedule:</b></td><td>6:30 a.m. weekdays (1 hour). Start by doing some {{3}} to warm up.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Cool-down:</b></td><td>At the end of the class, members do some relaxing {{4}}.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Clothes:</b></td><td>Wear a T-shirt and {{5}}, or a tracksuit.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Footwear:</b></td><td>Must bring good {{6}}.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Start date:</b></td><td>The next bootcamp starts on {{7}}.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>More info:</b></td><td>Contact Ellie via the {{8}}.</td></tr></table>"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "ans": [
+            "army"
+          ],
+          "exp": "Bài nghe: \"It's actually a word used by the army when they're training new soldiers.\" (không có -s)."
+        },
+        {
+          "num": 2,
+          "ans": [
+            "bridge"
+          ],
+          "exp": "Bài nghe: \"...you do the class on a bridge. It goes over a river...\" (số ít sau 'a')."
+        },
+        {
+          "num": 3,
+          "ans": [
+            "jogging"
+          ],
+          "exp": "Bài nghe: \"...beginning with jogging to warm up.\" (danh động từ không có -s)."
+        },
+        {
+          "num": 4,
+          "ans": [
+            "exercises"
+          ],
+          "exp": "Bài nghe: \"...and then you do some more relaxing exercises at the end.\" — Bẫy đuôi -es (/ɪz/), bắt buộc có -s!"
+        },
+        {
+          "num": 5,
+          "ans": [
+            "shorts"
+          ],
+          "exp": "Bài nghe: \"...a T-shirt and shorts or a tracksuit is fine.\" — Bẫy đuôi -s (/s/), quần đùi luôn số nhiều 'shorts'."
+        },
+        {
+          "num": 6,
+          "ans": [
+            "trainers"
+          ],
+          "exp": "Bài nghe: \"Oh, and wearing trainers is a must, so do bring a good pair with you.\" — Bẫy đuôi -s (/z/), giày thể thao phải có -s!"
+        },
+        {
+          "num": 7,
+          "ans": [
+            "30 September",
+            "30th September"
+          ],
+          "exp": "Bài nghe: \"registration day on 17th September though the first class won't be until the 30th.\" (Bẫy distractor: 17 là ngày đăng ký, 30 mới là ngày bắt đầu học)."
+        },
+        {
+          "num": 8,
+          "ans": [
+            "website"
+          ],
+          "exp": "Bài nghe: \"...you can contact her via the website.\" (số ít, không thêm -s)."
+        }
+      ]
+    },
+    {
+      "id": "hw6",
+      "shortLabel": "HW 6 ★",
+      "optional": true,
+      "type": "cloze",
+      "title": "Homework 6 ★: IELTS Note Completion — Training Session",
+      "audio": "audio/11-pronunciation-ending-sounds/hw6.mp3",
+      "linkedTrackId": "track-hw6",
+      "direction": "Nghe buổi đào tạo nhân viên bán hàng mới và hoàn thành bảng ghi chú. <b style=\"color:#be185d\">VIẾT KHÔNG QUÁ HAI TỪ (NO MORE THAN TWO WORDS)</b>. <br>⚠️ <i>Luyện tai cực gắt: có đúng 4 câu CÓ đuôi -s và 4 câu KHÔNG có -s nằm xen kẽ ngẫu nhiên!</i>",
+      "glossary": [
+        [
+          "department store (n)",
+          "trung tâm thương mại / cửa hàng bách hóa"
+        ],
+        [
+          "stock room (n)",
+          "phòng kho chứa hàng"
+        ],
+        [
+          "shift (n)",
+          "ca làm việc"
+        ],
+        [
+          "staff discount (n)",
+          "ưu đãi giảm giá cho nhân viên"
+        ],
+        [
+          "locker (n)",
+          "tủ khóa đựng đồ cá nhân"
+        ]
+      ],
+      "blocks": [
+        "<table class=\"clean-tbl\" style=\"font-size:1.08em\"><tr><th colspan=\"2\" style=\"text-align:center;background:#fdf2f8;color:#9d174d\">NEW SALES ASSISTANTS — TRAINING NOTES</th></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Manager:</b></td><td>Mandy Hickets (Training Manager)</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Work area:</b></td><td>New assistants will work on the {{1}} floor.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Shifts (Mon–Sat):</b></td><td>Work either in the {{2}} or the afternoons.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Rest day:</b></td><td>Part-time workers have a day off on {{3}} every week.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Staff 25% discount:</b></td><td>Can also be used during the {{4}}, but NOT to buy {{5}}.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Today's session:</b></td><td>Collect your {{6}} at the end of today's session.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>First day:</b></td><td>Go to the office to pick up your {{7}}.</td></tr><tr><td style=\"width:1%;white-space:nowrap\"><b>Lockers:</b></td><td>The store provides {{8}} (already in the locker doors).</td></tr></table>"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "ans": [
+            "ground"
+          ],
+          "exp": "Bài nghe: \"...and the ground floor, where you'll work...\" (không có -s; top floor là kho, first floor bán quần áo)."
+        },
+        {
+          "num": 2,
+          "ans": [
+            "mornings"
+          ],
+          "exp": "Bài nghe: \"...either in the mornings or the afternoons.\" — Bẫy đuôi -s (/z/), song song với 'afternoons'!"
+        },
+        {
+          "num": 3,
+          "ans": [
+            "Thursday"
+          ],
+          "exp": "Bài nghe: \"Your rest day is Thursday.\" (không có -s; Tuesday/Wednesday là của full-time staff)."
+        },
+        {
+          "num": 4,
+          "ans": [
+            "sales"
+          ],
+          "exp": "Bài nghe: \"...you can use the discount when the sales are on, too...\" — Bẫy đuôi -s (/z/), 'the sales' = đợt giảm giá."
+        },
+        {
+          "num": 5,
+          "ans": [
+            "food"
+          ],
+          "exp": "Bài nghe: \"I'm afraid there are no discounts on food, however.\" (danh từ không đếm được, không có -s)."
+        },
+        {
+          "num": 6,
+          "ans": [
+            "uniforms"
+          ],
+          "exp": "Bài nghe: \"I believe you've already ordered your uniforms and you'll be able to collect those...\" — Bẫy đuôi -s (/z/), có từ thay thế 'those' khẳng định số nhiều!"
+        },
+        {
+          "num": 7,
+          "ans": [
+            "ID card",
+            "id card"
+          ],
+          "exp": "Bài nghe: \"...please go to the office, where you'll pick up your ID card.\" (số ít, không có -s — đối lập với câu 6!)."
+        },
+        {
+          "num": 8,
+          "ans": [
+            "keys"
+          ],
+          "exp": "Bài nghe: \"We provide keys for lockers...\" — Bẫy đuôi -s (/z/), câu sau còn nhắc 'These are already in the locker doors'."
+        }
+      ]
+    },
+    {
+      "id": "hw7",
+      "shortLabel": "HW 7 ★",
+      "optional": true,
+      "type": "cloze",
+      "title": "Homework 7 ★: Kevin's Awful Vacation & Góc Luyện Đọc Thu Âm",
+      "direction": "<b>Bước 1:</b> Điền đúng 5 từ/cụm từ từ Word Box vào đoạn văn (viết nguyên từ). <br><b>Bước 2 (Thu âm nộp Classroom):</b> Sau khi nộp bài, hãy luyện đọc to cả đoạn văn của Kevin (bật thật rõ các âm cuối <b>-s/-es, -ed, -t, -d, -k</b>) và chọn thêm 1 trong 2 chủ đề nói ở khung bên dưới để thu âm nhé!",
+      "words": [
+        "awful",
+        "crowded",
+        "museums",
+        "pretty boring",
+        "sightseeing"
+      ],
+      "glossary": [
+        [
+          "awful (adj) /ˈɔːfl/",
+          "tồi tệ, kinh khủng"
+        ],
+        [
+          "sightseeing (n)",
+          "việc đi ngắm cảnh (go sightseeing)"
+        ],
+        [
+          "pretty boring (adj.phr)",
+          "khá chán ('pretty' ở đây nghĩa là 'khá', không phải 'xinh đẹp'!)"
+        ],
+        [
+          "crowded (adj)",
+          "đông đúc (đuôi -ed đọc là /ɪd/!)"
+        ],
+        [
+          "by himself (phr)",
+          "một mình"
+        ]
+      ],
+      "glossaryNoteHtml": "<div class=\"pron-record-box\"><div class=\"pron-record-hd\">🎙️ Góc Luyện Đọc &amp; Thu Âm (Nộp file ghi âm lên Google Classroom)</div><p><b>Bài đọc 1 (Đoạn văn của Kevin):</b> Sau khi điền xong 5 ô trên, đọc to cả đoạn và chú ý bật rõ các âm cuối: <code>got bac<b>k</b></code>, <code>wors<b>t</b></code>, <code>interest<b>s</b></code>, <code>love<b>s</b></code>, <code>place<b>s</b></code> (/ɪz/), <code>visite<b>d</b></code> (/ɪd/), <code>plan<b>s</b></code> (/z/).</p><p><b>Bài nói 2 (Chọn 1 trong 2 đề Speaking Part 1 — 30 đến 45 giây):</b><br>• <b>Đề A (Clothes — bật đuôi -s/-es):</b> <i>What are you wearing right now? What clothes do you usually wear?</i> <button type=\"button\" class=\"pron-mini-tts\" onclick=\"speakEnglish('I am wearing a black T-shirt, blue jeans, and white trainers.')\">🔊 Nghe câu mẫu</button><br>• <b>Đề B (Memorable Vacation — bật đuôi -ed):</b> <i>Talk about a memorable vacation you had. Where did you go and what did you do?</i> <button type=\"button\" class=\"pron-mini-tts\" onclick=\"speakEnglish('Last summer, I visited Da Nang with my friends. We stayed near the beach, walked around the city, and shopped for souvenirs.')\">🔊 Nghe câu mẫu</button></p></div>",
+      "blocks": [
+        "Kevin just got back from an {{1}} vacation. In fact, he thinks it was his worst vacation ever. He went with his older sister, and they have completely different interests. His sister loves to go {{2}} and visit {{3}}. Kevin, on the other hand, thinks this is {{4}}. In addition, some of the places they visited were so {{5}} that Kevin couldn't see any of the art. Next time, he plans to go by himself and spend time on the beach instead."
+      ],
+      "items": [
+        {
+          "num": 1,
+          "ans": [
+            "awful"
+          ],
+          "exp": "Trước danh từ 'vacation' có mạo từ 'an' + câu sau nói 'his worst vacation ever' → cần tính từ bắt đầu bằng nguyên âm 'awful' (tồi tệ)."
+        },
+        {
+          "num": 2,
+          "ans": [
+            "sightseeing"
+          ],
+          "exp": "Cụm cố định 'go sightseeing' (đi ngắm cảnh) — giống cấu trúc go + V-ing."
+        },
+        {
+          "num": 3,
+          "ans": [
+            "museums"
+          ],
+          "exp": "Sau động từ 'visit' cần danh từ địa điểm → 'museums' (những viện bảo tàng — nhớ bật âm cuối /z/!)."
+        },
+        {
+          "num": 4,
+          "ans": [
+            "pretty boring"
+          ],
+          "exp": "Cụm 'on the other hand' (ngược lại) đối lập với sở thích của chị gái → Kevin thấy việc đó 'pretty boring' (khá chán)."
+        },
+        {
+          "num": 5,
+          "ans": [
+            "crowded"
+          ],
+          "exp": "Cấu trúc 'so + adj + that...' (quá đông đúc đến nỗi không thể xem được tranh) → 'crowded' (đuôi -ed đọc là /ɪd/)."
+        }
+      ]
+    }
+  ],
+  "listeningLab": {
+    "title": "Listening Lab - Audio & Transcript",
+    "subtitle": "Bài trên lớp mở tự do | Bài về nhà tự mở khóa sau khi nộp HW",
+    "unlockAllTranscripts": false,
+    "tracks": [
+      {
+        "id": "track-s3",
+        "title": "Part A (Slide 3): Ear Training — Ending Sounds & Extra Vowels",
+        "scope": "class",
+        "audio": "audio/11-pronunciation-ending-sounds/s3.mp3",
+        "isNumbered": true,
+        "sentences": [
+          {
+            "en": "1. They took their cook with them.",
+            "vi": "1. Họ đã mang theo đầu bếp của họ.",
+            "vocab": [
+              "cook /kʊk/: đầu bếp (1 âm tiết)"
+            ]
+          },
+          {
+            "en": "2. She was a great helper!",
+            "vi": "2. Cô ấy là một người trợ giúp tuyệt vời!",
+            "vocab": [
+              "helper /ˈhelpə/: người giúp đỡ (2 âm tiết)"
+            ]
+          },
+          {
+            "en": "3. He didn't exercise.",
+            "vi": "3. Anh ấy đã không tập thể dục.",
+            "vocab": [
+              "didn't /ˈdɪdnt/: đã không"
+            ]
+          },
+          {
+            "en": "4. They learnt quickly.",
+            "vi": "4. Họ đã học rất nhanh.",
+            "vocab": [
+              "learnt /lɜːnt/: đã học (bật rõ /nt/)"
+            ]
+          },
+          {
+            "en": "5. Is that your guess?",
+            "vi": "5. Đó là phỏng đoán của bạn à?",
+            "vocab": [
+              "guess /ɡes/: sự phỏng đoán (không có /t/)"
+            ]
+          },
+          {
+            "en": "6. They burnt the food.",
+            "vi": "6. Họ đã làm cháy thức ăn.",
+            "vocab": [
+              "burnt /bɜːnt/: đã làm cháy (bật rõ /nt/)"
+            ]
+          },
+          {
+            "en": "7. It's all in the pasta now.",
+            "vi": "7. Tất cả giờ ở trong đĩa mì Ý rồi.",
+            "vocab": [
+              "pasta /ˈpæstə/: mì Ý (2 âm tiết)"
+            ]
+          },
+          {
+            "en": "8. That mix wasn't very good.",
+            "vi": "8. Hỗn hợp đó không được ngon lắm.",
+            "vocab": [
+              "mix /mɪks/: hỗn hợp (1 âm tiết)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-s6",
+        "title": "Part A (Slide 6): Party Clothes (-s / -es)",
+        "scope": "class",
+        "audio": "audio/11-pronunciation-ending-sounds/s6.mp3",
+        "isNumbered": true,
+        "sentences": [
+          {
+            "en": "A: What are you going to wear to the party?",
+            "vi": "A: Bạn định mặc gì tới bữa tiệc?",
+            "vocab": [
+              "wear: mặc"
+            ]
+          },
+          {
+            "en": "B: I'm not sure, I might wear jeans.",
+            "vi": "B: Tôi không chắc, có thể tôi sẽ mặc quần bò.",
+            "vocab": [
+              "jeans /dʒiːnz/: quần bò"
+            ]
+          },
+          {
+            "en": "A: Really? Ann and Liz are wearing dresses.",
+            "vi": "A: Thật hả? Ann và Liz đang mặc váy liền đấy.",
+            "vocab": [
+              "dresses /ˈdresɪz/: những chiếc váy"
+            ]
+          },
+          {
+            "en": "B: Oh. Well, maybe I'll wear a black skirt. So, what are you going to wear?",
+            "vi": "B: Ồ. Vậy có lẽ tôi sẽ mặc chân váy đen. Thế còn bạn định mặc gì?",
+            "vocab": [
+              "skirt: chân váy"
+            ]
+          },
+          {
+            "en": "A: Oh, probably nice pants and a tie.",
+            "vi": "A: Ồ, chắc là quần tây đẹp với một chiếc cà vạt.",
+            "vocab": [
+              "pants /pænts/: quần dài",
+              "tie: cà vạt"
+            ]
+          },
+          {
+            "en": "B: But you don't have any ties, do you?",
+            "vi": "B: Nhưng bạn đâu có chiếc cà vạt nào, đúng không?",
+            "vocab": [
+              "ties /taɪz/: những chiếc cà vạt"
+            ]
+          },
+          {
+            "en": "A: Oh, that's right. Maybe I can borrow one.",
+            "vi": "A: Ồ, đúng rồi. Có lẽ tôi có thể mượn một cái.",
+            "vocab": [
+              "borrow: mượn"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-s9",
+        "title": "Part A (Slide 9): Beach Vacation (-ed)",
+        "scope": "class",
+        "audio": "audio/11-pronunciation-ending-sounds/s9.mp3",
+        "isNumbered": true,
+        "sentences": [
+          {
+            "en": "A: How was your vacation, Julia?",
+            "vi": "A: Kỳ nghỉ của bạn thế nào, Julia?",
+            "vocab": [
+              "vacation: kỳ nghỉ"
+            ]
+          },
+          {
+            "en": "B: It was great! I rented a house with some friends at the beach.",
+            "vi": "B: Tuyệt lắm! Tôi đã thuê một ngôi nhà cùng vài người bạn ở bãi biển.",
+            "vocab": [
+              "rented /ˈrentɪd/: đã thuê"
+            ]
+          },
+          {
+            "en": "A: That sounds like fun!",
+            "vi": "A: Nghe vui quá!",
+            "vocab": [
+              "sounds like fun: nghe có vẻ vui"
+            ]
+          },
+          {
+            "en": "B: It was. I walked on the beach every morning, and I learned to windsurf.",
+            "vi": "B: Đúng vậy. Tôi đi dạo trên biển mỗi sáng, và tôi đã học lướt ván buồm.",
+            "vocab": [
+              "walked /wɔːkt/: đã đi bộ",
+              "windsurf: lướt ván buồm"
+            ]
+          },
+          {
+            "en": "A: Nice. Did you stay at the beach the whole time?",
+            "vi": "A: Hay quá. Bạn có ở bãi biển suốt cả thời gian đó không?",
+            "vocab": [
+              "the whole time: suốt cả thời gian"
+            ]
+          },
+          {
+            "en": "B: No, we visited a cute town nearby. We shopped for souvenirs and ate ice cream.",
+            "vi": "B: Không, bọn tôi đã ghé thăm một thị trấn xinh xắn gần đó. Bọn tôi mua đồ lưu niệm và ăn kem.",
+            "vocab": [
+              "visited /ˈvɪzɪtɪd/: đã thăm",
+              "shopped /ʃɒpt/: đã mua sắm"
+            ]
+          },
+          {
+            "en": "A: Sounds wonderful.",
+            "vi": "A: Nghe thật tuyệt vời.",
+            "vocab": [
+              "wonderful: tuyệt vời"
+            ]
+          },
+          {
+            "en": "B: It was. In fact, I've decided I want to live near the beach!",
+            "vi": "B: Đúng thế. Thật ra, tôi đã quyết định là mình muốn sống gần biển!",
+            "vocab": [
+              "decided /dɪˈsaɪdɪd/: đã quyết định"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-s11",
+        "title": "Part A (Slide 11): Initial Consonant Clusters",
+        "scope": "class",
+        "audio": "audio/11-pronunciation-ending-sounds/s11.mp3",
+        "isNumbered": true,
+        "sentences": [
+          {
+            "en": "1. The glass is green.",
+            "vi": "1. Tấm kính / cái ly có màu xanh lá.",
+            "vocab": [
+              "glass /ɡlɑːs/: kính, ly (cụm /ɡl/)"
+            ]
+          },
+          {
+            "en": "2. I don't want to play.",
+            "vi": "2. Tôi không muốn chơi.",
+            "vocab": [
+              "play /pleɪ/: chơi (cụm /pl/)"
+            ]
+          },
+          {
+            "en": "3. It was a terrible fright!",
+            "vi": "3. Đó là một phen hoảng sợ kinh khủng!",
+            "vocab": [
+              "fright /fraɪt/: nỗi sợ (cụm /fr/)"
+            ]
+          },
+          {
+            "en": "4. The tooth is out!",
+            "vi": "4. Chiếc răng đã rụng ra rồi!",
+            "vocab": [
+              "tooth /tuːθ/: cái răng (không có /r/)"
+            ]
+          },
+          {
+            "en": "5. The dirt came off in the stream.",
+            "vi": "5. Vết bẩn đã trôi sạch dưới dòng suối.",
+            "vocab": [
+              "stream /striːm/: dòng suối (cụm /str/)"
+            ]
+          },
+          {
+            "en": "6. She didn't want to stay.",
+            "vi": "6. Cô ấy đã không muốn ở lại.",
+            "vocab": [
+              "stay /steɪ/: ở lại (cụm /st/)"
+            ]
+          },
+          {
+            "en": "7. The plane went down.",
+            "vi": "7. Chiếc máy bay đã hạ xuống.",
+            "vocab": [
+              "plane /pleɪn/: máy bay (cụm /pl/)"
+            ]
+          },
+          {
+            "en": "8. I can't smell anything.",
+            "vi": "8. Tôi không thể ngửi thấy mùi gì cả.",
+            "vocab": [
+              "smell /smel/: ngửi (cụm /sm/)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-s12",
+        "title": "Part A (Slide 12): Future Plans (Reduction)",
+        "scope": "class",
+        "audio": "audio/11-pronunciation-ending-sounds/s12.mp3",
+        "isNumbered": true,
+        "sentences": [
+          {
+            "en": "A: What are you going to do after you graduate, Evan?",
+            "vi": "A: Bạn định làm gì sau khi tốt nghiệp, Evan?",
+            "vocab": [
+              "graduate: tốt nghiệp"
+            ]
+          },
+          {
+            "en": "B: Well, I hope to travel around the world.",
+            "vi": "B: À, tôi hy vọng sẽ đi du lịch vòng quanh thế giới.",
+            "vocab": [
+              "hope to: hy vọng sẽ"
+            ]
+          },
+          {
+            "en": "A: Really? Cool! Where do you want to go?",
+            "vi": "A: Thật à? Ngầu quá! Bạn muốn đi đâu?",
+            "vocab": [
+              "want to: muốn"
+            ]
+          },
+          {
+            "en": "B: Let's see... first I'm gonna go to Singapore, then Australia.",
+            "vi": "B: Để xem nào... đầu tiên tôi sẽ đi Singapore, sau đó tới Úc.",
+            "vocab": [
+              "gonna (= going to): sẽ"
+            ]
+          },
+          {
+            "en": "A: That's so exciting. Are you going to travel alone?",
+            "vi": "A: Thú vị quá. Bạn định đi du lịch một mình à?",
+            "vocab": [
+              "travel alone: đi du lịch một mình"
+            ]
+          },
+          {
+            "en": "B: Well, I'd like to travel with a friend. Hey, do you want to come with me?",
+            "vi": "B: Ừm, tôi muốn đi cùng một người bạn. Này, bạn có muốn đi với tôi không?",
+            "vocab": [
+              "would like to: muốn (lịch sự)"
+            ]
+          },
+          {
+            "en": "A: That would be great! But I'm going to start a new job in August.",
+            "vi": "A: Tuyệt quá! Nhưng tôi sắp bắt đầu công việc mới vào tháng 8 mất rồi.",
+            "vocab": [
+              "start a new job: bắt đầu công việc mới"
+            ]
+          },
+          {
+            "en": "B: Oh. Well, let me know if you change your mind.",
+            "vi": "B: Ồ. Vậy hãy báo tôi biết nếu bạn đổi ý nhé.",
+            "vocab": [
+              "change your mind: đổi ý"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-hw3",
+        "title": "Homework 3: Singular vs. Plural (-s / -es)",
+        "scope": "hw",
+        "audio": "audio/11-pronunciation-ending-sounds/hw3.mp3",
+        "isNumbered": true,
+        "sentences": [
+          {
+            "en": "1. I saw the bird fly away.",
+            "vi": "1. Tôi thấy con chim bay đi.",
+            "vocab": [
+              "bird: 1 con chim"
+            ]
+          },
+          {
+            "en": "2. What time did the guests leave?",
+            "vi": "2. Các vị khách đã rời đi lúc mấy giờ?",
+            "vocab": [
+              "guests /ɡests/: các vị khách"
+            ]
+          },
+          {
+            "en": "3. He broke his arms in the accident.",
+            "vi": "3. Anh ấy bị gãy tay trong vụ tai nạn.",
+            "vocab": [
+              "arms /ɑːmz/: hai cánh tay"
+            ]
+          },
+          {
+            "en": "4. She sang the song her father wrote.",
+            "vi": "4. Cô ấy đã hát bài hát mà bố cô ấy viết.",
+            "vocab": [
+              "song: bài hát (số ít)"
+            ]
+          },
+          {
+            "en": "5. Where does she park her car at night?",
+            "vi": "5. Cô ấy đỗ xe ô tô ở đâu vào ban đêm?",
+            "vocab": [
+              "park: đỗ xe"
+            ]
+          },
+          {
+            "en": "6. I read the books very quickly.",
+            "vi": "6. Tôi đọc những cuốn sách đó rất nhanh.",
+            "vocab": [
+              "books /bʊks/: những cuốn sách"
+            ]
+          },
+          {
+            "en": "7. The bag fell on the floor.",
+            "vi": "7. Chiếc túi đã rơi xuống sàn.",
+            "vocab": [
+              "bag: chiếc túi (số ít)"
+            ]
+          },
+          {
+            "en": "8. The shop will be closed.",
+            "vi": "8. Cửa hàng sẽ đóng cửa.",
+            "vocab": [
+              "shop: cửa hàng (số ít)"
+            ]
+          },
+          {
+            "en": "9. When will the class begin?",
+            "vi": "9. Khi nào lớp học sẽ bắt đầu?",
+            "vocab": [
+              "class: lớp học (1 âm tiết)"
+            ]
+          },
+          {
+            "en": "10. The boxes won't be big enough.",
+            "vi": "10. Những chiếc hộp sẽ không đủ lớn đâu.",
+            "vocab": [
+              "boxes /ˈbɒksɪz/: những chiếc hộp (2 âm tiết)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-hw4",
+        "title": "Homework 4: Present vs. Past (-ed)",
+        "scope": "hw",
+        "audio": "audio/11-pronunciation-ending-sounds/hw4.mp3",
+        "isNumbered": true,
+        "sentences": [
+          {
+            "en": "1. I always walked away from fights.",
+            "vi": "1. Tôi luôn tránh xa những cuộc cãi vã.",
+            "vocab": [
+              "walked /wɔːkt/: đã bước đi"
+            ]
+          },
+          {
+            "en": "2. I think they want to talk.",
+            "vi": "2. Tôi nghĩ họ muốn nói chuyện.",
+            "vocab": [
+              "want: muốn (hiện tại)"
+            ]
+          },
+          {
+            "en": "3. Me and my friends laugh a lot.",
+            "vi": "3. Tôi và các bạn cười rất nhiều.",
+            "vocab": [
+              "laugh /lɑːf/: cười (hiện tại)"
+            ]
+          },
+          {
+            "en": "4. On Saturdays, we danced all night.",
+            "vi": "4. Vào các ngày thứ Bảy, chúng tôi đã khiêu vũ suốt đêm.",
+            "vocab": [
+              "danced /dɑːnst/: đã nhảy"
+            ]
+          },
+          {
+            "en": "5. I always hated Sundays.",
+            "vi": "5. Tôi từng luôn ghét những ngày Chủ nhật.",
+            "vocab": [
+              "hated /ˈheɪtɪd/: đã ghét"
+            ]
+          },
+          {
+            "en": "6. You never help Alice.",
+            "vi": "6. Bạn chẳng bao giờ giúp Alice cả.",
+            "vocab": [
+              "help: giúp đỡ (hiện tại)"
+            ]
+          },
+          {
+            "en": "7. They needed more time.",
+            "vi": "7. Họ đã cần thêm thời gian.",
+            "vocab": [
+              "needed /ˈniːdɪd/: đã cần"
+            ]
+          },
+          {
+            "en": "8. They paint the walls every few years.",
+            "vi": "8. Họ sơn tường cứ vài năm một lần.",
+            "vocab": [
+              "paint: sơn (hiện tại)"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-hw5",
+        "title": "Homework 5: Extreme Bootcamp",
+        "scope": "hw",
+        "audio": "audio/11-pronunciation-ending-sounds/hw5.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Hi, everyone. I'd like to tell you about a new exercise class I've just tried. It's called 'Extreme Bootcamp' and it's hard but great fun!",
+            "vi": "Chào mọi người. Tôi muốn kể cho các bạn về một lớp tập thể dục mới mà tôi vừa thử. Nó tên là 'Extreme Bootcamp', khá nặng nhưng rất vui!",
+            "vocab": [
+              "exercise class: lớp tập thể dục"
+            ]
+          },
+          {
+            "en": "What does 'bootcamp' mean? It's actually a word used by the army when they're training new soldiers. It's nothing to do with what's on your feet. And believe me, it's nothing like a camping trip either! It's a short course of challenging physical training.",
+            "vi": "'Bootcamp' nghĩa là gì? Thực ra đó là từ được quân đội dùng khi huấn luyện tân binh. Nó chẳng liên quan gì đến giày dép trên chân bạn đâu. Và tin tôi đi, nó cũng chẳng giống một chuyến cắm trại chút nào! Đó là một khóa rèn luyện thể lực ngắn đầy thử thách.",
+            "vocab": [
+              "army: quân đội",
+              "soldiers: những người lính"
+            ]
+          },
+          {
+            "en": "Most of us are used to exercising in the gym, with nothing but TV screens or other people to look at while we're on the machines or whatever. But Extreme Bootcamp is different 'cos you do the class on a bridge. It goes over a river, so it's nice to look at while you exercise.",
+            "vi": "Hầu hết chúng ta đều quen tập trong phòng gym, chỉ có màn hình TV hoặc người khác để nhìn khi tập máy. Nhưng Extreme Bootcamp khác biệt vì bạn tập ngay trên một cây cầu. Cây cầu bắc qua sông nên cảnh rất đẹp để ngắm lúc tập.",
+            "vocab": [
+              "bridge: cây cầu",
+              "screens: những màn hình"
+            ]
+          },
+          {
+            "en": "You won't like the sound of this, but the class meets at 6.30 am every weekday for a month. It's only for an hour but class members do lots in that time, beginning with jogging to warm up. After that there's some weight lifting and jumping, and then you do some more relaxing exercises at the end.",
+            "vi": "Có thể bạn sẽ không thích điều này, nhưng lớp học bắt đầu lúc 6h30 sáng các ngày trong tuần suốt một tháng. Chỉ kéo dài một tiếng nhưng học viên tập rất nhiều thứ, bắt đầu bằng chạy bộ chậm để khởi động. Sau đó là nâng tạ và bật nhảy, rồi bạn sẽ làm vài bài tập thư giãn hơn ở cuối buổi.",
+            "vocab": [
+              "jogging: chạy bộ chậm",
+              "exercises /ˈeksəsaɪzɪz/: các bài tập"
+            ]
+          },
+          {
+            "en": "The clothes you should wear are pretty much the same as you'd wear for any other exercise class - so a T-shirt and shorts or a tracksuit is fine. Oh, and wearing trainers is a must, so do bring a good pair with you.",
+            "vi": "Trang phục bạn nên mặc cũng tương tự bất kỳ lớp tập thể dục nào khác — áo phông với quần đùi hoặc bộ đồ thể thao là ổn. À, và mang giày thể thao là bắt buộc, nên nhớ đem theo một đôi thật tốt nhé.",
+            "vocab": [
+              "shorts /ʃɔːts/: quần đùi",
+              "trainers /ˈtreɪnəz/: giày thể thao"
+            ]
+          },
+          {
+            "en": "Bootcamp is good fun, I promise! If you're interested in joining the next one, there's a registration day on 17th September though the first class won't be until the 30th.",
+            "vi": "Bootcamp vui lắm, tôi hứa đấy! Nếu bạn muốn tham gia khóa tiếp theo, có ngày đăng ký vào 17 tháng 9, nhưng buổi học đầu tiên sẽ bắt đầu vào ngày 30.",
+            "vocab": [
+              "registration day: ngày đăng ký"
+            ]
+          },
+          {
+            "en": "The bootcamp's run by Ellie Shawes and she can give you more information if you need it. Her surname's spelt S-H-A-W-E-S, and you can contact her via the website. I've got her phone number too if you want it. OK, so has anyone got any questions?",
+            "vi": "Lớp bootcamp do Ellie Shawes điều hành và cô ấy có thể cung cấp thêm thông tin nếu bạn cần. Họ của cô ấy đánh vần là S-H-A-W-E-S, và bạn có thể liên hệ qua trang web. Tôi cũng có số điện thoại của cô ấy nếu bạn cần. Được rồi, có ai muốn hỏi gì không?",
+            "vocab": [
+              "website: trang web"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "track-hw6",
+        "title": "Homework 6 ★: Training Session for New Sales Assistants",
+        "scope": "hw",
+        "audio": "audio/11-pronunciation-ending-sounds/hw6.mp3",
+        "isNumbered": false,
+        "sentences": [
+          {
+            "en": "Morning, everyone! Thanks for attending this training session at our new department store. You've all been offered jobs as sales assistants, so well done and welcome! My name's Mandy Hickets - that's H-I-C-K-E-T-S - and I'm your training manager.",
+            "vi": "Chào buổi sáng mọi người! Cảm ơn đã tham dự buổi đào tạo tại cửa hàng bách hóa mới của chúng tôi. Tất cả các bạn đều đã được nhận làm nhân viên bán hàng, chúc mừng và chào mừng các bạn! Tôi tên là Mandy Hickets — đánh vần H-I-C-K-E-T-S — và tôi là quản lý đào tạo của các bạn.",
+            "vocab": [
+              "sales assistants: nhân viên bán hàng",
+              "department store: cửa hàng bách hóa"
+            ]
+          },
+          {
+            "en": "I'll tell you a bit about how the store's organized. The top floor's where the stock room is - that's where everything's kept before it goes out onto the shelves. The first floor's mainly clothing, and the ground floor, where you'll work, is where we sell things like make-up and electrical items.",
+            "vi": "Tôi sẽ nói qua về cách bố trí cửa hàng. Tầng trên cùng là phòng kho — nơi cất giữ mọi thứ trước khi mang ra kệ. Tầng một chủ yếu bán quần áo, còn tầng trệt, nơi các bạn sẽ làm việc, là khu bán mỹ phẩm và đồ điện tử.",
+            "vocab": [
+              "ground floor: tầng trệt",
+              "shelves: các kệ hàng"
+            ]
+          },
+          {
+            "en": "Most of you are part-time staff, which means you'll work from Monday to Saturday, either in the mornings or the afternoons. Your rest day is Thursday. Full-time staff take either a Tuesday or a Wednesday off - you'll find out which later today.",
+            "vi": "Hầu hết các bạn là nhân viên bán thời gian, tức là sẽ làm từ thứ Hai đến thứ Bảy, vào các buổi sáng hoặc buổi chiều. Ngày nghỉ của các bạn là thứ Năm. Nhân viên toàn thời gian nghỉ thứ Ba hoặc thứ Tư — cuối ngày hôm nay các bạn sẽ biết lịch.",
+            "vocab": [
+              "mornings /ˈmɔːnɪŋz/: các buổi sáng",
+              "rest day: ngày nghỉ"
+            ]
+          },
+          {
+            "en": "I know that some of you live out of town. There's a regular train service as I'm sure you already know, but we also operate a bus service for those nearer by. There's no charge for this. There's also a staff car park, though you'll need to pay a small monthly fee for this.",
+            "vi": "Tôi biết vài bạn sống ở ngoại ô. Có tuyến tàu hỏa chạy thường xuyên như các bạn đã biết, nhưng chúng tôi cũng có dịch vụ xe buýt cho những người ở gần hơn. Dịch vụ này hoàn toàn miễn phí. Cũng có bãi đỗ xe cho nhân viên, nhưng bạn cần trả một khoản phí nhỏ hàng tháng.",
+            "vocab": [
+              "no charge: miễn phí"
+            ]
+          },
+          {
+            "en": "All staff get 25% discount on certain items and services. You could have your hair cut in our salon, for example, and you can use the discount when the sales are on, too, which some stores don't offer. I'm afraid there are no discounts on food, however.",
+            "vi": "Tất cả nhân viên được giảm 25% cho một số mặt hàng và dịch vụ nhất định. Ví dụ, bạn có thể cắt tóc ở salon của chúng tôi, và bạn cũng có thể dùng ưu đãi ngay cả trong các đợt giảm giá, điều mà nhiều cửa hàng khác không có. Tuy nhiên, rất tiếc là không áp dụng giảm giá cho thực phẩm.",
+            "vocab": [
+              "sales /seɪlz/: các đợt giảm giá",
+              "food: thực phẩm"
+            ]
+          },
+          {
+            "en": "I believe you've already ordered your uniforms and you'll be able to collect those at the end of today's session. When you arrive on your first day, please go to the office, where you'll pick up your ID card. We provide keys for lockers, where you can keep your personal items safe. These are already in the locker doors, ready for use.",
+            "vi": "Tôi tin là các bạn đều đã đặt đồng phục rồi và sẽ có thể nhận chúng vào cuối buổi hôm nay. Khi đến vào ngày đầu tiên đi làm, hãy lên văn phòng để nhận thẻ nhân viên. Chúng tôi cung cấp chìa khóa tủ đồ để bạn cất tư trang an toàn. Chìa khóa đã cắm sẵn trên cửa tủ để dùng ngay.",
+            "vocab": [
+              "uniforms /ˈjuːnɪfɔːmz/: đồng phục",
+              "ID card: thẻ nhân viên",
+              "keys /kiːz/: chìa khóa"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vocabGroups": [
+    {
+      "id": "g1",
+      "band": "active",
+      "shortLabel": "Active 1",
+      "title": "1. Nhóm từ dễ sai âm cuối & Cụm phụ âm",
+      "isChipGroup": false,
+      "cols": [
+        "Từ / Cụm",
+        "IPA",
+        "Nghĩa tiếng Việt",
+        "Ghi chú phát âm"
+      ],
+      "items": [
+        {
+          "en": "fine / five / fight",
+          "pos": "adj/num/v",
+          "vi": "ổn / số 5 / chiến đấu",
+          "note": "/n/ ≠ /v/ ≠ /t/ — bỏ âm cuối là sai nghĩa ngay"
+        },
+        {
+          "en": "cook / cooker",
+          "pos": "n",
+          "vi": "đầu bếp / cái bếp",
+          "note": "cook (1 âm) ≠ cooker (2 âm — đừng thêm âm 'ơ'!)"
+        },
+        {
+          "en": "past / pasta",
+          "pos": "n",
+          "vi": "quá khứ / mì Ý",
+          "note": "past /pɑːst/ ≠ pasta /ˈpæstə/"
+        },
+        {
+          "en": "guess / guest",
+          "pos": "n",
+          "vi": "phỏng đoán / vị khách",
+          "note": "guest phải bật rõ cụm /st/ cuối"
+        },
+        {
+          "en": "sport / support",
+          "pos": "n/v",
+          "vi": "thể thao / ủng hộ",
+          "note": "sport = 1 âm tiết, không chèn 'ơ' giữa s-p"
+        },
+        {
+          "en": "plane / pain",
+          "pos": "n",
+          "vi": "máy bay / cơn đau",
+          "note": "bật rõ cụm đầu /pl/ trong plane"
+        },
+        {
+          "en": "smell / sell",
+          "pos": "v",
+          "vi": "ngửi / bán",
+          "note": "bật rõ cụm đầu /sm/ trong smell"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "band": "active",
+      "shortLabel": "Active 2",
+      "title": "2. Nhóm từ luyện đuôi -s / -es & -ed (IELTS Speaking & Listening)",
+      "isChipGroup": false,
+      "cols": [
+        "Từ / Cụm",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Nhóm âm cuối"
+      ],
+      "items": [
+        {
+          "en": "pants",
+          "pos": "n (pl)",
+          "vi": "quần dài",
+          "note": "đuôi /s/ (1 âm tiết)"
+        },
+        {
+          "en": "shorts",
+          "pos": "n (pl)",
+          "vi": "quần đùi",
+          "note": "đuôi /s/ (luôn có -s)"
+        },
+        {
+          "en": "jeans",
+          "pos": "n (pl)",
+          "vi": "quần bò",
+          "note": "đuôi /z/ (luôn có -s)"
+        },
+        {
+          "en": "trainers",
+          "pos": "n (pl)",
+          "vi": "giày thể thao",
+          "note": "đuôi /z/ (luôn có -s)"
+        },
+        {
+          "en": "dresses",
+          "pos": "n (pl)",
+          "vi": "những chiếc váy liền",
+          "note": "đuôi /ɪz/ (+1 âm tiết → 2 âm)"
+        },
+        {
+          "en": "exercises",
+          "pos": "n (pl)",
+          "vi": "các bài tập thể dục",
+          "note": "đuôi /ɪz/ (+1 âm tiết → 4 âm)"
+        },
+        {
+          "en": "walked",
+          "pos": "v-ed",
+          "vi": "đã đi bộ",
+          "note": "đuôi /t/ (1 âm tiết, không đọc 'uốc-kịt')"
+        },
+        {
+          "en": "shopped",
+          "pos": "v-ed",
+          "vi": "đã mua sắm",
+          "note": "đuôi /t/ (1 âm tiết)"
+        },
+        {
+          "en": "rented",
+          "pos": "v-ed",
+          "vi": "đã thuê",
+          "note": "đuôi /ɪd/ (+1 âm tiết → 2 âm)"
+        },
+        {
+          "en": "visited",
+          "pos": "v-ed",
+          "vi": "đã ghé thăm",
+          "note": "đuôi /ɪd/ (+1 âm tiết → 3 âm)"
+        },
+        {
+          "en": "decided",
+          "pos": "v-ed",
+          "vi": "đã quyết định",
+          "note": "đuôi /ɪd/ (+1 âm tiết → 3 âm)"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "band": "passive",
+      "shortLabel": "Passive",
+      "title": "3. Từ vựng ngữ cảnh (Nghe hiểu & Đọc hiểu)",
+      "isChipGroup": false,
+      "cols": [
+        "Từ / Cụm",
+        "Từ loại",
+        "Nghĩa tiếng Việt",
+        "Ghi chú"
+      ],
+      "items": [
+        {
+          "en": "awful",
+          "pos": "adj",
+          "vi": "tồi tệ, kinh khủng",
+          "note": "/ˈɔːfl/"
+        },
+        {
+          "en": "go sightseeing",
+          "pos": "v.phr",
+          "vi": "đi ngắm cảnh",
+          "note": "go + V-ing"
+        },
+        {
+          "en": "pretty boring",
+          "pos": "adj.phr",
+          "vi": "khá chán",
+          "note": "pretty = khá (không phải xinh đẹp)"
+        },
+        {
+          "en": "crowded",
+          "pos": "adj",
+          "vi": "đông đúc",
+          "note": "đuôi /ɪd/"
+        },
+        {
+          "en": "souvenirs",
+          "pos": "n (pl)",
+          "vi": "đồ lưu niệm",
+          "note": "bật rõ -s /z/"
+        },
+        {
+          "en": "change your mind",
+          "pos": "v.phr",
+          "vi": "đổi ý",
+          "note": "bật rõ /dʒ/ ở cuối change"
+        },
+        {
+          "en": "warm up",
+          "pos": "v.phr",
+          "vi": "khởi động trước khi tập",
+          "note": "jogging to warm up"
+        },
+        {
+          "en": "staff discount",
+          "pos": "n.phr",
+          "vi": "ưu đãi giảm giá cho nhân viên",
+          "note": "25% discount"
+        },
+        {
+          "en": "locker",
+          "pos": "n",
+          "vi": "tủ khóa đựng đồ cá nhân",
+          "note": "keys for lockers"
+        }
+      ]
+    }
+  ],
+  "quizBank": [
+    {
+      "type": "active",
+      "q": "Which word has a DIFFERENT -s/-es ending sound: maps, tickets, bags, stops?",
+      "opts": [
+        "maps",
+        "tickets",
+        "bags",
+        "stops"
+      ],
+      "a": 2,
+      "target": "The word bags ends with a z sound, while maps, tickets, and stops end with an s sound.",
+      "pos": "n (pl)",
+      "vi": "những chiếc túi (/z/)",
+      "exp": "maps, tickets, stops đều tận cùng bằng âm vô thanh (/p, t/) nên -s đọc là /s/; riêng bags (/ɡ/) đọc là /z/."
+    },
+    {
+      "type": "active",
+      "q": "Which word adds an EXTRA SYLLABLE when adding -es: plays, books, watches, trains?",
+      "opts": [
+        "plays",
+        "books",
+        "watches",
+        "trains"
+      ],
+      "a": 2,
+      "target": "Watches has two syllables because it ends with an iz sound.",
+      "pos": "n (pl)",
+      "vi": "những chiếc đồng hồ (/ɪz/)",
+      "exp": "Chỉ nhóm đuôi /ɪz/ (sau /tʃ/ trong watch) mới tăng thêm 1 âm tiết: watch (1) → watches (2)."
+    },
+    {
+      "type": "active",
+      "q": "Which past verb has ONLY ONE syllable: wanted, needed, walked, rented?",
+      "opts": [
+        "wanted",
+        "needed",
+        "walked",
+        "rented"
+      ],
+      "a": 2,
+      "target": "I walked on the beach every morning during my vacation.",
+      "pos": "v-ed",
+      "vi": "đã đi bộ (/wɔːkt/ — 1 âm tiết)",
+      "exp": "walked tận cùng bằng /k/ nên -ed đọc là /t/ và chữ e câm (1 âm tiết). Ba từ kia đều thuộc nhóm /ɪd/ (2 âm tiết)."
+    },
+    {
+      "type": "active",
+      "q": "Which word has a DIFFERENT -ed ending sound: visited, started, decided, played?",
+      "opts": [
+        "visited",
+        "started",
+        "decided",
+        "played"
+      ],
+      "a": 3,
+      "target": "We played football in the park yesterday afternoon.",
+      "pos": "v-ed",
+      "vi": "đã chơi (/d/)",
+      "exp": "visited, started, decided đều tận cùng bằng /t, d/ nên đọc là /ɪd/; riêng played đọc là /d/."
+    },
+    {
+      "type": "active",
+      "q": "Don't add an extra vowel sound at the end! A person who prepares food is a _______.",
+      "opts": [
+        "cook",
+        "cooker",
+        "cooking",
+        "cooked"
+      ],
+      "a": 0,
+      "target": "They took their cook with them on the trip.",
+      "pos": "n",
+      "vi": "đầu bếp (1 âm tiết)",
+      "exp": "cook (1 âm tiết) = đầu bếp; nếu đọc thừa âm 'ơ' thành cooker (2 âm tiết) sẽ biến thành 'cái bếp'!"
+    },
+    {
+      "type": "active",
+      "q": "Remember to pronounce the /s/ ending! Wearing good _______ is a must for the exercise class.",
+      "opts": [
+        "trainer",
+        "trainers",
+        "train",
+        "training"
+      ],
+      "a": 1,
+      "target": "Wearing good trainers is a must for the exercise class.",
+      "pos": "n (pl)",
+      "vi": "giày thể thao (luôn có -s)",
+      "exp": "Giày thể thao luôn đi theo đôi nên phải dùng số nhiều 'trainers' (/ˈtreɪnəz/)."
+    },
+    {
+      "type": "active",
+      "q": "Don't add an extra vowel between /s/ and /p/! Swimming is my favourite _______.",
+      "opts": [
+        "support",
+        "sport",
+        "spot",
+        "short"
+      ],
+      "a": 1,
+      "target": "Swimming is my favourite sport.",
+      "pos": "n",
+      "vi": "môn thể thao (1 âm tiết)",
+      "exp": "sport (/spɔːt/) chỉ có 1 âm tiết; chèn âm 'ơ' vào giữa sẽ thành support (/səˈpɔːt/ - ủng hộ)."
+    },
+    {
+      "type": "active",
+      "q": "At the beach, Julia _______ a house with some friends.",
+      "opts": [
+        "rented",
+        "rent",
+        "rents",
+        "renting"
+      ],
+      "a": 0,
+      "target": "At the beach, Julia rented a house with some friends.",
+      "pos": "v-ed",
+      "vi": "đã thuê (/ˈrentɪd/)",
+      "exp": "Kể lại kỳ nghỉ quá khứ dùng rented (/ɪd/, 2 âm tiết)."
+    },
+    {
+      "type": "active",
+      "q": "In IELTS Writing or Listening answers, you should write 'going to' instead of _______.",
+      "opts": [
+        "gonna",
+        "going",
+        "gone",
+        "go to"
+      ],
+      "a": 0,
+      "target": "I am going to start a new job in August.",
+      "pos": "phr",
+      "vi": "giảm âm thân mật (không viết trong bài thi)",
+      "exp": "'gonna' chỉ xuất hiện trong tiếng nói thân mật (để luyện nghe hiểu), tuyệt đối không viết trong bài thi IELTS."
+    },
+    {
+      "type": "passive",
+      "q": "Kevin's sister loves to go _______ and visit museums on holiday.",
+      "opts": [
+        "sightseeing",
+        "shopping",
+        "jogging",
+        "windsurfing"
+      ],
+      "a": 0,
+      "target": "His sister loves to go sightseeing and visit museums on holiday.",
+      "pos": "v.phr",
+      "vi": "đi ngắm cảnh",
+      "exp": "Cụm cố định 'go sightseeing' (đi ngắm cảnh)."
+    },
+    {
+      "type": "passive",
+      "q": "The museums were so _______ that Kevin couldn't see any of the art.",
+      "opts": [
+        "awful",
+        "crowded",
+        "boring",
+        "nearby"
+      ],
+      "a": 1,
+      "target": "The museums were so crowded that Kevin couldn't see any of the art.",
+      "pos": "adj",
+      "vi": "đông đúc (/ˈkraʊdɪd/)",
+      "exp": "'crowded' (đông đúc) giải thích vì sao Kevin không nhìn thấy tranh; chú ý đuôi -ed đọc là /ɪd/."
+    },
+    {
+      "type": "passive",
+      "q": "Let me know if you _______ your mind about the trip to Singapore.",
+      "opts": [
+        "change",
+        "borrow",
+        "collect",
+        "provide"
+      ],
+      "a": 0,
+      "target": "Let me know if you change your mind about the trip to Singapore.",
+      "pos": "v.phr",
+      "vi": "đổi ý",
+      "exp": "Cụm 'change your mind' (đổi ý) — nhớ bật rõ âm cuối /dʒ/ của 'change'."
+    }
+  ],
+  "localDict": {
+    "cook": [
+      "n",
+      "đầu bếp (1 âm tiết)"
+    ],
+    "cooker": [
+      "n",
+      "cái bếp (2 âm tiết)"
+    ],
+    "helper": [
+      "n",
+      "người giúp đỡ"
+    ],
+    "guess": [
+      "n",
+      "sự phỏng đoán"
+    ],
+    "guest": [
+      "n",
+      "vị khách"
+    ],
+    "guests": [
+      "n (pl)",
+      "các vị khách"
+    ],
+    "pasta": [
+      "n",
+      "mì Ý"
+    ],
+    "mix": [
+      "n",
+      "hỗn hợp"
+    ],
+    "mixer": [
+      "n",
+      "máy trộn"
+    ],
+    "jeans": [
+      "n (pl)",
+      "quần bò"
+    ],
+    "dresses": [
+      "n (pl)",
+      "những chiếc váy liền"
+    ],
+    "pants": [
+      "n (pl)",
+      "quần dài"
+    ],
+    "tie": [
+      "n",
+      "cà vạt"
+    ],
+    "ties": [
+      "n (pl)",
+      "những chiếc cà vạt"
+    ],
+    "borrow": [
+      "v",
+      "mượn"
+    ],
+    "rented": [
+      "v-ed",
+      "đã thuê"
+    ],
+    "windsurf": [
+      "v",
+      "lướt ván buồm"
+    ],
+    "nearby": [
+      "adv",
+      "gần đó"
+    ],
+    "souvenirs": [
+      "n (pl)",
+      "đồ lưu niệm"
+    ],
+    "decided": [
+      "v-ed",
+      "đã quyết định"
+    ],
+    "fright": [
+      "n",
+      "cơn hoảng sợ"
+    ],
+    "truth": [
+      "n",
+      "sự thật"
+    ],
+    "dirt": [
+      "n",
+      "vết bẩn"
+    ],
+    "stream": [
+      "n",
+      "dòng suối"
+    ],
+    "steam": [
+      "n",
+      "hơi nước"
+    ],
+    "graduate": [
+      "v",
+      "tốt nghiệp"
+    ],
+    "awful": [
+      "adj",
+      "tồi tệ, kinh khủng"
+    ],
+    "sightseeing": [
+      "n",
+      "việc đi ngắm cảnh"
+    ],
+    "museums": [
+      "n (pl)",
+      "các viện bảo tàng"
+    ],
+    "crowded": [
+      "adj",
+      "đông đúc"
+    ],
+    "pretty boring": [
+      "adj.phr",
+      "khá chán"
+    ],
+    "soldier": [
+      "n",
+      "người lính"
+    ],
+    "soldiers": [
+      "n (pl)",
+      "những người lính"
+    ],
+    "army": [
+      "n",
+      "quân đội"
+    ],
+    "bridge": [
+      "n",
+      "cây cầu"
+    ],
+    "jogging": [
+      "n",
+      "chạy bộ chậm"
+    ],
+    "exercises": [
+      "n (pl)",
+      "các bài tập thể dục"
+    ],
+    "shorts": [
+      "n (pl)",
+      "quần đùi"
+    ],
+    "trainers": [
+      "n (pl)",
+      "giày thể thao"
+    ],
+    "tracksuit": [
+      "n",
+      "bộ đồ thể thao dài"
+    ],
+    "registration": [
+      "n",
+      "việc đăng ký"
+    ],
+    "department store": [
+      "n.phr",
+      "cửa hàng bách hóa"
+    ],
+    "stock room": [
+      "n.phr",
+      "phòng kho"
+    ],
+    "ground floor": [
+      "n.phr",
+      "tầng trệt"
+    ],
+    "discount": [
+      "n",
+      "giảm giá, ưu đãi"
+    ],
+    "uniforms": [
+      "n (pl)",
+      "đồng phục"
+    ],
+    "locker": [
+      "n",
+      "tủ khóa đựng đồ"
+    ],
+    "lockers": [
+      "n (pl)",
+      "các tủ khóa đựng đồ"
+    ]
+  }
+}
