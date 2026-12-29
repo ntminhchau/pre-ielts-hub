@@ -2596,6 +2596,18 @@ function renderAllHomeworkSections() {
       ? `<div id="llJumpWrap-${esc(sec.id)}" style="display:none;"><button class="ll-jump-btn" type="button" onclick="jumpToListeningLab('${esc(sec.linkedTrackId)}')">🎧 Luyện lại với Transcript trong Listening Lab ↗</button></div>`
       : "";
 
+    const recLaunchHtml = (sec.recordTask && Array.isArray(sec.recordTask.items) && sec.recordTask.items.length)
+      ? `<div class="rec-launch-box" id="recLaunchBox-${esc(sec.id)}">
+          <div class="rec-launch-hd">🎙️ ${esc(sec.recordTask.title || "Thu âm & Gửi trực tiếp cho cô")}</div>
+          ${sec.recordTask.intro ? `<div class="rec-launch-desc">${sec.recordTask.intro}</div>` : ""}
+          <div class="rec-launch-actions">
+            <a class="rec-launch-btn" id="recLaunchLink-${esc(sec.id)}" href="${esc(buildAudioRecordUrl(sec.id))}" target="_blank" rel="noopener noreferrer" onclick="refreshAudioRecordLink('${esc(sec.id)}')">${esc(sec.recordTask.btnLabel || "🎙️ Mở khung thu âm")} ↗</a>
+          </div>
+          <div class="rec-launch-tip">💡 Mở tab riêng kèm sẵn đề bài &amp; câu mẫu để trình duyệt cấp quyền micro (khung nhúng Google Sites thường chặn mic). Thu và gửi xong, bạn đóng tab đó để quay lại đây nhé.</div>
+          <div class="rec-sent-hint" id="recSentHint-${esc(sec.id)}"></div>
+        </div>`
+      : "";
+
     htmlOut += `
       <section class="${cardCls}" id="card-${esc(sec.id)}">
         <div class="ex-head">
@@ -2606,6 +2618,7 @@ function renderAllHomeworkSections() {
         ${audioHtml}
         ${bodyHtml}
         ${llJumpBtnHtml}
+        ${recLaunchHtml}
         <div class="slide-vocab-footer hw-ex-vocab" id="hwVocabFooter-card-${esc(sec.id)}"></div>
       </section>
     `;
@@ -2812,6 +2825,7 @@ function lockHomeworkAfterSubmit() {
     localStorage.setItem(`hw_submitted_any_${LESSON_KEY}`, "1");
   } catch (_) {}
   revealPostSubmitListeningLinks();
+  refreshAllAudioRecordLinks();
 }
 
 async function connectStudentAccount() {
@@ -2868,6 +2882,7 @@ async function connectStudentAccount() {
     statusEl.style.color = "var(--green)";
     statusEl.textContent = `Đã xác thực tài khoản lớp: ${email}`;
     document.getElementById("topStuBadge").textContent = email;
+    refreshAllAudioRecordLinks();
 
     try {
       const raw = localStorage.getItem(`hw_prog_${LESSON_KEY}_${email}`);
@@ -3164,7 +3179,7 @@ function exportSubmittedPDF() {
     sp.style.fontWeight = b.classList.contains("picked") ? "800" : "400";
     b.replaceWith(sp);
   });
-  contentClone.querySelectorAll(".word-bank-bar, .hw-hl-bar, button, .split-resizer, .resize-hint, audio, .wc-pill, input[type='hidden']").forEach(n => n.remove());
+  contentClone.querySelectorAll(".word-bank-bar, .hw-hl-bar, button, .rec-launch-actions, .rec-launch-tip, .split-resizer, .resize-hint, audio, .wc-pill, input[type='hidden']").forEach(n => n.remove());
   contentClone.querySelectorAll("input, select").forEach(inp => {
     const val = inp.value || "";
     const span = document.createElement("strong");
@@ -3468,6 +3483,7 @@ async function bootLesson() {
   const qs = new URLSearchParams(window.location.search);
   const lessonId = (qs.get("id") || "08-travel-holidays").replace(/[^a-zA-Z0-9_-]/g, "");
   const openParam = (qs.get("open") || "").toLowerCase().trim();
+  const recordParam = (qs.get("record") || "").trim();
 
   // Cache engine.css text in parallel for pixel-exact exportLessonNotesPDF
   fetch("assets/engine.css").then(r => r.ok ? r.text() : "").then(t => { if (t) ENGINE_CSS_TEXT = t; }).catch(() => {});
@@ -3540,6 +3556,14 @@ async function bootLesson() {
     if (LESSON_DATA.listeningLab.subtitle) document.getElementById("llHeadSub").textContent = LESSON_DATA.listeningLab.subtitle;
   }
 
+  if (recordParam) {
+    const recSec = HW_SECTIONS.find(s => String(s.id || "").toLowerCase() === recordParam.toLowerCase() && s.recordTask);
+    if (recSec) {
+      enterAudioRecordStudio(recSec, qs);
+      return;
+    }
+  }
+
   const hasHw = LESSON_DATA.hasHomework !== false && HW_SECTIONS.length > 0;
   if (!hasHw) {
     document.getElementById("hwModuleRoot").style.display = "none";
@@ -3600,6 +3624,7 @@ async function bootLesson() {
   paintTimer();
   initAnnotListeners();
   loadHwVocab();
+  refreshAllAudioRecordLinks();
 
   if (openParam === "listening" && LISTENING_TRACKS.length) {
     jumpToListeningLab();
@@ -3612,6 +3637,609 @@ async function bootLesson() {
   } else if (openParam === "quiz" && VOCAB_QUIZ_BANK.length) {
     openVocabQuiz();
   }
+}
+
+
+
+/* ============================================================================
+   DIRECT AUDIO RECORDING LAUNCHER & STANDALONE STUDIO (?record=<hwId>)
+   Works cleanly outside Google Sites iframe on GitHub Pages HTTPS
+   Sends Base64 audio directly to Google Apps Script (action: "submit_audio")
+   ============================================================================ */
+let audioRecState = {
+  sec: null,
+  task: null,
+  selectedScope: "all",
+  isSubmitted: false,
+  revealedIds: {},
+  mediaRecorder: null,
+  stream: null,
+  chunks: [],
+  blob: null,
+  mimeType: "audio/webm",
+  ext: "webm",
+  objectUrl: "",
+  timerInt: null,
+  elapsedSec: 0,
+  maxSeconds: 180,
+  uploading: false
+};
+
+function buildAudioRecordUrl(secId) {
+  const base = window.location.href.split("#")[0].split("?")[0];
+  const params = new URLSearchParams();
+  params.set("id", LESSON_KEY || "11-pronunciation-ending-sounds");
+  params.set("record", secId);
+  const nameInp = document.getElementById("stuNameInp");
+  const emailInp = document.getElementById("stuEmailInp");
+  const stuName = (verifiedStudent && verifiedStudent.name) || (nameInp && nameInp.value.trim()) || "";
+  const stuEmail = (verifiedStudent && verifiedStudent.email) || (emailInp && emailInp.value.trim().toLowerCase()) || "";
+  if (stuName) params.set("name", stuName);
+  if (stuEmail) params.set("email", stuEmail);
+  if (typeof isHwTranscriptUnlocked === "function" && isHwTranscriptUnlocked()) params.set("sub", "1");
+  return `${base}?${params.toString()}`;
+}
+
+function refreshAudioRecordLink(secId) {
+  const a = document.getElementById(`recLaunchLink-${secId}`);
+  if (a) a.setAttribute("href", buildAudioRecordUrl(secId));
+  renderAudioSentHint(secId);
+}
+
+function refreshAllAudioRecordLinks() {
+  (HW_SECTIONS || []).forEach(sec => {
+    if (sec && sec.recordTask) refreshAudioRecordLink(sec.id);
+  });
+}
+
+function renderAudioSentHint(secId) {
+  const el = document.getElementById(`recSentHint-${secId}`);
+  if (!el) return;
+  try {
+    const raw = localStorage.getItem(`audio_sent_${LESSON_KEY}_${secId}`);
+    if (!raw) { el.innerHTML = ""; return; }
+    const info = JSON.parse(raw);
+    if (!info || !info.sentAt) { el.innerHTML = ""; return; }
+    el.innerHTML = `✅ Đã gửi gần nhất: <b>${esc(info.taskLabel || "")}</b> lúc ${esc(info.sentAt)}${info.fileUrl ? ` — <a href="${esc(info.fileUrl)}" target="_blank" rel="noopener noreferrer">Mở file ↗</a>` : ""}`;
+  } catch (_) {}
+}
+
+function fmtRecClock(sec) {
+  const s = Math.max(0, Math.floor(sec || 0));
+  return `${String(Math.floor(s / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
+}
+
+function pickSupportedAudioMime() {
+  if (typeof MediaRecorder === "undefined" || typeof MediaRecorder.isTypeSupported !== "function") {
+    return { mime: "", ext: "webm" };
+  }
+  const list = [
+    { mime: "audio/webm;codecs=opus", ext: "webm" },
+    { mime: "audio/mp4", ext: "m4a" },
+    { mime: "audio/webm", ext: "webm" },
+    { mime: "audio/ogg;codecs=opus", ext: "ogg" }
+  ];
+  for (const c of list) {
+    try {
+      if (MediaRecorder.isTypeSupported(c.mime)) return c;
+    } catch (_) {}
+  }
+  return { mime: "", ext: "webm" };
+}
+
+function getRecScopeLabel(scopeVal) {
+  const task = audioRecState.task;
+  if (!task) return "";
+  if (scopeVal === "all") return "Tất cả phần yêu cầu";
+  const hit = (task.items || []).find(it => it.id === scopeVal);
+  return hit ? hit.label : scopeVal;
+}
+
+function setRecScope(scopeVal) {
+  audioRecState.selectedScope = scopeVal;
+  document.querySelectorAll(".rec-scope-pill").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.scope === scopeVal);
+  });
+  document.querySelectorAll(".rec-prompt-card").forEach(card => {
+    const id = card.dataset.itemId;
+    const isHit = (scopeVal === "all") || (id === scopeVal);
+    card.classList.toggle("is-selected", isHit);
+    card.classList.toggle("is-dim", scopeVal !== "all" && !isHit);
+  });
+  const selLbl = document.getElementById("recCurrentScopeLbl");
+  if (selLbl) selLbl.textContent = getRecScopeLabel(scopeVal);
+}
+
+function revealRecClozePrompt(itemId) {
+  audioRecState.revealedIds[itemId] = true;
+  const hiddenBox = document.getElementById(`recGate-${itemId}`);
+  const bodyBox = document.getElementById(`recPromptBody-${itemId}`);
+  if (hiddenBox) hiddenBox.style.display = "none";
+  if (bodyBox) bodyBox.style.display = "block";
+}
+
+function stopRecStream() {
+  if (audioRecState.stream) {
+    try { audioRecState.stream.getTracks().forEach(t => t.stop()); } catch (_) {}
+    audioRecState.stream = null;
+  }
+}
+
+function clearRecTimer() {
+  if (audioRecState.timerInt) {
+    clearInterval(audioRecState.timerInt);
+    audioRecState.timerInt = null;
+  }
+}
+
+function setRecStatus(msg, cls) {
+  const el = document.getElementById("recStatusLine");
+  if (!el) return;
+  el.className = "rec-status-line" + (cls ? " " + cls : "");
+  el.innerHTML = msg;
+}
+
+function updateRecButtonsUi(mode) {
+  // mode: "idle" | "recording" | "ready" | "uploading" | "sent"
+  const bStart = document.getElementById("recStartBtn");
+  const bStop = document.getElementById("recStopBtn");
+  const bRedo = document.getElementById("recRedoBtn");
+  const bDl = document.getElementById("recDownloadBtn");
+  const bSend = document.getElementById("recSendBtn");
+  const dot = document.getElementById("recLiveDot");
+  const playWrap = document.getElementById("recPlaybackWrap");
+
+  if (dot) dot.classList.toggle("live", mode === "recording");
+  if (bStart) {
+    bStart.style.display = (mode === "idle") ? "inline-flex" : "none";
+    bStart.disabled = false;
+  }
+  if (bStop) {
+    bStop.style.display = (mode === "recording") ? "inline-flex" : "none";
+    bStop.disabled = false;
+  }
+  if (bRedo) {
+    bRedo.style.display = (mode === "ready" || mode === "sent") ? "inline-flex" : "none";
+    bRedo.disabled = (mode === "uploading");
+  }
+  if (bDl) {
+    bDl.style.display = (mode === "ready" || mode === "sent" || mode === "uploading") ? "inline-flex" : "none";
+    bDl.disabled = !audioRecState.blob;
+  }
+  if (bSend) {
+    bSend.style.display = (mode === "ready" || mode === "uploading" || mode === "sent") ? "inline-flex" : "none";
+    bSend.disabled = (mode === "uploading" || !audioRecState.blob);
+    bSend.textContent = mode === "uploading"
+      ? "⏳ Đang gửi cho cô..."
+      : (mode === "sent" ? "📤 Gửi lại bản này" : "📤 Gửi bài ghi âm cho cô");
+  }
+  if (playWrap) {
+    playWrap.style.display = (mode === "ready" || mode === "uploading" || mode === "sent") ? "block" : "none";
+  }
+}
+
+async function startStudioRecording() {
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === "undefined") {
+    setRecStatus("⚠️ Trình duyệt này không hỗ trợ ghi âm trực tiếp. Bạn hãy mở link bằng <b>Chrome / Edge / Safari</b> mới nhất (HTTPS) nhé.", "err");
+    return;
+  }
+  try {
+    if (audioRecState.objectUrl) {
+      URL.revokeObjectURL(audioRecState.objectUrl);
+      audioRecState.objectUrl = "";
+    }
+    audioRecState.blob = null;
+    audioRecState.chunks = [];
+    audioRecState.elapsedSec = 0;
+
+    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    audioRecState.stream = stream;
+    const picked = pickSupportedAudioMime();
+    const opts = {};
+    if (picked.mime) opts.mimeType = picked.mime;
+    opts.audioBitsPerSecond = 32000;
+
+    let recorder;
+    try {
+      recorder = new MediaRecorder(stream, opts);
+    } catch (_) {
+      try {
+        recorder = picked.mime ? new MediaRecorder(stream, { mimeType: picked.mime }) : new MediaRecorder(stream);
+      } catch (__) {
+        recorder = new MediaRecorder(stream);
+      }
+    }
+
+    audioRecState.mediaRecorder = recorder;
+    audioRecState.mimeType = recorder.mimeType || picked.mime || "audio/webm";
+    audioRecState.ext = /mp4|m4a/i.test(audioRecState.mimeType) ? "m4a" : (/ogg/i.test(audioRecState.mimeType) ? "ogg" : "webm");
+
+    recorder.ondataavailable = (ev) => {
+      if (ev.data && ev.data.size > 0) audioRecState.chunks.push(ev.data);
+    };
+
+    recorder.onstop = () => {
+      clearRecTimer();
+      stopRecStream();
+      const finalMime = recorder.mimeType || audioRecState.mimeType || "audio/webm";
+      audioRecState.mimeType = finalMime;
+      audioRecState.ext = /mp4|m4a/i.test(finalMime) ? "m4a" : (/ogg/i.test(finalMime) ? "ogg" : "webm");
+      const blob = new Blob(audioRecState.chunks, { type: finalMime });
+      if (blob.size < 400) {
+        setRecStatus("⚠️ Bản thu quá ngắn hoặc chưa thu được tiếng. Bạn thử bấm ghi âm lại nhé!", "err");
+        updateRecButtonsUi("idle");
+        return;
+      }
+      audioRecState.blob = blob;
+      audioRecState.objectUrl = URL.createObjectURL(blob);
+      const player = document.getElementById("recAudioPreview");
+      if (player) player.src = audioRecState.objectUrl;
+      const kb = Math.max(1, Math.round(blob.size / 1024));
+      const metaEl = document.getElementById("recFileMeta");
+      if (metaEl) metaEl.textContent = `Thời lượng: ${fmtRecClock(audioRecState.elapsedSec)} • Dung lượng: ~${kb >= 1024 ? (kb / 1024).toFixed(1) + " MB" : kb + " KB"} (.${audioRecState.ext})`;
+      setRecStatus("🎧 Nghe lại bản thu bên dưới. Nếu ổn rồi thì bấm <b>Gửi bài ghi âm cho cô</b> nhé!", "info");
+      updateRecButtonsUi("ready");
+    };
+
+    recorder.start(250);
+    const clkEl = document.getElementById("recClock");
+    if (clkEl) clkEl.textContent = `00:00 / ${fmtRecClock(audioRecState.maxSeconds)}`;
+    setRecStatus("🔴 Đang ghi âm... Đọc rõ ràng theo đề bài bên trên, xong bấm <b>Dừng ghi</b>.", "live");
+    updateRecButtonsUi("recording");
+
+    clearRecTimer();
+    audioRecState.timerInt = setInterval(() => {
+      audioRecState.elapsedSec++;
+      if (clkEl) clkEl.textContent = `${fmtRecClock(audioRecState.elapsedSec)} / ${fmtRecClock(audioRecState.maxSeconds)}`;
+      if (audioRecState.elapsedSec >= audioRecState.maxSeconds) {
+        stopStudioRecording();
+      }
+    }, 1000);
+  } catch (err) {
+    stopRecStream();
+    clearRecTimer();
+    const errName = (err && err.name) || "";
+    if (errName === "NotAllowedError" || errName === "PermissionDeniedError") {
+      setRecStatus("⚠️ Trình duyệt chưa được cấp quyền Micro. Hãy bấm biểu tượng ổ khóa 🔒 trên thanh địa chỉ → bật <b>Micro / Microphone</b> rồi tải lại trang.", "err");
+    } else if (errName === "NotFoundError") {
+      setRecStatus("⚠️ Không tìm thấy micro trên thiết bị này. Bạn kiểm tra lại tai nghe/mic nhé.", "err");
+    } else {
+      setRecStatus(`⚠️ Không bật được micro: ${esc((err && err.message) || String(err))}`, "err");
+    }
+    updateRecButtonsUi("idle");
+  }
+}
+
+function stopStudioRecording() {
+  clearRecTimer();
+  const r = audioRecState.mediaRecorder;
+  if (r && r.state !== "inactive") {
+    try { r.stop(); } catch (_) { stopRecStream(); updateRecButtonsUi("idle"); }
+  } else {
+    stopRecStream();
+    updateRecButtonsUi(audioRecState.blob ? "ready" : "idle");
+  }
+}
+
+function resetStudioRecording() {
+  clearRecTimer();
+  stopRecStream();
+  if (audioRecState.objectUrl) {
+    URL.revokeObjectURL(audioRecState.objectUrl);
+    audioRecState.objectUrl = "";
+  }
+  audioRecState.blob = null;
+  audioRecState.chunks = [];
+  audioRecState.elapsedSec = 0;
+  const clkEl = document.getElementById("recClock");
+  if (clkEl) clkEl.textContent = `00:00 / ${fmtRecClock(audioRecState.maxSeconds)}`;
+  const player = document.getElementById("recAudioPreview");
+  if (player) player.removeAttribute("src");
+  setRecStatus("Sẵn sàng ghi âm bản mới. Chọn phần cần thu rồi bấm <b>Bắt đầu ghi âm</b>.", "");
+  updateRecButtonsUi("idle");
+}
+
+function downloadStudioRecording() {
+  if (!audioRecState.blob) return;
+  const nameInp = document.getElementById("recStuName");
+  const rawName = (nameInp && nameInp.value.trim()) || "HocSinh";
+  const safeName = rawName.replace(/[^a-zA-Z0-9À-ỹ _-]/g, "").trim().replace(/\s+/g, "_") || "HocSinh";
+  const scopeSlug = (audioRecState.selectedScope || "all").replace(/[^a-zA-Z0-9_-]/g, "");
+  const fileName = `${LESSON_KEY}_${audioRecState.sec.id}_${scopeSlug}_${safeName}.${audioRecState.ext}`;
+  const url = audioRecState.objectUrl || URL.createObjectURL(audioRecState.blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = fileName;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+}
+
+function blobToBase64Data(blob) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onloadend = () => {
+      const res = String(reader.result || "");
+      const idx = res.indexOf(",");
+      resolve(idx >= 0 ? res.slice(idx + 1) : res);
+    };
+    reader.onerror = () => reject(reader.error || new Error("Không đọc được file ghi âm."));
+    reader.readAsDataURL(blob);
+  });
+}
+
+async function sendStudioRecording() {
+  if (audioRecState.uploading || !audioRecState.blob) return;
+  const nameInp = document.getElementById("recStuName");
+  const emailInp = document.getElementById("recStuEmail");
+  const name = nameInp ? nameInp.value.trim() : "";
+  const email = emailInp ? emailInp.value.trim().toLowerCase() : "";
+
+  if (!name) {
+    setRecStatus("⚠️ Vui lòng nhập <b>Họ tên</b> của bạn trước khi gửi bài ghi âm.", "err");
+    if (nameInp) nameInp.focus();
+    return;
+  }
+  if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    setRecStatus("⚠️ Vui lòng nhập đúng <b>Gmail lớp Google Classroom</b> để cô biết bài của ai.", "err");
+    if (emailInp) emailInp.focus();
+    return;
+  }
+  if (!CLASSROOM_SYNC_URL) {
+    setRecStatus("⚠️ Chưa có đường dẫn máy chủ nhận bài. Bạn hãy bấm <b>Tải file về máy</b> để giữ file tạm nhé.", "err");
+    return;
+  }
+
+  // Remember info for next recording in same lesson
+  try {
+    localStorage.setItem(`hw_last_email_${LESSON_KEY}`, email);
+    localStorage.setItem(`rec_profile_${LESSON_KEY}`, JSON.stringify({ name, email }));
+  } catch (_) {}
+
+  audioRecState.uploading = true;
+  updateRecButtonsUi("uploading");
+  setRecStatus("⏳ Đang nén và gửi file ghi âm qua email cho cô — vui lòng giữ tab mở vài giây...", "info");
+
+  try {
+    const audioBase64 = await blobToBase64Data(audioRecState.blob);
+    const scopeLbl = getRecScopeLabel(audioRecState.selectedScope);
+    const taskTitle = `${audioRecState.sec.shortLabel || audioRecState.sec.id.toUpperCase()} — ${scopeLbl}`;
+    const res = await fetch(CLASSROOM_SYNC_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({
+        action: "submit_audio",
+        lessonKey: LESSON_KEY,
+        taskId: `${audioRecState.sec.id}-${audioRecState.selectedScope}`,
+        taskTitle,
+        name,
+        email,
+        mimeType: audioRecState.mimeType,
+        audioBase64
+      })
+    });
+    const data = await res.json();
+    if (!data || !data.ok) {
+      throw new Error((data && data.error) || "Máy chủ chưa bật action submit_audio (kiểm tra đã Deploy New version trên Apps Script chưa).");
+    }
+
+    const nowVn = new Date().toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
+    try {
+      localStorage.setItem(`audio_sent_${LESSON_KEY}_${audioRecState.sec.id}`, JSON.stringify({
+        sentAt: nowVn,
+        taskLabel: taskTitle,
+        fileUrl: data.fileUrl || ""
+      }));
+    } catch (_) {}
+
+    setRecStatus(
+      `✅ <b>Đã gửi bài ghi âm thành công lúc ${esc(nowVn)}!</b> (${esc(taskTitle)})${data.fileUrl ? ` — <a href="${esc(data.fileUrl)}" target="_blank" rel="noopener noreferrer">Xem file trên Drive ↗</a>` : ""}<br><span>Bạn có thể chọn mục khác để thu thêm hoặc đóng tab này để quay lại trang bài tập.</span>`,
+      "ok"
+    );
+    updateRecButtonsUi("sent");
+    renderStudioSentBanner();
+  } catch (err) {
+    setRecStatus(
+      `⚠️ Gửi chưa thành công: ${esc((err && err.message) || String(err))}<br><span>Đừng lo, bản thu vẫn còn nguyên! Bạn thử bấm <b>Gửi lại</b> hoặc bấm <b>Tải file về máy</b> để dự phòng.</span>`,
+      "err"
+    );
+    updateRecButtonsUi("ready");
+  } finally {
+    audioRecState.uploading = false;
+  }
+}
+
+function renderStudioSentBanner() {
+  const box = document.getElementById("recStudioSentBanner");
+  if (!box || !audioRecState.sec) return;
+  try {
+    const raw = localStorage.getItem(`audio_sent_${LESSON_KEY}_${audioRecState.sec.id}`);
+    if (!raw) { box.style.display = "none"; return; }
+    const info = JSON.parse(raw);
+    if (!info || !info.sentAt) { box.style.display = "none"; return; }
+    box.style.display = "block";
+    box.innerHTML = `✅ Lần gửi gần nhất: <b>${esc(info.taskLabel || "")}</b> lúc ${esc(info.sentAt)}${info.fileUrl ? ` — <a href="${esc(info.fileUrl)}" target="_blank" rel="noopener noreferrer">Mở file đã gửi ↗</a>` : ""}`;
+  } catch (_) {
+    box.style.display = "none";
+  }
+}
+
+function enterAudioRecordStudio(sec, qs) {
+  const task = sec.recordTask || {};
+  const maxSec = Number(task.maxSeconds || 180);
+  const subFromUrl = qs.get("sub") === "1";
+  const isSub = subFromUrl || (typeof isHwTranscriptUnlocked === "function" && isHwTranscriptUnlocked());
+
+  audioRecState.sec = sec;
+  audioRecState.task = task;
+  audioRecState.maxSeconds = maxSec;
+  audioRecState.isSubmitted = isSub;
+  audioRecState.selectedScope = "all";
+  audioRecState.revealedIds = {};
+
+  document.body.classList.add("record-studio-mode");
+  document.title = `${task.title || "Thu âm"} | Pre-IELTS Corner`;
+
+  // Hide regular lesson UI modules cleanly (no edits to lesson.html required!)
+  ["lessonAccordion", "vocabListAccordion", "listeningLabAccordion", "hwModuleRoot",
+   "vocabNotebookFab", "vocabNotebookDrawer", "vnMiniToast",
+   "topPresentBtn", "topListenBtn", "topQuizBtn", "topStuBadge", "saveStateBadge", "topAssignBtn", "topTrackerBtn"
+  ].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.style.display = "none";
+  });
+
+  // Add subtle studio badge in topbar right
+  const tbRight = document.querySelector(".top-bar .tb-right");
+  if (tbRight && !document.getElementById("recModePill")) {
+    const pill = document.createElement("span");
+    pill.id = "recModePill";
+    pill.className = "stu-pill";
+    pill.textContent = "🎙️ Chế độ thu âm";
+    tbRight.appendChild(pill);
+  }
+
+  // Resolve pre-filled student name & email (URL > rec_profile > hw_last_email)
+  let initName = (qs.get("name") || "").trim();
+  let initEmail = (qs.get("email") || "").trim().toLowerCase();
+  if (!initName || !initEmail) {
+    try {
+      const rp = JSON.parse(localStorage.getItem(`rec_profile_${LESSON_KEY}`) || "{}");
+      if (!initName && rp.name) initName = rp.name;
+      if (!initEmail && rp.email) initEmail = rp.email;
+    } catch (_) {}
+  }
+  if (!initEmail) {
+    try { initEmail = (localStorage.getItem(`hw_last_email_${LESSON_KEY}`) || "").trim().toLowerCase(); } catch (_) {}
+  }
+  if (!initName && initEmail) {
+    try {
+      const p = JSON.parse(localStorage.getItem(`hw_prog_${LESSON_KEY}_${initEmail}`) || "{}");
+      if (p.name) initName = p.name;
+    } catch (_) {}
+  }
+
+  // Build prompt cards HTML
+  const items = Array.isArray(task.items) ? task.items : [];
+  const promptCardsHtml = items.map(it => {
+    const gated = Boolean(it.requiresClozeReveal) && !isSub;
+    const ttsBtn = it.fullTextTts
+      ? `<button type="button" class="pron-mini-tts" data-tts="${esc(it.fullTextTts)}" onclick="speakEnglish(this.dataset.tts)">🔊 Nghe mẫu cả đoạn</button>`
+      : "";
+    const sampleBlock = it.sampleText
+      ? `<div class="rec-sample-box"><b>Mẫu tham khảo:</b> <i>"${esc(it.sampleText)}"</i> <button type="button" class="pron-mini-tts" data-tts="${esc(it.sampleTts || it.sampleText)}" onclick="speakEnglish(this.dataset.tts)">🔊 Nghe câu mẫu</button></div>`
+      : "";
+    const gateHtml = gated
+      ? `<div class="rec-cloze-gate" id="recGate-${esc(it.id)}">
+           <div>💡 Bạn nên hoàn thành 5 ô điền từ ở trang bài tập rồi bấm <b>Nộp bài</b> trước để tự kiểm tra. Khi đã sẵn sàng đọc to để thu âm, bấm nút bên dưới:</div>
+           <button type="button" class="rec-reveal-btn" onclick="revealRecClozePrompt('${esc(it.id)}')">👁️ Hiện đầy đủ đoạn văn để đọc</button>
+         </div>`
+      : "";
+    return `
+      <article class="rec-prompt-card is-selected" data-item-id="${esc(it.id)}" onclick="if(!event.target.closest('button, a')) setRecScope('${esc(it.id)}')">
+        <div class="rec-prompt-head">
+          <div class="rec-prompt-title">${esc(it.label || "")}</div>
+          ${it.badge ? `<span class="rec-prompt-badge">${esc(it.badge)}</span>` : ""}
+        </div>
+        ${it.hint ? `<div class="rec-prompt-hint">${esc(it.hint)}</div>` : ""}
+        ${gateHtml}
+        <div class="rec-prompt-body" id="recPromptBody-${esc(it.id)}" style="${gated ? "display:none;" : ""}">
+          <div class="rec-prompt-text">${it.html || ""}</div>
+          ${ttsBtn ? `<div style="margin-top:8px;">${ttsBtn}</div>` : ""}
+          ${sampleBlock}
+        </div>
+      </article>
+    `;
+  }).join("");
+
+  const scopePillsHtml = [
+    `<button type="button" class="rec-scope-pill active" data-scope="all" onclick="setRecScope('all')">📌 Tất cả (Bài đọc + 1 đề nói)</button>`,
+    ...items.map(it => `<button type="button" class="rec-scope-pill" data-scope="${esc(it.id)}" onclick="setRecScope('${esc(it.id)}')">${esc(it.shortLabel || it.label)}</button>`)
+  ].join("");
+
+  const glossHtml = (sec.glossary && sec.glossary.length)
+    ? `<div class="glossary-strip" style="margin-top:12px;"><strong class="gl-tag">GLOSSARY:</strong> ${renderGlossaryHtml(sec.glossary)}</div>`
+    : "";
+
+  const backHref = (LESSON_DATA && LESSON_DATA.publicUrl)
+    ? LESSON_DATA.publicUrl
+    : (window.location.href.split("#")[0].split("?")[0] + "?id=" + encodeURIComponent(LESSON_KEY));
+
+  // Mount container dynamically inside .page-wrap
+  let root = document.getElementById("audioRecordStudioRoot");
+  if (!root) {
+    root = document.createElement("div");
+    root.id = "audioRecordStudioRoot";
+    const host = document.getElementById("bootErrorHost");
+    if (host && host.parentNode) host.parentNode.insertBefore(root, host.nextSibling);
+    else (document.querySelector(".page-wrap") || document.body).appendChild(root);
+  }
+
+  root.innerHTML = `
+    <div class="rec-studio-wrap">
+      <div class="rec-studio-head">
+        <div>
+          <h2 class="rec-studio-title">${esc(task.title || sec.title)}</h2>
+          <div class="rec-studio-sub">${task.intro || "Xem kỹ đề bài bên dưới, bấm Ghi âm, nghe lại rồi bấm Gửi cho cô."}</div>
+        </div>
+        <a class="rec-back-btn" href="${esc(backHref)}" onclick="if(window.opener){window.close();return false;}">← Về trang bài tập</a>
+      </div>
+
+      <div class="rec-sent-banner" id="recStudioSentBanner" style="display:none;"></div>
+
+      <section class="rec-panel">
+        <div class="rec-panel-hd">1. Thông tin học sinh (để cô biết bài của ai)</div>
+        <div class="rec-stu-grid">
+          <div class="rec-field">
+            <label for="recStuName">Họ tên học sinh:</label>
+            <input id="recStuName" class="auth-inp" type="text" value="${esc(initName)}" placeholder="Ví dụ: Nguyễn Minh Anh" />
+          </div>
+          <div class="rec-field">
+            <label for="recStuEmail">Gmail lớp Google Classroom:</label>
+            <input id="recStuEmail" class="auth-inp" type="email" value="${esc(initEmail)}" placeholder="tenban@gmail.com" />
+          </div>
+        </div>
+      </section>
+
+      <section class="rec-panel">
+        <div class="rec-panel-hd">2. ${esc(task.promptTitle || "Đề bài & Nội dung cần thu âm")}</div>
+        <div class="rec-scope-row">${scopePillsHtml}</div>
+        <div class="rec-prompts-list">${promptCardsHtml}</div>
+        ${glossHtml}
+      </section>
+
+      <section class="rec-panel rec-console-panel">
+        <div class="rec-panel-hd">
+          <span>3. Bảng thu âm</span>
+          <span class="rec-cur-scope">Đang chọn: <b id="recCurrentScopeLbl">${esc(getRecScopeLabel("all"))}</b></span>
+        </div>
+
+        <div class="rec-meter-row">
+          <span class="rec-live-dot" id="recLiveDot"></span>
+          <span class="rec-clock" id="recClock">00:00 / ${fmtRecClock(maxSec)}</span>
+          <span class="rec-file-meta" id="recFileMeta">Tối đa ${Math.round(maxSec / 60)} phút / lần thu</span>
+        </div>
+
+        <div class="rec-controls-row">
+          <button type="button" class="rec-btn start" id="recStartBtn" onclick="startStudioRecording()">● Bắt đầu ghi âm</button>
+          <button type="button" class="rec-btn stop" id="recStopBtn" style="display:none;" onclick="stopStudioRecording()">■ Dừng ghi</button>
+          <button type="button" class="rec-btn redo" id="recRedoBtn" style="display:none;" onclick="resetStudioRecording()">↺ Thu lại</button>
+          <button type="button" class="rec-btn dl" id="recDownloadBtn" style="display:none;" onclick="downloadStudioRecording()">⬇ Tải file về máy</button>
+          <button type="button" class="rec-btn send" id="recSendBtn" style="display:none;" onclick="sendStudioRecording()">📤 Gửi bài ghi âm cho cô</button>
+        </div>
+
+        <div id="recPlaybackWrap" class="rec-playback-wrap" style="display:none;">
+          <audio id="recAudioPreview" controls preload="metadata"></audio>
+        </div>
+
+        <div class="rec-status-line" id="recStatusLine">
+          Kiểm tra micro rồi bấm <b>Bắt đầu ghi âm</b> — đọc xong bấm <b>Dừng ghi</b> để nghe lại trước khi gửi.
+        </div>
+      </section>
+    </div>
+  `;
+
+  renderStudioSentBanner();
 }
 
 window.addEventListener("DOMContentLoaded", bootLesson);
