@@ -1605,3 +1605,143 @@ table.matrix-tbl tr.is-err td { background: #fff7f6; }
   .sa-inp-row { padding-left: 0; }
   .mx-cell { width: auto; }
 }
+
+/* ===== THEME PRONUNCIATION (Hồng mận / Rose) ===== */
+body[data-theme="pronunciation"] {
+  --primary: #be185d;
+  --primary-dark: #9d174d;
+  --primary-soft: #fdf2f8;
+  --primary-border: #fbcfe8;
+}
+
+/* Pronunciation Interactive Sound Chips & Drill Cards */
+.pron-hero {
+  background: linear-gradient(135deg, #fdf2f8 0%, #fff1f2 100%);
+  border: 2px solid #f9a8d4;
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+}
+.pron-hero-q {
+  font-size: 1.08em;
+  font-weight: 700;
+  color: #9d174d;
+  margin-bottom: 12px;
+}
+.pron-two-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 14px;
+}
+.pron-card {
+  background: #ffffff;
+  border: 1.5px solid #fbcfe8;
+  border-radius: 14px;
+  padding: 15px 18px;
+}
+.pron-card-hd {
+  font-weight: 700;
+  color: #9d174d;
+  margin-bottom: 10px;
+  font-size: 1.02em;
+}
+.pron-note {
+  margin: 12px 0 0;
+  font-size: 0.96em;
+  color: #334155;
+  line-height: 1.55;
+}
+.pron-drill-wrap {
+  margin-top: 14px;
+  background: #fffbfc;
+  border: 1.5px solid #fbcfe8;
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+.pron-drill-title {
+  font-weight: 700;
+  color: #9d174d;
+  margin-bottom: 10px;
+  font-size: 1em;
+}
+.pron-chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.pron-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+@media (max-width: 720px) {
+  .pron-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.pron-chip {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  background: #ffffff;
+  border: 1.5px solid #f9a8d4;
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-size: 1em;
+  color: #0f172a;
+  cursor: pointer;
+  transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+  text-align: left;
+}
+.pron-chip:hover {
+  background: #fdf2f8;
+  border-color: #be185d;
+  transform: translateY(-1px);
+}
+.pron-chip:active { transform: scale(0.98); }
+.pron-end {
+  color: #be185d;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+.pron-ipa {
+  font-size: 0.88em;
+  color: #64748b;
+  font-weight: 500;
+}
+.pron-vi {
+  font-size: 0.84em;
+  color: #475569;
+}
+.pron-record-box {
+  margin-top: 12px;
+  background: #fdf2f8;
+  border: 1.5px dashed #db2777;
+  border-radius: 12px;
+  padding: 14px 16px;
+  line-height: 1.65;
+  color: #1e293b;
+}
+.pron-record-hd {
+  font-weight: 700;
+  color: #9d174d;
+  margin-bottom: 6px;
+  font-size: 1.03em;
+}
+.pron-mini-tts {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 9px;
+  font-size: 0.88em;
+  font-weight: 600;
+  color: #9d174d;
+  background: #ffffff;
+  border: 1px solid #f472b6;
+  border-radius: 999px;
+  cursor: pointer;
+}
+.pron-mini-tts:hover {
+  background: #be185d;
+  color: #ffffff;
+}
+
