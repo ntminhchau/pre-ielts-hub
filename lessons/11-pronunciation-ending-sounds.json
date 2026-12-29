@@ -1280,7 +1280,7 @@
       "optional": true,
       "type": "cloze",
       "title": "Homework 7 ★: Kevin's Awful Vacation & Góc Luyện Đọc Thu Âm",
-      "direction": "<b>Bước 1:</b> Điền đúng 5 từ/cụm từ từ Word Box vào đoạn văn (viết nguyên từ). <br><b>Bước 2 (Thu âm nộp Classroom):</b> Sau khi nộp bài, hãy luyện đọc to cả đoạn văn của Kevin (bật thật rõ các âm cuối <b>-s/-es, -ed, -t, -d, -k</b>) và chọn thêm 1 trong 2 chủ đề nói ở khung bên dưới để thu âm nhé!",
+      "direction": "<b>Bước 1:</b> Điền đúng 5 từ/cụm từ từ Word Box vào đoạn văn (viết nguyên từ). <br><b>Bước 2 (Thu âm &amp; gửi cô):</b> Bấm nút <b>Mở khung thu âm HW 7</b> ở bên dưới để đọc to đoạn văn của Kevin (bật rõ âm cuối <b>-s/-es, -ed, -t, -d, -k</b>) và chọn thêm 1 chủ đề nói — gửi trực tiếp trên trang, không cần qua Classroom!",
       "words": [
         "awful",
         "crowded",
@@ -1310,7 +1310,6 @@
           "một mình"
         ]
       ],
-      "glossaryNoteHtml": "<div class=\"pron-record-box\"><div class=\"pron-record-hd\">🎙️ Góc Luyện Đọc &amp; Thu Âm (Nộp file ghi âm lên Google Classroom)</div><p><b>Bài đọc 1 (Đoạn văn của Kevin):</b> Sau khi điền xong 5 ô trên, đọc to cả đoạn và chú ý bật rõ các âm cuối: <code>got bac<b>k</b></code>, <code>wors<b>t</b></code>, <code>interest<b>s</b></code>, <code>love<b>s</b></code>, <code>place<b>s</b></code> (/ɪz/), <code>visite<b>d</b></code> (/ɪd/), <code>plan<b>s</b></code> (/z/).</p><p><b>Bài nói 2 (Chọn 1 trong 2 đề Speaking Part 1 — 30 đến 45 giây):</b><br>• <b>Đề A (Clothes — bật đuôi -s/-es):</b> <i>What are you wearing right now? What clothes do you usually wear?</i> <button type=\"button\" class=\"pron-mini-tts\" onclick=\"speakEnglish('I am wearing a black T-shirt, blue jeans, and white trainers.')\">🔊 Nghe câu mẫu</button><br>• <b>Đề B (Memorable Vacation — bật đuôi -ed):</b> <i>Talk about a memorable vacation you had. Where did you go and what did you do?</i> <button type=\"button\" class=\"pron-mini-tts\" onclick=\"speakEnglish('Last summer, I visited Da Nang with my friends. We stayed near the beach, walked around the city, and shopped for souvenirs.')\">🔊 Nghe câu mẫu</button></p></div>",
       "blocks": [
         "Kevin just got back from an {{1}} vacation. In fact, he thinks it was his worst vacation ever. He went with his older sister, and they have completely different interests. His sister loves to go {{2}} and visit {{3}}. Kevin, on the other hand, thinks this is {{4}}. In addition, some of the places they visited were so {{5}} that Kevin couldn't see any of the art. Next time, he plans to go by himself and spend time on the beach instead."
       ],
@@ -1350,7 +1349,47 @@
           ],
           "exp": "Cấu trúc 'so + adj + that...' (quá đông đúc đến nỗi không thể xem được tranh) → 'crowded' (đuôi -ed đọc là /ɪd/)."
         }
-      ]
+      ],
+      "recordTask": {
+        "id": "hw7-rec",
+        "title": "Thu âm HW 7 ★: Kevin's Awful Vacation & Speaking Part 1",
+        "btnLabel": "🎙️ Mở khung thu âm HW 7",
+        "maxSeconds": 180,
+        "intro": "Đọc to <b>Bài đọc 1</b> và chọn <b>1 đề ở Bài nói 2</b> (có thể thu chung 1 file hoặc tách thành từng lượt thu riêng — bấm chọn mục tương ứng bên dưới).",
+        "promptTitle": "Đề bài & Nội dung cần thu âm",
+        "items": [
+          {
+            "id": "kevin-reading",
+            "shortLabel": "Bài đọc 1: Kevin",
+            "label": "Bài đọc 1: Kevin's Awful Vacation",
+            "badge": "Đọc to đoạn văn • Bật rõ âm cuối",
+            "requiresClozeReveal": true,
+            "hint": "Đọc chậm rãi, bật rõ các âm cuối được gạch chân hồng đậm (-s/-es, -ed, -t, -d, -k).",
+            "fullTextTts": "Kevin just got back from an awful vacation. In fact, he thinks it was his worst vacation ever. He went with his older sister, and they have completely different interests. His sister loves to go sightseeing and visit museums. Kevin, on the other hand, thinks this is pretty boring. In addition, some of the places they visited were so crowded that Kevin couldn't see any of the art. Next time, he plans to go by himself and spend time on the beach instead.",
+            "html": "Kevin just got bac<b class=\"pron-end\">k</b> from an <span class=\"rec-fill\">awful</span> vacation. In fac<b class=\"pron-end\">t</b>, he think<b class=\"pron-end\">s</b> it was his wors<b class=\"pron-end\">t</b> vacation ever. He wen<b class=\"pron-end\">t</b> with his older sister, and they have completely differen<b class=\"pron-end\">t</b> interest<b class=\"pron-end\">s</b>. His sister love<b class=\"pron-end\">s</b> to go <span class=\"rec-fill\">sightseeing</span> and visi<b class=\"pron-end\">t</b> <span class=\"rec-fill\">museums</span>. Kevin, on the other han<b class=\"pron-end\">d</b>, think<b class=\"pron-end\">s</b> this is <span class=\"rec-fill\">pretty boring</span>. In addition, some of the place<b class=\"pron-end\">s</b> they visite<b class=\"pron-end\">d</b> were so <span class=\"rec-fill\">crowded</span> that Kevin couldn't see any of the ar<b class=\"pron-end\">t</b>. Nex<b class=\"pron-end\">t</b> time, he plan<b class=\"pron-end\">s</b> to go by himself and spen<b class=\"pron-end\">d</b> time on the beach instead."
+          },
+          {
+            "id": "speaking-clothes",
+            "shortLabel": "Đề A: Clothes",
+            "label": "Bài nói 2 — Đề A: Clothes (-s / -es)",
+            "badge": "Speaking Part 1 • 30–45 giây",
+            "hint": "Trả lời 2 câu hỏi bên dưới — nhớ bật rõ đuôi -s / -es ở tên quần áo.",
+            "sampleTts": "I am wearing a black T-shirt, blue jeans, and white trainers. At weekends, I usually wear comfortable clothes like T-shirts and shorts.",
+            "sampleText": "I am wearing a black T-shirt, blue jeans, and white trainers. At weekends, I usually wear comfortable clothes like T-shirts and shorts.",
+            "html": "<b>Câu hỏi:</b> <i>What are you wearing right now? What clothes do you usually wear at weekends?</i><br><b>Khung gợi ý:</b> Today, I am wearing a <u>_______</u> and blue jean<b class=\"pron-end\">s</b> / nice pant<b class=\"pron-end\">s</b>. At weekend<b class=\"pron-end\">s</b>, I usually wear comfortable clothe<b class=\"pron-end\">s</b> like T-shirt<b class=\"pron-end\">s</b>, short<b class=\"pron-end\">s</b>, and trainer<b class=\"pron-end\">s</b>."
+          },
+          {
+            "id": "speaking-vacation",
+            "shortLabel": "Đề B: Vacation",
+            "label": "Bài nói 2 — Đề B: Memorable Vacation (-ed)",
+            "badge": "Speaking Part 1 • 30–45 giây",
+            "hint": "Kể lại 1 kỳ nghỉ đáng nhớ (thì quá khứ đơn) — nhớ bật rõ đuôi -ed (/t/, /d/, /ɪd/).",
+            "sampleTts": "Last summer, I visited Da Nang with my friends. We stayed near the beach, walked around the city, and shopped for souvenirs. I really enjoyed it!",
+            "sampleText": "Last summer, I visited Da Nang with my friends. We stayed near the beach, walked around the city, and shopped for souvenirs. I really enjoyed it!",
+            "html": "<b>Câu hỏi:</b> <i>Talk about a memorable vacation you had. Where did you go and what did you do?</i><br><b>Khung gợi ý:</b> Last year, I visit<b class=\"pron-end\">ed</b> <u>_______</u> with my friend<b class=\"pron-end\">s</b> / family. We stay<b class=\"pron-end\">ed</b> in a small hotel, walk<b class=\"pron-end\">ed</b> around the town, and shopp<b class=\"pron-end\">ed</b> for souvenir<b class=\"pron-end\">s</b>. I really enjoy<b class=\"pron-end\">ed</b> it!"
+          }
+        ]
+      }
     }
   ],
   "listeningLab": {
