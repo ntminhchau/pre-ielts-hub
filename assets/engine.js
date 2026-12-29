@@ -3501,7 +3501,7 @@ async function bootLesson() {
   document.getElementById("trackerKeyCode").textContent = LESSON_KEY;
   const _nowVn = new Date();
   const _mmdd = String(_nowVn.getMonth() + 1).padStart(2, "0") + String(_nowVn.getDate()).padStart(2, "0");
-  const _themeNameMap = { vocab: "Vocabulary", grammar: "Grammar", reading: "Reading", listening: "Listening", exercises: "Exercises" };
+  const _themeNameMap = { vocab: "Vocabulary", grammar: "Grammar", reading: "Reading", listening: "Listening", exercises: "Exercises", pronunciation: "Pronunciation" };
   const _themeLabel = _themeNameMap[theme] || "Lesson";
   const _rawNumMatch = String(LESSON_KEY).match(/^(\d+)/);
   const _rawTitle = String(LESSON_DATA.shortTitle || LESSON_KEY).replace(/^Lesson\s*\d+\s*[:\-–—]\s*/i, "").trim();
