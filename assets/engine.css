@@ -1607,7 +1607,7 @@ table.matrix-tbl tr.is-err td { background: #fff7f6; }
 }
 
 /* ===== THEME PRONUNCIATION (Hồng mận / Rose) ===== */
-body[data-theme="pronunciation"] {
+html[data-theme="pronunciation"] {
   --primary: #be185d;
   --primary-dark: #9d174d;
   --primary-soft: #fdf2f8;
