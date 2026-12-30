@@ -1783,6 +1783,36 @@ table.matrix-tbl tr.is-err td { background: #fff7f6; }
   line-height: 1.5;
   margin-bottom: 10px;
 }
+.rec-launch-preview {
+  background: #fff;
+  border: 1px solid var(--primary-border);
+  border-left: 4px solid var(--primary);
+  border-radius: 9px;
+  padding: 9px 13px;
+  margin-bottom: 11px;
+  font-size: 0.93em;
+  line-height: 1.62;
+  color: #1e293b;
+}
+.rec-launch-preview-hd {
+  font-weight: 800;
+  color: var(--primary-dark);
+  margin-bottom: 4px;
+}
+.rec-launch-preview-list {
+  margin: 0;
+  padding-left: 18px;
+}
+.rec-launch-preview-list li {
+  margin-bottom: 4px;
+}
+.rec-launch-preview-list li:last-child {
+  margin-bottom: 0;
+}
+.rec-launch-preview .pron-mini-tts {
+  margin-left: 4px;
+  vertical-align: middle;
+}
 .rec-launch-actions {
   display: flex;
   align-items: center;

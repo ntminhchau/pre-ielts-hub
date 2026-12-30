@@ -218,14 +218,23 @@ function renderStructuredSlide(s, ctx) {
   }
 
   if (type === "speaking") {
+    const scopeId = `${prefix}_spk`;
+    const hasBlanks = (s.promptsHtml || []).some(p => String(p || "").includes("reveal-blank"));
+    const headActions = hasBlanks
+      ? `<div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+          ${s.badge ? `<span class="reveal-btn-sm" style="cursor:default;">${esc(s.badge)}</span>` : ""}
+          <button class="reveal-btn-sm" type="button" onclick="revealAllBlanks('${scopeId}', true)">Hiện đáp án</button>
+          <button class="reveal-btn-sm amber" type="button" onclick="revealAllBlanks('${scopeId}', false)">Ẩn lại</button>
+        </div>`
+      : (s.badge ? `<span class="reveal-btn-sm">${esc(s.badge)}</span>` : "");
     return `
       <div class="ls-head">
         <h3 class="ls-title">${esc(s.title)}</h3>
-        ${s.badge ? `<span class="reveal-btn-sm">${esc(s.badge)}</span>` : ""}
+        ${headActions}
       </div>
       ${s.tipHtml ? `<div class="tip-strip" style="margin-top:0; margin-bottom:10px;">${s.tipHtml}</div>` : ""}
       ${renderSlideMediaHtml(s)}
-      <div class="pres-q-list">${(s.promptsHtml || []).map(p => `<div class="pres-q-item">${p}</div>`).join("")}</div>
+      <div class="pres-q-list" id="${scopeId}">${(s.promptsHtml || []).map(p => `<div class="pres-q-item">${p}</div>`).join("")}</div>
       ${(s.framesHtml && s.framesHtml.length) ? `<div class="speaking-frames"><h4>${esc(s.frameTitle || "Speaking Frame")}</h4>${s.framesHtml.map(f => `<div>${f}</div>`).join("")}</div>` : ""}
     `;
   }
@@ -2597,14 +2606,27 @@ function renderAllHomeworkSections() {
       ? `<div id="llJumpWrap-${esc(sec.id)}" style="display:none;"><button class="ll-jump-btn" type="button" onclick="jumpToListeningLab('${esc(sec.linkedTrackId)}')">🎧 Luyện lại với Transcript trong Listening Lab ↗</button></div>`
       : "";
 
+    const recPreviewItems = (sec.recordTask && Array.isArray(sec.recordTask.items))
+      ? sec.recordTask.items.filter(it => it && it.previewHtml)
+      : [];
+    const recPreviewHtml = recPreviewItems.length
+      ? `<div class="rec-launch-preview">
+          <div class="rec-launch-preview-hd">${esc(sec.recordTask.previewTitle || "Đề bài nói (chọn 1 đề):")}</div>
+          <ul class="rec-launch-preview-list">
+            ${recPreviewItems.map(it => `<li>${it.previewHtml}${it.sampleTts ? ` <button type="button" class="pron-mini-tts" data-tts="${esc(it.sampleTts)}" onclick="speakEnglish(this.dataset.tts)">🔊 Nghe câu mẫu</button>` : ""}</li>`).join("")}
+          </ul>
+        </div>`
+      : "";
+
     const recLaunchHtml = (sec.recordTask && Array.isArray(sec.recordTask.items) && sec.recordTask.items.length)
       ? `<div class="rec-launch-box" id="recLaunchBox-${esc(sec.id)}">
           <div class="rec-launch-hd">🎙️ ${esc(sec.recordTask.title || "Thu âm & Gửi trực tiếp cho cô")}</div>
           ${sec.recordTask.intro ? `<div class="rec-launch-desc">${sec.recordTask.intro}</div>` : ""}
+          ${recPreviewHtml}
           <div class="rec-launch-actions">
             <a class="rec-launch-btn" id="recLaunchLink-${esc(sec.id)}" href="${esc(buildAudioRecordUrl(sec.id))}" target="_blank" rel="noopener noreferrer" onclick="refreshAudioRecordLink('${esc(sec.id)}')">${esc(sec.recordTask.btnLabel || "🎙️ Mở khung thu âm")} ↗</a>
           </div>
-          <div class="rec-launch-tip">💡 Mở tab riêng kèm sẵn đề bài &amp; câu mẫu để trình duyệt cấp quyền micro (khung nhúng Google Sites thường chặn mic). Thu và gửi xong, bạn đóng tab đó để quay lại đây nhé.</div>
+          <div class="rec-launch-tip">💡 Khung thu âm mở ở tab mới kèm sẵn đề bài &amp; câu mẫu. Thu và gửi xong, bạn đóng tab đó để quay lại đây nhé.</div>
           <div class="rec-sent-hint" id="recSentHint-${esc(sec.id)}"></div>
         </div>`
       : "";
