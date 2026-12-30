@@ -2142,3 +2142,58 @@ body.record-studio-mode {
   .rec-btn.send { margin-left: 0; width: 100%; }
   .rec-file-meta { margin-left: 0; width: 100%; }
 }
+/* ============================================================================
+   TEACHER GRADING MODAL — EMBEDDED DRIVE AUDIO PLAYER (VIA get_audio)
+   ============================================================================ */
+.badge-au {
+  background: #fdf2f8; color: #9d174d; border: 1px solid #f9a8d4;
+  padding: 2px 7px; border-radius: 999px; font-weight: 700; font-size: 11.5px; white-space: nowrap;
+}
+.tg-audio-wrap {
+  margin-top: 10px; padding: 10px 12px; border-radius: 10px;
+  background: var(--primary-soft); border: 1.5px solid var(--primary-border);
+}
+.tg-audio-hd { font-weight: 800; font-size: 13.5px; color: var(--primary-dark); margin-bottom: 7px; }
+.tg-audio-empty { margin-top: 8px; font-size: 12.6px; color: #64748b; font-style: italic; }
+.tg-audio-card {
+  background: #fff; border: 1px solid var(--primary-border); border-radius: 9px;
+  padding: 9px 11px; margin-bottom: 7px;
+}
+.tg-audio-card:last-child { margin-bottom: 0; }
+.tg-audio-top {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 8px; flex-wrap: wrap; font-size: 13px;
+}
+.tg-audio-time { color: #64748b; font-size: 11.8px; }
+.tg-audio-btns { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.tg-load-btn {
+  font-family: inherit; border: none; border-radius: 7px;
+  background: var(--primary); color: #fff; font-size: 12.2px; font-weight: 800;
+  padding: 4px 10px; cursor: pointer;
+}
+.tg-load-btn:hover:not(:disabled) { background: var(--primary-dark); }
+.tg-load-btn:disabled { opacity: 0.6; cursor: wait; }
+.tg-drive-link {
+  font-size: 12px; font-weight: 700; color: var(--primary-dark);
+  text-decoration: none; padding: 3px 8px; border-radius: 7px;
+  border: 1px solid var(--primary-border); background: var(--primary-alt);
+}
+.tg-drive-link:hover { background: var(--primary-soft); }
+.tg-audio-speed-row {
+  display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 6px;
+}
+.tg-speed-lbl { font-size: 11.5px; font-weight: 700; color: #64748b; margin-right: 2px; }
+.tg-speed-btn {
+  font-family: inherit; border: 1px solid #cbd5e1; background: #fff; color: #334155;
+  border-radius: 6px; padding: 2px 7px; font-size: 11.2px; font-weight: 700; cursor: pointer;
+}
+.tg-speed-btn:hover { border-color: var(--primary); color: var(--primary-dark); }
+.tg-speed-btn.active { background: var(--primary); color: #fff; border-color: var(--primary-dark); }
+.tg-speed-dl {
+  margin-left: auto; font-size: 11.5px; font-weight: 700; color: #334155;
+  text-decoration: none; padding: 2px 8px; border-radius: 6px;
+  border: 1px solid #cbd5e1; background: #f8fafc;
+}
+.tg-speed-dl:hover { background: #e2e8f0; }
+.tg-audio-msg { margin-top: 6px; font-size: 12.2px; color: #475569; font-style: italic; }
+.tg-audio-msg.err { color: var(--red); font-style: normal; font-weight: 600; }
