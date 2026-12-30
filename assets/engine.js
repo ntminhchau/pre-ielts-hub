@@ -348,7 +348,7 @@ function renderStructuredSlide(s, ctx) {
         </div>
       </div>
       ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
-      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;">${renderAudioTag(s.audio)}</div>` : ""}
       ${renderSlideMediaHtml(s)}
       ${(s.items && s.items.length) ? `<div class="pres-q-list" id="${scopeId}">${s.items.map((it, i) => `<div class="pres-q-item"><b>${i+1}.</b> ${esc(it.pre || "")} <span class="reveal-blank" data-ans="${esc(it.ans || "")}" onclick="toggleRevealBlank(this)">bấm xem</span> ${esc(it.post || "")}</div>`).join("")}</div>` : ""}
       ${s.transcriptHtml ? `<div id="${trId}" class="passage-box" style="display:none; margin-top:10px;">${s.transcriptHtml}</div>` : ""}
@@ -451,7 +451,7 @@ function renderStructuredSlide(s, ctx) {
         </div>
       </div>
       ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
-      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;">${renderAudioTag(s.audio)}</div>` : ""}
       ${s.passageHtml ? `<div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
         <div class="split-left"><div class="passage-box">${s.passageHtml}</div></div>
         <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
@@ -479,7 +479,7 @@ function renderStructuredSlide(s, ctx) {
         </div>
       </div>
       ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
-      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;">${renderAudioTag(s.audio)}</div>` : ""}
       ${s.passageHtml ? `<div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
         <div class="split-left"><div class="passage-box">${s.passageHtml}</div></div>
         <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
@@ -510,7 +510,7 @@ function renderStructuredSlide(s, ctx) {
         </div>
       </div>
       ${s.direction ? `<p class="ls-dir">${s.direction}</p>` : ""}
-      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;"><audio controls preload="metadata" src="${esc(s.audio)}"></audio></div>` : ""}
+      ${s.audio ? `<div class="hw-audio-inline sticky-audio" style="position:sticky; top:6px; z-index:25;">${renderAudioTag(s.audio)}</div>` : ""}
       <div class="split-reading" id="${scopeId}" style="--left-pct:${pct}%;">
         <div class="split-left">${s.passageHtml ? `<div class="passage-box">${s.passageHtml}</div>` : imgHtml}</div>
         <div class="split-resizer" onpointerdown="startSplitResize(event, this)" ondblclick="resetSplitResize(this, ${pct})"></div>
@@ -623,12 +623,16 @@ function renderListeningLab(tIdx) {
   const tabBar = document.getElementById("llTabBar");
   const bodyEl = document.getElementById("llTrackBody");
 
+  const llAudioBtn = LISTENING_TRACKS.some(t => t.audio)
+    ? `<button type="button" class="ll-preload-btn" id="llAudioPreloadBtn" onclick="preloadAllListeningLabAudios(true)">${getLlAudioBtnLabel()}</button>`
+    : "";
   tabBar.innerHTML = LISTENING_TRACKS.map((t, i) => {
     const unlocked = isTrackUnlocked(t);
     const isHw = (t.scope || "class").toLowerCase() === "hw";
     const lockIcon = unlocked ? (isHw ? "🔓 " : "") : "🔒 ";
     return `<button class="ll-tab-btn ${!unlocked ? "locked" : ""} ${i === curLLTrackIdx ? "active" : ""}" type="button" onclick="renderListeningLab(${i})">${lockIcon}${esc(t.title)}</button>`;
-  }).join("");
+  }).join("") + llAudioBtn;
+  updateAllAudioPreloadButtons();
 
   const track = LISTENING_TRACKS[curLLTrackIdx];
   const unlocked = isTrackUnlocked(track);
@@ -641,7 +645,7 @@ function renderListeningLab(tIdx) {
         <span class="ll-audio-label">🔊 Audio: ${esc(track.title)}</span>
         ${scopeTag}
       </div>
-      <audio controls preload="metadata" src="${esc(track.audio)}">Trình duyệt không hỗ trợ audio.</audio>
+      ${renderAudioTag(track.audio, "", "Trình duyệt không hỗ trợ audio.")}
     </div>
   ` : `<div class="ll-audio-bar"><div class="ll-audio-top"><span class="ll-audio-label">🎧 ${esc(track.title)}</span>${scopeTag}</div></div>`;
 
@@ -874,12 +878,12 @@ function endSplitResize() {
   activeResize.resizerEl.classList.remove("dragging");
   document.body.style.userSelect = "";
   activeResize = null;
-  if (typeof syncAnnotCanvasSize === "function") syncAnnotCanvasSize();
+  if (typeof syncAnnotCanvasSize === "function") syncAnnotCanvasSize(); if (typeof syncAllPaCanvases === "function") syncAllPaCanvases();
 }
 function resetSplitResize(resizerEl, defaultPct) {
   const container = resizerEl.closest(".split-reading");
   if (container) container.style.setProperty("--left-pct", (defaultPct || 52) + "%");
-  if (typeof syncAnnotCanvasSize === "function") syncAnnotCanvasSize();
+  if (typeof syncAnnotCanvasSize === "function") syncAnnotCanvasSize(); if (typeof syncAllPaCanvases === "function") syncAllPaCanvases();
 }
 document.addEventListener("pointermove", moveSplitResize);
 document.addEventListener("pointerup", endSplitResize);
@@ -1029,8 +1033,13 @@ let annotClearTimer = null;
 let annotResizeObs = null;
 
 function getSlideAnnot(idx = currentSlideIdx) {
-  if (!slideAnnotations[idx]) slideAnnotations[idx] = { strokes: [], notes: [], vocab: [], undoStack: [] };
+  if (!slideAnnotations[idx]) slideAnnotations[idx] = { strokes: [], notes: [], vocab: [], undoStack: [], padH: 0, padStyle: "dots" };
   if (!slideAnnotations[idx].vocab) slideAnnotations[idx].vocab = [];
+  if (!Array.isArray(slideAnnotations[idx].strokes)) slideAnnotations[idx].strokes = [];
+  if (!Array.isArray(slideAnnotations[idx].notes)) slideAnnotations[idx].notes = [];
+  if (!Array.isArray(slideAnnotations[idx].undoStack)) slideAnnotations[idx].undoStack = [];
+  if (typeof slideAnnotations[idx].padH !== "number") slideAnnotations[idx].padH = 0;
+  if (!slideAnnotations[idx].padStyle) slideAnnotations[idx].padStyle = "dots";
   return slideAnnotations[idx];
 }
 
@@ -1352,7 +1361,7 @@ function renderAnnotNotes() {
     ta.value = n.text || "";
     ta.style.color = n.color || "#d32f2f";
     ta.style.fontSize = (n.fontSize || 14.5) + "px";
-    ta.addEventListener("input", () => { n.text = ta.value; });
+    ta.addEventListener("input", () => { n.text = ta.value; scheduleSavePaAnnot(); });
 
     box.appendChild(bar);
     box.appendChild(ta);
@@ -1387,6 +1396,7 @@ function undoAnnot() {
     redrawAnnotCanvas();
     renderAnnotNotes();
   }
+  scheduleSavePaAnnot();
 }
 
 function clearSlideAnnot() {
@@ -1414,6 +1424,7 @@ function clearSlideAnnot() {
   document.querySelectorAll("#presSlideContent mark.hl-text").forEach(m => unwrapMarkEl(m));
   redrawAnnotCanvas();
   renderAnnotNotes();
+  scheduleSavePaAnnot();
 }
 
 function initAnnotListeners() {
@@ -1486,6 +1497,7 @@ function initAnnotListeners() {
       data.undoStack.push({ type: "add_stroke" });
       currentStroke = null;
       redrawAnnotCanvas();
+      scheduleSavePaAnnot();
     }
   };
   canvas.addEventListener("pointerup", finishDraw);
@@ -1518,26 +1530,43 @@ function toggleLessonAccordion() {
   const body = document.getElementById("lessonAccBody");
   const btn = document.getElementById("accToggleBtn");
   const isOpen = body.classList.toggle("open");
-  if (isOpen && !lessonRenderedOnce) {
-    lessonRenderedOnce = true;
-    const wrap = document.getElementById("lessonAccSlidesWrap") || body;
-    wrap.innerHTML = SLIDES.map((s, idx) =>
-      `<div class="lesson-section-block">${s.render("acc" + idx)}</div>`
-    ).join("");
+  if (isOpen) {
+    ensurePaAnnotationsLoaded();
+    if (!lessonRenderedOnce) {
+      lessonRenderedOnce = true;
+      mountPaToolbarIfNeeded();
+      const wrap = document.getElementById("lessonAccSlidesWrap") || body;
+      wrap.innerHTML = SLIDES.map((s, idx) => buildPaSectionHtml(s, idx)).join("");
+      initPaAnnotListeners();
+    }
+    requestAnimationFrame(() => {
+      updatePaStickyOffsets();
+      syncAllPaSections();
+    });
+    preloadClassAudios(false);
+  } else {
+    setPaAnnotTool("cursor");
   }
   btn.textContent = isOpen ? "Thu gọn ▲" : "Bung ra xem ▾";
 }
 
 function openPresenter(idx) {
   if (!SLIDES.length) return;
+  ensurePaAnnotationsLoaded();
+  setPaAnnotTool("cursor");
+  ensurePresenterAudioPill();
   currentSlideIdx = Math.max(0, Math.min(SLIDES.length - 1, idx || 0));
   document.getElementById("presenterOverlay").classList.add("open");
   document.body.style.overflow = "hidden";
   renderCurrentSlide();
+  preloadClassAudios(false);
 }
 function closePresenter() {
   document.getElementById("presenterOverlay").classList.remove("open");
   document.body.style.overflow = "";
+  if (lessonRenderedOnce) {
+    requestAnimationFrame(() => syncAllPaSections());
+  }
 }
 function stepSlide(delta) { goToSlide(currentSlideIdx + delta); }
 function goToSlide(idx) {
@@ -1643,41 +1672,71 @@ function renderStrokesToDataUrl(strokes, refW, refH) {
   return c.toDataURL("image/png");
 }
 
-function exportLessonNotesPDF() {
+function exportLessonNotesPDF(exportMode) {
+  const overlayEl = document.getElementById("presenterOverlay");
+  const mode = exportMode || ((overlayEl && overlayEl.classList.contains("open")) ? "presenter" : (lessonRenderedOnce ? "scroll" : "presenter"));
   const host = document.getElementById("presSlideContent");
   const liveCard = document.getElementById("presSlideCard");
   if (prevMountedSlideIdx !== null && host && host.firstElementChild) {
     presSlideDomCache[prevMountedSlideIdx] = host.firstElementChild;
   }
-  const defaultCardW = (liveCard && liveCard.offsetWidth) ? liveCard.offsetWidth : 1200;
-  // Strip mobile breakpoint so printing never collapses 3-column / split layouts
+  const isPortraitInit = (mode === "scroll");
+  const defaultCardW = (mode === "scroll")
+    ? ((document.getElementById("lessonAccSlidesWrap") && document.getElementById("lessonAccSlidesWrap").offsetWidth) || 1060)
+    : ((liveCard && liveCard.offsetWidth) ? liveCard.offsetWidth : 1200);
+
   const rawStyle = ENGINE_CSS_TEXT || (document.querySelector("style") ? document.querySelector("style").textContent : "");
   const styleText = rawStyle.replace(/@media\s*\(max-width:\s*860px\)\s*\{[\s\S]*?\n  \}/, "");
 
   const slidesHtml = SLIDES.map((s, idx) => {
-    const bodyHtml = presSlideDomCache[idx] ? presSlideDomCache[idx].innerHTML : s.render("pdf" + idx);
-    const ann = slideAnnotations[idx] || { strokes: [], notes: [], vocab: [] };
-    const w = ann.refW || defaultCardW;
-    const h = ann.refH || 620;
-    const printZoom = Math.min(1, +(1030 / w).toFixed(4));
+    const ann = getSlideAnnot(idx);
+    const paContentEl = document.getElementById(`paContent-${idx}`);
+    const paStageEl = document.getElementById(`paStage-${idx}`);
+    const useScrollDom = (mode === "scroll" && paContentEl && paStageEl);
+
+    const bodyHtml = useScrollDom
+      ? paContentEl.innerHTML
+      : (presSlideDomCache[idx] ? presSlideDomCache[idx].innerHTML : s.render("pdf" + idx));
+
+    const w = useScrollDom
+      ? (paStageEl.offsetWidth || ann.refW || defaultCardW)
+      : (ann.refW || defaultCardW);
+    const h = useScrollDom
+      ? (paStageEl.offsetHeight || ann.refH || 620)
+      : (ann.refH || 620);
+
+    const pZoomLand = Math.min(1, +(1030 / w).toFixed(4));
+    const pZoomPort = Math.min(1, +(720 / w).toFixed(4));
     const strokeImg = renderStrokesToDataUrl(ann.strokes, w, h);
+
     const notesHtml = (ann.notes || []).map(n => `
       <div style="position:absolute; left:${Math.round(n.x * w)}px; top:${Math.round(n.y * h)}px; padding:19px 6px 2px 6px; color:${esc(n.color || '#d32f2f')}; font-weight:700; font-size:${n.fontSize || 14.5}px; line-height:1.35; white-space:pre-wrap; max-width:320px; z-index:20; pointer-events:none;">${esc(n.text || "")}</div>
     `).join("");
+
+    const padHtml = ann.padH > 0
+      ? `<div class="pa-scratchpad has-height" data-pad-style="${esc(ann.padStyle || "dots")}" style="height:${ann.padH}px;"><span class="pa-pad-watermark">Ghi chú bổ sung</span></div>`
+      : "";
+
     const vocabHtml = (ann.vocab && ann.vocab.length) ? `
-      <div class="slide-vocab-footer has-items">
-        <div class="svf-title">📖 Từ vựng đã ghim trên slide này:</div>
+      <div class="slide-vocab-footer has-items" style="position:relative; z-index:2;">
+        <div class="svf-title">📖 Từ vựng đã ghim ở mục này:</div>
         <div class="svf-list">${ann.vocab.map(v => `<span class="svf-chip"><b>${esc(v.word)}</b>${v.pos ? ` <span class="svf-pos">(${esc(v.pos)})</span>` : ""}: ${esc(v.vi)}</span>`).join("")}</div>
       </div>
     ` : "";
+
+    const cardCls = (mode === "scroll") ? "lesson-section-block pdf-slide-exact" : "pres-slide-card pdf-slide-exact";
+
     return `
-      <section class="pdf-page-wrap" style="--pzoom:${printZoom};">
-        <div class="pdf-slide-num">Slide ${idx + 1} / ${SLIDES.length} — ${esc(s.title)}</div>
-        <div class="pres-slide-card pdf-slide-exact" style="width:${w}px; max-width:none; margin:0 auto;">
-          <div class="pdf-slide-content">${bodyHtml}</div>
-          ${vocabHtml}
-          ${strokeImg ? `<img src="${strokeImg}" style="position:absolute; top:0; left:0; width:${w}px; height:${h}px; pointer-events:none; z-index:15;" />` : ""}
-          ${notesHtml}
+      <section class="pdf-page-wrap" style="--pzoom-land:${pZoomLand}; --pzoom-port:${pZoomPort};">
+        <div class="pdf-slide-num">Mục ${idx + 1} / ${SLIDES.length} — ${esc(s.title)}</div>
+        <div class="${cardCls}" style="width:${w + (mode === "scroll" ? 35 : 0)}px; max-width:none; margin:0 auto;">
+          <div class="pdf-annot-stage" style="position:relative; width:${w}px;">
+            <div class="pdf-slide-content">${bodyHtml}</div>
+            ${padHtml}
+            ${vocabHtml}
+            ${strokeImg ? `<img src="${strokeImg}" style="position:absolute; top:0; left:0; width:${w}px; height:${h}px; pointer-events:none; z-index:15;" />` : ""}
+            ${notesHtml}
+          </div>
         </div>
       </section>
     `;
@@ -1695,36 +1754,50 @@ function exportLessonNotesPDF() {
   ${styleText}
   :root { --slide-scale: ${slideZoom}; }
   body { background: #eef3f9 !important; padding: 14px !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-  .pdf-toolbar { position: sticky; top: 0; z-index: 999; background: #fff; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 10px 14px; margin: 0 auto 16px; max-width: 1240px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
-  .pdf-page-wrap { margin: 0 auto 22px; width: fit-content; page-break-after: always; break-inside: avoid; }
-  .pdf-page-wrap:last-child { page-break-after: auto; }
+  .pdf-toolbar { position: sticky; top: 0; z-index: 999; background: #fff; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 10px 14px; margin: 0 auto 16px; max-width: 1240px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .pdf-mode-btn { font-family: inherit; border: 1.5px solid #cbd5e1; background: #f8fafc; color: #334155; border-radius: 8px; padding: 7px 12px; font-size: 13px; font-weight: 700; cursor: pointer; }
+  .pdf-mode-btn.active { background: var(--primary); color: #fff; border-color: var(--primary-dark); }
+  .pdf-page-wrap { margin: 0 auto 18px; width: fit-content; }
+  body.pdf-land .pdf-page-wrap { page-break-after: always; break-inside: avoid; }
+  body.pdf-land .pdf-page-wrap:last-child { page-break-after: auto; }
+  body.pdf-port .pdf-page-wrap { break-inside: avoid; page-break-inside: avoid; }
   .pdf-slide-num { font-size: 11.5px; font-weight: 800; color: #546e7a; margin-bottom: 5px; text-transform: uppercase; }
   .pdf-slide-exact { box-shadow: 0 4px 16px rgba(13,71,161,0.08) !important; }
-  .pdf-slide-exact .reveal-btn-sm, .pdf-slide-exact .split-resizer, .pdf-slide-exact .resize-hint, .pdf-slide-exact .svf-del, .pdf-slide-exact .svf-spk, .pdf-slide-exact .svf-exp-btns { display: none !important; }
+  .pdf-slide-exact .reveal-btn-sm, .pdf-slide-exact .split-resizer, .pdf-slide-exact .resize-hint, .pdf-slide-exact .svf-del, .pdf-slide-exact .svf-spk, .pdf-slide-exact .svf-exp-btns, .pdf-slide-exact .hw-audio-inline, .pdf-slide-exact audio, .pdf-slide-exact .pa-block-foot { display: none !important; }
   .pdf-slide-exact .vocab-img-col, .pdf-slide-exact .vocab-wb-col, .pdf-slide-exact .split-left, .pdf-slide-exact .split-right { max-height: none !important; overflow: visible !important; }
-  @page { size: A4 landscape; margin: 8mm; }
   @media print {
     body { background: #fff !important; padding: 0 !important; }
     .pdf-toolbar { display: none !important; }
-    .pdf-page-wrap { margin: 0 auto !important; zoom: var(--pzoom); }
+    body.pdf-land .pdf-page-wrap { margin: 0 auto !important; zoom: var(--pzoom-land); }
+    body.pdf-port .pdf-page-wrap { margin: 0 auto 12px !important; zoom: var(--pzoom-port); }
     .pdf-slide-exact { box-shadow: none !important; }
   }
 </style>
+<style id="pdfPageRule">@page { size: ${isPortraitInit ? "A4 portrait" : "A4 landscape"}; margin: 8mm; }</style>
 </head>
-<body>
+<body class="${isPortraitInit ? "pdf-port" : "pdf-land"}">
   <div class="pdf-toolbar">
     <button class="btn-submit" type="button" onclick="window.print()">🖨️ In / Lưu PDF bài giảng</button>
-    <span style="font-size:13px; color:#475569;">Để giữ <b>đúng 100% vị trí chú thích</b> như khi chiếu, giữ khổ ngang <b>Landscape</b> và bật <b>Background graphics</b> rồi chọn <b>Save as PDF</b>.</span>
+    <button class="pdf-mode-btn ${isPortraitInit ? "active" : ""}" id="btnPdfPort" type="button" onclick="setPdfMode('port')">📄 A4 dọc (liên tục)</button>
+    <button class="pdf-mode-btn ${!isPortraitInit ? "active" : ""}" id="btnPdfLand" type="button" onclick="setPdfMode('land')">🖥️ A4 ngang (1 mục/trang)</button>
+    <span style="font-size:12.6px; color:#475569;">Bật <b>Background graphics</b> rồi chọn <b>Save as PDF</b> để giữ nguyên màu highlight, nền giấy chấm &amp; nét vẽ.</span>
   </div>
   ${slidesHtml}
-
+  <script>
+    function setPdfMode(m) {
+      document.body.className = (m === 'port') ? 'pdf-port' : 'pdf-land';
+      document.getElementById('btnPdfPort').classList.toggle('active', m === 'port');
+      document.getElementById('btnPdfLand').classList.toggle('active', m === 'land');
+      document.getElementById('pdfPageRule').textContent = '@page { size: ' + (m === 'port' ? 'A4 portrait' : 'A4 landscape') + '; margin: 8mm; }';
+    }
+  <\/script>
 </body>
 </html>`;
 
   const w = window.open("", "_blank");
   if (w && w.document) {
     w.document.open(); w.document.write(pdfDoc); w.document.close(); w.focus();
-    setTimeout(() => { try { w.print(); } catch (_) {} }, 350);
+    setTimeout(() => { try { w.print(); } catch (_) {} }, 380);
   } else {
     const blob = new Blob([pdfDoc], { type: "text/html;charset=utf-8" });
     const url = URL.createObjectURL(blob);
@@ -2267,7 +2340,7 @@ function renderAllHomeworkSections() {
     const audioHtml = sec.audio ? `
       <div class="hw-audio-inline sticky-audio">
         <div style="font-size:12.5px; font-weight:800; color:#6a1b9a;">🔊 Audio: ${esc(sec.title)}</div>
-        <audio controls preload="metadata" src="${esc(sec.audio)}"></audio>
+        ${renderAudioTag(sec.audio)}
       </div>
     ` : "";
 
@@ -3761,7 +3834,7 @@ async function bootLesson() {
     loadHwHighlights();
 
     document.addEventListener("input", (ev) => {
-      if (ev.target && ev.target.closest("#annotNotesLayer, #vocabNotebookDrawer, #dictPopover, #vocabQuizOverlay, #vocabListAccordion")) return;
+      if (ev.target && ev.target.closest("#annotNotesLayer, .pa-annot-notes, #vocabNotebookDrawer, #dictPopover, #vocabQuizOverlay, #vocabListAccordion")) return;
       if (isTeacherPreview) return;
       const em = document.getElementById("stuEmailInp").value.trim().toLowerCase();
       if (em) { try { localStorage.setItem(`hw_last_email_${LESSON_KEY}`, em); } catch (_) {} }
@@ -3795,6 +3868,7 @@ async function bootLesson() {
 
   paintTimer();
   initAnnotListeners();
+  initPaStickyObserver();
   loadHwVocab();
   refreshAllAudioRecordLinks();
 
@@ -4414,6 +4488,1074 @@ function enterAudioRecordStudio(sec, qs) {
   renderStudioSentBanner();
 }
 
+
+
+/* ============================================================================
+   ROBUST AUDIO PRELOADER (fetch -> ArrayBuffer -> Blob URL + retry)
+   Prevents mid-track stalls on weak Wi-Fi during Zoom/in-class playback
+   ============================================================================ */
+const AUDIO_BLOB_CACHE = {};      // origSrc -> { url, size, mimeType }
+const AUDIO_FETCH_INFLIGHT = {};  // origSrc -> Promise
+const AUDIO_PRELOAD_STATE = {
+  classTotal: 0,
+  classDone: 0,
+  classFailed: 0,
+  classRunning: false,
+  llTotal: 0,
+  llDone: 0,
+  llFailed: 0,
+  llRunning: false
+};
+
+function guessAudioMime(rawUrl, serverMime) {
+  if (serverMime && /^audio\//i.test(serverMime)) return serverMime.split(";")[0].trim();
+  const low = String(rawUrl || "").toLowerCase().split("?")[0];
+  if (low.endsWith(".m4a") || low.endsWith(".mp4")) return "audio/mp4";
+  if (low.endsWith(".ogg")) return "audio/ogg";
+  if (low.endsWith(".wav")) return "audio/wav";
+  if (low.endsWith(".webm")) return "audio/webm";
+  return "audio/mpeg";
+}
+
+function resolveAudioSrc(rawSrc) {
+  if (!rawSrc) return "";
+  return (AUDIO_BLOB_CACHE[rawSrc] && AUDIO_BLOB_CACHE[rawSrc].url) || rawSrc;
+}
+
+function renderAudioTag(rawSrc, extraAttrs, fallbackText) {
+  if (!rawSrc) return "";
+  const resolved = resolveAudioSrc(rawSrc);
+  const attrs = extraAttrs ? " " + extraAttrs.trim() : "";
+  return `<audio controls preload="metadata" data-orig-src="${esc(rawSrc)}" src="${esc(resolved)}"${attrs}>${esc(fallbackText || "")}</audio>`;
+}
+
+function upgradeDomAudioElements() {
+  document.querySelectorAll("audio[data-orig-src]").forEach(el => {
+    const orig = el.getAttribute("data-orig-src") || "";
+    const cached = AUDIO_BLOB_CACHE[orig];
+    if (!cached || !cached.url) return;
+    if (el.getAttribute("src") === cached.url) return;
+    if (el.paused && (!el.currentTime || el.currentTime === 0)) {
+      el.setAttribute("src", cached.url);
+      try { el.load(); } catch (_) {}
+    } else if (!el.dataset.pendingBlobSwap) {
+      el.dataset.pendingBlobSwap = "1";
+      el.addEventListener("ended", () => {
+        delete el.dataset.pendingBlobSwap;
+        if (AUDIO_BLOB_CACHE[orig]) {
+          el.setAttribute("src", AUDIO_BLOB_CACHE[orig].url);
+          try { el.load(); } catch (_) {}
+        }
+      }, { once: true });
+    }
+  });
+}
+
+function preloadSingleAudio(rawSrc, maxRetries = 3) {
+  if (!rawSrc || /^blob:|^data:/i.test(rawSrc)) return Promise.resolve(true);
+  if (AUDIO_BLOB_CACHE[rawSrc]) return Promise.resolve(true);
+  if (AUDIO_FETCH_INFLIGHT[rawSrc]) return AUDIO_FETCH_INFLIGHT[rawSrc];
+
+  const p = (async () => {
+    for (let attempt = 0; attempt < maxRetries; attempt++) {
+      try {
+        const sep = rawSrc.includes("?") ? "&" : "?";
+        const fetchUrl = attempt === 0 ? rawSrc : `${rawSrc}${sep}retry=${Date.now()}_${attempt}`;
+        const res = await fetch(fetchUrl, attempt === 0 ? {} : { cache: "reload" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const expectedLen = Number(res.headers.get("content-length") || 0);
+        const ab = await res.arrayBuffer();
+        if (!ab || ab.byteLength < 512) throw new Error("Empty/short audio response");
+        if (expectedLen > 0 && ab.byteLength < expectedLen) throw new Error("Truncated audio stream");
+        const mimeType = guessAudioMime(rawSrc, res.headers.get("content-type") || "");
+        const blob = new Blob([ab], { type: mimeType });
+        const url = URL.createObjectURL(blob);
+        AUDIO_BLOB_CACHE[rawSrc] = { url, size: ab.byteLength, mimeType };
+        upgradeDomAudioElements();
+        return true;
+      } catch (_) {
+        if (attempt < maxRetries - 1) {
+          await new Promise(r => setTimeout(r, 900 * (attempt + 1)));
+        }
+      }
+    }
+    return false;
+  })().finally(() => {
+    delete AUDIO_FETCH_INFLIGHT[rawSrc];
+  });
+
+  AUDIO_FETCH_INFLIGHT[rawSrc] = p;
+  return p;
+}
+
+function getClassAudioUrls() {
+  const urls = new Set();
+  ((LESSON_DATA && LESSON_DATA.slides) || []).forEach(s => {
+    if (s && s.audio) urls.add(String(s.audio).trim());
+  });
+  (LISTENING_TRACKS || []).forEach(t => {
+    if (t && t.audio && (t.scope || "class").toLowerCase() === "class") {
+      urls.add(String(t.audio).trim());
+    }
+  });
+  return Array.from(urls).filter(Boolean);
+}
+
+function getAllListeningLabAudioUrls() {
+  const urls = new Set();
+  (LISTENING_TRACKS || []).forEach(t => {
+    if (t && t.audio) urls.add(String(t.audio).trim());
+  });
+  return Array.from(urls).filter(Boolean);
+}
+
+function getClassAudioBtnLabel() {
+  const urls = getClassAudioUrls();
+  if (!urls.length) return "";
+  const st = AUDIO_PRELOAD_STATE;
+  const done = urls.filter(u => Boolean(AUDIO_BLOB_CACHE[u])).length;
+  if (st.classRunning) return `⏳ Tải audio (${done}/${urls.length})...`;
+  if (done === urls.length) return `✓ Audio sẵn sàng (${done}/${urls.length})`;
+  if (st.classFailed > 0) return `⚠️ Thử tải lại audio (${done}/${urls.length})`;
+  return `📥 Tải audio lớp (${done}/${urls.length})`;
+}
+
+function getLlAudioBtnLabel() {
+  const urls = getAllListeningLabAudioUrls();
+  if (!urls.length) return "";
+  const st = AUDIO_PRELOAD_STATE;
+  const done = urls.filter(u => Boolean(AUDIO_BLOB_CACHE[u])).length;
+  if (st.llRunning) return `⏳ Đang tải (${done}/${urls.length})...`;
+  if (done === urls.length) return `✓ Đã tải hết (${done}/${urls.length})`;
+  if (st.llFailed > 0) return `⚠️ Thử lại (${done}/${urls.length})`;
+  return `📥 Tải sẵn audio (${done}/${urls.length})`;
+}
+
+function updateAllAudioPreloadButtons() {
+  const classUrls = getClassAudioUrls();
+  const classDone = classUrls.filter(u => Boolean(AUDIO_BLOB_CACHE[u])).length;
+  const classLbl = getClassAudioBtnLabel();
+  const classCls = AUDIO_PRELOAD_STATE.classRunning
+    ? "loading"
+    : (classUrls.length && classDone === classUrls.length ? "ready" : (AUDIO_PRELOAD_STATE.classFailed > 0 ? "err" : ""));
+
+  const paBtn = document.getElementById("paAudioPreloadBtn");
+  if (paBtn) {
+    if (!classUrls.length) paBtn.style.display = "none";
+    else {
+      paBtn.style.display = "inline-flex";
+      paBtn.textContent = classLbl;
+      paBtn.classList.remove("audio-ready", "audio-loading", "audio-err");
+      if (classCls) paBtn.classList.add("audio-" + classCls);
+    }
+  }
+
+  const presBtn = document.getElementById("presAudioPreloadBtn");
+  if (presBtn) {
+    if (!classUrls.length) presBtn.style.display = "none";
+    else {
+      presBtn.style.display = "inline-flex";
+      presBtn.textContent = classLbl;
+      presBtn.classList.remove("ready", "loading", "err");
+      if (classCls) presBtn.classList.add(classCls);
+    }
+  }
+
+  const llBtn = document.getElementById("llAudioPreloadBtn");
+  if (llBtn) {
+    const llUrls = getAllListeningLabAudioUrls();
+    const llDone = llUrls.filter(u => Boolean(AUDIO_BLOB_CACHE[u])).length;
+    llBtn.textContent = getLlAudioBtnLabel();
+    llBtn.classList.remove("ready", "loading", "err");
+    if (AUDIO_PRELOAD_STATE.llRunning) llBtn.classList.add("loading");
+    else if (llUrls.length && llDone === llUrls.length) llBtn.classList.add("ready");
+    else if (AUDIO_PRELOAD_STATE.llFailed > 0) llBtn.classList.add("err");
+  }
+}
+
+async function runAudioPreloadQueue(urls, statePrefix, forceRetry) {
+  const uniqueUrls = Array.from(new Set(urls.filter(Boolean)));
+  if (!uniqueUrls.length) return;
+  const runKey = statePrefix + "Running";
+  const failKey = statePrefix + "Failed";
+  const doneKey = statePrefix + "Done";
+  const totalKey = statePrefix + "Total";
+  if (AUDIO_PRELOAD_STATE[runKey]) return;
+
+  const pending = uniqueUrls.filter(u => !AUDIO_BLOB_CACHE[u]);
+  if (!pending.length) {
+    AUDIO_PRELOAD_STATE[totalKey] = uniqueUrls.length;
+    AUDIO_PRELOAD_STATE[doneKey] = uniqueUrls.length;
+    AUDIO_PRELOAD_STATE[failKey] = 0;
+    upgradeDomAudioElements();
+    updateAllAudioPreloadButtons();
+    return;
+  }
+
+  if (!forceRetry && AUDIO_PRELOAD_STATE[failKey] > 0) return;
+
+  AUDIO_PRELOAD_STATE[runKey] = true;
+  AUDIO_PRELOAD_STATE[totalKey] = uniqueUrls.length;
+  AUDIO_PRELOAD_STATE[failKey] = 0;
+  updateAllAudioPreloadButtons();
+
+  let cursor = 0;
+  let failed = 0;
+  const worker = async () => {
+    while (cursor < pending.length) {
+      const idx = cursor++;
+      const ok = await preloadSingleAudio(pending[idx], 3);
+      if (!ok) failed++;
+      AUDIO_PRELOAD_STATE[doneKey] = uniqueUrls.filter(u => Boolean(AUDIO_BLOB_CACHE[u])).length;
+      updateAllAudioPreloadButtons();
+    }
+  };
+
+  await Promise.all([worker(), worker()]);
+  AUDIO_PRELOAD_STATE[runKey] = false;
+  AUDIO_PRELOAD_STATE[failKey] = failed;
+  AUDIO_PRELOAD_STATE[doneKey] = uniqueUrls.filter(u => Boolean(AUDIO_BLOB_CACHE[u])).length;
+  updateAllAudioPreloadButtons();
+}
+
+function preloadClassAudios(forceRetry = false) {
+  return runAudioPreloadQueue(getClassAudioUrls(), "class", forceRetry);
+}
+
+function preloadAllListeningLabAudios(forceRetry = true) {
+  return runAudioPreloadQueue(getAllListeningLabAudioUrls(), "ll", forceRetry);
+}
+
+function ensurePresenterAudioPill() {
+  const urls = getClassAudioUrls();
+  if (!urls.length) return;
+  const bar = document.querySelector("#presenterOverlay .pres-topbar .pres-nav");
+  if (!bar || document.getElementById("presAudioPreloadBtn")) return;
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.id = "presAudioPreloadBtn";
+  btn.className = "pres-audio-pill";
+  btn.title = "Tải toàn bộ audio bài giảng vào bộ nhớ RAM để tránh ngắt quãng";
+  btn.onclick = () => preloadClassAudios(true);
+  btn.textContent = getClassAudioBtnLabel();
+  bar.appendChild(btn);
+  updateAllAudioPreloadButtons();
+}
+
+
+/* ============================================================================
+   PART A SCROLL-MODE ANNOTATION, SCRATCHPAD PAPER & LOCAL PERSISTENCE
+   Shares slideAnnotations[idx] directly with Presenter Mode!
+   ============================================================================ */
+let paAnnotBarOpen = false;
+let paAnnotTool = "cursor";
+let paAnnotColor = "#d32f2f";
+let paAnnotHlColor = "#fbc02d";
+let paAnnotSizeLvl = 2;
+let paActiveSlideIdx = 0;
+let paDrawingState = null;
+let paResizeObs = null;
+let paTopbarObs = null;
+let paAnnotLoaded = false;
+let paSaveTimer = null;
+let paClearAllArmed = false, paClearAllTimer = null;
+const paClearSecArmed = {};
+
+function paAnnotStorageKey() {
+  return `pa_annot_${LESSON_KEY}`;
+}
+
+function ensurePaAnnotationsLoaded() {
+  if (paAnnotLoaded) return;
+  paAnnotLoaded = true;
+  try {
+    const raw = localStorage.getItem(paAnnotStorageKey());
+    if (!raw) return;
+    const obj = JSON.parse(raw);
+    if (!obj || typeof obj !== "object") return;
+    Object.keys(obj).forEach(k => {
+      const idx = Number(k);
+      if (isNaN(idx) || idx < 0) return;
+      const saved = obj[k];
+      if (!saved || typeof saved !== "object") return;
+      slideAnnotations[idx] = {
+        strokes: Array.isArray(saved.strokes) ? saved.strokes : [],
+        notes: Array.isArray(saved.notes) ? saved.notes : [],
+        vocab: Array.isArray(saved.vocab) ? saved.vocab : [],
+        padH: typeof saved.padH === "number" ? Math.max(0, Math.min(1600, saved.padH)) : 0,
+        padStyle: saved.padStyle || "dots",
+        refW: saved.refW || 0,
+        refH: saved.refH || 0,
+        undoStack: []
+      };
+    });
+  } catch (_) {}
+}
+
+function scheduleSavePaAnnot() {
+  if (paSaveTimer) clearTimeout(paSaveTimer);
+  paSaveTimer = setTimeout(() => {
+    try {
+      const out = {};
+      Object.keys(slideAnnotations).forEach(k => {
+        const a = slideAnnotations[k];
+        if (!a) return;
+        const hasAny = (a.strokes && a.strokes.length) || (a.notes && a.notes.length) || (a.vocab && a.vocab.length) || (a.padH > 0);
+        if (!hasAny) return;
+        out[k] = {
+          strokes: a.strokes || [],
+          notes: a.notes || [],
+          vocab: a.vocab || [],
+          padH: a.padH || 0,
+          padStyle: a.padStyle || "dots",
+          refW: a.refW || 0,
+          refH: a.refH || 0
+        };
+      });
+      if (Object.keys(out).length) localStorage.setItem(paAnnotStorageKey(), JSON.stringify(out));
+      else localStorage.removeItem(paAnnotStorageKey());
+    } catch (_) {}
+  }, 260);
+}
+
+function initPaStickyObserver() {
+  updatePaStickyOffsets();
+  window.addEventListener("resize", () => updatePaStickyOffsets());
+  if (typeof ResizeObserver !== "undefined") {
+    const tb = document.querySelector(".top-bar");
+    if (tb && !paTopbarObs) {
+      paTopbarObs = new ResizeObserver(() => updatePaStickyOffsets());
+      paTopbarObs.observe(tb);
+    }
+  }
+}
+
+function updatePaStickyOffsets() {
+  const tb = document.querySelector(".top-bar");
+  const tbH = (tb && tb.offsetHeight) ? tb.offsetHeight : 44;
+  document.documentElement.style.setProperty("--topbar-h", tbH + "px");
+  const sw = document.getElementById("paStickyWrap");
+  const swH = (sw && sw.offsetHeight) ? sw.offsetHeight : 44;
+  document.documentElement.style.setProperty("--pa-sticky-offset", (tbH + swH) + "px");
+}
+
+function buildPaSectionHtml(s, idx) {
+  const ann = getSlideAnnot(idx);
+  const padH = ann.padH || 0;
+  const padStyle = ann.padStyle || "dots";
+  return `
+    <section class="lesson-section-block" id="paBlock-${idx}" data-slide-idx="${idx}">
+      <div class="pa-annot-stage" id="paStage-${idx}" data-slide-idx="${idx}">
+        <div class="pa-block-content" id="paContent-${idx}">${s.render("acc" + idx)}</div>
+        <div class="pa-scratchpad${padH > 0 ? " has-height" : ""}" id="paPad-${idx}" data-pad-style="${esc(padStyle)}" style="height:${padH}px;"><span class="pa-pad-watermark">Ghi chú bổ sung</span></div>
+        <div class="slide-vocab-footer pa-block-vocab" id="paVocabFooter-${idx}"></div>
+        <canvas class="pa-annot-canvas" id="paCanvas-${idx}" data-slide-idx="${idx}"></canvas>
+        <div class="pa-annot-notes" id="paNotes-${idx}" data-slide-idx="${idx}"></div>
+      </div>
+      <div class="pa-block-foot">
+        <span class="pa-foot-lbl">Mục ${idx + 1} / ${SLIDES.length}</span>
+        <div class="pa-foot-btns">
+          <button type="button" class="pa-foot-btn" onclick="addPaScratchpad(${idx}, 200)" title="Thêm khoảng giấy trống bên dưới để vẽ hoặc ghi chú">＋ Thêm giấy note</button>
+          <button type="button" class="pa-foot-btn" id="paPadStyleBtn-${idx}" style="display:${padH > 0 ? "inline-flex" : "none"};" onclick="cyclePaPadStyle(${idx})" title="Đổi nền giấy chấm / kẻ ngang / trơn">▦ Đổi nền</button>
+          <button type="button" class="pa-foot-btn" id="paPadShrinkBtn-${idx}" style="display:${padH > 0 ? "inline-flex" : "none"};" onclick="addPaScratchpad(${idx}, -200)">− Thu gọn</button>
+          <button type="button" class="pa-foot-btn" onclick="openPresenter(${idx})">🖥 Chiếu mục này</button>
+          <button type="button" class="pa-foot-btn danger" id="paClearBtn-${idx}" onclick="clearOnePaSection(${idx})">🗑 Xóa nét mục</button>
+        </div>
+      </div>
+    </section>
+  `;
+}
+
+function mountPaToolbarIfNeeded() {
+  if (document.getElementById("paStickyWrap")) return;
+  const body = document.getElementById("lessonAccBody");
+  const slidesWrap = document.getElementById("lessonAccSlidesWrap");
+  if (!body || !slidesWrap) return;
+
+  const wrap = document.createElement("div");
+  wrap.id = "paStickyWrap";
+  wrap.className = "pa-sticky-wrap";
+  wrap.innerHTML = `
+    <div class="pa-control-bar" id="paControlBar">
+      <div class="pa-ctrl-left">
+        <button type="button" class="pa-ctrl-btn" id="paAnnotToggleBtn" onclick="togglePaAnnotBar()">✏️ Chú thích trên trang</button>
+        <button type="button" class="pa-ctrl-btn" id="paWideBtn" onclick="togglePaWideMode()">⇄ Giấy rộng</button>
+        <button type="button" class="pa-ctrl-btn pdf-btn" onclick="exportLessonNotesPDF('scroll')">📄 Xuất PDF bài giảng</button>
+      </div>
+      <div class="pa-ctrl-right">
+        <button type="button" class="pa-ctrl-btn" id="paAudioPreloadBtn" style="display:none;" onclick="preloadClassAudios(true)" title="Tải trước toàn bộ audio Part A vào RAM để không bị đứng giữa chừng">📥 Tải audio lớp</button>
+      </div>
+    </div>
+    <div class="pa-annot-toolbar" id="paAnnotToolbar">
+      <div class="annot-group">
+        <button type="button" class="at-btn active" data-patool="cursor" onclick="setPaAnnotTool('cursor')" title="Phím V">🖱️ Trỏ</button>
+        <button type="button" class="at-btn" data-patool="pen" onclick="setPaAnnotTool('pen')" title="Phím P">✏️ Bút</button>
+        <button type="button" class="at-btn" data-patool="highlighter" onclick="setPaAnnotTool('highlighter')" title="Phím H — bôi đen chữ để tô">🖍️ HL</button>
+        <button type="button" class="at-btn" data-patool="line" onclick="setPaAnnotTool('line')" title="Phím L">📏 Thẳng</button>
+        <button type="button" class="at-btn" data-patool="text" onclick="setPaAnnotTool('text')" title="Phím T — bấm chỗ cần gõ">🔤 Chữ</button>
+        <button type="button" class="at-btn" data-patool="vocab" onclick="setPaAnnotTool('vocab')" title="Phím D — bấm/bôi đen tra từ & ghim">📖 Tra từ</button>
+        <button type="button" class="at-btn" data-patool="eraser" onclick="setPaAnnotTool('eraser')" title="Phím E">🧽 Tẩy</button>
+      </div>
+      <div class="annot-group">
+        <button type="button" class="at-swatch active" data-pacolor="#d32f2f" style="background:#d32f2f;" onclick="setPaAnnotColor('#d32f2f')" title="Đỏ"></button>
+        <button type="button" class="at-swatch" data-pacolor="#1565c0" style="background:#1565c0;" onclick="setPaAnnotColor('#1565c0')" title="Xanh dương"></button>
+        <button type="button" class="at-swatch" data-pacolor="#137333" style="background:#137333;" onclick="setPaAnnotColor('#137333')" title="Xanh lá"></button>
+        <button type="button" class="at-swatch" data-pacolor="#fbc02d" style="background:#fbc02d;" onclick="setPaAnnotColor('#fbc02d')" title="Vàng"></button>
+        <button type="button" class="at-swatch" data-pacolor="#7b1fa2" style="background:#7b1fa2;" onclick="setPaAnnotColor('#7b1fa2')" title="Tím"></button>
+        <button type="button" class="at-swatch" data-pacolor="#0f172a" style="background:#0f172a;" onclick="setPaAnnotColor('#0f172a')" title="Đen"></button>
+      </div>
+      <div class="annot-group">
+        <button type="button" class="at-size" data-pasz="1" onclick="setPaAnnotSize(1)">S</button>
+        <button type="button" class="at-size active" data-pasz="2" onclick="setPaAnnotSize(2)">M</button>
+        <button type="button" class="at-size" data-pasz="3" onclick="setPaAnnotSize(3)">L</button>
+      </div>
+      <div class="annot-group">
+        <button type="button" class="at-btn" onclick="undoPaAnnot()" title="Phím Z / Ctrl+Z">↩ Hoàn tác</button>
+        <button type="button" class="at-btn danger" id="paClearAllBtn" onclick="clearAllPaAnnotations()">🗑 Xóa hết</button>
+      </div>
+    </div>
+  `;
+  body.insertBefore(wrap, slidesWrap);
+  if (typeof ResizeObserver !== "undefined") {
+    new ResizeObserver(() => updatePaStickyOffsets()).observe(wrap);
+  }
+  updateAllAudioPreloadButtons();
+  updatePaStickyOffsets();
+}
+
+function togglePaAnnotBar() {
+  const bar = document.getElementById("paAnnotToolbar");
+  const btn = document.getElementById("paAnnotToggleBtn");
+  if (!bar || !btn) return;
+  paAnnotBarOpen = bar.classList.toggle("open");
+  btn.classList.toggle("active", paAnnotBarOpen);
+  if (!paAnnotBarOpen) setPaAnnotTool("cursor");
+  else if (paAnnotTool === "cursor") setPaAnnotTool("pen");
+  requestAnimationFrame(() => {
+    updatePaStickyOffsets();
+    syncAllPaCanvases();
+  });
+}
+
+function togglePaWideMode() {
+  const on = document.body.classList.toggle("pa-wide-mode");
+  const btn = document.getElementById("paWideBtn");
+  if (btn) {
+    btn.classList.toggle("active", on);
+    btn.textContent = on ? "⇄ Thu gọn lề" : "⇄ Giấy rộng";
+  }
+  requestAnimationFrame(() => {
+    updatePaStickyOffsets();
+    syncAllPaCanvases();
+  });
+}
+
+function syncPaColorSwatches() {
+  const activeHex = (paAnnotTool === "highlighter") ? paAnnotHlColor : paAnnotColor;
+  document.querySelectorAll("#paAnnotToolbar .at-swatch").forEach(b => {
+    b.classList.toggle("active", b.dataset.pacolor === activeHex);
+  });
+}
+
+function setPaAnnotTool(tool) {
+  paAnnotTool = tool;
+  document.querySelectorAll("#paAnnotToolbar .at-btn[data-patool]").forEach(b => {
+    b.classList.toggle("active", b.dataset.patool === tool);
+  });
+  document.body.classList.remove("pa-hl-mode", "pa-vocab-mode", "pa-erasing-mode");
+  document.querySelectorAll(".pa-annot-canvas").forEach(cv => {
+    cv.classList.remove("drawing", "erasing", "placing-text");
+    if (tool === "pen" || tool === "line") cv.classList.add("drawing");
+    else if (tool === "text") cv.classList.add("placing-text");
+    else if (tool === "eraser") cv.classList.add("erasing");
+  });
+  if (tool === "highlighter") document.body.classList.add("pa-hl-mode");
+  else if (tool === "vocab") document.body.classList.add("pa-vocab-mode");
+  else if (tool === "eraser") document.body.classList.add("pa-erasing-mode");
+  syncPaColorSwatches();
+}
+
+function setPaAnnotColor(hex) {
+  if (paAnnotTool === "highlighter") paAnnotHlColor = hex;
+  else paAnnotColor = hex;
+  syncPaColorSwatches();
+}
+
+function setPaAnnotSize(lvl) {
+  paAnnotSizeLvl = lvl;
+  document.querySelectorAll("#paAnnotToolbar .at-size").forEach(b => {
+    b.classList.toggle("active", Number(b.dataset.pasz) === lvl);
+  });
+}
+
+function syncPaCanvasSize(idx) {
+  const stage = document.getElementById(`paStage-${idx}`);
+  const canvas = document.getElementById(`paCanvas-${idx}`);
+  if (!stage || !canvas) return;
+  const w = stage.offsetWidth;
+  const h = stage.offsetHeight;
+  if (!w || !h) return;
+  const ann = getSlideAnnot(idx);
+  ann.refW = w;
+  ann.refH = h;
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+  }
+  redrawPaCanvas(idx);
+}
+
+function syncAllPaCanvases() {
+  if (!lessonRenderedOnce) return;
+  SLIDES.forEach((_, idx) => syncPaCanvasSize(idx));
+}
+
+function redrawPaCanvas(idx) {
+  const stage = document.getElementById(`paStage-${idx}`);
+  const canvas = document.getElementById(`paCanvas-${idx}`);
+  if (!stage || !canvas) return;
+  const ctx = canvas.getContext("2d");
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const w = stage.offsetWidth;
+  const h = stage.offsetHeight;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, w, h);
+
+  const data = getSlideAnnot(idx);
+  data.strokes.forEach(st => drawStrokeOnCtx(ctx, st, w, h));
+  if (paDrawingState && paDrawingState.idx === idx && paDrawingState.stroke) {
+    drawStrokeOnCtx(ctx, paDrawingState.stroke, w, h);
+  }
+}
+
+function renderPaNotes(idx) {
+  const layer = document.getElementById(`paNotes-${idx}`);
+  const stage = document.getElementById(`paStage-${idx}`);
+  if (!layer || !stage) return;
+  const data = getSlideAnnot(idx);
+  layer.innerHTML = "";
+  data.notes.forEach((n, nIdx) => {
+    const box = document.createElement("div");
+    box.className = "annot-note";
+    box.style.left = (n.x * 100) + "%";
+    box.style.top = (n.y * 100) + "%";
+    if (!n.fontSize) n.fontSize = 14.5;
+
+    const bar = document.createElement("div");
+    bar.className = "annot-note-bar";
+    bar.innerHTML = `<span>⋮ Ghi chú</span>`;
+    const tools = document.createElement("span");
+    tools.className = "annot-note-tools";
+
+    const spkBtn = document.createElement("button");
+    spkBtn.className = "annot-note-sz";
+    spkBtn.type = "button";
+    spkBtn.textContent = "🔊";
+    spkBtn.title = "Đọc phát âm";
+    spkBtn.onclick = () => {
+      const rawTxt = (n.text || "").split(":")[0].replace(/\([^)]*\)/g, "").trim();
+      if (rawTxt) speakEnglish(rawTxt);
+    };
+
+    const decBtn = document.createElement("button");
+    decBtn.className = "annot-note-sz";
+    decBtn.type = "button";
+    decBtn.textContent = "A−";
+    decBtn.onclick = () => {
+      n.fontSize = Math.max(11, (n.fontSize || 14.5) - 2);
+      ta.style.fontSize = n.fontSize + "px";
+      scheduleSavePaAnnot();
+    };
+
+    const incBtn = document.createElement("button");
+    incBtn.className = "annot-note-sz";
+    incBtn.type = "button";
+    incBtn.textContent = "A+";
+    incBtn.onclick = () => {
+      n.fontSize = Math.min(34, (n.fontSize || 14.5) + 2);
+      ta.style.fontSize = n.fontSize + "px";
+      scheduleSavePaAnnot();
+    };
+
+    const delBtn = document.createElement("button");
+    delBtn.className = "annot-note-del";
+    delBtn.type = "button";
+    delBtn.textContent = "×";
+    delBtn.onclick = () => {
+      const removed = data.notes.splice(nIdx, 1)[0];
+      data.undoStack.push({ type: "del_note", item: removed, index: nIdx });
+      paActiveSlideIdx = idx;
+      renderPaNotes(idx);
+      scheduleSavePaAnnot();
+    };
+    tools.appendChild(spkBtn);
+    tools.appendChild(decBtn);
+    tools.appendChild(incBtn);
+    tools.appendChild(delBtn);
+    bar.appendChild(tools);
+
+    let dragStart = null;
+    bar.addEventListener("pointerdown", (ev) => {
+      if (ev.target.closest("button")) return;
+      ev.preventDefault();
+      paActiveSlideIdx = idx;
+      const r = stage.getBoundingClientRect();
+      dragStart = { ox: ev.clientX, oy: ev.clientY, sx: n.x, sy: n.y, w: r.width, h: r.height };
+      const onMv = (mv) => {
+        if (!dragStart) return;
+        n.x = Math.max(0.01, Math.min(0.86, dragStart.sx + (mv.clientX - dragStart.ox) / dragStart.w));
+        n.y = Math.max(0.01, Math.min(0.95, dragStart.sy + (mv.clientY - dragStart.oy) / dragStart.h));
+        box.style.left = (n.x * 100) + "%";
+        box.style.top = (n.y * 100) + "%";
+      };
+      const onUp = () => {
+        dragStart = null;
+        document.removeEventListener("pointermove", onMv);
+        document.removeEventListener("pointerup", onUp);
+        scheduleSavePaAnnot();
+      };
+      document.addEventListener("pointermove", onMv);
+      document.addEventListener("pointerup", onUp);
+    });
+
+    const ta = document.createElement("textarea");
+    ta.className = "annot-note-ta";
+    ta.spellcheck = false;
+    ta.placeholder = "Gõ ghi chú...";
+    ta.value = n.text || "";
+    ta.style.color = n.color || "#d32f2f";
+    ta.style.fontSize = (n.fontSize || 14.5) + "px";
+    ta.addEventListener("input", () => {
+      n.text = ta.value;
+      paActiveSlideIdx = idx;
+      scheduleSavePaAnnot();
+    });
+
+    box.appendChild(bar);
+    box.appendChild(ta);
+    layer.appendChild(box);
+  });
+}
+
+function renderPaVocabFooter(idx) {
+  const box = document.getElementById(`paVocabFooter-${idx}`);
+  if (!box) return;
+  const data = getSlideAnnot(idx);
+  const items = data.vocab || [];
+  box.classList.toggle("has-items", items.length > 0);
+  if (!items.length) { box.innerHTML = ""; return; }
+  box.innerHTML = `
+    <div class="svf-head">
+      <div class="svf-title">📖 Từ vựng đã ghim ở mục ${idx + 1}:</div>
+      <div class="svf-exp-btns">
+        <button class="svf-mini-btn" type="button" onclick="exportVocabTablePDF('slides')">📄 Bảng PDF</button>
+        <button class="svf-mini-btn xls" type="button" onclick="exportVocabTableExcel('slides')">📊 Excel</button>
+      </div>
+    </div>
+    <div class="svf-list">
+      ${items.map((v, vIdx) => `
+        <span class="svf-chip">
+          <button class="svf-spk" type="button" data-word="${esc(v.word)}" data-audio="${esc(v.audio || "")}" onclick="speakEnglish(this.dataset.word, this.dataset.audio)" title="Nghe phát âm">🔊</button>
+          <b>${esc(v.word)}</b>${v.pos ? ` <span class="svf-pos">(${esc(v.pos)})</span>` : ""}: ${esc(v.vi)}
+          <button class="svf-del" type="button" onclick="removePaSlideVocab(${idx}, ${vIdx})" title="Xóa">×</button>
+        </span>
+      `).join("")}
+    </div>
+  `;
+  requestAnimationFrame(() => syncPaCanvasSize(idx));
+}
+
+function removePaSlideVocab(idx, vIdx) {
+  const data = getSlideAnnot(idx);
+  if (data.vocab) data.vocab.splice(vIdx, 1);
+  renderPaVocabFooter(idx);
+  if (currentSlideIdx === idx) renderSlideVocabFooter();
+  scheduleSavePaAnnot();
+}
+
+function syncAllPaSections() {
+  if (!lessonRenderedOnce) return;
+  SLIDES.forEach((_, idx) => {
+    const ann = getSlideAnnot(idx);
+    const pad = document.getElementById(`paPad-${idx}`);
+    const sBtn = document.getElementById(`paPadStyleBtn-${idx}`);
+    const kBtn = document.getElementById(`paPadShrinkBtn-${idx}`);
+    if (pad) {
+      pad.style.height = (ann.padH || 0) + "px";
+      pad.classList.toggle("has-height", (ann.padH || 0) > 0);
+      pad.setAttribute("data-pad-style", ann.padStyle || "dots");
+    }
+    if (sBtn) sBtn.style.display = (ann.padH || 0) > 0 ? "inline-flex" : "none";
+    if (kBtn) kBtn.style.display = (ann.padH || 0) > 0 ? "inline-flex" : "none";
+    renderPaVocabFooter(idx);
+    renderPaNotes(idx);
+    syncPaCanvasSize(idx);
+  });
+}
+
+function addPaScratchpad(idx, delta) {
+  const stage = document.getElementById(`paStage-${idx}`);
+  const pad = document.getElementById(`paPad-${idx}`);
+  if (!stage || !pad) return;
+  const ann = getSlideAnnot(idx);
+  const oldH = stage.offsetHeight || 1;
+  const nextPadH = Math.max(0, Math.min(1600, (ann.padH || 0) + Number(delta || 0)));
+  if (nextPadH === ann.padH) return;
+  ann.padH = nextPadH;
+  pad.style.transition = "none";
+  pad.style.height = nextPadH + "px";
+  pad.classList.toggle("has-height", nextPadH > 0);
+  const newH = stage.offsetHeight || oldH;
+  if (oldH > 0 && newH > 0 && Math.abs(newH - oldH) > 1) {
+    const ratio = oldH / newH;
+    (ann.strokes || []).forEach(st => {
+      (st.pts || []).forEach(pt => { pt[1] = Math.max(0, Math.min(1, pt[1] * ratio)); });
+    });
+    (ann.notes || []).forEach(n => {
+      n.y = Math.max(0.01, Math.min(0.96, n.y * ratio));
+    });
+  }
+  const sBtn = document.getElementById(`paPadStyleBtn-${idx}`);
+  const kBtn = document.getElementById(`paPadShrinkBtn-${idx}`);
+  if (sBtn) sBtn.style.display = nextPadH > 0 ? "inline-flex" : "none";
+  if (kBtn) kBtn.style.display = nextPadH > 0 ? "inline-flex" : "none";
+  renderPaNotes(idx);
+  syncPaCanvasSize(idx);
+  scheduleSavePaAnnot();
+  if (delta > 0 && !paAnnotBarOpen) {
+    togglePaAnnotBar();
+  }
+}
+
+function cyclePaPadStyle(idx) {
+  const order = ["dots", "lines", "blank"];
+  const ann = getSlideAnnot(idx);
+  const next = order[(order.indexOf(ann.padStyle || "dots") + 1) % order.length];
+  ann.padStyle = next;
+  const pad = document.getElementById(`paPad-${idx}`);
+  if (pad) pad.setAttribute("data-pad-style", next);
+  scheduleSavePaAnnot();
+}
+
+function erasePaStrokeNear(idx, nx, ny) {
+  const stage = document.getElementById(`paStage-${idx}`);
+  if (!stage) return;
+  const w = stage.offsetWidth || 1000;
+  const h = stage.offsetHeight || 600;
+  const px = nx * w, py = ny * h;
+  const data = getSlideAnnot(idx);
+  const threshold = 16;
+
+  for (let i = data.strokes.length - 1; i >= 0; i--) {
+    const st = data.strokes[i];
+    const pts = st.pts || [];
+    let hit = false;
+    if (st.tool === "line" && pts.length >= 2) {
+      const x1 = pts[0][0] * w, y1 = pts[0][1] * h;
+      const x2 = pts[pts.length - 1][0] * w, y2 = pts[pts.length - 1][1] * h;
+      const dx = x2 - x1, dy = y2 - y1;
+      const lenSq = dx * dx + dy * dy || 1;
+      const t = Math.max(0, Math.min(1, ((px - x1) * dx + (py - y1) * dy) / lenSq));
+      const dist = Math.hypot(px - (x1 + t * dx), py - (y1 + t * dy));
+      if (dist <= threshold + (st.px * 0.5)) hit = true;
+    } else {
+      for (let j = 0; j < pts.length; j++) {
+        if (Math.hypot(px - pts[j][0] * w, py - pts[j][1] * h) <= threshold + (st.px * 0.45)) {
+          hit = true; break;
+        }
+      }
+    }
+    if (hit) {
+      const removed = data.strokes.splice(i, 1)[0];
+      data.undoStack.push({ type: "erase_stroke", item: removed, index: i });
+      redrawPaCanvas(idx);
+      scheduleSavePaAnnot();
+      break;
+    }
+  }
+}
+
+function applyPaTextHighlightFromSelection() {
+  if (paAnnotTool !== "highlighter") return;
+  const sel = window.getSelection();
+  if (!sel || sel.isCollapsed || !sel.rangeCount) return;
+  const range = sel.getRangeAt(0);
+  const anchorEl = range.commonAncestorContainer.nodeType === 1
+    ? range.commonAncestorContainer
+    : range.commonAncestorContainer.parentElement;
+  const stageEl = anchorEl && anchorEl.closest ? anchorEl.closest(".pa-annot-stage") : null;
+  if (!stageEl) return;
+  const idx = Number(stageEl.dataset.slideIdx);
+  const contentEl = document.getElementById(`paContent-${idx}`);
+  if (!contentEl || (!contentEl.contains(range.startContainer) && !contentEl.contains(range.endContainer))) return;
+
+  const bg = hexToRgba(paAnnotHlColor, 0.48);
+  const createdMarks = [];
+  try {
+    const walker = document.createTreeWalker(range.commonAncestorContainer, NodeFilter.SHOW_TEXT, null);
+    const textNodes = [];
+    let node;
+    while ((node = walker.nextNode())) {
+      if (node.nodeValue && node.nodeValue.trim().length > 0 && range.intersectsNode(node) && contentEl.contains(node)) {
+        textNodes.push(node);
+      }
+    }
+    if (!textNodes.length && range.startContainer.nodeType === 3 && contentEl.contains(range.startContainer)) {
+      textNodes.push(range.startContainer);
+    }
+    textNodes.forEach(tn => {
+      const startOff = (tn === range.startContainer) ? range.startOffset : 0;
+      const endOff = (tn === range.endContainer) ? range.endOffset : tn.nodeValue.length;
+      if (endOff <= startOff) return;
+      const subRange = document.createRange();
+      subRange.setStart(tn, startOff);
+      subRange.setEnd(tn, endOff);
+      const mark = document.createElement("mark");
+      mark.className = "hl-text";
+      mark.style.background = bg;
+      try {
+        subRange.surroundContents(mark);
+        createdMarks.push(mark);
+      } catch (_) {}
+    });
+  } catch (_) {}
+
+  if (createdMarks.length) {
+    paActiveSlideIdx = idx;
+    getSlideAnnot(idx).undoStack.push({ type: "add_hl", marks: createdMarks });
+  }
+  sel.removeAllRanges();
+}
+
+function undoPaAnnot() {
+  let targetIdx = paActiveSlideIdx;
+  if (!getSlideAnnot(targetIdx).undoStack.length && !getSlideAnnot(targetIdx).strokes.length) {
+    const fallback = SLIDES.map((_, i) => i).find(i => getSlideAnnot(i).undoStack.length > 0);
+    if (fallback !== undefined) targetIdx = fallback;
+  }
+  const data = getSlideAnnot(targetIdx);
+  if (!data.undoStack.length) {
+    if (data.strokes.length) {
+      data.strokes.pop();
+      redrawPaCanvas(targetIdx);
+      scheduleSavePaAnnot();
+    }
+    return;
+  }
+  const act = data.undoStack.pop();
+  if (act.type === "add_stroke") {
+    data.strokes.pop();
+    redrawPaCanvas(targetIdx);
+  } else if (act.type === "erase_stroke") {
+    data.strokes.splice(Math.min(act.index, data.strokes.length), 0, act.item);
+    redrawPaCanvas(targetIdx);
+  } else if (act.type === "add_note") {
+    data.notes.pop();
+    renderPaNotes(targetIdx);
+  } else if (act.type === "del_note") {
+    data.notes.splice(Math.min(act.index, data.notes.length), 0, act.item);
+    renderPaNotes(targetIdx);
+  } else if (act.type === "add_hl") {
+    (act.marks || []).forEach(m => unwrapMarkEl(m));
+  } else if (act.type === "clear_all") {
+    data.strokes = act.strokes;
+    data.notes = act.notes;
+    redrawPaCanvas(targetIdx);
+    renderPaNotes(targetIdx);
+  }
+  scheduleSavePaAnnot();
+}
+
+function clearOnePaSection(idx) {
+  const btn = document.getElementById(`paClearBtn-${idx}`);
+  const data = getSlideAnnot(idx);
+  const contentEl = document.getElementById(`paContent-${idx}`);
+  const hasMarks = contentEl && contentEl.querySelectorAll("mark.hl-text").length > 0;
+  if (!data.strokes.length && !data.notes.length && !hasMarks) return;
+
+  if (!paClearSecArmed[idx]) {
+    paClearSecArmed[idx] = true;
+    if (btn) { btn.classList.add("confirming"); btn.textContent = "Bấm lại xóa"; }
+    setTimeout(() => {
+      paClearSecArmed[idx] = false;
+      if (btn) { btn.classList.remove("confirming"); btn.textContent = "🗑 Xóa nét mục"; }
+    }, 3000);
+    return;
+  }
+  paClearSecArmed[idx] = false;
+  if (btn) { btn.classList.remove("confirming"); btn.textContent = "🗑 Xóa nét mục"; }
+  data.undoStack.push({ type: "clear_all", strokes: [...data.strokes], notes: [...data.notes] });
+  data.strokes = [];
+  data.notes = [];
+  if (contentEl) contentEl.querySelectorAll("mark.hl-text").forEach(m => unwrapMarkEl(m));
+  paActiveSlideIdx = idx;
+  redrawPaCanvas(idx);
+  renderPaNotes(idx);
+  scheduleSavePaAnnot();
+}
+
+function clearAllPaAnnotations() {
+  const btn = document.getElementById("paClearAllBtn");
+  const hasAny = SLIDES.some((_, idx) => {
+    const a = getSlideAnnot(idx);
+    const c = document.getElementById(`paContent-${idx}`);
+    return a.strokes.length || a.notes.length || (c && c.querySelector("mark.hl-text"));
+  });
+  if (!hasAny) return;
+  if (!paClearAllArmed) {
+    paClearAllArmed = true;
+    if (btn) { btn.classList.add("confirming"); btn.textContent = "Bấm lại xóa hết"; }
+    if (paClearAllTimer) clearTimeout(paClearAllTimer);
+    paClearAllTimer = setTimeout(() => {
+      paClearAllArmed = false;
+      if (btn) { btn.classList.remove("confirming"); btn.textContent = "🗑 Xóa hết"; }
+    }, 3000);
+    return;
+  }
+  paClearAllArmed = false;
+  if (btn) { btn.classList.remove("confirming"); btn.textContent = "🗑 Xóa hết"; }
+  SLIDES.forEach((_, idx) => {
+    const a = getSlideAnnot(idx);
+    a.strokes = [];
+    a.notes = [];
+    a.undoStack = [];
+    const c = document.getElementById(`paContent-${idx}`);
+    if (c) c.querySelectorAll("mark.hl-text").forEach(m => unwrapMarkEl(m));
+    redrawPaCanvas(idx);
+    renderPaNotes(idx);
+  });
+  scheduleSavePaAnnot();
+}
+
+function initPaAnnotListeners() {
+  if (typeof ResizeObserver !== "undefined") {
+    if (paResizeObs) paResizeObs.disconnect();
+    paResizeObs = new ResizeObserver((entries) => {
+      entries.forEach(en => {
+        const sIdx = Number(en.target.dataset.slideIdx);
+        if (!isNaN(sIdx)) syncPaCanvasSize(sIdx);
+      });
+    });
+  }
+
+  SLIDES.forEach((_, idx) => {
+    const stage = document.getElementById(`paStage-${idx}`);
+    const canvas = document.getElementById(`paCanvas-${idx}`);
+    if (!stage || !canvas) return;
+    if (paResizeObs) paResizeObs.observe(stage);
+
+    const getPt = (e) => {
+      const r = canvas.getBoundingClientRect();
+      return [
+        Math.max(0, Math.min(1, (e.clientX - r.left) / (r.width || 1))),
+        Math.max(0, Math.min(1, (e.clientY - r.top) / (r.height || 1)))
+      ];
+    };
+
+    canvas.addEventListener("pointerdown", (e) => {
+      if (paAnnotTool === "cursor" || paAnnotTool === "highlighter" || paAnnotTool === "vocab") return;
+      e.preventDefault();
+      paActiveSlideIdx = idx;
+      const pt = getPt(e);
+
+      if (paAnnotTool === "text") {
+        const data = getSlideAnnot(idx);
+        const note = { x: Math.min(0.78, pt[0]), y: Math.min(0.92, pt[1]), text: "", color: paAnnotColor, fontSize: 14.5 };
+        data.notes.push(note);
+        data.undoStack.push({ type: "add_note" });
+        renderPaNotes(idx);
+        const tas = document.querySelectorAll(`#paNotes-${idx} .annot-note-ta`);
+        if (tas.length) tas[tas.length - 1].focus();
+        scheduleSavePaAnnot();
+        setPaAnnotTool("cursor");
+        return;
+      }
+
+      if (paAnnotTool === "eraser") {
+        paDrawingState = { idx, mode: "eraser", stroke: null };
+        canvas.style.pointerEvents = "none";
+        const under = document.elementFromPoint(e.clientX, e.clientY);
+        canvas.style.pointerEvents = "";
+        const markEl = under && under.closest ? under.closest("mark.hl-text") : null;
+        if (markEl) {
+          unwrapMarkEl(markEl);
+        } else {
+          erasePaStrokeNear(idx, pt[0], pt[1]);
+        }
+        return;
+      }
+
+      try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
+      paDrawingState = {
+        idx,
+        mode: paAnnotTool,
+        stroke: {
+          tool: paAnnotTool,
+          color: paAnnotColor,
+          px: getStrokePx(paAnnotTool, paAnnotSizeLvl),
+          pts: [pt]
+        }
+      };
+      redrawPaCanvas(idx);
+    });
+
+    canvas.addEventListener("pointermove", (e) => {
+      if (!paDrawingState || paDrawingState.idx !== idx) return;
+      e.preventDefault();
+      const pt = getPt(e);
+      if (paDrawingState.mode === "eraser") {
+        erasePaStrokeNear(idx, pt[0], pt[1]);
+        return;
+      }
+      if (!paDrawingState.stroke) return;
+      if (paDrawingState.stroke.tool === "line") paDrawingState.stroke.pts = [paDrawingState.stroke.pts[0], pt];
+      else paDrawingState.stroke.pts.push(pt);
+      redrawPaCanvas(idx);
+    });
+
+    const finishPaDraw = () => {
+      if (!paDrawingState || paDrawingState.idx !== idx) return;
+      const doneState = paDrawingState;
+      paDrawingState = null;
+      if (doneState.stroke) {
+        const data = getSlideAnnot(idx);
+        data.strokes.push(doneState.stroke);
+        data.undoStack.push({ type: "add_stroke" });
+        redrawPaCanvas(idx);
+        scheduleSavePaAnnot();
+      }
+    };
+    canvas.addEventListener("pointerup", finishPaDraw);
+    canvas.addEventListener("pointercancel", finishPaDraw);
+  });
+}
+
+// Keyboard shortcuts when Part A scroll annotation toolbar is open (and Presenter is closed)
+document.addEventListener("keydown", (e) => {
+  if (!paAnnotBarOpen) return;
+  const qzOverlay = document.getElementById("vocabQuizOverlay");
+  if (qzOverlay && qzOverlay.classList.contains("open")) return;
+  const presOverlay = document.getElementById("presenterOverlay");
+  if (presOverlay && presOverlay.classList.contains("open")) return;
+  const tag = (e.target && e.target.tagName) || "";
+  if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+  const k = e.key.toLowerCase();
+  if (e.key === "Escape") {
+    const pop = document.getElementById("dictPopover");
+    if (pop && pop.style.display === "block") { closeDictPopover(); return; }
+    if (paAnnotTool !== "cursor") setPaAnnotTool("cursor");
+  }
+  else if (k === "v" || k === "1") setPaAnnotTool("cursor");
+  else if (k === "p" || k === "2") setPaAnnotTool("pen");
+  else if (k === "h" || k === "3") setPaAnnotTool("highlighter");
+  else if (k === "l" || k === "4") setPaAnnotTool("line");
+  else if (k === "t" || k === "5") setPaAnnotTool("text");
+  else if (k === "d") setPaAnnotTool("vocab");
+  else if (k === "e" || k === "6") setPaAnnotTool("eraser");
+  else if (k === "z" || ((e.ctrlKey || e.metaKey) && k === "z")) { e.preventDefault(); undoPaAnnot(); }
+});
+
 window.addEventListener("DOMContentLoaded", bootLesson);
 
 
@@ -4422,7 +5564,7 @@ window.addEventListener("DOMContentLoaded", bootLesson);
    3-layer lookup: Built-in Lesson 08 Dict -> Google Translate (t+bd) -> MyMemory
    Standardized compact format: word (pos): nghĩa Việt + 🔊 pronunciation
    ============================================================================ */
-let dictCurrent = { word: "", pos: "", vi: "", en: "", audio: "", inPresenter: false, hwCardId: "general", rect: null };
+let dictCurrent = { word: "", pos: "", vi: "", en: "", audio: "", inPresenter: false, inPartAScroll: false, paSlideIdx: -1, hwCardId: "general", rect: null };
 let hwPinnedVocab = [];
 
 function getHwCardLabel(cardId) {
@@ -4830,6 +5972,8 @@ function removeSlideVocab(idx) {
   const data = getSlideAnnot(currentSlideIdx);
   if (data.vocab) data.vocab.splice(idx, 1);
   renderSlideVocabFooter();
+  if (lessonRenderedOnce) renderPaVocabFooter(currentSlideIdx);
+  scheduleSavePaAnnot();
 }
 
 const dictLookupCache = {};
@@ -4883,7 +6027,7 @@ function getEditedDictValues() {
 }
 
 function confirmDictEnter() {
-  if (dictCurrent.inPresenter) pinDictToSlide(false);
+  if (dictCurrent.inPresenter || dictCurrent.inPartAScroll) pinDictToSlide(false);
   else pinDictToHomework();
 }
 
@@ -4894,7 +6038,9 @@ function pinDictToSlide(insertOnSlide) {
     if (vInp) vInp.focus();
     return;
   }
-  const data = getSlideAnnot(currentSlideIdx);
+  const isScroll = Boolean(dictCurrent.inPartAScroll && dictCurrent.paSlideIdx >= 0);
+  const targetIdx = isScroll ? dictCurrent.paSlideIdx : currentSlideIdx;
+  const data = getSlideAnnot(targetIdx);
   const existing = data.vocab.find(v => norm(v.word) === norm(word));
   if (existing) {
     existing.vi = vi;
@@ -4902,23 +6048,36 @@ function pinDictToSlide(insertOnSlide) {
   } else {
     data.vocab.push({ word, pos: dictCurrent.pos, vi, audio: dictCurrent.audio || "" });
   }
-  renderSlideVocabFooter();
+  if (isScroll) {
+    renderPaVocabFooter(targetIdx);
+  } else {
+    renderSlideVocabFooter();
+    if (lessonRenderedOnce) renderPaVocabFooter(targetIdx);
+  }
 
   if (insertOnSlide) {
-    const card = document.getElementById("presSlideCard");
+    const card = isScroll ? document.getElementById(`paStage-${targetIdx}`) : document.getElementById("presSlideCard");
     let nx = 0.62, ny = 0.14;
     if (card && dictCurrent.rect) {
       const cr = card.getBoundingClientRect();
       if (cr.width && cr.height) {
         nx = Math.max(0.03, Math.min(0.72, (dictCurrent.rect.left - cr.left) / cr.width));
-        ny = Math.max(0.04, Math.min(0.82, (dictCurrent.rect.bottom - cr.top + 6) / cr.height));
+        ny = Math.max(0.04, Math.min(0.88, (dictCurrent.rect.bottom - cr.top + 6) / cr.height));
       }
     }
     const label = `${word}${dictCurrent.pos ? " (" + dictCurrent.pos + ")" : ""}: ${vi}`;
-    data.notes.push({ x: nx, y: ny, text: label, color: annotColor || "#d32f2f", fontSize: 14 });
+    data.notes.push({ x: nx, y: ny, text: label, color: (isScroll ? paAnnotColor : annotColor) || "#d32f2f", fontSize: 14 });
     data.undoStack.push({ type: "add_note" });
-    renderAnnotNotes();
+    if (isScroll) {
+      paActiveSlideIdx = targetIdx;
+      renderPaNotes(targetIdx);
+      requestAnimationFrame(() => syncPaCanvasSize(targetIdx));
+    } else {
+      renderAnnotNotes();
+      if (lessonRenderedOnce) renderPaNotes(targetIdx);
+    }
   }
+  scheduleSavePaAnnot();
   closeDictPopover();
 }
 
@@ -5041,6 +6200,11 @@ function openDictPopover() {
       <button class="dict-act-btn primary" type="button" onclick="pinDictToSlide(true)">📌 Chèn lên slide (+ cuối)</button>
       <button class="dict-act-btn" type="button" onclick="pinDictToSlide(false)">📋 Chỉ ghim cuối slide</button>
     `;
+  } else if (dictCurrent.inPartAScroll) {
+    acts.innerHTML = `
+      <button class="dict-act-btn primary" type="button" onclick="pinDictToSlide(true)">📌 Chèn lên mục ${dictCurrent.paSlideIdx + 1} (+ cuối)</button>
+      <button class="dict-act-btn" type="button" onclick="pinDictToSlide(false)">📋 Chỉ ghim cuối mục ${dictCurrent.paSlideIdx + 1}</button>
+    `;
   } else {
     const cid = dictCurrent.hwCardId || "general";
     const lbl = (cid.startsWith("card-") || cid === "part-a" || cid === "listening-lab")
@@ -5156,6 +6320,8 @@ function triggerSingleWordLookup(e, inPres) {
   if (!w || !/[a-zA-Z]/.test(w)) return false;
   dictCurrent.word = w;
   dictCurrent.inPresenter = inPres;
+  dictCurrent.inPartAScroll = false;
+  dictCurrent.paSlideIdx = -1;
   dictCurrent.hwCardId = inPres ? "general" : detectVocabCardId(e.target);
   dictCurrent.rect = { left: e.clientX - 10, top: e.clientY - 10, bottom: e.clientY + 14 };
   openDictPopover();
@@ -5163,10 +6329,52 @@ function triggerSingleWordLookup(e, inPres) {
 }
 
 document.addEventListener("mouseup", (e) => {
-  if (e.target && (e.target.closest("#dictPopover") || e.target.closest("#dictFabBtn") || e.target.closest("#hwHlBar") || e.target.closest("#vocabNotebookDrawer") || e.target.closest("#vocabNotebookFab") || e.target.closest("#vocabQuizOverlay"))) return;
+  if (e.target && (e.target.closest("#dictPopover") || e.target.closest("#dictFabBtn") || e.target.closest("#hwHlBar") || e.target.closest("#paStickyWrap") || e.target.closest(".pa-block-foot") || e.target.closest("#vocabNotebookDrawer") || e.target.closest("#vocabNotebookFab") || e.target.closest("#vocabQuizOverlay"))) return;
   const overlay = document.getElementById("presenterOverlay");
   const inPres = overlay && overlay.classList.contains("open");
   if (inPres && annotTool !== "cursor" && annotTool !== "vocab") { hideDictFab(); return; }
+  if (!inPres && paAnnotBarOpen && e.target && e.target.closest && e.target.closest("#lessonAccSlidesWrap")) {
+    if (paAnnotTool === "highlighter") {
+      applyPaTextHighlightFromSelection();
+      hideDictFab();
+      return;
+    }
+    if (paAnnotTool === "pen" || paAnnotTool === "line" || paAnnotTool === "text" || paAnnotTool === "eraser") {
+      hideDictFab();
+      return;
+    }
+    if (paAnnotTool === "vocab") {
+      const stageEl = e.target.closest(".pa-annot-stage");
+      if (stageEl) {
+        const sIdx = Number(stageEl.dataset.slideIdx);
+        setTimeout(() => {
+          const sel = window.getSelection();
+          const txt = sel ? sel.toString().trim() : "";
+          if (txt && txt.length <= 48 && /[a-zA-Z]/.test(txt)) {
+            const rect = sel.getRangeAt(0).getBoundingClientRect();
+            sel.removeAllRanges();
+            dictCurrent.word = txt.replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, "") || txt;
+            dictCurrent.inPresenter = false;
+            dictCurrent.inPartAScroll = true;
+            dictCurrent.paSlideIdx = sIdx;
+            dictCurrent.rect = rect;
+            openDictPopover();
+            return;
+          }
+          const w = getWordAtPoint(e.clientX, e.clientY);
+          if (w && /[a-zA-Z]/.test(w)) {
+            dictCurrent.word = w;
+            dictCurrent.inPresenter = false;
+            dictCurrent.inPartAScroll = true;
+            dictCurrent.paSlideIdx = sIdx;
+            dictCurrent.rect = { left: e.clientX - 10, top: e.clientY - 10, bottom: e.clientY + 14 };
+            openDictPopover();
+          }
+        }, 10);
+      }
+      return;
+    }
+  }
 
   setTimeout(() => {
     const sel = window.getSelection();
@@ -5227,6 +6435,8 @@ document.addEventListener("mouseup", (e) => {
     hwLastSelRange = inHwOrPartA ? range.cloneRange() : null;
     dictCurrent.word = txt.replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, "") || txt;
     dictCurrent.inPresenter = inPres;
+    dictCurrent.inPartAScroll = false;
+    dictCurrent.paSlideIdx = -1;
     dictCurrent.hwCardId = inPres ? "general" : detectVocabCardId(anchor);
     dictCurrent.rect = rect;
 
