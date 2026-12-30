@@ -1741,7 +1741,8 @@ let isTeacherPreview = false;
 let pendingModalAction = null;
 let verifiedStudent = null;
 let isSubmittedLocked = false;
-let teacherUnlocked = false, teacherPinValue = "", cachedTeacherRecords = [];
+let teacherUnlocked = false, teacherPinValue = "", cachedTeacherRecords = [], cachedTeacherAudios = [];
+const teacherAudioBlobCache = {};
 
 /* ============================================================================
    IELTS SMART GRADING ENGINE (V2.2)
@@ -3324,7 +3325,7 @@ async function unlockTeacher() {
     try {
       const res = await fetch(`${CLASSROOM_SYNC_URL}?action=get_teacher_log&pin=${encodeURIComponent(pin)}&t=${Date.now()}`);
       const data = await res.json();
-      if (data.ok) { ok = true; cachedTeacherRecords = data.records || []; }
+      if (data.ok) { ok = true; cachedTeacherRecords = data.records || []; cachedTeacherAudios = Array.isArray(data.audios) ? data.audios : []; }
       else { msg.textContent = data.error || "Sai mã PIN giáo viên."; btn.disabled = false; btn.textContent = "Mở khóa"; return; }
     } catch (_) {
       if (pin === "1234") ok = true;
@@ -3391,6 +3392,111 @@ function formatVnDt(val) {
   return d.toLocaleString("vi-VN", { timeZone: "Asia/Ho_Chi_Minh", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit" });
 }
 
+function getAudiosForStudent(email, lessonKey) {
+  const em = String(email || "").trim().toLowerCase();
+  const lk = String(lessonKey || "").trim();
+  return (cachedTeacherAudios || []).filter(a =>
+    String(a.email || "").trim().toLowerCase() === em &&
+    String(a.lessonKey || "").trim() === lk
+  );
+}
+
+function getMergedTeacherRows(filterLessonKey) {
+  const baseRows = filterLessonKey
+    ? cachedTeacherRecords.filter(r => String(r.lessonKey || "") === filterLessonKey)
+    : cachedTeacherRecords.slice();
+  const seen = new Set(baseRows.map(r => `${String(r.email || "").trim().toLowerCase()}|${String(r.lessonKey || "")}`));
+  const merged = baseRows.slice();
+  (cachedTeacherAudios || []).forEach(a => {
+    const lk = String(a.lessonKey || "");
+    if (filterLessonKey && lk !== filterLessonKey) return;
+    const em = String(a.email || "").trim().toLowerCase();
+    const key = `${em}|${lk}`;
+    if (!em || seen.has(key)) return;
+    seen.add(key);
+    merged.push({
+      updatedAt: a.submittedAt || "",
+      email: em,
+      name: a.name || em.split("@")[0],
+      lessonKey: lk,
+      status: "audio_only",
+      requiredScore: "-",
+      totalScore10: "",
+      classroomSynced: "NO",
+      answersJson: "{}",
+      feedback: ""
+    });
+  });
+  return merged;
+}
+
+function base64ToAudioObjectUrl(base64Str, mimeType) {
+  const binStr = atob(base64Str);
+  const len = binStr.length;
+  const bytes = new Uint8Array(len);
+  for (let i = 0; i < len; i++) bytes[i] = binStr.charCodeAt(i);
+  const blob = new Blob([bytes], { type: mimeType || "audio/webm" });
+  return URL.createObjectURL(blob);
+}
+
+function buildTeacherAudioPlayerHtml(url, slotIdx, fileName, mimeType) {
+  const aid = `tgAudioEl-${slotIdx}`;
+  const ext = /mp4|m4a/i.test(mimeType || "") ? "m4a" : (/ogg/i.test(mimeType || "") ? "ogg" : "webm");
+  const safeDl = esc(fileName || `audio-${slotIdx}.${ext}`);
+  return `
+    <audio id="${aid}" controls preload="metadata" src="${esc(url)}" style="width:100%; height:36px; margin-top:6px; display:block;"></audio>
+    <div class="tg-audio-speed-row">
+      <span class="tg-speed-lbl">Tốc độ:</span>
+      ${[0.75, 1, 1.25, 1.5, 2].map(sp => `<button type="button" class="tg-speed-btn${sp === 1 ? " active" : ""}" onclick="setTeacherAudioSpeed('${aid}', ${sp}, this)">${sp}x</button>`).join("")}
+      <a class="tg-speed-dl" href="${esc(url)}" download="${safeDl}">⬇ Tải về</a>
+    </div>
+  `;
+}
+
+function setTeacherAudioSpeed(audioElId, rate, btnEl) {
+  const au = document.getElementById(audioElId);
+  if (au) au.playbackRate = Number(rate || 1);
+  if (btnEl && btnEl.parentElement) {
+    btnEl.parentElement.querySelectorAll(".tg-speed-btn").forEach(b => b.classList.remove("active"));
+    btnEl.classList.add("active");
+  }
+}
+
+async function loadTeacherAudio(fileId, slotIdx) {
+  const slot = document.getElementById(`tgAudioSlot-${slotIdx}`);
+  const btn = document.getElementById(`tgAudioLoadBtn-${slotIdx}`);
+  if (!slot || !fileId) return;
+
+  if (teacherAudioBlobCache[fileId]) {
+    const c = teacherAudioBlobCache[fileId];
+    slot.innerHTML = buildTeacherAudioPlayerHtml(c.url, slotIdx, c.fileName, c.mimeType);
+    if (btn) btn.style.display = "none";
+    const au = document.getElementById(`tgAudioEl-${slotIdx}`);
+    if (au) au.play().catch(() => {});
+    return;
+  }
+
+  if (btn) { btn.disabled = true; btn.textContent = "⏳ Đang tải..."; }
+  slot.innerHTML = `<div class="tg-audio-msg">Đang tải file ghi âm từ Google Drive...</div>`;
+  try {
+    const url = `${CLASSROOM_SYNC_URL}?action=get_audio&pin=${encodeURIComponent(teacherPinValue)}&fileId=${encodeURIComponent(fileId)}&t=${Date.now()}`;
+    const res = await fetch(url);
+    const data = await res.json();
+    if (!data || !data.ok || !data.base64) {
+      throw new Error((data && data.error) || "Không tải được file âm thanh.");
+    }
+    const objUrl = base64ToAudioObjectUrl(data.base64, data.mimeType || "audio/webm");
+    teacherAudioBlobCache[fileId] = { url: objUrl, fileName: data.fileName || "", mimeType: data.mimeType || "audio/webm" };
+    slot.innerHTML = buildTeacherAudioPlayerHtml(objUrl, slotIdx, data.fileName, data.mimeType);
+    if (btn) btn.style.display = "none";
+    const au = document.getElementById(`tgAudioEl-${slotIdx}`);
+    if (au) au.play().catch(() => {});
+  } catch (err) {
+    slot.innerHTML = `<div class="tg-audio-msg err">⚠️ ${esc((err && err.message) || String(err))}</div>`;
+    if (btn) { btn.disabled = false; btn.textContent = "▶ Thử tải lại"; }
+  }
+}
+
 async function loadTeacherTracker() {
   const wrap = document.getElementById("trackerTableWrap");
   wrap.innerHTML = `<div style="margin-top:8px;">Đang tải danh sách...</div>`;
@@ -3399,6 +3505,7 @@ async function loadTeacherTracker() {
     const data = await res.json();
     if (!data.ok) { wrap.innerHTML = `<div style="margin-top:8px; color:var(--red);">${esc(data.error)}</div>`; return; }
     cachedTeacherRecords = data.records || [];
+    cachedTeacherAudios = Array.isArray(data.audios) ? data.audios : [];
     renderTeacherTrackerTable();
     populateGradeStudentSelect();
   } catch (err) {
@@ -3409,27 +3516,42 @@ async function loadTeacherTracker() {
 function renderTeacherTrackerTable() {
   const wrap = document.getElementById("trackerTableWrap");
   const flt = document.getElementById("trackerLessonFilter").value;
-  const recs = flt === "THIS" ? cachedTeacherRecords.filter(r => r.lessonKey === LESSON_KEY) : cachedTeacherRecords;
+  const recs = flt === "THIS" ? getMergedTeacherRows(LESSON_KEY) : getMergedTeacherRows("");
   if (!recs.length) { wrap.innerHTML = `<div style="margin-top:8px; color:var(--muted);">Chưa có dữ liệu học sinh cho mục này.</div>`; return; }
   wrap.innerHTML = `<table class="log-tbl">
-    <thead><tr><th>Học sinh</th><th>Gmail</th><th>Bài</th><th>Trạng thái</th><th>Bắt buộc</th><th>Điểm /10</th><th>Cập nhật (VN)</th></tr></thead>
-    <tbody>${recs.map(r => `<tr>
-      <td>${esc(r.name)}</td><td>${esc(r.email)}</td><td><code>${esc(r.lessonKey)}</code></td>
-      <td><span class="${r.status === 'submitted' ? 'badge-sub' : 'badge-ip'}">${r.status === 'submitted' ? 'Đã nộp' : 'Dang dở'}</span></td>
-      <td>${esc(r.requiredScore || "-")}</td><td><b>${esc(r.totalScore10 !== "" ? r.totalScore10 : "-")}</b></td><td>${esc(formatVnDt(r.updatedAt))}</td>
-    </tr>`).join("")}</tbody></table>`;
+    <thead><tr><th>Học sinh</th><th>Gmail</th><th>Bài</th><th>Trạng thái</th><th>Bắt buộc</th><th>Audio</th><th>Điểm /10</th><th>Cập nhật (VN)</th></tr></thead>
+    <tbody>${recs.map(r => {
+      const auCnt = getAudiosForStudent(r.email, r.lessonKey).length;
+      const stBadge = r.status === "submitted"
+        ? '<span class="badge-sub">Đã nộp</span>'
+        : (r.status === "audio_only" ? '<span class="badge-au">Mới gửi audio</span>' : '<span class="badge-ip">Dang dở</span>');
+      return `<tr>
+        <td>${esc(r.name)}</td><td>${esc(r.email)}</td><td><code>${esc(r.lessonKey)}</code></td>
+        <td>${stBadge}</td>
+        <td>${esc(r.requiredScore || "-")}</td>
+        <td style="text-align:center;">${auCnt ? `<span class="badge-au">🎙️ ${auCnt}</span>` : "—"}</td>
+        <td><b>${esc(r.totalScore10 !== "" ? r.totalScore10 : "-")}</b></td><td>${esc(formatVnDt(r.updatedAt))}</td>
+      </tr>`;
+    }).join("")}</tbody></table>`;
 }
 
 function populateGradeStudentSelect() {
   const sel = document.getElementById("gradeStudentSel");
-  const list = cachedTeacherRecords.filter(r => r.lessonKey === LESSON_KEY);
+  const list = getMergedTeacherRows(LESSON_KEY);
+  const prevVal = sel.value;
   if (!list.length) { sel.innerHTML = `<option value="">-- Chưa có bài ${esc(LESSON_KEY)} --</option>`; return; }
-  sel.innerHTML = list.map((r, idx) => `<option value="${idx}">${esc(r.name)} (${esc(r.email)}) — ${r.status === 'submitted' ? 'Đã nộp' : 'Dang dở'} | ${esc(r.totalScore10 !== "" ? r.totalScore10 : "-")}/10</option>`).join("");
+  sel.innerHTML = list.map((r, idx) => {
+    const auCnt = getAudiosForStudent(r.email, LESSON_KEY).length;
+    const stLbl = r.status === "submitted" ? "Đã nộp" : (r.status === "audio_only" ? "Mới gửi audio" : "Dang dở");
+    const auLbl = auCnt ? ` | 🎙️ ${auCnt} audio` : "";
+    return `<option value="${idx}">${esc(r.name)} (${esc(r.email)}) — ${stLbl}${auLbl} | ${esc(r.totalScore10 !== "" ? r.totalScore10 : "-")}/10</option>`;
+  }).join("");
+  if (prevVal !== "" && Number(prevVal) < list.length) sel.value = prevVal;
   onSelectStudentForGrading();
 }
 
 function onSelectStudentForGrading() {
-  const list = cachedTeacherRecords.filter(r => r.lessonKey === LESSON_KEY);
+  const list = getMergedTeacherRows(LESSON_KEY);
   const rec = list[Number(document.getElementById("gradeStudentSel").value)];
   const prev = document.getElementById("studentAnswersPreview");
   if (!rec) { prev.textContent = "Chọn học sinh để xem câu trả lời phần Tự chọn & viết câu."; return; }
@@ -3443,9 +3565,37 @@ function onSelectStudentForGrading() {
     }
     return `<div><b>${esc(sec.shortLabel)}:</b> <code>${vals.map((v, i) => `${i+1}:${v||'-'}`).join("  ") || "(chưa làm)"}</code></div>`;
   }).join("");
+
+  const stuAudios = getAudiosForStudent(rec.email, LESSON_KEY);
+  const audioSectionHtml = stuAudios.length
+    ? `<div class="tg-audio-wrap">
+        <div class="tg-audio-hd">🎙️ File thu âm đã gửi (${stuAudios.length} bản — mới nhất ở trên):</div>
+        ${stuAudios.map((a, idx) => {
+          const cached = teacherAudioBlobCache[a.fileId];
+          const safeFid = esc(a.fileId || "").replace(/'/g, "\'");
+          const safeUrl = esc(a.fileUrl || "");
+          return `<div class="tg-audio-card">
+            <div class="tg-audio-top">
+              <div>
+                <b style="color:var(--primary-dark);">${esc(a.taskTitle || a.taskId || "Audio")}</b>
+                <span class="tg-audio-time">${a.submittedAt ? " • " + esc(formatVnDt(a.submittedAt)) : ""}</span>
+              </div>
+              <div class="tg-audio-btns">
+                ${cached ? "" : `<button type="button" class="tg-load-btn" id="tgAudioLoadBtn-${idx}" onclick="loadTeacherAudio('${safeFid}', ${idx})">▶ Tải &amp; Nghe</button>`}
+                ${safeUrl ? `<a class="tg-drive-link" href="${safeUrl}" target="_blank" rel="noopener noreferrer">Mở Drive ↗</a>` : ""}
+              </div>
+            </div>
+            <div id="tgAudioSlot-${idx}">${cached ? buildTeacherAudioPlayerHtml(cached.url, idx, cached.fileName, cached.mimeType) : ""}</div>
+          </div>`;
+        }).join("")}
+      </div>`
+    : `<div class="tg-audio-empty">Chưa có file ghi âm nào cho bài này.</div>`;
+
+  const stLbl = rec.status === "submitted" ? "Đã nộp" : (rec.status === "audio_only" ? "Chỉ mới gửi Audio (chưa nộp phần điền)" : "Dang dở");
   prev.innerHTML = `
-    <div style="margin-bottom:6px;"><b>Trạng thái:</b> ${rec.status === 'submitted' ? 'Đã nộp' : 'Dang dở'} | <b>BB:</b> ${esc(rec.requiredScore || "-")} | <b>Điểm:</b> <b>${esc(rec.totalScore10 !== "" ? rec.totalScore10 : "0")} / 10</b></div>
+    <div style="margin-bottom:6px;"><b>Trạng thái:</b> ${stLbl} | <b>BB:</b> ${esc(rec.requiredScore || "-")} | <b>Điểm:</b> <b>${esc(rec.totalScore10 !== "" ? rec.totalScore10 : "0")} / 10</b></div>
     ${detailsHtml}
+    ${audioSectionHtml}
   `;
   document.getElementById("finalScore10Inp").value = isNaN(Number(rec.totalScore10)) ? 0 : Number(rec.totalScore10 || 0);
   document.getElementById("teacherFeedbackTa").value = rec.feedback || "";
@@ -3453,7 +3603,7 @@ function onSelectStudentForGrading() {
 
 async function saveGradeAndSendFeedback() {
   const statusEl = document.getElementById("gradeFeedbackStatus");
-  const list = cachedTeacherRecords.filter(r => r.lessonKey === LESSON_KEY);
+  const list = getMergedTeacherRows(LESSON_KEY);
   const rec = list[Number(document.getElementById("gradeStudentSel").value)];
   if (!rec) return;
   const finalScore10 = Math.min(10, Math.max(0, Number(document.getElementById("finalScore10Inp").value || 0)));
@@ -3700,7 +3850,7 @@ function renderAudioSentHint(secId) {
     if (!raw) { el.innerHTML = ""; return; }
     const info = JSON.parse(raw);
     if (!info || !info.sentAt) { el.innerHTML = ""; return; }
-    el.innerHTML = `✅ Đã gửi gần nhất: <b>${esc(info.taskLabel || "")}</b> lúc ${esc(info.sentAt)}${info.fileUrl ? ` — <a href="${esc(info.fileUrl)}" target="_blank" rel="noopener noreferrer">Mở file ↗</a>` : ""}`;
+    el.innerHTML = `✅ Đã gửi gần nhất: <b>${esc(info.taskLabel || "")}</b> lúc ${esc(info.sentAt)} — Cô đã nhận được bài trên hệ thống.`;
   } catch (_) {}
 }
 
@@ -3998,7 +4148,7 @@ async function sendStudioRecording() {
 
   audioRecState.uploading = true;
   updateRecButtonsUi("uploading");
-  setRecStatus("⏳ Đang nén và gửi file ghi âm qua email cho cô — vui lòng giữ tab mở vài giây...", "info");
+  setRecStatus("⏳ Đang lưu và gửi bài ghi âm cho cô — vui lòng giữ tab mở vài giây...", "info");
 
   try {
     const audioBase64 = await blobToBase64Data(audioRecState.blob);
@@ -4033,7 +4183,7 @@ async function sendStudioRecording() {
     } catch (_) {}
 
     setRecStatus(
-      `✅ <b>Đã gửi bài ghi âm thành công lúc ${esc(nowVn)}!</b> (${esc(taskTitle)})${data.fileUrl ? ` — <a href="${esc(data.fileUrl)}" target="_blank" rel="noopener noreferrer">Xem file trên Drive ↗</a>` : ""}<br><span>Bạn có thể chọn mục khác để thu thêm hoặc đóng tab này để quay lại trang bài tập.</span>`,
+      `✅ <b>Đã gửi bài ghi âm thành công lúc ${esc(nowVn)}!</b> (${esc(taskTitle)})<br><span>Cô đã nhận được bài trong trang chấm bài và sẽ gửi nhận xét qua email cho bạn. Bạn có thể thu thêm mục khác hoặc đóng tab này để quay lại.</span>`,
       "ok"
     );
     updateRecButtonsUi("sent");
@@ -4058,7 +4208,7 @@ function renderStudioSentBanner() {
     const info = JSON.parse(raw);
     if (!info || !info.sentAt) { box.style.display = "none"; return; }
     box.style.display = "block";
-    box.innerHTML = `✅ Lần gửi gần nhất: <b>${esc(info.taskLabel || "")}</b> lúc ${esc(info.sentAt)}${info.fileUrl ? ` — <a href="${esc(info.fileUrl)}" target="_blank" rel="noopener noreferrer">Mở file đã gửi ↗</a>` : ""}`;
+    box.innerHTML = `✅ Lần gửi gần nhất: <b>${esc(info.taskLabel || "")}</b> lúc ${esc(info.sentAt)} — Bài thu âm đã được lưu cho cô chấm &amp; gửi nhận xét.`;
   } catch (_) {
     box.style.display = "none";
   }
