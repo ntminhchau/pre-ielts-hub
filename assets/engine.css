@@ -126,14 +126,16 @@
   .presenter-overlay.open { display: flex; }
   .pres-topbar {
     background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
-    color: #fff; padding: 6px 12px;
+    color: #fff; padding: 5px 8px;
     display: flex; align-items: center; justify-content: space-between;
-    gap: 6px; flex-wrap: wrap; box-shadow: 0 2px 8px rgba(0,0,0,0.18); flex-shrink: 0;
+    gap: 5px; flex-wrap: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,0.18); flex-shrink: 0;
   }
-  .pres-nav { display: flex; align-items: center; gap: 5px; flex-wrap: nowrap; min-width: 0; }
+  .pres-nav { display: flex; align-items: center; gap: 4px; flex-wrap: nowrap; min-width: 0; }
+  .pres-topbar > .pres-nav:first-child { flex: 1 1 auto; }
+  .pres-topbar > .pres-nav:last-child { flex: 0 0 auto; }
   .pres-btn {
     background: rgba(255,255,255,0.18); color: #fff; border: 1px solid rgba(255,255,255,0.34);
-    border-radius: 6px; padding: 4px 8px; font-family: inherit; font-size: 12px; font-weight: 700;
+    border-radius: 6px; padding: 3px 6px; font-family: inherit; font-size: 11.4px; font-weight: 700;
     cursor: pointer; white-space: nowrap; flex-shrink: 0;
   }
   .pres-btn:hover { background: rgba(255,255,255,0.3); }
@@ -142,24 +144,25 @@
   .pres-btn.exit-btn { background: #c5221f; border-color: #ef9a9a; }
   .pres-btn.exit-btn:hover { background: #a81c19; }
   .pres-select {
-    font-family: inherit; font-size: 12.2px; font-weight: 700; padding: 4px 7px;
+    font-family: inherit; font-size: 11.5px; font-weight: 700; padding: 3px 5px;
     border-radius: 6px; border: 1px solid rgba(255,255,255,0.4); background: #fff;
-    color: var(--primary-dark); max-width: 210px; min-width: 120px;
+    color: var(--primary-dark); max-width: 175px; min-width: 82px; flex: 0 1 175px;
   }
   .timer-cluster {
-    display: inline-flex; align-items: center; gap: 3px;
+    display: inline-flex; align-items: center; gap: 2px;
     background: rgba(0,0,0,0.22); border: 1px solid rgba(255,255,255,0.25);
-    padding: 2px 6px; border-radius: 7px; font-size: 11.5px; flex-shrink: 0;
+    padding: 2px 4px; border-radius: 6px; font-size: 11px; flex-shrink: 0;
   }
   .timer-display {
-    font-variant-numeric: tabular-nums; font-weight: 800; font-size: 13px;
-    color: #ffe082; min-width: 40px; text-align: center;
+    font-variant-numeric: tabular-nums; font-weight: 800; font-size: 12px;
+    color: #ffe082; min-width: 36px; text-align: center;
   }
   .timer-display.done { color: #ff8a80; animation: blinkTimer 0.7s infinite alternate; }
   @keyframes blinkTimer { from { opacity: 1; } to { opacity: 0.35; } }
   .t-mini {
     background: rgba(255,255,255,0.16); color: #fff; border: none; border-radius: 4px;
-    padding: 2px 5px; font-family: inherit; font-size: 11px; font-weight: 700; cursor: pointer;
+    padding: 2px 4px; font-family: inherit; font-size: 10.6px; font-weight: 700; cursor: pointer;
+    white-space: nowrap;
   }
   .t-mini:hover { background: rgba(255,255,255,0.3); }
 
@@ -218,33 +221,65 @@
     z-index: 16; pointer-events: none; overflow: hidden; border-radius: 12px;
   }
   .annot-note {
-    position: absolute; pointer-events: auto; min-width: 110px; max-width: 320px;
-    background: transparent; border: 1.5px solid transparent;
-    border-radius: 6px; box-shadow: none;
-    display: flex; flex-direction: column; overflow: visible;
-    transition: border-color 0.14s, background 0.14s;
+    position: absolute; pointer-events: auto;
+    width: fit-content; max-width: 420px;
+    background: transparent; border: 1px solid transparent;
+    border-radius: 2px; box-shadow: none; padding: 0;
+    display: inline-flex; flex-direction: column; overflow: visible;
+    transition: border-color 0.12s;
+  }
+  .annot-note.is-empty {
+    border-color: rgba(var(--primary-rgb), 0.28);
+    border-style: dashed;
   }
   .annot-note:hover, .annot-note:focus-within {
-    border-color: rgba(var(--primary-rgb), 0.45);
-    background: rgba(255, 255, 255, 0.78);
-    box-shadow: 0 2px 8px rgba(var(--primary-dark-rgb), 0.12);
+    border-style: solid;
+    border-color: rgba(var(--primary-rgb), 0.65);
+    background: transparent;
+    box-shadow: none;
+    z-index: 30;
   }
   .annot-note-bar {
-    opacity: 0; pointer-events: none; transition: opacity 0.14s;
-    background: rgba(var(--primary-rgb), 0.12); padding: 1px 6px; border-radius: 4px 4px 0 0;
-    display: flex; justify-content: space-between; align-items: center;
-    cursor: move; font-size: 10px; font-weight: 800; color: var(--primary-dark); user-select: none;
+    position: absolute; left: -1px; bottom: calc(100% + 2px);
+    opacity: 0; pointer-events: none; transition: opacity 0.12s;
+    background: rgba(255, 255, 255, 0.97);
+    border: 1px solid #cbd5e1; border-radius: 5px;
+    padding: 1px 4px; gap: 3px;
+    display: inline-flex; align-items: center; white-space: nowrap;
+    cursor: move; font-size: 10px; font-weight: 800; color: #64748b; user-select: none;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+    z-index: 32;
+  }
+  .annot-note-bar::after {
+    content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 6px;
+  }
+  .annot-note.bar-below .annot-note-bar {
+    bottom: auto; top: calc(100% + 2px);
+  }
+  .annot-note.bar-below .annot-note-bar::after {
+    top: auto; bottom: 100%;
   }
   .annot-note:hover .annot-note-bar, .annot-note:focus-within .annot-note-bar {
     opacity: 1; pointer-events: auto;
   }
-  .annot-note-del {
-    border: none; background: transparent; color: #c5221f; font-weight: 800; cursor: pointer; font-size: 13px; line-height: 1; padding: 0 2px;
+  .annot-note-grip {
+    cursor: move; padding: 0 2px; font-size: 11px; line-height: 1; color: #94a3b8;
   }
+  .annot-note-grip:hover { color: var(--primary-dark); }
+  .annot-note-del {
+    border: none; background: transparent; color: #c5221f; font-weight: 800;
+    cursor: pointer; font-size: 12.5px; line-height: 1; padding: 0 2px;
+  }
+  .annot-note-del:hover { color: #991b1b; }
   .annot-note-ta {
     border: none; background: transparent; font-family: inherit; font-size: 14.5px; font-weight: 700;
-    padding: 2px 5px; resize: both; min-width: 110px; min-height: 26px; outline: none; color: #d32f2f;
-    line-height: 1.35;
+    padding: 1px 3px; margin: 0; resize: none; overflow: hidden;
+    min-width: 44px; min-height: 20px; max-width: 416px;
+    outline: none; color: #d32f2f; line-height: 1.28; display: block;
+    box-sizing: border-box;
+  }
+  .annot-note:hover .annot-note-ta, .annot-note:focus-within .annot-note-ta {
+    resize: both;
   }
   mark.hl-text {
     border-radius: 3px; padding: 0 2px; color: inherit;
@@ -743,6 +778,8 @@
   .badge-sub { background: #dcfce7; color: #166534; padding: 2px 7px; border-radius: 999px; font-weight: 700; font-size: 11.5px; }
 
   @media (max-width: 860px) {
+    .pres-topbar { flex-wrap: wrap; }
+    .pres-topbar > .pres-nav:first-child { flex: 0 1 auto; }
     .vocab-split, .vocab-split.acts-layout, .ex2-split, .two-col-ref, .pd-grid, .ads-grid, .tot-grid { grid-template-columns: 1fr; }
     .vocab-wb-col, .ex2-wb-col { position: static; flex-direction: row; flex-wrap: wrap; max-height: none; }
     .split-reading { flex-direction: column; }
@@ -754,11 +791,11 @@
     .pres-select { max-width: 150px; }
   }
 
-  .annot-note-tools { display: inline-flex; align-items: center; gap: 3px; }
+  .annot-note-tools { display: inline-flex; align-items: center; gap: 2px; }
   .annot-note-sz {
-    border: 1px solid rgba(var(--primary-dark-rgb), 0.25); background: #fff; color: var(--primary-dark);
+    border: 1px solid rgba(var(--primary-dark-rgb), 0.2); background: #fff; color: var(--primary-dark);
     font-family: inherit; font-size: 10px; font-weight: 800; cursor: pointer;
-    border-radius: 3px; padding: 0 4px; line-height: 1.4;
+    border-radius: 3px; padding: 0 3px; line-height: 1.35;
   }
   .annot-note-sz:hover { background: var(--primary-soft); }
 
@@ -2565,12 +2602,13 @@ body.pa-erasing-mode .pa-content-stage mark.hl-text { outline: 1px dashed #c5221
   color: #fff;
   border: 1px solid rgba(255,255,255,0.34);
   border-radius: 6px;
-  padding: 4px 8px;
+  padding: 3px 7px;
   font-family: inherit;
-  font-size: 11.5px;
+  font-size: 11.2px;
   font-weight: 700;
   cursor: pointer;
   white-space: nowrap;
+  flex-shrink: 0;
 }
 .pres-audio-pill.ready { background: #dcfce7; color: #166534; border-color: #86efac; }
 .pres-audio-pill.loading { background: #fef3c7; color: #92400e; border-color: #fcd34d; }
@@ -2595,10 +2633,11 @@ body.pa-erasing-mode .pa-content-stage mark.hl-text { outline: 1px dashed #c5221
 
 /* Presenter Scratchpad Layout (None / Right Vertical / Bottom Horizontal) */
 .pres-pad-select {
-  max-width: 132px;
-  min-width: 106px;
-  font-size: 11.6px;
-  padding: 3px 6px;
+  max-width: 108px;
+  min-width: 84px;
+  flex: 0 0 auto;
+  font-size: 11.2px;
+  padding: 3px 4px;
 }
 .pres-layout-wrap {
   display: flex;

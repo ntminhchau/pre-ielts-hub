@@ -1286,68 +1286,139 @@ function eraseStrokeNear(nx, ny) {
   }
 }
 
+let _noteMeasureCanvas = null;
+function measureNoteLineWidth(text, fontSize, taEl) {
+  try {
+    if (!_noteMeasureCanvas) _noteMeasureCanvas = document.createElement("canvas");
+    const ctx = _noteMeasureCanvas.getContext("2d");
+    const cs = taEl ? window.getComputedStyle(taEl) : null;
+    const fw = (cs && cs.fontWeight) || "700";
+    const ff = (cs && cs.fontFamily) || "'Be Vietnam Pro', sans-serif";
+    ctx.font = `${fw} ${fontSize || 14.5}px ${ff}`;
+    const lines = String(text || "").split("\n");
+    let maxW = 0;
+    for (let i = 0; i < lines.length; i++) {
+      const w = ctx.measureText(lines[i] || "").width;
+      if (w > maxW) maxW = w;
+    }
+    return maxW;
+  } catch (_) {
+    const lines = String(text || "").split("\n");
+    const longest = lines.reduce((m, s) => Math.max(m, s.length), 0);
+    return longest * (fontSize || 14.5) * 0.62;
+  }
+}
+
+function autoSizeAnnotNoteTa(ta, n, maxW = 400) {
+  if (!ta) return;
+  const fs = (n && n.fontSize) || 14.5;
+  const val = ta.value || "";
+  if (n && typeof n.w === "number" && n.w >= 44) {
+    ta.style.width = Math.min(maxW, Math.round(n.w)) + "px";
+  } else {
+    const measured = measureNoteLineWidth(val, fs, ta);
+    const w = Math.max(46, Math.min(maxW, Math.ceil(measured + 14)));
+    ta.style.width = w + "px";
+  }
+  ta.style.height = "auto";
+  const minH = Math.ceil(fs * 1.32) + 2;
+  ta.style.height = Math.max(minH, ta.scrollHeight) + "px";
+}
+
+function syncNoteBarFlip(box, topPx) {
+  if (!box) return;
+  box.classList.toggle("bar-below", Number(topPx || 0) < 26);
+}
+
+function syncNoteEmptyState(box, val) {
+  if (!box) return;
+  box.classList.toggle("is-empty", !String(val || "").trim());
+}
+
+function buildMinimalNoteBar(onDec, onInc, onDel) {
+  const bar = document.createElement("div");
+  bar.className = "annot-note-bar";
+  const grip = document.createElement("span");
+  grip.className = "annot-note-grip";
+  grip.textContent = "⋮";
+  grip.title = "Kéo để di chuyển";
+  bar.appendChild(grip);
+
+  const tools = document.createElement("span");
+  tools.className = "annot-note-tools";
+
+  const decBtn = document.createElement("button");
+  decBtn.className = "annot-note-sz";
+  decBtn.type = "button";
+  decBtn.textContent = "A−";
+  decBtn.title = "Thu nhỏ chữ";
+  decBtn.onclick = onDec;
+
+  const incBtn = document.createElement("button");
+  incBtn.className = "annot-note-sz";
+  incBtn.type = "button";
+  incBtn.textContent = "A+";
+  incBtn.title = "Phóng to chữ";
+  incBtn.onclick = onInc;
+
+  const delBtn = document.createElement("button");
+  delBtn.className = "annot-note-del";
+  delBtn.type = "button";
+  delBtn.textContent = "×";
+  delBtn.title = "Xóa";
+  delBtn.onclick = onDel;
+
+  tools.appendChild(decBtn);
+  tools.appendChild(incBtn);
+  tools.appendChild(delBtn);
+  bar.appendChild(tools);
+  return bar;
+}
+
 function renderAnnotNotes() {
   const layer = document.getElementById("annotNotesLayer");
   if (!layer) return;
   const data = getSlideAnnot(currentSlideIdx);
+  const hostH = layer.offsetHeight || (document.getElementById("presSlideCard") && document.getElementById("presSlideCard").offsetHeight) || 500;
   layer.innerHTML = "";
   data.notes.forEach((n, idx) => {
     const box = document.createElement("div");
     box.className = "annot-note";
     box.style.left = (n.x * 100) + "%";
     box.style.top = (n.y * 100) + "%";
-
     if (!n.fontSize) n.fontSize = 14.5;
-    const bar = document.createElement("div");
-    bar.className = "annot-note-bar";
-    bar.innerHTML = `<span>⋮ Ghi chú</span>`;
-    const tools = document.createElement("span");
-    tools.className = "annot-note-tools";
+    syncNoteBarFlip(box, n.y * hostH);
+    syncNoteEmptyState(box, n.text);
 
-    const spkBtn = document.createElement("button");
-    spkBtn.className = "annot-note-sz";
-    spkBtn.type = "button";
-    spkBtn.textContent = "🔊";
-    spkBtn.title = "Đọc phát âm";
-    spkBtn.onclick = () => {
-      const rawTxt = (n.text || "").split(":")[0].replace(/\([^)]*\)/g, "").trim();
-      if (rawTxt) speakEnglish(rawTxt);
-    };
+    const ta = document.createElement("textarea");
+    ta.className = "annot-note-ta";
+    ta.rows = 1;
+    ta.spellcheck = false;
+    ta.placeholder = "";
+    ta.value = n.text || "";
+    ta.style.color = n.color || "#d32f2f";
+    ta.style.fontSize = n.fontSize + "px";
 
-    const decBtn = document.createElement("button");
-    decBtn.className = "annot-note-sz";
-    decBtn.type = "button";
-    decBtn.textContent = "A−";
-    decBtn.title = "Thu nhỏ chữ";
-    decBtn.onclick = () => {
-      n.fontSize = Math.max(11, (n.fontSize || 14.5) - 2);
-      ta.style.fontSize = n.fontSize + "px";
-    };
-
-    const incBtn = document.createElement("button");
-    incBtn.className = "annot-note-sz";
-    incBtn.type = "button";
-    incBtn.textContent = "A+";
-    incBtn.title = "Phóng to chữ";
-    incBtn.onclick = () => {
-      n.fontSize = Math.min(34, (n.fontSize || 14.5) + 2);
-      ta.style.fontSize = n.fontSize + "px";
-    };
-
-    const delBtn = document.createElement("button");
-    delBtn.className = "annot-note-del";
-    delBtn.type = "button";
-    delBtn.textContent = "×";
-    delBtn.onclick = () => {
-      const removed = data.notes.splice(idx, 1)[0];
-      data.undoStack.push({ type: "del_note", item: removed, index: idx });
-      renderAnnotNotes();
-    };
-    tools.appendChild(spkBtn);
-    tools.appendChild(decBtn);
-    tools.appendChild(incBtn);
-    tools.appendChild(delBtn);
-    bar.appendChild(tools);
+    const bar = buildMinimalNoteBar(
+      () => {
+        n.fontSize = Math.max(11, (n.fontSize || 14.5) - 2);
+        ta.style.fontSize = n.fontSize + "px";
+        autoSizeAnnotNoteTa(ta, n, 400);
+        scheduleSavePaAnnot();
+      },
+      () => {
+        n.fontSize = Math.min(34, (n.fontSize || 14.5) + 2);
+        ta.style.fontSize = n.fontSize + "px";
+        autoSizeAnnotNoteTa(ta, n, 400);
+        scheduleSavePaAnnot();
+      },
+      () => {
+        const removed = data.notes.splice(idx, 1)[0];
+        data.undoStack.push({ type: "del_note", item: removed, index: idx });
+        renderAnnotNotes();
+        scheduleSavePaAnnot();
+      }
+    );
 
     let dragStart = null;
     bar.addEventListener("pointerdown", (ev) => {
@@ -1358,32 +1429,37 @@ function renderAnnotNotes() {
       dragStart = { ox: ev.clientX, oy: ev.clientY, sx: n.x, sy: n.y, w: r.width, h: r.height };
       const onMv = (mv) => {
         if (!dragStart) return;
-        n.x = Math.max(0.01, Math.min(0.86, dragStart.sx + (mv.clientX - dragStart.ox) / dragStart.w));
-        n.y = Math.max(0.01, Math.min(0.88, dragStart.sy + (mv.clientY - dragStart.oy) / dragStart.h));
+        n.x = Math.max(0.01, Math.min(0.92, dragStart.sx + (mv.clientX - dragStart.ox) / dragStart.w));
+        n.y = Math.max(0.01, Math.min(0.94, dragStart.sy + (mv.clientY - dragStart.oy) / dragStart.h));
         box.style.left = (n.x * 100) + "%";
         box.style.top = (n.y * 100) + "%";
+        syncNoteBarFlip(box, n.y * dragStart.h);
       };
       const onUp = () => {
         dragStart = null;
         document.removeEventListener("pointermove", onMv);
         document.removeEventListener("pointerup", onUp);
+        scheduleSavePaAnnot();
       };
       document.addEventListener("pointermove", onMv);
       document.addEventListener("pointerup", onUp);
     });
 
-    const ta = document.createElement("textarea");
-    ta.className = "annot-note-ta";
-    ta.spellcheck = false;
-    ta.placeholder = "Gõ ghi chú...";
-    ta.value = n.text || "";
-    ta.style.color = n.color || "#d32f2f";
-    ta.style.fontSize = (n.fontSize || 14.5) + "px";
-    ta.addEventListener("input", () => { n.text = ta.value; scheduleSavePaAnnot(); });
+    ta.addEventListener("input", () => {
+      n.text = ta.value;
+      syncNoteEmptyState(box, ta.value);
+      autoSizeAnnotNoteTa(ta, n, 400);
+      scheduleSavePaAnnot();
+    });
+    ta.addEventListener("pointerup", () => {
+      const rw = Math.round(ta.getBoundingClientRect().width);
+      if (rw >= 46 && Math.abs(rw - (n.w || rw)) >= 4) { n.w = rw; scheduleSavePaAnnot(); }
+    });
 
     box.appendChild(bar);
     box.appendChild(ta);
     layer.appendChild(box);
+    autoSizeAnnotNoteTa(ta, n, 400);
   });
 }
 
@@ -1483,6 +1559,7 @@ function initAnnotListeners() {
       renderAnnotNotes();
       const tas = document.querySelectorAll("#annotNotesLayer .annot-note-ta");
       if (tas.length) tas[tas.length - 1].focus();
+      scheduleSavePaAnnot();
       setAnnotTool("cursor");
       return;
     }
@@ -1596,6 +1673,7 @@ function openPresenter(idx) {
   ensurePaAnnotationsLoaded();
   setPaAnnotTool("cursor");
   syncPaRestoreFab();
+  normalizePresenterTimerPresets();
   ensurePresenterAudioPill();
   ensurePresenterPadUi();
   currentSlideIdx = Math.max(0, Math.min(SLIDES.length - 1, idx || 0));
@@ -1666,6 +1744,24 @@ function stopTimer() {
   if (timerInt) { clearInterval(timerInt); timerInt = null; }
   document.getElementById("timerToggleBtn").textContent = "▶";
 }
+function normalizePresenterTimerPresets() {
+  const cluster = document.querySelector("#presenterOverlay .timer-cluster");
+  if (!cluster || cluster.dataset.presetsNormalized === "1") return;
+  cluster.dataset.presetsNormalized = "1";
+  cluster.querySelectorAll("button.t-mini").forEach(btn => {
+    const txt = (btn.textContent || "").trim().toLowerCase();
+    const oc = btn.getAttribute("onclick") || "";
+    if (/^40\s*s$/.test(txt) || /setTimerSec\(\s*40\s*\)/.test(oc)) {
+      btn.textContent = "1p";
+      btn.removeAttribute("onclick");
+      btn.onclick = () => setTimerSec(60);
+      btn.title = "Đặt 1 phút";
+    } else if (/^6\s*[pm]/.test(txt) || /setTimerSec\(\s*360\s*\)/.test(oc)) {
+      btn.remove();
+    }
+  });
+}
+
 function setTimerSec(sec) { stopTimer(); timerBaseSec = sec; timerRemainSec = sec; paintTimer(); }
 function resetTimer() { stopTimer(); timerRemainSec = timerBaseSec; paintTimer(); }
 function toggleTimer() {
@@ -1760,7 +1856,7 @@ function exportLessonNotesPDF(exportMode) {
 
     const strokeImg = renderStrokesToDataUrl(ann.strokes, w, h);
     const notesHtml = (ann.notes || []).map(n => `
-      <div style="position:absolute; left:${Math.round(n.x * w)}px; top:${Math.round(n.y * h)}px; padding:19px 6px 2px 6px; color:${esc(n.color || '#d32f2f')}; font-weight:700; font-size:${n.fontSize || 14.5}px; line-height:1.35; white-space:pre-wrap; max-width:320px; z-index:20; pointer-events:none;">${esc(n.text || "")}</div>
+      <div style="position:absolute; left:${Math.round(n.x * w)}px; top:${Math.round(n.y * h)}px; padding:1px 3px; color:${esc(n.color || '#d32f2f')}; font-weight:700; font-size:${n.fontSize || 14.5}px; line-height:1.28; white-space:pre-wrap; max-width:320px; z-index:20; pointer-events:none;">${esc(n.text || "")}</div>
     `).join("");
 
     const hasPadData = (ann.padStrokes && ann.padStrokes.length > 0) || (ann.padNotes && ann.padNotes.length > 0);
@@ -3959,6 +4055,7 @@ async function bootLesson() {
     } catch (_) {}
   }
 
+  normalizePresenterTimerPresets();
   paintTimer();
   initAnnotListeners();
   initPaStickyObserver();
@@ -4702,15 +4799,21 @@ function getAllListeningLabAudioUrls() {
   return Array.from(urls).filter(Boolean);
 }
 
-function getClassAudioBtnLabel() {
+function getClassAudioBtnLabel(compact = false) {
   const urls = getClassAudioUrls();
   if (!urls.length) return "";
   const st = AUDIO_PRELOAD_STATE;
   const done = urls.filter(u => Boolean(AUDIO_BLOB_CACHE[u])).length;
+  if (compact) {
+    if (st.classRunning) return `⏳ Audio (${done}/${urls.length})`;
+    if (done === urls.length) return `✓ Audio (${done}/${urls.length})`;
+    if (st.classFailed > 0) return `⚠️ Audio (${done}/${urls.length})`;
+    return `📥 Audio (${done}/${urls.length})`;
+  }
   if (st.classRunning) return `⏳ Tải audio (${done}/${urls.length})...`;
-  if (done === urls.length) return `✓ Audio sẵn sàng (${done}/${urls.length})`;
-  if (st.classFailed > 0) return `⚠️ Thử tải lại audio (${done}/${urls.length})`;
-  return `📥 Tải audio lớp (${done}/${urls.length})`;
+  if (done === urls.length) return `✓ Audio (${done}/${urls.length})`;
+  if (st.classFailed > 0) return `⚠️ Thử lại audio (${done}/${urls.length})`;
+  return `📥 Tải audio (${done}/${urls.length})`;
 }
 
 function getLlAudioBtnLabel() {
@@ -4748,7 +4851,7 @@ function updateAllAudioPreloadButtons() {
     if (!classUrls.length) presBtn.style.display = "none";
     else {
       presBtn.style.display = "inline-flex";
-      presBtn.textContent = classLbl;
+      presBtn.textContent = getClassAudioBtnLabel(true);
       presBtn.classList.remove("ready", "loading", "err");
       if (classCls) presBtn.classList.add(classCls);
     }
@@ -4830,7 +4933,7 @@ function ensurePresenterAudioPill() {
   btn.className = "pres-audio-pill";
   btn.title = "Tải toàn bộ audio bài giảng vào bộ nhớ RAM để tránh ngắt quãng";
   btn.onclick = () => preloadClassAudios(true);
-  btn.textContent = getClassAudioBtnLabel();
+  btn.textContent = getClassAudioBtnLabel(true);
   bar.appendChild(btn);
   updateAllAudioPreloadButtons();
 }
@@ -5072,79 +5175,63 @@ function paintPadCanvasAndNotes(idx, innerEl, canvasEl, notesEl, scrollEl, drawK
   (ann.padNotes || []).forEach((n, nIdx) => {
     const box = document.createElement("div");
     box.className = "annot-note";
-    box.style.left = Math.round(n.x || 12) + "px";
-    box.style.top = Math.round(Math.max(22, n.y || 28)) + "px";
+    const initX = Math.round(n.x || 12);
+    const initY = Math.round(Math.max(12, n.y || 24));
+    box.style.left = initX + "px";
+    box.style.top = initY + "px";
     if (!n.fontSize) n.fontSize = 14.5;
+    syncNoteBarFlip(box, initY);
+    syncNoteEmptyState(box, n.text);
 
-    const bar = document.createElement("div");
-    bar.className = "annot-note-bar";
-    bar.innerHTML = `<span>⋮ Ghi chú</span>`;
-    const tools = document.createElement("span");
-    tools.className = "annot-note-tools";
+    const ta = document.createElement("textarea");
+    ta.className = "annot-note-ta";
+    ta.rows = 1;
+    ta.spellcheck = false;
+    ta.placeholder = "";
+    ta.value = n.text || "";
+    ta.style.color = n.color || "#d32f2f";
+    ta.style.fontSize = n.fontSize + "px";
 
-    const spkBtn = document.createElement("button");
-    spkBtn.className = "annot-note-sz";
-    spkBtn.type = "button";
-    spkBtn.textContent = "🔊";
-    spkBtn.onclick = () => {
-      const rawTxt = (n.text || "").split(":")[0].replace(/\([^)]*\)/g, "").trim();
-      if (rawTxt) speakEnglish(rawTxt);
-    };
-
-    const decBtn = document.createElement("button");
-    decBtn.className = "annot-note-sz";
-    decBtn.type = "button";
-    decBtn.textContent = "A−";
-    decBtn.onclick = () => {
-      n.fontSize = Math.max(11, (n.fontSize || 14.5) - 2);
-      ta.style.fontSize = n.fontSize + "px";
-      scheduleSavePaAnnot();
-    };
-
-    const incBtn = document.createElement("button");
-    incBtn.className = "annot-note-sz";
-    incBtn.type = "button";
-    incBtn.textContent = "A+";
-    incBtn.onclick = () => {
-      n.fontSize = Math.min(34, (n.fontSize || 14.5) + 2);
-      ta.style.fontSize = n.fontSize + "px";
-      scheduleSavePaAnnot();
-    };
-
-    const delBtn = document.createElement("button");
-    delBtn.className = "annot-note-del";
-    delBtn.type = "button";
-    delBtn.textContent = "×";
-    delBtn.onclick = () => {
-      const removed = ann.padNotes.splice(nIdx, 1)[0];
-      ann.undoStack.push({ type: "pad_del_note", item: removed, index: nIdx });
-      if (isPresenter) {
-        syncPresenterPad(idx);
-        if (lessonRenderedOnce) syncPaPad(idx);
-      } else {
-        paActiveSlideIdx = idx;
-        syncPaPad(idx);
+    const bar = buildMinimalNoteBar(
+      () => {
+        n.fontSize = Math.max(11, (n.fontSize || 14.5) - 2);
+        ta.style.fontSize = n.fontSize + "px";
+        autoSizeAnnotNoteTa(ta, n, 380);
+        scheduleSavePaAnnot();
+      },
+      () => {
+        n.fontSize = Math.min(34, (n.fontSize || 14.5) + 2);
+        ta.style.fontSize = n.fontSize + "px";
+        autoSizeAnnotNoteTa(ta, n, 380);
+        scheduleSavePaAnnot();
+      },
+      () => {
+        const removed = ann.padNotes.splice(nIdx, 1)[0];
+        ann.undoStack.push({ type: "pad_del_note", item: removed, index: nIdx });
+        if (isPresenter) {
+          syncPresenterPad(idx);
+          if (lessonRenderedOnce) syncPaPad(idx);
+        } else {
+          paActiveSlideIdx = idx;
+          syncPaPad(idx);
+        }
+        scheduleSavePaAnnot();
       }
-      scheduleSavePaAnnot();
-    };
-    tools.appendChild(spkBtn);
-    tools.appendChild(decBtn);
-    tools.appendChild(incBtn);
-    tools.appendChild(delBtn);
-    bar.appendChild(tools);
+    );
 
     let dragStart = null;
     bar.addEventListener("pointerdown", (ev) => {
       if (ev.target.closest("button")) return;
       ev.preventDefault();
       if (!isPresenter) paActiveSlideIdx = idx;
-      dragStart = { ox: ev.clientX, oy: ev.clientY, sx: n.x || 12, sy: Math.max(22, n.y || 28) };
+      dragStart = { ox: ev.clientX, oy: ev.clientY, sx: n.x || 12, sy: Math.max(12, n.y || 24) };
       const onMv = (mv) => {
         if (!dragStart) return;
         n.x = Math.max(6, Math.round(dragStart.sx + (mv.clientX - dragStart.ox)));
-        n.y = Math.max(22, Math.round(dragStart.sy + (mv.clientY - dragStart.oy)));
+        n.y = Math.max(12, Math.round(dragStart.sy + (mv.clientY - dragStart.oy)));
         box.style.left = n.x + "px";
         box.style.top = n.y + "px";
+        syncNoteBarFlip(box, n.y);
       };
       const onUp = () => {
         dragStart = null;
@@ -5158,22 +5245,22 @@ function paintPadCanvasAndNotes(idx, innerEl, canvasEl, notesEl, scrollEl, drawK
       document.addEventListener("pointerup", onUp);
     });
 
-    const ta = document.createElement("textarea");
-    ta.className = "annot-note-ta";
-    ta.spellcheck = false;
-    ta.placeholder = "Gõ ghi chú...";
-    ta.value = n.text || "";
-    ta.style.color = n.color || "#d32f2f";
-    ta.style.fontSize = (n.fontSize || 14.5) + "px";
     ta.addEventListener("input", () => {
       n.text = ta.value;
+      syncNoteEmptyState(box, ta.value);
+      autoSizeAnnotNoteTa(ta, n, 380);
       if (!isPresenter) paActiveSlideIdx = idx;
       scheduleSavePaAnnot();
+    });
+    ta.addEventListener("pointerup", () => {
+      const rw = Math.round(ta.getBoundingClientRect().width);
+      if (rw >= 46 && Math.abs(rw - (n.w || rw)) >= 4) { n.w = rw; scheduleSavePaAnnot(); }
     });
 
     box.appendChild(bar);
     box.appendChild(ta);
     notesEl.appendChild(box);
+    autoSizeAnnotNoteTa(ta, n, 380);
   });
 }
 
@@ -5551,6 +5638,7 @@ function renderPaNotes(idx) {
   const stage = document.getElementById(`paStage-${idx}`);
   if (!layer || !stage) return;
   const data = getSlideAnnot(idx);
+  const hostH = stage.offsetHeight || 500;
   layer.innerHTML = "";
   data.notes.forEach((n, nIdx) => {
     const box = document.createElement("div");
@@ -5558,58 +5646,39 @@ function renderPaNotes(idx) {
     box.style.left = (n.x * 100) + "%";
     box.style.top = (n.y * 100) + "%";
     if (!n.fontSize) n.fontSize = 14.5;
+    syncNoteBarFlip(box, n.y * hostH);
+    syncNoteEmptyState(box, n.text);
 
-    const bar = document.createElement("div");
-    bar.className = "annot-note-bar";
-    bar.innerHTML = `<span>⋮ Ghi chú</span>`;
-    const tools = document.createElement("span");
-    tools.className = "annot-note-tools";
+    const ta = document.createElement("textarea");
+    ta.className = "annot-note-ta";
+    ta.rows = 1;
+    ta.spellcheck = false;
+    ta.placeholder = "";
+    ta.value = n.text || "";
+    ta.style.color = n.color || "#d32f2f";
+    ta.style.fontSize = n.fontSize + "px";
 
-    const spkBtn = document.createElement("button");
-    spkBtn.className = "annot-note-sz";
-    spkBtn.type = "button";
-    spkBtn.textContent = "🔊";
-    spkBtn.onclick = () => {
-      const rawTxt = (n.text || "").split(":")[0].replace(/\([^)]*\)/g, "").trim();
-      if (rawTxt) speakEnglish(rawTxt);
-    };
-
-    const decBtn = document.createElement("button");
-    decBtn.className = "annot-note-sz";
-    decBtn.type = "button";
-    decBtn.textContent = "A−";
-    decBtn.onclick = () => {
-      n.fontSize = Math.max(11, (n.fontSize || 14.5) - 2);
-      ta.style.fontSize = n.fontSize + "px";
-      scheduleSavePaAnnot();
-    };
-
-    const incBtn = document.createElement("button");
-    incBtn.className = "annot-note-sz";
-    incBtn.type = "button";
-    incBtn.textContent = "A+";
-    incBtn.onclick = () => {
-      n.fontSize = Math.min(34, (n.fontSize || 14.5) + 2);
-      ta.style.fontSize = n.fontSize + "px";
-      scheduleSavePaAnnot();
-    };
-
-    const delBtn = document.createElement("button");
-    delBtn.className = "annot-note-del";
-    delBtn.type = "button";
-    delBtn.textContent = "×";
-    delBtn.onclick = () => {
-      const removed = data.notes.splice(nIdx, 1)[0];
-      data.undoStack.push({ type: "del_note", item: removed, index: nIdx });
-      paActiveSlideIdx = idx;
-      renderPaNotes(idx);
-      scheduleSavePaAnnot();
-    };
-    tools.appendChild(spkBtn);
-    tools.appendChild(decBtn);
-    tools.appendChild(incBtn);
-    tools.appendChild(delBtn);
-    bar.appendChild(tools);
+    const bar = buildMinimalNoteBar(
+      () => {
+        n.fontSize = Math.max(11, (n.fontSize || 14.5) - 2);
+        ta.style.fontSize = n.fontSize + "px";
+        autoSizeAnnotNoteTa(ta, n, 400);
+        scheduleSavePaAnnot();
+      },
+      () => {
+        n.fontSize = Math.min(34, (n.fontSize || 14.5) + 2);
+        ta.style.fontSize = n.fontSize + "px";
+        autoSizeAnnotNoteTa(ta, n, 400);
+        scheduleSavePaAnnot();
+      },
+      () => {
+        const removed = data.notes.splice(nIdx, 1)[0];
+        data.undoStack.push({ type: "del_note", item: removed, index: nIdx });
+        paActiveSlideIdx = idx;
+        renderPaNotes(idx);
+        scheduleSavePaAnnot();
+      }
+    );
 
     let dragStart = null;
     bar.addEventListener("pointerdown", (ev) => {
@@ -5620,10 +5689,11 @@ function renderPaNotes(idx) {
       dragStart = { ox: ev.clientX, oy: ev.clientY, sx: n.x, sy: n.y, w: r.width, h: r.height };
       const onMv = (mv) => {
         if (!dragStart) return;
-        n.x = Math.max(0.01, Math.min(0.86, dragStart.sx + (mv.clientX - dragStart.ox) / dragStart.w));
+        n.x = Math.max(0.01, Math.min(0.92, dragStart.sx + (mv.clientX - dragStart.ox) / dragStart.w));
         n.y = Math.max(0.01, Math.min(0.95, dragStart.sy + (mv.clientY - dragStart.oy) / dragStart.h));
         box.style.left = (n.x * 100) + "%";
         box.style.top = (n.y * 100) + "%";
+        syncNoteBarFlip(box, n.y * dragStart.h);
       };
       const onUp = () => {
         dragStart = null;
@@ -5635,22 +5705,22 @@ function renderPaNotes(idx) {
       document.addEventListener("pointerup", onUp);
     });
 
-    const ta = document.createElement("textarea");
-    ta.className = "annot-note-ta";
-    ta.spellcheck = false;
-    ta.placeholder = "Gõ ghi chú...";
-    ta.value = n.text || "";
-    ta.style.color = n.color || "#d32f2f";
-    ta.style.fontSize = (n.fontSize || 14.5) + "px";
     ta.addEventListener("input", () => {
       n.text = ta.value;
       paActiveSlideIdx = idx;
+      syncNoteEmptyState(box, ta.value);
+      autoSizeAnnotNoteTa(ta, n, 400);
       scheduleSavePaAnnot();
+    });
+    ta.addEventListener("pointerup", () => {
+      const rw = Math.round(ta.getBoundingClientRect().width);
+      if (rw >= 46 && Math.abs(rw - (n.w || rw)) >= 4) { n.w = rw; scheduleSavePaAnnot(); }
     });
 
     box.appendChild(bar);
     box.appendChild(ta);
     layer.appendChild(box);
+    autoSizeAnnotNoteTa(ta, n, 400);
   });
 }
 
@@ -6068,8 +6138,8 @@ function ensurePresenterPadUi() {
     sel.title = "Mở giấy note bên phải (dọc) hoặc bên dưới (ngang)";
     sel.innerHTML = `
       <option value="none">📝 Note: Ẩn</option>
-      <option value="right">◫ Note: Bên phải</option>
-      <option value="bottom">⬓ Note: Bên dưới</option>
+      <option value="right">◫ Note: Phải</option>
+      <option value="bottom">⬓ Note: Dưới</option>
     `;
     sel.value = presPadPosMode;
     sel.onchange = () => setPresPadPos(sel.value);
