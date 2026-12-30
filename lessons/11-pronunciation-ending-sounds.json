@@ -621,10 +621,10 @@
       "title": "Speaking Challenge: Đố vui Cụm Phụ Âm & IELTS Part 1",
       "badge": "Speaking • 10 phút",
       "type": "speaking",
-      "direction": "<b>Vòng 1 (2 phút):</b> Đọc to 4 câu đố kiến thức bên trái và bật rõ các cụm phụ âm cuối in đậm. <b>Vòng 2 (8 phút):</b> Hỏi đáp theo cặp 2 câu Speaking Part 1 bên phải!",
+      "direction": "<b>Vòng 1 (2 phút):</b> Đọc to 4 câu đố kiến thức, đoán đáp án rồi bấm <i>bấm xem</i> để kiểm tra (bật rõ các cụm phụ âm cuối in đậm). <b>Vòng 2 (8 phút):</b> Hỏi đáp theo cặp 2 câu Speaking Part 1!",
       "tipHtml": "🎯 <b>Checklist tự chấm cặp đôi:</b> Bạn mình có bật rõ đuôi <b>-s/-es</b> (số nhiều) và <b>-ed</b> (quá khứ) mà KHÔNG thêm âm <i>\"ơ\"</i> hay <i>\"ịt\"</i> ở cuối không?",
       "promptsHtml": [
-        "<b>Mini-Quiz Cụm Phụ Âm Cuối (Đọc to câu hỏi &amp; đáp án!):</b><br>1. What's the eigh<b>th</b> mon<b>th</b> in the year? → <i>Augu<b>st</b>!</i><br>2. What's the highe<b>st</b> mountain on Ear<b>th</b>? → <i>Mou<b>nt</b> Evere<b>st</b>!</i><br>3. Which medal is for fir<b>st</b> place: bro<b>nze</b>, silver, or go<b>ld</b>? → <i>Go<b>ld</b>!</i><br>4. What's the bigge<b>st</b> la<b>nd</b> animal in the wor<b>ld</b>? → <i>The elepha<b>nt</b>!</i>",
+        "<b>Mini-Quiz Cụm Phụ Âm Cuối (Đọc to câu hỏi, đoán đáp án rồi bấm xem!):</b><div style=\"margin-top:6px; line-height:1.95;\">1. What's the eigh<b>th</b> mon<b>th</b> in the year? → <span class=\"reveal-blank\" data-ans=\"August!\" onclick=\"toggleRevealBlank(this)\">bấm xem</span><br>2. What's the highe<b>st</b> mountain on Ear<b>th</b>? → <span class=\"reveal-blank\" data-ans=\"Mount Everest!\" onclick=\"toggleRevealBlank(this)\">bấm xem</span><br>3. Which medal is for fir<b>st</b> place: bro<b>nze</b>, silver, or go<b>ld</b>? → <span class=\"reveal-blank\" data-ans=\"Gold!\" onclick=\"toggleRevealBlank(this)\">bấm xem</span><br>4. What's the bigge<b>st</b> la<b>nd</b> animal in the wor<b>ld</b>? → <span class=\"reveal-blank\" data-ans=\"The elephant!\" onclick=\"toggleRevealBlank(this)\">bấm xem</span></div>",
         "<b>IELTS Speaking Part 1 — Question 1 (Clothes • Luyện đuôi -s/-es):</b><br>What are you wearing today? What clothes do you usually wear at weekends?",
         "<b>IELTS Speaking Part 1 — Question 2 (Holidays • Luyện đuôi -ed):</b><br>Talk about a memorable vacation you had. Where did you go and what did you do?"
       ],
@@ -1280,7 +1280,7 @@
       "optional": true,
       "type": "cloze",
       "title": "Homework 7 ★: Kevin's Awful Vacation & Góc Luyện Đọc Thu Âm",
-      "direction": "<b>Bước 1:</b> Điền đúng 5 từ/cụm từ từ Word Box vào đoạn văn (viết nguyên từ). <br><b>Bước 2 (Thu âm &amp; gửi cô):</b> Bấm nút <b>Mở khung thu âm HW 7</b> ở bên dưới để đọc to đoạn văn của Kevin (bật rõ âm cuối <b>-s/-es, -ed, -t, -d, -k</b>) và chọn thêm 1 chủ đề nói — gửi trực tiếp trên trang, không cần qua Classroom!",
+      "direction": "<b>Bước 1:</b> Điền đúng 5 từ/cụm từ từ Word Box vào đoạn văn (viết nguyên từ). <br><b>Bước 2 (Thu âm &amp; gửi cô):</b> Bấm nút <b>Mở khung thu âm HW 7</b> ở bên dưới để đọc to đoạn văn của Kevin (bật rõ âm cuối <b>-s/-es, -ed, -t, -d, -k</b>) và chọn thêm 1 chủ đề nói, rồi gửi trực tiếp trên trang.",
       "words": [
         "awful",
         "crowded",
@@ -1355,7 +1355,7 @@
         "title": "Thu âm HW 7 ★: Kevin's Awful Vacation & Speaking Part 1",
         "btnLabel": "🎙️ Mở khung thu âm HW 7",
         "maxSeconds": 180,
-        "intro": "Đọc to <b>Bài đọc 1</b> và chọn <b>1 đề ở Bài nói 2</b> (có thể thu chung 1 file hoặc tách thành từng lượt thu riêng — bấm chọn mục tương ứng bên dưới).",
+        "intro": "Đọc to <b>Bài đọc 1 (đoạn văn của Kevin)</b> và chọn <b>1 trong 2 đề ở Bài nói 2</b> bên dưới (có thể thu chung 1 file hoặc tách riêng từng phần trong khung thu âm).",
         "promptTitle": "Đề bài & Nội dung cần thu âm",
         "items": [
           {
@@ -1376,7 +1376,8 @@
             "hint": "Trả lời 2 câu hỏi bên dưới — nhớ bật rõ đuôi -s / -es ở tên quần áo.",
             "sampleTts": "I am wearing a black T-shirt, blue jeans, and white trainers. At weekends, I usually wear comfortable clothes like T-shirts and shorts.",
             "sampleText": "I am wearing a black T-shirt, blue jeans, and white trainers. At weekends, I usually wear comfortable clothes like T-shirts and shorts.",
-            "html": "<b>Câu hỏi:</b> <i>What are you wearing right now? What clothes do you usually wear at weekends?</i><br><b>Khung gợi ý:</b> Today, I am wearing a <u>_______</u> and blue jean<b class=\"pron-end\">s</b> / nice pant<b class=\"pron-end\">s</b>. At weekend<b class=\"pron-end\">s</b>, I usually wear comfortable clothe<b class=\"pron-end\">s</b> like T-shirt<b class=\"pron-end\">s</b>, short<b class=\"pron-end\">s</b>, and trainer<b class=\"pron-end\">s</b>."
+            "html": "<b>Câu hỏi:</b> <i>What are you wearing right now? What clothes do you usually wear at weekends?</i><br><b>Khung gợi ý:</b> Today, I am wearing a <u>_______</u> and blue jean<b class=\"pron-end\">s</b> / nice pant<b class=\"pron-end\">s</b>. At weekend<b class=\"pron-end\">s</b>, I usually wear comfortable clothe<b class=\"pron-end\">s</b> like T-shirt<b class=\"pron-end\">s</b>, short<b class=\"pron-end\">s</b>, and trainer<b class=\"pron-end\">s</b>.",
+            "previewHtml": "<b>Đề A (Clothes — bật đuôi -s/-es):</b> <i>What are you wearing right now? What clothes do you usually wear at weekends?</i>"
           },
           {
             "id": "speaking-vacation",
@@ -1386,9 +1387,11 @@
             "hint": "Kể lại 1 kỳ nghỉ đáng nhớ (thì quá khứ đơn) — nhớ bật rõ đuôi -ed (/t/, /d/, /ɪd/).",
             "sampleTts": "Last summer, I visited Da Nang with my friends. We stayed near the beach, walked around the city, and shopped for souvenirs. I really enjoyed it!",
             "sampleText": "Last summer, I visited Da Nang with my friends. We stayed near the beach, walked around the city, and shopped for souvenirs. I really enjoyed it!",
-            "html": "<b>Câu hỏi:</b> <i>Talk about a memorable vacation you had. Where did you go and what did you do?</i><br><b>Khung gợi ý:</b> Last year, I visit<b class=\"pron-end\">ed</b> <u>_______</u> with my friend<b class=\"pron-end\">s</b> / family. We stay<b class=\"pron-end\">ed</b> in a small hotel, walk<b class=\"pron-end\">ed</b> around the town, and shopp<b class=\"pron-end\">ed</b> for souvenir<b class=\"pron-end\">s</b>. I really enjoy<b class=\"pron-end\">ed</b> it!"
+            "html": "<b>Câu hỏi:</b> <i>Talk about a memorable vacation you had. Where did you go and what did you do?</i><br><b>Khung gợi ý:</b> Last year, I visit<b class=\"pron-end\">ed</b> <u>_______</u> with my friend<b class=\"pron-end\">s</b> / family. We stay<b class=\"pron-end\">ed</b> in a small hotel, walk<b class=\"pron-end\">ed</b> around the town, and shopp<b class=\"pron-end\">ed</b> for souvenir<b class=\"pron-end\">s</b>. I really enjoy<b class=\"pron-end\">ed</b> it!",
+            "previewHtml": "<b>Đề B (Memorable Vacation — bật đuôi -ed):</b> <i>Talk about a memorable vacation you had. Where did you go and what did you do?</i>"
           }
-        ]
+        ],
+        "previewTitle": "Bài nói 2 (Chọn 1 trong 2 đề Speaking Part 1 — 30 đến 45 giây):"
       }
     }
   ],
